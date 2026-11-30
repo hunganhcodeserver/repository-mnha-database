@@ -1,0 +1,24 @@
+{
+  "files": {
+    "Book1.xlsx": {
+      "name": "Book1.xlsx",
+      "kind": "excel",
+      "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size": 750169,
+      "id": "9d34656865d6f7d0c4d61098f9d4a7ce",
+      "key": "TU5IQUVOQzEBjjrM+MtQ0gvcwjl2w/e3dgAAACAVD0VCQ77HjfnbtaL6zczo7qxhL8kWSfyq3qy8QoZAvqIiDNKaKRI0BabRDb6pVnjmRNKb22NV2QNH+Lw=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 750169,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "public": true,
+      "createdAt": "2026-11-28T11:40:21.366Z",
+      "updatedAt": "2026-11-29T18:23:43.653Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-11-29T18:23:43.732Z"
+}
