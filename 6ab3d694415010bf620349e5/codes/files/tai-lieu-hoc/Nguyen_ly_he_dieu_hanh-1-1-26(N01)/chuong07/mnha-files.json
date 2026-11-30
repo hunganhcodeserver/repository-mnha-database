@@ -1,0 +1,23 @@
+{
+  "files": {
+    "01-Tom-tat-Bo-nho-ao.pdf": {
+      "name": "01-Tom-tat-Bo-nho-ao.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 132728,
+      "id": "d0282d55b14518e1d5af6429584c1217",
+      "key": "TU5IQUVOQzEBRY9HLxPUcwU4ZGLllKKwqgAAACBiUuHbdnrBwQ4Niip6MeTN2vPt4RLtG2sNRSKTvk2kKzk1ZXAu7S6fiPszEZWptPcncTgN8QNcu+dnskE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 132728,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-11-30T08:24:17.986Z",
+      "updatedAt": "2026-11-30T08:24:17.986Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-11-30T08:24:18.107Z"
+}
