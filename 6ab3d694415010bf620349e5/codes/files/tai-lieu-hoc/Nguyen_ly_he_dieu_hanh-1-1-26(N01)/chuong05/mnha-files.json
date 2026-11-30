@@ -1,0 +1,23 @@
+{
+  "files": {
+    "01-Tom-tat-Be-tac.pdf": {
+      "name": "01-Tom-tat-Be-tac.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 858784,
+      "id": "e642eb361a41aada748688394c5e2748",
+      "key": "TU5IQUVOQzEBKONl3Rq2fq1YAiivZC2bkgAAACClE7A299b9WfnFv4XsbPpTnekhyTu+s7UtM7CcMESf0YL8VctBOF1MVrLYQWKvn1213FqSu90cJ2Tm6QE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 858784,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-11-30T06:33:35.212Z",
+      "updatedAt": "2026-11-30T06:33:35.212Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-11-30T06:33:35.336Z"
+}
