@@ -19,26 +19,26 @@ class Node1{
           elem = x;
       }
       
-      void count(Node<T>*H, T x){
+      void count(Node1<T>* H, T x){
           if(H == nullptr){
               return;
           }
           if(H->elem == x){
               dem++;
           }
-          for(Node<T>*p : H->child){
+          for(Node1<T>*p : H->child){
               count(p, x);
           }
       }
       
-      void high(Node<T>* H){
+      void high(Node1<T>* H){
           if(H == nullptr){
               return ;
           }
           if(k > h){
               h = k;
           }
-          for(Node<T>*p : H->child){
+          for(Node1<T>*p : H->child){
               k++;
               high(p);
               k--;
@@ -53,11 +53,11 @@ class Node2{
         T elem;
         vector<Node2<T>*> child;
         
-        Node(T x){
+        Node2(T x){
             elem = x;
         }
         
-        int count(Node<T>* H, T x){
+        int count(Node2<T>* H, T x){
             if(H == nullptr){
                 return 0;
             }
@@ -65,13 +65,13 @@ class Node2{
             if(H->elem == x){
                 dem++;
             }
-            for(Node<T> *p : H->child){
+            for(Node2<T> *p : H->child){
                 dem += count(p, x);
             }
             return dem;
         }
         
-        int high(Node2<T>*p : H->child){
+        int high(Node2<T>* H){
             if(H == nullptr){
                 return -1;
             }
@@ -84,4 +84,4 @@ class Node2{
             }
             return h+1;
         }
-}
+};
