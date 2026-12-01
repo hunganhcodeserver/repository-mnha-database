@@ -62,5 +62,12 @@ class Node2{
                 return 0;
             }
             int dem = 0;
+            if(H->elem == x){
+                dem++;
+            }
+            for(Node<T> *p : H->child){
+                dem += count(p, x);
+            }
+            return dem;
         }
 }
