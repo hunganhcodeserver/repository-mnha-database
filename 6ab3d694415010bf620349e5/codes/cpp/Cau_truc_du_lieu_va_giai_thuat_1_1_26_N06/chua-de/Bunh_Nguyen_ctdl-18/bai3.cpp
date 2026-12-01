@@ -32,6 +32,9 @@ class ThiSinh{
             ns = 0;
             toan = ly = hoa = 0.0;
         }
+        string getSBD(){
+            return sbd;
+        }
 };
 
 int main() {
