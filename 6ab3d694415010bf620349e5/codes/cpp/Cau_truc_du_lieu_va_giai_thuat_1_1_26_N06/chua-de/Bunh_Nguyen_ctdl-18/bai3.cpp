@@ -21,7 +21,7 @@ Tìm kiếm thí sinh theo SBD bằng thuật toán tìm kiếm tuần tự.
 
 class ThiSinh{
     private:
-        string sdb;
+        string sbd;
         string ht;
         int ns;
         string gt;
@@ -42,20 +42,23 @@ class ThiSinh{
             getline(is>>ws, ts.ht);
             cout << "Nhap nam sinh: " << endl;
             is >> ts.ns;
+            cout << "Nhap gioi tinh: " << endl;
+            getline(is>>ws, ts.gt);
             cout << "Nhap diem toan, ly, hoa: " << endl;
-            is >> toan >> li >> hoa;
+            is >> ts.toan >> ts.ly >> ts.hoa;
             return is;
         }
         friend ostream& operator <<(ostream& os, const ThiSinh& ts){
-            os >> "SBD: " >> ts.sbd >> ", Ho ten: " >> ts.ht >> ", Nam sinh: " >> ts.ns
-            >> ", Diem Toan: " >> ts.toan >> ", Diem Ly: " >> ts.ly >> ", Diem Hoa: " >> ts.hoa;
+            os << "SBD: " << ts.sbd << ", Ho ten: " << ts.ht << ", Nam sinh: " << ts.ns
+            << ", Gioi tinh: " << ts.gt
+            << ", Diem Toan: " << ts.toan << ", Diem Ly: " << ts.ly << ", Diem Hoa: " << ts.hoa;
             return os;
         }
 };
 
 class QLDSTS{
     private:
-        vector<ThiSinh> ds;
+        list<ThiSinh> ds;
     public:
         // Them thi sinh
         void them(ThiSinh ts){
@@ -63,37 +66,19 @@ class QLDSTS{
         }
         
         void xoa(ThiSinh ts){
-            int viTri = timKiemNhiPhan(ts.getSBD());
-            //int viTri = timKiemTuanTu(ts.getSBD());
-            if(viTri == -1){
-                cout << "Khong tim thay" << endl;
-                return;
+            for(auto it = ds.begin(); it != ds.end(); it++){
+                if(it->getSBD() == ts.getSBD()){
+                    ds.erase(it);
+                    return;
+                }
             }
-            ds.erase(ds.begin() + viTri);
+            cout << "Khong tim thay" << endl;
         }
         
         void in(){
             for(ThiSinh a : ds){
                 cout << a << endl;
             }
-        }
-        
-        int timKiemNhiPhan(string ma){
-            int left = 0;
-            int right = (int)ds.size() - 1;
-            while(left <= right){
-                int mid = (left + right) / 2;
-                if(ds[mid].getSBD() == sbd){
-                    return mid;
-                }
-                if(ds[mid].getSBD() < sbd){
-                    left = mid + 1;
-                }
-                else{
-                    right = mid - 1;
-                }
-            }
-            return -1;
         }
         
         int timKiemTuanTu(string sbd){
