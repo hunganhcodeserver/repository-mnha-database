@@ -70,4 +70,11 @@ class Node2{
             }
             return dem;
         }
+        
+        int high(Node2<T>*p : H->child){
+            int k = high(p);
+            if(k > h){
+                h = k;
+            }
+        }
 }
