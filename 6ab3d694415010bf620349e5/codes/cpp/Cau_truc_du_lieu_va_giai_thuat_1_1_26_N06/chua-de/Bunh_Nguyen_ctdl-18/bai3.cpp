@@ -12,7 +12,9 @@ Xây dựng lớp Quản lý một danh sách thí sinh của một cuộc thi b
 (sử dụng lớp list của C++), có các phương thức sau: 
 Thêm một thí sinh, Xóa một thí sinh theo mã, 
 In danh sách thí sinh lên màn hình, 
-Tìm kiếm thí sinh theo SBD bằng thuật toán tìm kiếm tuần tự.*/
+Tìm kiếm thí sinh theo SBD bằng thuật toán tìm kiếm tuần tự.
+
+*/
 
 
 
