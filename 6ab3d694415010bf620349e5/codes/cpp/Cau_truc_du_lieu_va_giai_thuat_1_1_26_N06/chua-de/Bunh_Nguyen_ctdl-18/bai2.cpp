@@ -72,9 +72,16 @@ class Node2{
         }
         
         int high(Node2<T>*p : H->child){
-            int k = high(p);
-            if(k > h){
-                h = k;
+            if(H == nullptr){
+                return -1;
             }
+            int h = -1;
+            for(Node2<T>*p : H->child){
+                int k = high(p);
+                if(k > h){
+                    h = k;
+                }
+            }
+            return h+1;
         }
 }
