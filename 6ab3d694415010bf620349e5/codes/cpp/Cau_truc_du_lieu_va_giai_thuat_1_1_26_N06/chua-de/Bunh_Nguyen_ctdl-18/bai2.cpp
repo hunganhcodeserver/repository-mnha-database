@@ -10,5 +10,6 @@ template<classT>;
 class Node{
   public:
       T elem;
+      vector<Node<T>*> child;
 };
 
