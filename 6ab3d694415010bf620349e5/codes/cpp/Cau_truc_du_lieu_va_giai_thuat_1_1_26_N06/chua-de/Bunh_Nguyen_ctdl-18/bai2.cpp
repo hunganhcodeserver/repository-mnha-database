@@ -5,12 +5,19 @@
 
 using namespace std;
 
-template<classT>;
+template <class T>;
 
 class Node{
   public:
       T elem;
       vector<Node<T>*> child;
-      
+      Node(T x){
+          elem = x;
+      }
+      void count1 (Node<T>*H, T x){
+          if(H == nullptr){
+              return 0;
+          }
+      }
 };
 
