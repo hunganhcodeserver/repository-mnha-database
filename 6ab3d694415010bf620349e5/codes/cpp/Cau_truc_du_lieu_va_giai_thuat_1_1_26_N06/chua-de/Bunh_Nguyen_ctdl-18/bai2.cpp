@@ -25,7 +25,7 @@ class Node{
               dem++;
           }
           for(Node<T>*p : H->child){
-              count(p, x);
+              count1(p, x);
           }
       }
       
