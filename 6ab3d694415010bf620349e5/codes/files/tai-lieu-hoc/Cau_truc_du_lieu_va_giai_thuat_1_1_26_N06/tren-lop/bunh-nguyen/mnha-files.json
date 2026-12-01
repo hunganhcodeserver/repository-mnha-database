@@ -1,6 +1,24 @@
 {
-  "files": {},
+  "files": {
+    "A_LyThuyet_Cau2.pdf": {
+      "name": "A_LyThuyet_Cau2.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 900338,
+      "id": "a6fe0fcc8b085b9a4632449e7abfbc2e",
+      "key": "TU5IQUVOQzEBV8sLA0kjVGVbOVa+5+diGwAAACB8C3ly5iOiJDQypkuUwaqvFxbH9TOZaoEJzWCWeq93tzKR8+SsWqjN/exrRjODRXiiNrLOq68IzOwtJWQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 900338,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-01T16:35:21.257Z",
+      "updatedAt": "2026-12-01T16:35:21.257Z"
+    }
+  },
   "v": 1,
   "shared": true,
-  "updatedAt": "2026-11-24T16:05:28.444Z"
+  "updatedAt": "2026-12-01T16:35:22.030Z"
 }
