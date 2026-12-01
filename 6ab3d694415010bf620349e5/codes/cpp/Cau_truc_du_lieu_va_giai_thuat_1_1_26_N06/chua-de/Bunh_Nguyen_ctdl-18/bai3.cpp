@@ -63,7 +63,8 @@ class QLDSTS{
         }
         
         void xoa(ThiSinh ts){
-            int viTri = timKiemTuanTu(ts.getMa());
+            int viTri = timKiemNhiPhan(ts.getSBD());
+            //int viTri = timKiemTuanTu(ts.getSBD());
             if(viTri == -1){
                 cout << "Khong tim thay" << endl;
                 return;
@@ -77,7 +78,35 @@ class QLDSTS{
             }
         }
         
+        int timKiemNhiPhan(string ma){
+            int left = 0;
+            int right = (int)ds.size() - 1;
+            while(left <= right){
+                int mid = (left + right) / 2;
+                if(ds[mid].getSBD() == sbd){
+                    return mid;
+                }
+                if(ds[mid].getSBD() < sbd){
+                    left = mid + 1;
+                }
+                else{
+                    right = mid - 1;
+                }
+            }
+            return -1;
+        }
         
+        int timKiemTuanTu(string sbd){
+            int i = 0;
+            
+            for(ThiSinh a : ds){
+                if(a.getSBD() == sbd){
+                    return i;
+                }
+                i++;
+            }
+            return -1;
+        }
 };
 
 int main() {
