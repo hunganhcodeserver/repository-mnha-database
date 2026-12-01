@@ -70,6 +70,14 @@ class QLDSTS{
             }
             ds.erase(ds.begin() + viTri);
         }
+        
+        void in(){
+            for(ThiSinh a : ds){
+                cout << a << endl;
+            }
+        }
+        
+        
 };
 
 int main() {
