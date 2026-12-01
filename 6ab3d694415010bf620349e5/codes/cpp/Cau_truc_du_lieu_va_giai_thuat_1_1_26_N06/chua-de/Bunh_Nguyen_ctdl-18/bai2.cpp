@@ -7,7 +7,7 @@ using namespace std;
 
 template <class T>
 
-class Node{
+class Node1{
   public:
       T elem;
       vector<Node<T>*> child;
@@ -15,11 +15,11 @@ class Node{
       int k = 0;
       int h = 0;
       
-      Node(T x){
+      Node1(T x){
           elem = x;
       }
       
-      void count1 (Node<T>*H, T x){
+      void count(Node<T>*H, T x){
           if(H == nullptr){
               return;
           }
@@ -27,7 +27,7 @@ class Node{
               dem++;
           }
           for(Node<T>*p : H->child){
-              count1(p, x);
+              count(p, x);
           }
       }
       
