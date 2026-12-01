@@ -10,7 +10,7 @@ template <class T>
 class Node1{
   public:
       T elem;
-      vector<Node<T>*> child;
+      vector<Node1<T>*> child;
       int dem = 0;
       int k = 0;
       int h = 0;
@@ -45,3 +45,10 @@ class Node1{
           }
       }
 };
+
+template <class T>
+
+class Node2{
+    public:
+        T elem;
+}
