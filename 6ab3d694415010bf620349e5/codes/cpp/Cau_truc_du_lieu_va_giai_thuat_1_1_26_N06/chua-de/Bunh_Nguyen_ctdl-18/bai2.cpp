@@ -22,6 +22,9 @@ class Node{
           if(H->elem == x){
               dem++;
           }
+          for(Node<T>*p : H->child){
+              count(p, x);
+          }
       }
 };
 
