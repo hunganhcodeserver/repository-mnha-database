@@ -53,6 +53,11 @@ class ThiSinh{
         }
 };
 
+class QLDSTS{
+    private
+    public
+};
+
 int main() {
     
     return 0;
