@@ -40,7 +40,10 @@ class ThiSinh{
             getline(is>>ws, ts.sbd);
             cout << "Nhap ho ten: " << endl;
             getline(is>>ws, ts.ht);
-            
+            cout << "Nhap namm sinh: " << endl;
+            is >> ts.ns;
+            cout << "Nhap diem toan, ly, hoa: " << endl;
+            is >> toan >> li >> hoa;
             return is;
         }
 };
