@@ -1,0 +1,23 @@
+{
+  "files": {
+    "lesson5-bai1.pdf": {
+      "name": "lesson5-bai1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 205091,
+      "id": "25ba8ef2f6105617e07ec81ef830916d",
+      "key": "TU5IQUVOQzEBj36DLu/W0UcgSU7JWh+VOQAAACC6ijquazUawpJia6NVEh+bknijzyn8q3E+OS83iBkAxkjhwRwuWDu1XN63LPLb+px581sj20hDcHd4oSQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 205091,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-01T17:27:46.942Z",
+      "updatedAt": "2026-12-01T17:27:46.942Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-01T17:27:47.080Z"
+}
