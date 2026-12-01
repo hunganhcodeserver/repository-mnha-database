@@ -11,12 +11,16 @@ class Node{
   public:
       T elem;
       vector<Node<T>*> child;
+      int dem = 0;
       Node(T x){
           elem = x;
       }
       void count1 (Node<T>*H, T x){
           if(H == nullptr){
               return 0;
+          }
+          if(H->elem == x){
+              dem++;
           }
       }
 };
