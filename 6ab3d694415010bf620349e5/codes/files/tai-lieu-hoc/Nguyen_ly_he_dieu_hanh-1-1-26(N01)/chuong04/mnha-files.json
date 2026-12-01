@@ -1,0 +1,25 @@
+{
+  "files": {
+    "01-Tom-tat-Dong-bo-hoa.pdf": {
+      "name": "01-Tom-tat-Dong-bo-hoa.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 86888,
+      "id": "cf5831674275f89e70dbb679bfbb9d40",
+      "key": "TU5IQUVOQzEB92w0OFGJR8TjSv5UweUvmQAAACAK7So4zlCf7pv2FJ6T9a2aVqFWtGecYBkau+0Px9eVF14e9igoULol/JWdksy+obrAf8U6XLMPccOdGuU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 86888,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-11-30T01:33:11.123Z",
+      "updatedAt": "2026-11-30T01:33:11.123Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-11-30T01:34:15.593Z",
+  "shared": true
+}

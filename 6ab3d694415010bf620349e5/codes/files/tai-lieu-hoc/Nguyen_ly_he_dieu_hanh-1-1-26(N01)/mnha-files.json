@@ -1,0 +1,25 @@
+{
+  "files": {
+    "8. Đề cương ôn tập HDH.pdf": {
+      "name": "8. Đề cương ôn tập HDH.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 793065,
+      "id": "1118f3ac633f993a482b6bf062aa2942",
+      "key": "TU5IQUVOQzEBsvT23cu47h6BeR5sRSIoXwAAACBE/MHkneRoXKexSxRXebKEE7kMRoBEftw1TcdjKRitfGX/HpaUdIngDJ/Zh4YlZbrtfBYosM4qdXOL9Vs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 793065,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-11-30T00:48:08.510Z",
+      "updatedAt": "2026-11-30T00:48:08.510Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "shared": true,
+  "updatedAt": "2026-11-30T00:48:15.073Z"
+}
