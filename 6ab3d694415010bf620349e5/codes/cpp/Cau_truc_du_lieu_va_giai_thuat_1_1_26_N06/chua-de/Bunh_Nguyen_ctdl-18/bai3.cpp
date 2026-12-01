@@ -19,10 +19,15 @@ Tìm kiếm thí sinh theo SBD bằng thuật toán tìm kiếm tuần tự.
 
 
 
-class{
+class ThiSinh{
     private:
+        string sdb;
+        string ht;
+        int ns;
+        string gt;
+        int toan, ly, hoa;
+    public:
         
-    public
 };
 
 int main() {
