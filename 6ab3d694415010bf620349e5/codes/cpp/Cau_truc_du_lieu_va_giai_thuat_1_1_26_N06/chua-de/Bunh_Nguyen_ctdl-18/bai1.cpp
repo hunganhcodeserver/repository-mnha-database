@@ -1,82 +1,69 @@
 #include <iostream>
+#include <iomanip>
 #include <vector>
-#include <cstdlib>
-#include <ctime>
+#include <cmath>
 using namespace std;
 
-int main() {
-    int n, chon;
-    cout << "Nhap n: ";
-    if (!(cin >> n) || n < 1 || n > 10000) {
-        cout << "n phai tu 1 den 10000\n";
-        return 1;
-    }
-    cout << "Chon mang: 1-Xau nhat  2-Ngau nhien  3-Tu nhap : ";
-    if (!(cin >> chon) || chon < 1 || chon > 3) {
-        cout << "Lua chon khong hop le\n";
-        return 1;
-    }
+// Chay dung thuat toan cua de bai o truong hop xau nhat, tra ve so phep toan
+long long demPhepToan(int n, bool hien) {
+    vector<int> a(n + 1);
+    for (int i = 1; i <= n; i++) a[i] = 2 * (n - i + 1);   // toan chan, giam dan
 
-    vector<int> a(n + 1);               // dung chi so 1..n
-    srand((unsigned)time(NULL));
-    if (chon == 3) cout << "Nhap " << n << " phan tu: ";
-    for (int i = 1; i <= n; i++) {
-        if (chon == 1)      a[i] = 2 * (n - i + 1);  // toan so chan, giam dan
-        else if (chon == 2) a[i] = rand() % 100;
-        else if (!(cin >> a[i])) {
-            cout << "Du lieu khong hop le\n";
-            return 1;
-        }
-    }
-
-    bool hien = (n <= 20);              // n lon thi khong in chi tiet
-    if (n <= 50) {
-        cout << "Mang a: ";
-        for (int i = 1; i <= n; i++) cout << a[i] << ' ';
-        cout << '\n';
-    }
-
+    long long dem = 0;
     int k = 0;
-    long long cong = 0, chiaDu = 0, soSanhBang = 0, soSanhLon = 0, tangK = 0;
-
     for (int i = 1; i <= n; i++) {
+        int soLan = 0;                     // so lan vong j chay voi i nay
         for (int j = i + 1; j <= n; j++) {
-            cong++;
-            chiaDu++;
-            soSanhBang++;
-            bool chan = ((a[i] + a[j]) % 2 == 0);
-            bool lon = false;
-            if (chan) {                 // && chi xet ve sau khi ve truoc dung
-                soSanhLon++;
-                lon = (a[i] > a[j]);
-            }
-            if (chan && lon) {
+            soLan++;
+            dem += 4;                      // +  %  ==  >   (xau nhat: luon xet ca 4)
+            if ((a[i] + a[j]) % 2 == 0 && a[i] > a[j]) {
                 k++;
-                tangK++;
-            }
-            if (hien) {
-                cout << "(i=" << i << ", j=" << j << ")  a[i]=" << a[i]
-                     << ", a[j]=" << a[j]
-                     << " | tong chan: " << (chan ? "Dung" : "Sai ")
-                     << " | a[i]>a[j]: " << (!chan ? "bo qua" : (lon ? "Dung" : "Sai"))
-                     << " | k=" << k << '\n';
+                dem++;                     // k++
             }
         }
+        if (hien)
+            cout << "  i = " << i << " : vong j chay " << soLan << " lan\n";
+    }
+    return dem;
+}
+
+int main() {
+    cout << "BUOC 1: Xem vong lap voi n = 6\n";
+    long long t6 = demPhepToan(6, true);
+    cout << "  Tong so cap = 5+4+3+2+1+0 = 15 = 6*5/2\n";
+    cout << "  So phep toan = 5 * 15 = " << t6 << "\n\n";
+
+    cout << "BUOC 2: Tang n gap doi va dem\n";
+    cout << setw(6) << "n" << setw(14) << "T(n) dem" << setw(14) << "5n(n-1)/2"
+         << setw(12) << "T(n)/n^2" << setw(14) << "T(2n)/T(n)" << setw(10) << "Bac" << '\n';
+
+    cout << fixed << setprecision(4);
+    long long truoc = 0;
+    double bac = 0;
+    for (int n = 10; n <= 5120; n *= 2) {
+        long long t = demPhepToan(n, false);
+        long long congThuc = 5LL * n * (n - 1) / 2;
+
+        cout << setw(6) << n << setw(14) << t << setw(14) << congThuc
+             << setw(12) << (double)t / ((double)n * n);
+        if (truoc == 0) {
+            cout << setw(14) << "-" << setw(10) << "-";
+        } else {
+            double tiSo = (double)t / truoc;
+            bac = log(tiSo) / log(2.0);    // 2^bac = tiSo
+            cout << setw(14) << tiSo << setw(10) << bac;
+        }
+        cout << '\n';
+        truoc = t;
     }
 
-    long long soCap = (long long)n * (n - 1) / 2;
-    long long tong = cong + chiaDu + soSanhBang + soSanhLon + tangK;
+    cout << "\nBUOC 3: Ket luan\n";
+    cout << "  - T(n)/n^2 tien ve 2.5 (mot hang so khac 0)\n";
+    cout << "  - n gap doi thi T(n) gap khoang 4 = 2^2 lan\n";
+    cout << "  - Bac do duoc = " << setprecision(2) << bac << '\n';
+    cout << "  => T(n) = 5n(n-1)/2, do phuc tap Theta(n^2)\n";
 
-    cout << "\n===== KET QUA =====\n";
-    cout << "k tra ve               : " << k << '\n';
-    cout << "Phep cong a[i]+a[j]    : " << cong << '\n';
-    cout << "Phep chia du %2        : " << chiaDu << '\n';
-    cout << "Phep so sanh ==0       : " << soSanhBang << '\n';
-    cout << "Phep so sanh a[i]>a[j] : " << soSanhLon << '\n';
-    cout << "Phep tang k++          : " << tangK << '\n';
-    cout << "Tong (khong tinh vong for): " << tong << '\n';
-    cout << "\nCong thuc n(n-1)/2     : " << soCap << '\n';
-    cout << "Xau nhat 5*n(n-1)/2    : " << 5 * soCap << '\n';
-    cout << "Do phuc tap            : Theta(n^2)\n";
+    cout << "\nNhan Enter de thoat...";
+    cin.get();
     return 0;
 }
