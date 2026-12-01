@@ -54,8 +54,22 @@ class ThiSinh{
 };
 
 class QLDSTS{
-    private
-    public
+    private:
+        vector<ThiSinh> ds;
+    public:
+        // Them thi sinh
+        void them(ThiSinh ts){
+            ds.push_back(ts);
+        }
+        
+        void xoa(ThiSinh ts){
+            int viTri = timKiemTuanTu(ts.getMa());
+            if(viTri == -1){
+                cout << "Khong tim thay" << endl;
+                return;
+            }
+            ds.erase(ds.begin() + viTri);
+        }
 };
 
 int main() {
