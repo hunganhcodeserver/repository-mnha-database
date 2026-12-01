@@ -59,7 +59,8 @@ class Node2{
         
         int count(Node<T>* H, T x){
             if(H == nullptr){
-                
+                return 0;
             }
+            int dem = 0;
         }
 }
