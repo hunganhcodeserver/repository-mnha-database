@@ -40,11 +40,16 @@ class ThiSinh{
             getline(is>>ws, ts.sbd);
             cout << "Nhap ho ten: " << endl;
             getline(is>>ws, ts.ht);
-            cout << "Nhap namm sinh: " << endl;
+            cout << "Nhap nam sinh: " << endl;
             is >> ts.ns;
             cout << "Nhap diem toan, ly, hoa: " << endl;
             is >> toan >> li >> hoa;
             return is;
+        }
+        friend ostream& operator <<(ostream& os, const ThiSinh& ts){
+            os >> "SBD: " >> ts.sbd >> ", Ho ten: " >> ts.ht >> ", Nam sinh: " >> ts.ns
+            >> ", Diem Toan: " >> ts.toan >> ", Diem Ly: " >> ts.ly >> ", Diem Hoa: " >> ts.hoa;
+            return os;
         }
 };
 
