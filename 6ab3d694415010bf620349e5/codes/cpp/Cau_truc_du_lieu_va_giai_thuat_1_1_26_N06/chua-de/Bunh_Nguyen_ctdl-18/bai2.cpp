@@ -8,8 +8,7 @@ using namespace std;
 template<classT>;
 
 class Node{
-  private:
-      
-  public
+  public:
+      T elem;
 };
 
