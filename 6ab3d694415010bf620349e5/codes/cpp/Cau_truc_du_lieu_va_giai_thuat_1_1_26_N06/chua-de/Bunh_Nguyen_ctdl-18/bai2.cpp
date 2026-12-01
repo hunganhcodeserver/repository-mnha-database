@@ -12,9 +12,11 @@ class Node{
       T elem;
       vector<Node<T>*> child;
       int dem = 0;
+      
       Node(T x){
           elem = x;
       }
+      
       void count1 (Node<T>*H, T x){
           if(H == nullptr){
               return 0;
@@ -24,6 +26,20 @@ class Node{
           }
           for(Node<T>*p : H->child){
               count(p, x);
+          }
+      }
+      
+      void high(Node<T>* H){
+          if(H == nullptr){
+              return ;
+          }
+          if(k > h){
+              h = k;
+          }
+          for(Node<T>*p : H->child){
+              k++;
+              high(p);
+              k--;
           }
       }
 };
