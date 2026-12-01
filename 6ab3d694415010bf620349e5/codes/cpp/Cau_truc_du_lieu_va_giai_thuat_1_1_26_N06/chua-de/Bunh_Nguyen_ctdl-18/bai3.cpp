@@ -35,6 +35,14 @@ class ThiSinh{
         string getSBD(){
             return sbd;
         }
+        friend istream& operator >>(istream& is, ThiSinh& ts){
+            cout << "Nhap SBD: " << endl;
+            getline(is>>ws, ts.sbd);
+            cout << "Nhap ho ten: " << endl;
+            getline(is>>ws, ts.ht);
+            
+            return is;
+        }
 };
 
 int main() {
