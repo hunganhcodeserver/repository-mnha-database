@@ -25,9 +25,13 @@ class ThiSinh{
         string ht;
         int ns;
         string gt;
-        int toan, ly, hoa;
+        double toan, ly, hoa;
     public:
-        
+        ThiSinh(){
+            sbd = ht = gt = "";
+            ns = 0;
+            toan = ly = hoa = 0.0;
+        }
 };
 
 int main() {
