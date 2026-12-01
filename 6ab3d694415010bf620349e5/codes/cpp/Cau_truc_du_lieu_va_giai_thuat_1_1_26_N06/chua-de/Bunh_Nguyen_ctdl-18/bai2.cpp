@@ -51,4 +51,15 @@ template <class T>
 class Node2{
     public:
         T elem;
+        vector<Node2<T>*> child;
+        
+        Node(T x){
+            elem = x;
+        }
+        
+        int count(Node<T>* H, T x){
+            if(H == nullptr){
+                
+            }
+        }
 }
