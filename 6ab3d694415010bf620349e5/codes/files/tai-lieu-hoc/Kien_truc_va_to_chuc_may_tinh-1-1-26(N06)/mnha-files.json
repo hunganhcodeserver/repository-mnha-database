@@ -1,0 +1,23 @@
+{
+  "files": {
+    "Chuong_1_Gioi_thieu_chung.pdf": {
+      "name": "Chuong_1_Gioi_thieu_chung.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 749794,
+      "id": "e08402e9f72a71a275b455e826fae311",
+      "key": "TU5IQUVOQzEBKi/hvIo8arbMv6LO8L3NuQAAACBYoQg4X0EvdWoERbj0+Zl5+oOWpzjHjDQbeOeTy9AzTbOSDMe6F5xlkfax3OGe/H0QlkiHQ1vFnh+Jxx4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 749794,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-02T13:14:05.593Z",
+      "updatedAt": "2026-12-02T13:14:05.593Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-02T13:14:05.700Z"
+}
