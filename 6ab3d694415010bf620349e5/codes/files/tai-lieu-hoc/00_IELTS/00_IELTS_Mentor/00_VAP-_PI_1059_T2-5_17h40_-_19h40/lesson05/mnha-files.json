@@ -71,8 +71,25 @@
       "createdAt": "2026-12-02T05:17:25.419Z",
       "updatedAt": "2026-12-02T05:17:25.419Z",
       "public": true
+    },
+    "lesson5-bai6.pdf": {
+      "name": "lesson5-bai6.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 162429,
+      "id": "a2a31ca464b6be08a1a679b1ad83416f",
+      "key": "TU5IQUVOQzEBGEII5fKfJ+kMuCQbca7EVgAAACB1qYtBOWy2hJeTZH43l/062Btj5VihmPsmrqsXSDgMBB1BzGBq4+IdiD+KQrsiCMjgeQXkbL5QVU51DJ4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 162429,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-02T05:21:17.209Z",
+      "updatedAt": "2026-12-02T05:21:17.209Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-02T05:17:41.133Z"
+  "updatedAt": "2026-12-02T05:21:17.325Z"
 }
