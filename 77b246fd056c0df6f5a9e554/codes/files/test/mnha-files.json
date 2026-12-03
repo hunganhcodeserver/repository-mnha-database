@@ -1,0 +1,23 @@
+{
+  "files": {
+    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_Cong_thuc.png": {
+      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_Cong_thuc.png",
+      "kind": "image",
+      "mime": "image/png",
+      "size": 109568,
+      "id": "ee7b627fe97a97a77ac9b0c163a6e25f",
+      "key": "TU5IQUVOQzEBNDmmWCdzUkc9nA8nN1ZlTgAAACCQZmPW1QvZIpxjiDYHgqDW25NXlxHHzs9OF+uoO+Bt4OWKbeudEdfHPCZCHGLxztah9niBKPgsGZdoYMU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 109568,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T06:43:12.188Z",
+      "updatedAt": "2026-12-03T06:43:12.188Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-03T06:43:12.274Z"
+}
