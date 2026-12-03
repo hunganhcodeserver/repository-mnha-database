@@ -69,7 +69,8 @@
         }
       ],
       "createdAt": "2026-12-03T04:35:11.115Z",
-      "updatedAt": "2026-12-03T04:35:11.115Z"
+      "updatedAt": "2026-12-03T04:35:11.115Z",
+      "public": true
     },
     "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754.pdf": {
       "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754.pdf",
@@ -90,5 +91,5 @@
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T08:44:45.870Z"
+  "updatedAt": "2026-12-03T08:44:54.024Z"
 }
