@@ -303,7 +303,8 @@
         }
       ],
       "createdAt": "2026-12-03T18:51:47.018Z",
-      "updatedAt": "2026-12-03T18:51:47.018Z"
+      "updatedAt": "2026-12-03T18:51:47.018Z",
+      "public": true
     },
     "CHUONG_6._HE_THONG_VAO_RA_Phan_1.pdf": {
       "name": "CHUONG_6._HE_THONG_VAO_RA_Phan_1.pdf",
@@ -320,7 +321,8 @@
         }
       ],
       "createdAt": "2026-12-03T18:51:56.613Z",
-      "updatedAt": "2026-12-03T18:51:56.613Z"
+      "updatedAt": "2026-12-03T18:51:56.613Z",
+      "public": true
     },
     "CHUONG_5._HE_THONG_NHO_Phan_1.pdf": {
       "name": "CHUONG_5._HE_THONG_NHO_Phan_1.pdf",
@@ -337,10 +339,11 @@
         }
       ],
       "createdAt": "2026-12-03T18:52:07.109Z",
-      "updatedAt": "2026-12-03T18:52:07.109Z"
+      "updatedAt": "2026-12-03T18:52:07.109Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T18:52:07.235Z",
+  "updatedAt": "2026-12-03T18:52:35.946Z",
   "shared": true
 }
