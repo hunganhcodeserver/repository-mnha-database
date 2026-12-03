@@ -72,8 +72,8 @@
       "updatedAt": "2026-12-03T04:35:11.115Z",
       "public": true
     },
-    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754.pdf": {
-      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754.pdf",
+    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_So_duong.pdf": {
+      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_So_duong.pdf",
       "kind": "pdf",
       "mime": "application/pdf",
       "size": 64848,
@@ -87,10 +87,10 @@
         }
       ],
       "createdAt": "2026-12-03T08:44:45.781Z",
-      "updatedAt": "2026-12-03T08:44:45.781Z",
+      "updatedAt": "2026-12-03T09:37:24.912Z",
       "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T08:45:07.752Z"
+  "updatedAt": "2026-12-03T09:37:24.912Z"
 }
