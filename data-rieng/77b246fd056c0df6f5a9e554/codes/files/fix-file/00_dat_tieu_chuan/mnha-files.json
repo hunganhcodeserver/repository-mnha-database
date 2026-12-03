@@ -1,0 +1,23 @@
+{
+  "files": {
+    "Yêu cầu định dạng file báo cáo.docx": {
+      "name": "Yêu cầu định dạng file báo cáo.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 21092,
+      "id": "aedbc78cf3ee32d7b751a6c2b7903017",
+      "key": "TU5IQUVOQzEBAv3ZJfNkfLkTrm7oP5BqWwAAACBGPRdxlJ+bY6l5Kb0EH4uyQyZNCnz+c/oAh/gmfJ1PKCArWZvZOHgYRG2CCyquyaEY1rNiBdcddcjIyNM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 21092,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T13:51:34.567Z",
+      "updatedAt": "2026-12-03T13:51:34.567Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-03T13:51:34.660Z"
+}
