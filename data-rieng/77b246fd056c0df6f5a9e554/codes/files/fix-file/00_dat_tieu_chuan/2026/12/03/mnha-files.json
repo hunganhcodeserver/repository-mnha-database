@@ -16,9 +16,26 @@
       ],
       "createdAt": "2026-12-03T13:55:15.253Z",
       "updatedAt": "2026-12-03T13:55:15.253Z"
+    },
+    "btgsu.docx": {
+      "name": "btgsu.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 22565,
+      "id": "a02ce60fc2f32b7e2f7a56ad969819e2",
+      "key": "TU5IQUVOQzEBFRz4eBjeOn0UztzNbKZOegAAACBPawVE8O5T1YcStpH0iD7FXmUcYHbxUcAJesRCk1b8i81GBTno42WDaqCF4LmmtbmsdAnvBhsUL4nhJYg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 22565,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T13:55:26.526Z",
+      "updatedAt": "2026-12-03T13:55:26.526Z"
     }
   },
   "v": 1,
   "shared": true,
-  "updatedAt": "2026-12-03T13:55:15.369Z"
+  "updatedAt": "2026-12-03T13:55:26.627Z"
 }
