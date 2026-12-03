@@ -161,9 +161,26 @@
       "createdAt": "2026-12-03T10:10:31.672Z",
       "updatedAt": "2026-12-03T10:10:31.672Z",
       "public": true
+    },
+    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0.pdf": {
+      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1697807,
+      "id": "5e19be5767608dc096769e2f6cf9e933",
+      "key": "TU5IQUVOQzEBp+J5UGWKF7sGdRJL+K3zeQAAACA4M4B9v34MCGf0YrdqnmjNHN+GBlCghuk2dLC12mPXoP88xDBibCrjH3X/reCtkzO+HhIcykdVLI8Vs/4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1697807,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T10:27:18.675Z",
+      "updatedAt": "2026-12-03T10:27:18.675Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T10:10:43.658Z",
+  "updatedAt": "2026-12-03T10:27:18.782Z",
   "shared": true
 }
