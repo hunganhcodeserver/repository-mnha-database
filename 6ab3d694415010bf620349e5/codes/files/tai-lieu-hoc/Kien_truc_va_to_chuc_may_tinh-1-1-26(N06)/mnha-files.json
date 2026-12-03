@@ -107,9 +107,26 @@
       "createdAt": "2026-12-03T09:38:17.896Z",
       "updatedAt": "2026-12-03T09:41:29.314Z",
       "public": true
+    },
+    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_0_Bang_4bit_sang_Hex.pdf": {
+      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_0_Bang_4bit_sang_Hex.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 42025,
+      "id": "918c8352893d48d2726748a2f7c1040b",
+      "key": "TU5IQUVOQzEBLr3nv8LT4VTp3PDyRl6o5QAAACCi3QBpFlFLlqnEJjO4QD61+Uc1sFlj+rG5n5+nVd3kGWFM/GgHoD3fHX6SZouIhQlFmN9GGobdOs1TQpE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 42025,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T09:42:15.243Z",
+      "updatedAt": "2026-12-03T09:42:15.243Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T09:41:29.314Z",
+  "updatedAt": "2026-12-03T09:42:15.354Z",
   "shared": true
 }
