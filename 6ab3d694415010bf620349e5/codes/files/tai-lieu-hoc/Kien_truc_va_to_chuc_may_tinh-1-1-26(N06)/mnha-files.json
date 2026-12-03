@@ -125,9 +125,26 @@
       "createdAt": "2026-12-03T09:38:17.896Z",
       "updatedAt": "2026-12-03T10:03:20.083Z",
       "public": true
+    },
+    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_2_hex-to-10.pdf": {
+      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_2_hex-to-10.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 64927,
+      "id": "cf991b41f36f62511e9a1481b2199da8",
+      "key": "TU5IQUVOQzEBsjaXRm4LSu1/kGCZK2Vw9gAAACA0qtkLz/QmK8Tq6ZyPRgiSIz+l9gI52X4F9mR51/t9Copdf2jyVQ3aOofWux8KRMMekgmjQKjdYqfP5E0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 64927,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T10:04:34.932Z",
+      "updatedAt": "2026-12-03T10:04:34.932Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T10:03:20.083Z",
+  "updatedAt": "2026-12-03T10:04:35.178Z",
   "shared": true
 }
