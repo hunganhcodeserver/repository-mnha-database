@@ -179,9 +179,26 @@
       "createdAt": "2026-12-03T10:27:18.675Z",
       "updatedAt": "2026-12-03T10:27:18.675Z",
       "public": true
+    },
+    "CHUONG_3._BO_XU_LY_Phan_0.pdf": {
+      "name": "CHUONG_3._BO_XU_LY_Phan_0.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 601119,
+      "id": "45da93bce4433d1929c973e678748535",
+      "key": "TU5IQUVOQzEBMryI1yRGnfjPCBS/PKMBLgAAACC3b/kIVS/DlqockL/iT+yGTxnFHs4kfllrmId/xu6SDtCjoEH0x/afz2k+zxCGQ82S235M0rE0bbTkwaM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 601119,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T16:57:48.180Z",
+      "updatedAt": "2026-12-03T16:57:48.180Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T10:27:45.304Z",
+  "updatedAt": "2026-12-03T16:57:48.303Z",
   "shared": true
 }
