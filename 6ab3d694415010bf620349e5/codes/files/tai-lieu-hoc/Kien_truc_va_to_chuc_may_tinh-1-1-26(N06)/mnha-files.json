@@ -142,9 +142,26 @@
       ],
       "createdAt": "2026-12-03T10:04:34.932Z",
       "updatedAt": "2026-12-03T10:04:34.932Z"
+    },
+    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_3_thap-phan-to-hex_va_con_lai.pdf": {
+      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_3_thap-phan-to-hex_va_con_lai.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 52569,
+      "id": "7ed7e786abdf13b5312343845b98196f",
+      "key": "TU5IQUVOQzEBFM4e8scfmjoGL/gNikYz3wAAACDNFY71t1A+L0kY84W96O6rqwZe9lIndd6EarLazaa4T60H8gbM1Ylp9XCjrlG6Ci+fbR/ne8e56qDweSs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 52569,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T10:10:31.672Z",
+      "updatedAt": "2026-12-03T10:10:31.672Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T10:04:35.178Z",
+  "updatedAt": "2026-12-03T10:10:31.851Z",
   "shared": true
 }
