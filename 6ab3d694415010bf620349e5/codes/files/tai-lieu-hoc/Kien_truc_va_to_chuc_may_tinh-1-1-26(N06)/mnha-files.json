@@ -197,9 +197,26 @@
       "createdAt": "2026-12-03T16:57:48.180Z",
       "updatedAt": "2026-12-03T16:57:48.180Z",
       "public": true
+    },
+    "CHUONG_3._BO_XU_LY_Phan_0_0_DDRAM.pdf": {
+      "name": "CHUONG_3._BO_XU_LY_Phan_0_0_DDRAM.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 445067,
+      "id": "63e0e31e871da26abb2c7feca8ad7ab5",
+      "key": "TU5IQUVOQzEB1/f7qplJcXoLTwbsY9rMNwAAACADtEN4aNSgIVAlLERcAP4o16C7vRL+6jh4TZQJLbBiKEGBjoGOCs4urDx/H8HuACG8glOkmmv0+xrSLYg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 445067,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T17:17:00.530Z",
+      "updatedAt": "2026-12-03T17:17:00.530Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T16:57:55.476Z",
+  "updatedAt": "2026-12-03T17:17:00.636Z",
   "shared": true
 }
