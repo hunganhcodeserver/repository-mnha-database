@@ -1,0 +1,22 @@
+{
+  "timestamp": 1796278841547,
+  "lang": "cpp",
+  "file": "test.cpp",
+  "dir": "test",
+  "source": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    // freopen(\"input.txt\", \"r\", stdin);\n    // freopen(\"output.txt\", \"w\", stdout);\n    int a, b;\n    cout << \"Nhap a, b: \";\n    cin >> a >> b;\n    cout << \"Tong = \" << a + b << endl;\n    return 0;\n}\n",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "Nhap a, b: 10\n5\nTong = 15\n",
+  "inputs": [
+    "10",
+    "5"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-03T06:20:41.547Z",
+  "durationMs": 4191,
+  "runMs": 26,
+  "waitMs": 4165,
+  "steps": 21
+}
