@@ -1,0 +1,23 @@
+{
+  "files": {
+    "DDRAM.pdf": {
+      "name": "DDRAM.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 37291,
+      "id": "f6c6b3d67a29994f68f631db8e299277",
+      "key": "TU5IQUVOQzEB4+lCP1IUkiVYljQyK2IP1QAAACAXE3sPC2meznTKy5cbr0I/A6stifeokufUs/7dSu11tI70/cqh3nTKuSUVqN0g7a/ZeHZvVsfNZ+LKmAs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 37291,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T17:15:48.899Z",
+      "updatedAt": "2026-12-03T17:15:48.899Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-03T17:15:49.017Z"
+}
