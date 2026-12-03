@@ -304,9 +304,26 @@
       ],
       "createdAt": "2026-12-03T18:51:47.018Z",
       "updatedAt": "2026-12-03T18:51:47.018Z"
+    },
+    "CHUONG_6._HE_THONG_VAO_RA_Phan_1.pdf": {
+      "name": "CHUONG_6._HE_THONG_VAO_RA_Phan_1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 828585,
+      "id": "92c05ecf75bcd6f9d73a61ae03aeeeb0",
+      "key": "TU5IQUVOQzEBQ6FnvuaLWFkLasEn3R6VHAAAACCspNeZU42mA7bPDQld1zSHd9HpvaxPUaHsURhlvtdsT41s+tbdMHyEv2/dt55nES43vfd7KmVdwx1Gh0c=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 828585,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T18:51:56.613Z",
+      "updatedAt": "2026-12-03T18:51:56.613Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T18:51:47.130Z",
+  "updatedAt": "2026-12-03T18:51:56.716Z",
   "shared": true
 }
