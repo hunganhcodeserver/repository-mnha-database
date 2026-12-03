@@ -35,8 +35,25 @@
       "createdAt": "2026-12-03T01:53:13.839Z",
       "updatedAt": "2026-12-03T01:53:13.839Z",
       "public": true
+    },
+    "Chuong_1_Gioi_thieu_chung_Phan_3.pdf": {
+      "name": "Chuong_1_Gioi_thieu_chung_Phan_3.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 2127723,
+      "id": "05f9656965d56581e2b9d546033f0b10",
+      "key": "TU5IQUVOQzEBhMX6S/pyyFP0VnSMZOjdMAAAACAkJxGOK8QqLzhddPYglp2GQHD7oCBlczeguwjj4UoF6d1I8zcB6wmT0V3SFSpy6or0CEzwRUc/v4h5S8Q=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2127723,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T03:43:22.752Z",
+      "updatedAt": "2026-12-03T03:43:22.752Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T01:53:23.130Z"
+  "updatedAt": "2026-12-03T03:43:22.875Z"
 }
