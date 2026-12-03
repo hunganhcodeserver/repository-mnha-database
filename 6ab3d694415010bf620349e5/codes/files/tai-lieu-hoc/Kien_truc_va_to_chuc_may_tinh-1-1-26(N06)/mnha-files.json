@@ -72,24 +72,6 @@
       "updatedAt": "2026-12-03T04:35:11.115Z",
       "public": true
     },
-    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_1_So_duong.pdf": {
-      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_1_So_duong.pdf",
-      "kind": "pdf",
-      "mime": "application/pdf",
-      "size": 64848,
-      "id": "00b6e8476a17e8a8298664f23396585f",
-      "key": "TU5IQUVOQzEBRvPzdfr5xtpqwm1+9KDSEQAAACA95BMjI9poquq6KO+aklueIJxdQYReCdqS8mwcKLotE3/H8MfdOu7HEL0V6hYy5n1loFvLLSCZNxyynTM=",
-      "parts": [
-        {
-          "i": 0,
-          "size": 64848,
-          "repo": "repository-mnha-database-1"
-        }
-      ],
-      "createdAt": "2026-12-03T08:44:45.781Z",
-      "updatedAt": "2026-12-03T09:40:59.609Z",
-      "public": true
-    },
     "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_1_So_am.pdf": {
       "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_1_So_am.pdf",
       "kind": "pdf",
@@ -125,9 +107,27 @@
       "createdAt": "2026-12-03T09:42:15.243Z",
       "updatedAt": "2026-12-03T09:42:15.243Z",
       "public": true
+    },
+    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_1_10-to-hex_So_duong.pdf": {
+      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_1_10-to-hex_So_duong.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 64848,
+      "id": "00b6e8476a17e8a8298664f23396585f",
+      "key": "TU5IQUVOQzEBRvPzdfr5xtpqwm1+9KDSEQAAACA95BMjI9poquq6KO+aklueIJxdQYReCdqS8mwcKLotE3/H8MfdOu7HEL0V6hYy5n1loFvLLSCZNxyynTM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 64848,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T08:44:45.781Z",
+      "updatedAt": "2026-12-03T10:03:01.471Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T09:42:55.749Z",
+  "updatedAt": "2026-12-03T10:03:01.471Z",
   "shared": true
 }
