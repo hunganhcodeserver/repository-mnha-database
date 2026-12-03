@@ -141,7 +141,8 @@
         }
       ],
       "createdAt": "2026-12-03T10:04:34.932Z",
-      "updatedAt": "2026-12-03T10:04:34.932Z"
+      "updatedAt": "2026-12-03T10:04:34.932Z",
+      "public": true
     },
     "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_3_thap-phan-to-hex_va_con_lai.pdf": {
       "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_3_thap-phan-to-hex_va_con_lai.pdf",
@@ -162,6 +163,6 @@
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T10:10:31.851Z",
+  "updatedAt": "2026-12-03T10:10:39.149Z",
   "shared": true
 }
