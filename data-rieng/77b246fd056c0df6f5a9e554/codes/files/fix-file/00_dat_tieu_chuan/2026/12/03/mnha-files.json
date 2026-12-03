@@ -1,6 +1,24 @@
 {
-  "files": {},
+  "files": {
+    "btgsu.pdf": {
+      "name": "btgsu.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 48033,
+      "id": "c6740b4d4e68337fd2aa801fea95e826",
+      "key": "TU5IQUVOQzEB+kiqCQZ9Tr/SXtRe886UyAAAACBw/huKu1gXdU2rUzB1u4RISNb3o+g2wQOavF3T2S9MhBwkY579onYcjxygzQudo1TbBO+ggbTWLFyfhC4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 48033,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T13:55:15.253Z",
+      "updatedAt": "2026-12-03T13:55:15.253Z"
+    }
+  },
   "v": 1,
   "shared": true,
-  "updatedAt": "2026-12-03T13:53:16.141Z"
+  "updatedAt": "2026-12-03T13:55:15.369Z"
 }
