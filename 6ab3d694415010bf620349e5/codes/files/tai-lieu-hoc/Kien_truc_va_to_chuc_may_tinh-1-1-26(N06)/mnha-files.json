@@ -321,9 +321,26 @@
       ],
       "createdAt": "2026-12-03T18:51:56.613Z",
       "updatedAt": "2026-12-03T18:51:56.613Z"
+    },
+    "CHUONG_5._HE_THONG_NHO_Phan_1.pdf": {
+      "name": "CHUONG_5._HE_THONG_NHO_Phan_1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 868622,
+      "id": "cfccf91078fc241c5336e34e151a2dfd",
+      "key": "TU5IQUVOQzEBNyQqFsBl5RwROYg4MrtIhgAAACCw1CzQGHQOuXTO2RClVDdE7Nj/uwk437GNvOqDHQ+C9FaTgWs6LhXqiEOr+4LR6aL3JOS0tkjuJB2RZ6o=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 868622,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T18:52:07.109Z",
+      "updatedAt": "2026-12-03T18:52:07.109Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T18:51:56.716Z",
+  "updatedAt": "2026-12-03T18:52:07.235Z",
   "shared": true
 }
