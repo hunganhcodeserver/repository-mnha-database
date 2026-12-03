@@ -249,9 +249,26 @@
       ],
       "createdAt": "2026-12-03T17:31:26.496Z",
       "updatedAt": "2026-12-03T17:31:26.496Z"
+    },
+    "CHUONG_4._KIEN_TRUC_TAP_LENH_Phan_0.pdf": {
+      "name": "CHUONG_4._KIEN_TRUC_TAP_LENH_Phan_0.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 661018,
+      "id": "6528921aba44c84dab5b5f365214ed4a",
+      "key": "TU5IQUVOQzEBTLXK1hWB57c1J8ZXn6dibgAAACAdVLEx96SzmkwnpIHQNVZuDNgvN16uGBSCRxHv56NCRDpK6LkmP89MXtnaGWvGiYDFGHSAJNnOsUefcpg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 661018,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T17:31:37.612Z",
+      "updatedAt": "2026-12-03T17:31:37.612Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-03T17:31:26.629Z",
+  "updatedAt": "2026-12-03T17:31:37.753Z",
   "shared": true
 }
