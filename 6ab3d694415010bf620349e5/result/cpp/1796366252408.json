@@ -1,0 +1,19 @@
+{
+  "timestamp": 1796366252408,
+  "lang": "cpp",
+  "file": "01_ham_tao_khong_doi.cpp",
+  "dir": "lap_trinh_huong_doi_tuong_1_1_26_n04/luyen-tap-on-thi-kthp/00_note",
+  "source": "#include <iostream>\nusing namespace std;\n\nclass SinhVien {\nprivate:\n    string ten;\n    int tuoi;\n\npublic:\n    // Hàm tạo không đối số\n    SinhVien() {\n        ten = \"Chua co ten\";\n        tuoi = 18;\n        cout << \"Da goi ham tao khong doi so!\\n\";\n    }\n\n    void hienThi() {\n        cout << \"Ten: \" << ten << \", Tuoi: \" << tuoi << endl;\n    }\n};\n\nint main() {\n    SinhVien sv1; // Tự động gọi hàm tạo không đối số\n    sv1.hienThi();\n    return 0;\n}\n",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "Da goi ham tao khong doi so!\nTen: Chua co ten, Tuoi: 18\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-04T06:37:32.407Z",
+  "durationMs": 45,
+  "runMs": 45,
+  "waitMs": 0,
+  "steps": 28
+}
