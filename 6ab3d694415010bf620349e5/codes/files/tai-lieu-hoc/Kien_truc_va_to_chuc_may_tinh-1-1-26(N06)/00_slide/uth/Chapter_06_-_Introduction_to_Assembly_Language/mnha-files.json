@@ -1,0 +1,43 @@
+{
+  "files": {
+    "CH11-Digital Logic.pptx": {
+      "name": "CH11-Digital Logic.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 15780337,
+      "id": "df27f792ca288a6588b976d91abff437",
+      "key": "TU5IQUVOQzEBRphfSJQ/Hphn9cW8/rQ4aAAAACBgP82VWY6SXvnHL6nCVd4qb1CEXyhTgghu9TziVthMwYLCKlr/K3T8OU8SY7+DweQNcQGyskL8bPfdNGM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 2,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 3,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 4,
+          "size": 1100273,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:14:58.355Z",
+      "updatedAt": "2026-12-04T06:14:58.355Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-04T06:14:58.437Z"
+}
