@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": "2026-12-04T16:45:21.444Z",
+  "updatedAt": "2026-12-04T16:45:23.187Z",
   "sessions": {
     "2a3020a7f759df8a594e81fcc4514a5aa92f09ebe7bbdbc7c09245e202091252": {
       "exp": 1796449152235,
@@ -333,6 +333,10 @@
     "7f9086c4f959dad0c019d163036fb01d6074083a97ea2705b5f7295c6e2c7418": {
       "exp": 1796489120809,
       "data": "v1.Ipgy0Zsr3l3uv7JJ.aND9f2oJkQ7NBvBOP3Z7ig.mEjFHtG4p9vvGiy1HPfz_O9YqolUlhVecX0hgqqgIrQ7tcdZ7hVrCZIJ74irnuWa3tw3KPhhm0shU_5Y9S0769ceNBuY4NjSNL31D9JosYXCNjn1atT32J3SehV0gYh0k4ZplZvmdaQ4TqMoL0BPEcJetUyrkXV8g5pkPljE2N8-VsxoK1Dg3brraAphNK2ItTvoxg"
+    },
+    "dd8bde542294402cdd28c58b7b3717e7003136d229bfeef3b9be4a5ac87f874e": {
+      "exp": 1796489121264,
+      "data": "v1.e34Hnd78gsT_O-ii.4Oq4gu0wEYWNf8vxDqLZKQ.y5Ftl0dQDrIat1d_1Gx864ezPSo-hxGLoIjdeQUJSUGxru3U1FoodOk6aXjvnMe_lCGWfq1R_PgscgSh78JCGF5mXFeAwbXbcnmo-k2xx2UgXbhFL7qI6szzrBD7RyP_iOBDt1au43OrTlaqbIWbJHleR0k_J-xxkmKJSM0CZHSqFMC9S0joOMGc5Xp4QeZSNdUUOA"
     }
   }
 }
