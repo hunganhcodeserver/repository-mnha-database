@@ -15,7 +15,8 @@
         }
       ],
       "createdAt": "2026-12-04T05:59:27.794Z",
-      "updatedAt": "2026-12-04T05:59:27.794Z"
+      "updatedAt": "2026-12-04T05:59:27.794Z",
+      "public": true
     },
     "CH09-COA10e-Tom-tat.pdf": {
       "name": "CH09-COA10e-Tom-tat.pdf",
@@ -32,9 +33,10 @@
         }
       ],
       "createdAt": "2026-12-04T05:59:37.946Z",
-      "updatedAt": "2026-12-04T05:59:37.946Z"
+      "updatedAt": "2026-12-04T05:59:37.946Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T05:59:38.063Z"
+  "updatedAt": "2026-12-04T06:02:05.413Z"
 }
