@@ -203,8 +203,25 @@
       ],
       "createdAt": "2026-12-04T10:02:17.980Z",
       "updatedAt": "2026-12-04T10:02:17.980Z"
+    },
+    "Đề 2019_05.jpg": {
+      "name": "Đề 2019_05.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 94401,
+      "id": "f93b02bf40388747c8182f35fe0b6662",
+      "key": "TU5IQUVOQzEB93b5zrGnnR1pCWi4HfTp+QAAACCY/AnLIDJogK04bdYDjv5GJVkqfH/HiN5Gq6v7bIbhAxeH+dqCdNx9wWSUmeF5JbDCawvrFH2fLe5qB7s=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 94401,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T10:02:27.691Z",
+      "updatedAt": "2026-12-04T10:02:27.691Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T10:02:18.080Z"
+  "updatedAt": "2026-12-04T10:02:27.794Z"
 }
