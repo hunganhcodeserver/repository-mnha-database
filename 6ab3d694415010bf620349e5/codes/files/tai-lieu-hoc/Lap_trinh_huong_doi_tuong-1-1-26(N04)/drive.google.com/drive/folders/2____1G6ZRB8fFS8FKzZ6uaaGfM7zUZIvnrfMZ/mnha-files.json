@@ -50,8 +50,25 @@
       ],
       "createdAt": "2026-12-04T10:00:39.882Z",
       "updatedAt": "2026-12-04T10:00:39.882Z"
+    },
+    "Đề thi thử OOP.pdf": {
+      "name": "Đề thi thử OOP.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 354851,
+      "id": "8efe0726ba03134abd071c87e1d9eea3",
+      "key": "TU5IQUVOQzEBjWkB7Rtvx2Zv/2nfND+RJwAAACDdBryyT5usVixi/livPziDyGN9yKYqMq6ABQLyvAx4p/+W3PGbKuMZ0b4dM7M2sPo6EtNg04js3/ES4vA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 354851,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T10:00:51.194Z",
+      "updatedAt": "2026-12-04T10:00:51.194Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T10:00:40.012Z"
+  "updatedAt": "2026-12-04T10:00:51.825Z"
 }
