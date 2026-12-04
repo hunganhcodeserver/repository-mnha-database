@@ -131,8 +131,25 @@
       ],
       "createdAt": "2026-12-04T06:16:06.111Z",
       "updatedAt": "2026-12-04T06:16:06.111Z"
+    },
+    "Chuong 8 Nhom Lenh Tinh Toan So Hoc Va Logic.pdf": {
+      "name": "Chuong 8 Nhom Lenh Tinh Toan So Hoc Va Logic.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 472326,
+      "id": "01adbb686c8f11aa14e68fa89e72fe0e",
+      "key": "TU5IQUVOQzEBcii7eKskuRHJNiOMqsz8NAAAACBjMiTvPalxBKIDGEOnGYlv8sKeR0iS6Iz89LOzwamZvScyuCl2Sh2aKx/cvQELP/2DGZQ2XeSER3LM9os=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 472326,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:16:17.422Z",
+      "updatedAt": "2026-12-04T06:16:17.422Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T06:16:06.207Z"
+  "updatedAt": "2026-12-04T06:16:17.604Z"
 }
