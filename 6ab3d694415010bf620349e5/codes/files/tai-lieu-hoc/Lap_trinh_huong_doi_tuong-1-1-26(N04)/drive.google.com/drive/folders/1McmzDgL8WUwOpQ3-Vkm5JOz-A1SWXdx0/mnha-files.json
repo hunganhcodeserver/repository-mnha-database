@@ -1,0 +1,23 @@
+{
+  "files": {
+    "OOP_TongHop.pdf": {
+      "name": "OOP_TongHop.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 213326,
+      "id": "9e4f7f456f8cd733f4748c32543c4b22",
+      "key": "TU5IQUVOQzEBlh0HyuUhzvMM0YN4iU4dcQAAACCTBn+xM0j+VDLuqnMQOBlKnN3/WrvDVWdA0W+4lYuipfbDLeJC23sHuN2Ams6yZINYBj81BvdulCUQte8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 213326,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:29:54.682Z",
+      "updatedAt": "2026-12-04T06:29:54.682Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-04T06:29:54.802Z"
+}
