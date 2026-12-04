@@ -20,7 +20,7 @@ public:
 
         if (dt.bac < 0 || dt.bac > 99) {
             cout << "Loi: Bac da thuc phai tu 0 den 99!\n";
-            exit(1);
+            exit(1); //return 1
         }
 
         for (int i = 0; i <= dt.bac; i++) {
