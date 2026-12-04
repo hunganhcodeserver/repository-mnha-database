@@ -1,6 +1,6 @@
 # Đặt file này vào repo DỮ LIỆU CHÍNH (GITHUB_REPO) tại: .github/workflows/prune-history.yml
-# Mỗi ngày 03:30 giờ VN: giữ commit N ngày gần nhất của repo chính + mọi repo -1, -2… (đọc github/repos/index.json), phần cũ gộp thành 1 commit gốc.
-# Cần 1 secret trong repo này: PRUNE_TOKEN = token GitHub có quyền Contents: Read and write cho TẤT CẢ các repo dữ liệu (dùng lại GITHUB_TOKEN của web cũng được).
+# Mỗi ngày 03:30 giờ VN: giữ commit N ngày gần nhất của repo chính + mọi repo -1, -2… (đọc github/repos/index.json) + các repo trong ALSO, phần cũ gộp thành 1 commit gốc.
+# Cần 1 secret trong repo này: PRUNE_TOKEN = token GitHub có quyền Contents: Read and write cho TẤT CẢ các repo cần dọn (dùng lại GITHUB_TOKEN của web cũng được nếu đủ quyền).
 # Chạy ngay: tab Actions → "Prune history" → Run workflow (chọn dry = true để chỉ xem trước).
 name: Prune history
 on:
@@ -31,10 +31,11 @@ jobs:
           MAIN: ${{ github.event.repository.name }}
           DAYS: ${{ inputs.days || '5' }}
           DRY: ${{ inputs.dry || 'false' }}
+          ALSO: 'hunganhcodeserver/repository-mnha-account'   # repo dọn thêm (owner/repo), nhiều repo cách nhau bằng dấu cách
         run: |
           #!/usr/bin/env bash
           # Cắt lịch sử commit bằng git thật: chỉ giữ commit trong $DAYS ngày gần nhất (gộp phần cũ thành 1 commit gốc "Snapshot").
-          # Env: TOKEN (PAT, quyền Contents: write) · OWNER · MAIN (tên repo chính) · DAYS=5 · DRY=true|false · REMOTE_BASE (chỉ để test)
+          # Env: TOKEN (PAT, quyền Contents: write) · OWNER · MAIN (tên repo chính) · ALSO (repo dọn thêm) · DAYS=5 · DRY=true|false · REMOTE_BASE (chỉ để test)
           set -uo pipefail
           DAYS="${DAYS:-5}"; DRY="${DRY:-false}"
           SINCE="$(date -u -d "$DAYS days ago" +%Y-%m-%dT%H:%M:%SZ)"
@@ -55,9 +56,11 @@ jobs:
           }
 
           prune_repo() {
-            local R="$1" d BR head W C P S new cur c try
+            local R="$1" d BR head W C P S new cur c try U
             d="$(mktemp -d)"
-            git clone -q --bare --single-branch --filter=blob:none "$BASE/$R.git" "$d" || { echo "❌ $R: không clone được"; return 1; }
+            U="$BASE/$R.git"
+            [[ "$R" == */* ]] && U="https://x-access-token:${TOKEN}@github.com/$R.git"
+            git clone -q --bare --single-branch --filter=blob:none "$U" "$d" || { echo "❌ $R: không clone được"; return 1; }
             cd "$d" || return 1
             BR="$(git symbolic-ref --short HEAD)"; head="$(git rev-parse HEAD)"
             mapfile -t W < <(git rev-list --first-parent --reverse --since="$SINCE" HEAD)
@@ -95,6 +98,12 @@ jobs:
           elif [ -n "${EXTRA_REPOS:-}" ]; then
             read -ra more <<< "$EXTRA_REPOS"; repos+=("${more[@]}")
           fi
+
+          # Thêm các repo trong ALSO (bỏ trùng với danh sách đã có)
+          for x in ${ALSO:-}; do
+            [ "${x%%/*}" = "$OWNER" ] && x="${x#*/}"
+            [[ " ${repos[*]} " == *" $x "* ]] || repos+=("$x")
+          done
 
           fail=0
           for r in "${repos[@]}"; do ( prune_repo "$r" ) || fail=1; done
