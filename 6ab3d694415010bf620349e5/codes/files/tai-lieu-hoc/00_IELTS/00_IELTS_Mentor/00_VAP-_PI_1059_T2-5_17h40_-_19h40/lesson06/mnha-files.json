@@ -1,0 +1,23 @@
+{
+  "files": {
+    "00_so_do_gia_pha.pdf": {
+      "name": "00_so_do_gia_pha.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 107275,
+      "id": "7490489db8385ef896cbfcc909980b98",
+      "key": "TU5IQUVOQzEBDwVaPgmn4akhMVa1c34TVAAAACCqKrRVk2i75OOUVrExpd6FifM0MOstbdtZkmFDRbHmSygHLAdUDq3J1Kd4hyh5lqsGj3TnJ6FwiGZvc8c=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 107275,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T12:02:20.878Z",
+      "updatedAt": "2026-12-04T12:02:20.878Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-04T12:02:20.967Z"
+}
