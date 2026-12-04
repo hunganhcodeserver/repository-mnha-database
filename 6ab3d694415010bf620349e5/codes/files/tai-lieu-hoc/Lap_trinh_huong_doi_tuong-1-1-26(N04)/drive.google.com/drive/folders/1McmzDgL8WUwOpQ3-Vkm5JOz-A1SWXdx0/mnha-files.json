@@ -152,8 +152,25 @@
       ],
       "createdAt": "2026-12-04T06:31:17.510Z",
       "updatedAt": "2026-12-04T06:31:17.510Z"
+    },
+    "OOP_TongHop.docx": {
+      "name": "OOP_TongHop.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 25412,
+      "id": "b599c8c1f39a0e11444396923dcbf880",
+      "key": "TU5IQUVOQzEBD0KNM5n5P9Kp3pFRSJW/jAAAACBHd0qfSTdsZ7CPQ+Qq1bNyAplnpVZXvgKsTq5BW9ckGlNgMZRd0JY426E29iPwTde0pn3FtriIG2vvDc4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 25412,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:31:27.413Z",
+      "updatedAt": "2026-12-04T06:31:27.413Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T06:31:17.621Z"
+  "updatedAt": "2026-12-04T06:31:27.515Z"
 }
