@@ -87,7 +87,7 @@ int main() {
     
     cout << "\n==========CAC DIEM CAT TRUC TUNG==========\n";
     for(int i = 0; i < n; i++){
-        if(a[i].getX == 0){
+        if(a[i].getX() == 0){
             a[i].xuat();
         }
     }
