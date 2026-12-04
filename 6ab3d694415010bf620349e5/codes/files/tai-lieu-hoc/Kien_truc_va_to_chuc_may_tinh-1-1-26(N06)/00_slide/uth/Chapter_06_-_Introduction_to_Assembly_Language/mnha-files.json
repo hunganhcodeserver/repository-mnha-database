@@ -114,8 +114,25 @@
       ],
       "createdAt": "2026-12-04T06:15:55.040Z",
       "updatedAt": "2026-12-04T06:15:55.040Z"
+    },
+    "Chuong 7 Nhom Lenh Chuyen Dieu Khien.pdf": {
+      "name": "Chuong 7 Nhom Lenh Chuyen Dieu Khien.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 671346,
+      "id": "3e4f7ad3e3e8369cd9c07f74094c7bc5",
+      "key": "TU5IQUVOQzEBk1I+Hq2F1HuMZfcC9NIdYQAAACBMPmc9M0G8dwlSza7XqeB5arYwfQnz3oFnokn3AT0PXd3uHJwgQBfoepBAuzhPuMlDUAXlplgHeQHB/80=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 671346,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:16:06.111Z",
+      "updatedAt": "2026-12-04T06:16:06.111Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T06:15:55.155Z"
+  "updatedAt": "2026-12-04T06:16:06.207Z"
 }
