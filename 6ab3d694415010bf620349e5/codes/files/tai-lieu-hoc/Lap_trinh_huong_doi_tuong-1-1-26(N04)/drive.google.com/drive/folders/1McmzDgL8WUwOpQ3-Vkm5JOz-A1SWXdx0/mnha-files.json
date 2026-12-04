@@ -33,8 +33,25 @@
       ],
       "createdAt": "2026-12-04T06:30:05.838Z",
       "updatedAt": "2026-12-04T06:30:05.838Z"
+    },
+    "bt_hướng đối tương.pdf": {
+      "name": "bt_hướng đối tương.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 276665,
+      "id": "52453cca9053f33fd9552a0bfc4f6267",
+      "key": "TU5IQUVOQzEBtujRashIrkaOEvrRmhxorQAAACCqJcsR6Ym0PgNTS2jFAgSq5Bk878XwyhC05lDRIwnRbYR2N2zQBH0rEtgCPlH9QnsU8lUBy7RZcMSzJk8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 276665,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:30:15.825Z",
+      "updatedAt": "2026-12-04T06:30:15.825Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T06:30:05.942Z"
+  "updatedAt": "2026-12-04T06:30:15.956Z"
 }
