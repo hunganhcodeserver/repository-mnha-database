@@ -84,8 +84,25 @@
       ],
       "createdAt": "2026-12-04T10:01:01.661Z",
       "updatedAt": "2026-12-04T10:01:01.661Z"
+    },
+    "ontao-3.jpg": {
+      "name": "ontao-3.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 78749,
+      "id": "9ac35f0059bd1b898e6ca9afaca11781",
+      "key": "TU5IQUVOQzEBgcq52uES/+cS9xzTHnhkYAAAACAJ34QVR6RYGEymZO1SCEf5s9ucP5AZ6NxkG4ajWPzHaE02LggWqXApAuzcNyWp/rreNtK+VuY75kIC5SU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 78749,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T10:01:13.065Z",
+      "updatedAt": "2026-12-04T10:01:13.065Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T10:01:01.755Z"
+  "updatedAt": "2026-12-04T10:01:13.156Z"
 }
