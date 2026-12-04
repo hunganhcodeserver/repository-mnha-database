@@ -1,0 +1,38 @@
+{
+  "files": {
+    "CH01-COA10e_Stallings.pptx": {
+      "name": "CH01-COA10e_Stallings.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 13449133,
+      "id": "21458edb421b48fcfaeac5d5035ce6f1",
+      "key": "TU5IQUVOQzEBlJtTXL2uZvEfKMu5ooAbSwAAACBCl2siW+YntDUUEdtLWy9VTcSRoK6yaHBqCkbvq5vqDd2lXQi57JRBmczcHXN8IM1jPpocL8nM9RUFuaM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 2,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 3,
+          "size": 2439085,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T05:40:47.255Z",
+      "updatedAt": "2026-12-04T05:40:47.255Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-04T05:40:47.370Z"
+}
