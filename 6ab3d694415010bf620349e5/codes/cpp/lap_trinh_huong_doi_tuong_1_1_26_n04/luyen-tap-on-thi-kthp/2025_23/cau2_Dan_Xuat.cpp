@@ -55,7 +55,7 @@ int main() {
     }
     cout << endl;
     
-    ToaDo a[n];
+    ToaDo a[100];
     
     for(int i = 0; i < n; i++){
         cout << "Nhap diem thu " << i + 1 << ":\n";
