@@ -97,8 +97,25 @@
       ],
       "createdAt": "2026-12-04T06:15:42.616Z",
       "updatedAt": "2026-12-04T06:15:42.616Z"
+    },
+    "Chuong 6 Nhom lenh chuyen Du Lieu.pdf": {
+      "name": "Chuong 6 Nhom lenh chuyen Du Lieu.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 565005,
+      "id": "f0500ee9a875b05e38307263011657f7",
+      "key": "TU5IQUVOQzEBppInIOU+m5yNgLUUp7RQnAAAACBGt+QpBo5ZzceEKWYHUidDHLhRfMr5fxBz4IbcWdeoTp+dO0ip6i4HjC/VbGDeiYXlvhNJ4cPsfO5yRS4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 565005,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:15:55.040Z",
+      "updatedAt": "2026-12-04T06:15:55.040Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T06:15:42.711Z"
+  "updatedAt": "2026-12-04T06:15:55.155Z"
 }
