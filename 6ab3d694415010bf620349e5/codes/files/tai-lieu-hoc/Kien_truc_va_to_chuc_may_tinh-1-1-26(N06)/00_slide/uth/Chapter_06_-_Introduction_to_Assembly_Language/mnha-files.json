@@ -35,7 +35,8 @@
         }
       ],
       "createdAt": "2026-12-04T06:14:58.355Z",
-      "updatedAt": "2026-12-04T06:14:58.355Z"
+      "updatedAt": "2026-12-04T06:14:58.355Z",
+      "public": true
     },
     "CH12-COA10e.pptx": {
       "name": "CH12-COA10e.pptx",
@@ -57,7 +58,8 @@
         }
       ],
       "createdAt": "2026-12-04T06:15:14.496Z",
-      "updatedAt": "2026-12-04T06:15:14.496Z"
+      "updatedAt": "2026-12-04T06:15:14.496Z",
+      "public": true
     },
     "CH13-COA10e.pptx": {
       "name": "CH13-COA10e.pptx",
@@ -79,7 +81,8 @@
         }
       ],
       "createdAt": "2026-12-04T06:15:31.783Z",
-      "updatedAt": "2026-12-04T06:15:31.783Z"
+      "updatedAt": "2026-12-04T06:15:31.783Z",
+      "public": true
     },
     "Chuong 5 Tong Quan Ve Hop Ngu.pdf": {
       "name": "Chuong 5 Tong Quan Ve Hop Ngu.pdf",
@@ -96,7 +99,8 @@
         }
       ],
       "createdAt": "2026-12-04T06:15:42.616Z",
-      "updatedAt": "2026-12-04T06:15:42.616Z"
+      "updatedAt": "2026-12-04T06:15:42.616Z",
+      "public": true
     },
     "Chuong 6 Nhom lenh chuyen Du Lieu.pdf": {
       "name": "Chuong 6 Nhom lenh chuyen Du Lieu.pdf",
@@ -113,7 +117,8 @@
         }
       ],
       "createdAt": "2026-12-04T06:15:55.040Z",
-      "updatedAt": "2026-12-04T06:15:55.040Z"
+      "updatedAt": "2026-12-04T06:15:55.040Z",
+      "public": true
     },
     "Chuong 7 Nhom Lenh Chuyen Dieu Khien.pdf": {
       "name": "Chuong 7 Nhom Lenh Chuyen Dieu Khien.pdf",
@@ -130,7 +135,8 @@
         }
       ],
       "createdAt": "2026-12-04T06:16:06.111Z",
-      "updatedAt": "2026-12-04T06:16:06.111Z"
+      "updatedAt": "2026-12-04T06:16:06.111Z",
+      "public": true
     },
     "Chuong 8 Nhom Lenh Tinh Toan So Hoc Va Logic.pdf": {
       "name": "Chuong 8 Nhom Lenh Tinh Toan So Hoc Va Logic.pdf",
@@ -147,7 +153,8 @@
         }
       ],
       "createdAt": "2026-12-04T06:16:17.422Z",
-      "updatedAt": "2026-12-04T06:16:17.422Z"
+      "updatedAt": "2026-12-04T06:16:17.422Z",
+      "public": true
     },
     "TẬP LỆNH VI XỬ LÝ 8086_8088.pdf": {
       "name": "TẬP LỆNH VI XỬ LÝ 8086_8088.pdf",
@@ -164,9 +171,10 @@
         }
       ],
       "createdAt": "2026-12-04T06:16:28.492Z",
-      "updatedAt": "2026-12-04T06:16:28.492Z"
+      "updatedAt": "2026-12-04T06:16:28.492Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T06:16:28.599Z"
+  "updatedAt": "2026-12-04T06:16:42.135Z"
 }
