@@ -25,7 +25,8 @@
         }
       ],
       "createdAt": "2026-12-04T05:54:09.786Z",
-      "updatedAt": "2026-12-04T05:54:09.786Z"
+      "updatedAt": "2026-12-04T05:54:09.786Z",
+      "public": true
     },
     "CH08-COA10e.pptx": {
       "name": "CH08-COA10e.pptx",
@@ -57,7 +58,8 @@
         }
       ],
       "createdAt": "2026-12-04T05:54:35.151Z",
-      "updatedAt": "2026-12-04T05:54:35.151Z"
+      "updatedAt": "2026-12-04T05:54:35.151Z",
+      "public": true
     },
     "CH10-COA10e.pptx": {
       "name": "CH10-COA10e.pptx",
@@ -84,9 +86,10 @@
         }
       ],
       "createdAt": "2026-12-04T05:54:54.502Z",
-      "updatedAt": "2026-12-04T05:54:54.502Z"
+      "updatedAt": "2026-12-04T05:54:54.502Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T05:54:54.602Z"
+  "updatedAt": "2026-12-04T05:57:42.161Z"
 }
