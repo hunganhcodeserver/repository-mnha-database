@@ -148,8 +148,25 @@
       ],
       "createdAt": "2026-12-04T06:16:17.422Z",
       "updatedAt": "2026-12-04T06:16:17.422Z"
+    },
+    "TẬP LỆNH VI XỬ LÝ 8086_8088.pdf": {
+      "name": "TẬP LỆNH VI XỬ LÝ 8086_8088.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 505687,
+      "id": "0e7a282c852dfae5c8eeeab0b23a78db",
+      "key": "TU5IQUVOQzEBK4Glsbt6N+ipSPsisezENAAAACDGlFX0Th/3dbpfQOlf1o6Bi10D0vXMOAXxqAjUWJ4GXndsmqmQiaIki5OP582WmmKZThIFuxAezyvOv/w=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 505687,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:16:28.492Z",
+      "updatedAt": "2026-12-04T06:16:28.492Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T06:16:17.604Z"
+  "updatedAt": "2026-12-04T06:16:28.599Z"
 }
