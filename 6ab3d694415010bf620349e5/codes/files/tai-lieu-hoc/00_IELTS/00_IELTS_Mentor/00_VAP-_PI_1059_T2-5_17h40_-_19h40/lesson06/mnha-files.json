@@ -89,8 +89,25 @@
       "createdAt": "2026-12-04T16:00:16.871Z",
       "updatedAt": "2026-12-04T16:00:16.871Z",
       "public": true
+    },
+    "00_00_de_bai_speakinng.pdf": {
+      "name": "00_00_de_bai_speakinng.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 3472,
+      "id": "ff13c31ffa04ac97c5599008a1b547c8",
+      "key": "TU5IQUVOQzEBGCdtDJGknB4zNYIorizCUQAAACCvNMs49wuBOhMyTjiTKBdJpZCq1buoUWUjeGlaW0vEPOyK4cbmyV49Ph1CC/iQF2uoZ/cZCMo81sjF+WM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3472,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T16:06:08.665Z",
+      "updatedAt": "2026-12-04T16:06:08.665Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T16:00:36.049Z"
+  "updatedAt": "2026-12-04T16:06:08.772Z"
 }
