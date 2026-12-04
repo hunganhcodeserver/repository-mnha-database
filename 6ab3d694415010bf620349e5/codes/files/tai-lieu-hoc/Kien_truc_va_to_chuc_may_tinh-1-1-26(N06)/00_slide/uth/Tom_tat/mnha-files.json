@@ -1,0 +1,23 @@
+{
+  "files": {
+    "CH03-COA10e-Tom-tat.pdf": {
+      "name": "CH03-COA10e-Tom-tat.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 264141,
+      "id": "ec5af20af3d8781095297754bd041a46",
+      "key": "TU5IQUVOQzEBEjSIT71eBypYhPgS+X/V8AAAACDYBXwH2KbLx66KUfkaLccg6gJDuJbXaNJWKCN7JuJSbnOHy10fWRdKlBgN6H+qGd1sbQyE1H91VTstNlY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 264141,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T05:59:27.794Z",
+      "updatedAt": "2026-12-04T05:59:27.794Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-04T05:59:27.876Z"
+}
