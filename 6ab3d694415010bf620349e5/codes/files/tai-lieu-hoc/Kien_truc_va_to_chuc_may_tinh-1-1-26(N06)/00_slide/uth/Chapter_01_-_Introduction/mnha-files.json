@@ -53,8 +53,25 @@
       ],
       "createdAt": "2026-12-04T05:41:11.108Z",
       "updatedAt": "2026-12-04T05:41:11.108Z"
+    },
+    "CH09-COA10e.pptx": {
+      "name": "CH09-COA10e.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 2175264,
+      "id": "6815f85067abcb513059d6e9d3a4ca81",
+      "key": "TU5IQUVOQzEBXE7mqi237z+zvVYf2PPPtwAAACCivdcCyvFS6Pdb801584MH18SaKZtucOTsxQOIInoTROKo4Fxj8oBfggafPsWVCcWt/pZIIBl2xGcJoB0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2175264,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T05:41:24.368Z",
+      "updatedAt": "2026-12-04T05:41:24.368Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T05:41:11.253Z"
+  "updatedAt": "2026-12-04T05:41:24.483Z"
 }
