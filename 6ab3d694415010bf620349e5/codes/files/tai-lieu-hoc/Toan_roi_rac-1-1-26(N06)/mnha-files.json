@@ -50,8 +50,25 @@
       ],
       "createdAt": "2026-12-04T10:09:02.318Z",
       "updatedAt": "2026-12-04T10:09:02.318Z"
+    },
+    "z4995525023137_6acbc47476f4d6a26ed9f480f5b64192.jpg": {
+      "name": "z4995525023137_6acbc47476f4d6a26ed9f480f5b64192.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 205289,
+      "id": "6f1ae6bf99ae6969bcaa87bf14497d60",
+      "key": "TU5IQUVOQzEBfX4I2qK83x9i9PpTP9aYGQAAACB2lkeoXWCMM12YM5bAUkYkYb4tdQsLcIpJ1uUmQLshBq6dD8UajJBED/5ALrfr0wyORAlOYBU1z2ZXprI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 205289,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T10:09:13.417Z",
+      "updatedAt": "2026-12-04T10:09:13.417Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T10:09:02.426Z"
+  "updatedAt": "2026-12-04T10:09:13.533Z"
 }
