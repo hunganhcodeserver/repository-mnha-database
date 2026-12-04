@@ -67,8 +67,25 @@
       ],
       "createdAt": "2026-12-04T06:30:26.707Z",
       "updatedAt": "2026-12-04T06:30:26.707Z"
+    },
+    "Lan_2.jpg": {
+      "name": "Lan_2.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 49226,
+      "id": "40253c56080fd214797abe8223814273",
+      "key": "TU5IQUVOQzEBW86masZw+t6Ns0YnZvKUFQAAACA+at5mCJQCl9Hrv//fNKC5cA70fE7szzt8EfVN4gKaktVnX1kwNvA/mfk94eiFAGM4ep4Tc6F9mxSHrmA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 49226,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:30:36.170Z",
+      "updatedAt": "2026-12-04T06:30:36.170Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T06:30:26.854Z"
+  "updatedAt": "2026-12-04T06:30:36.297Z"
 }
