@@ -31,7 +31,7 @@ class Diem{
         }
 };
 
-class Toado : public Diem{
+class ToaDo : public Diem{
     private:
         char ten;
         // string tenDiem; //nhieu ki tu
@@ -78,9 +78,7 @@ int main() {
     }
     
     //xep giam dan
-    sort(a, a+n, [](ToaDo x, ToaDo y)){
-        return x.kcTrucTung() > y.kcTrucTung();
-    }
+    sort(a, a+n, [](ToaDo x, ToaDo y) {return x.kcTrucTung() > y.kcTrucTung();});
     
     cout << "\n==========SAU KHI XEP GIAM DAN==========\n";
     for(int i = 0; i < n; i++){
