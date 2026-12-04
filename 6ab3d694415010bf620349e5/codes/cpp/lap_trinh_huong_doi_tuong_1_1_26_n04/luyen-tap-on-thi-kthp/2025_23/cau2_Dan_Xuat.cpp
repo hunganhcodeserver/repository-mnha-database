@@ -68,7 +68,7 @@ int main() {
         a[i].nhap();
     }
     
-    cout << "\n==========BAN DAU==========\n";
+    cout << "\n\n==========BAN DAU==========";
     for(int i = 0; i < n; i++){
         a[i].xuat();
     }
