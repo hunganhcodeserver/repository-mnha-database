@@ -76,7 +76,7 @@ int main() {
     //xep tang dan
     sort(a, a+n, [](ToaDo x, ToaDo y) {return x.kcTrucTung() < y.kcTrucTung();});
     
-    cout << "\n==========SAU KHI XEP TANG DAN==========\n";
+    cout << "\n\n==========SAU KHI XEP TANG DAN==========";
     for(int i = 0; i < n; i++){
         a[i].xuat();
     }
@@ -84,12 +84,12 @@ int main() {
     //xep giam dan
     sort(a, a+n, [](ToaDo x, ToaDo y) {return x.kcTrucTung() > y.kcTrucTung();});
     
-    cout << "\n==========SAU KHI XEP GIAM DAN==========\n";
+    cout << "\n\n==========SAU KHI XEP GIAM DAN==========";
     for(int i = 0; i < n; i++){
         a[i].xuat();
     }
     
-    cout << "\n==========CAC DIEM CAT TRUC TUNG==========\n";
+    cout << "\n\n==========CAC DIEM CAT TRUC TUNG==========";
     for(int i = 0; i < n; i++){
         if(a[i].getX() == 0){
             a[i].xuat();
