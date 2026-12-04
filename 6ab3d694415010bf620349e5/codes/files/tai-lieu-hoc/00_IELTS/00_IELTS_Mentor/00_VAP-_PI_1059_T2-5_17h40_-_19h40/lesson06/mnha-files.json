@@ -112,21 +112,21 @@
       "name": "00_00_de_bai_speakinng_Exercise_1.pptx",
       "kind": "powerpoint",
       "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "size": 307330,
-      "id": "493edecf553ff8b7b4f8f854980be7f3",
-      "key": "TU5IQUVOQzEBVkImhQ0tOJnHLu9L9ZTlSQAAACD+wc2NYZfq4ldlDI3OAhGWjg4TejsUwAmQTzeKHn7z3LtSGUZFYJJsiXCwSVzmvegVgh4E7TYs1t/DeHs=",
+      "size": 307364,
+      "id": "1f6d1480c6764edcb2d056dfb76a51c2",
+      "key": "TU5IQUVOQzEB0xxe4xESk7W+YqHej1szIQAAACDcIVESy5Qb0alEEptQsDaKIUY1MA5TqTsgrJ7PlVjybpSbhYfqoNvAFWUJlpU5aHA7QrgGSr07NQAnaqs=",
       "parts": [
         {
           "i": 0,
-          "size": 307330,
+          "size": 307364,
           "repo": "repository-mnha-database-2"
         }
       ],
       "public": true,
       "createdAt": "2026-12-04T16:15:48.043Z",
-      "updatedAt": "2026-12-04T16:21:02.660Z"
+      "updatedAt": "2026-12-04T16:24:56.978Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T16:21:02.778Z"
+  "updatedAt": "2026-12-04T16:24:57.090Z"
 }
