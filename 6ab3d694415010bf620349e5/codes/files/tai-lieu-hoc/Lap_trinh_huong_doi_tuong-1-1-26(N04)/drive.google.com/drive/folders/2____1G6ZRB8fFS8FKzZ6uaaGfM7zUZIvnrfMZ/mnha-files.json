@@ -186,8 +186,25 @@
       ],
       "createdAt": "2026-12-04T10:02:07.186Z",
       "updatedAt": "2026-12-04T10:02:07.186Z"
+    },
+    "Đề 2017_15.jpg": {
+      "name": "Đề 2017_15.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 133371,
+      "id": "08b38cd16e8937384c726ab2b679e1ef",
+      "key": "TU5IQUVOQzEBsUeq//G5sVv4XmHiOJqRAwAAACBym8avJshqodwFOfOSNQ1HL2R3YAZjMGP45/c+A4+WU9nzPm/hcH4LkzHPF0JcDgj5vPv6+hn+Hym0tWU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 133371,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T10:02:17.980Z",
+      "updatedAt": "2026-12-04T10:02:17.980Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T10:02:07.305Z"
+  "updatedAt": "2026-12-04T10:02:18.080Z"
 }
