@@ -18,24 +18,6 @@
       "updatedAt": "2026-12-04T10:08:38.400Z",
       "public": true
     },
-    "z4995525019959_48fc2e6838f3627033f769dd2006f3cf.jpg": {
-      "name": "z4995525019959_48fc2e6838f3627033f769dd2006f3cf.jpg",
-      "kind": "image",
-      "mime": "image/jpeg",
-      "size": 54391,
-      "id": "b45de660fd4935d0729c55688b19343a",
-      "key": "TU5IQUVOQzEBFjdMINrxPOUjfr9wtFxxBAAAACDfZJwYpnMl/rOiny75JCavBxwLmZaUkUKjtkwGqF6U9ojyzoC6GRtPnOQG/XVsAUuY1569V9JxuhywgbE=",
-      "parts": [
-        {
-          "i": 0,
-          "size": 54391,
-          "repo": "repository-mnha-database-2"
-        }
-      ],
-      "createdAt": "2026-12-04T10:09:02.318Z",
-      "updatedAt": "2026-12-04T10:09:02.318Z",
-      "public": true
-    },
     "z4995525023137_6acbc47476f4d6a26ed9f480f5b64192.jpg": {
       "name": "z4995525023137_6acbc47476f4d6a26ed9f480f5b64192.jpg",
       "kind": "image",
@@ -92,7 +74,7 @@
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T10:14:19.060Z",
+  "updatedAt": "2026-12-04T10:14:31.789Z",
   "shared": true,
   "pass": {
     "s": "1ba589f1ec7175506b277f0507b09fab",
