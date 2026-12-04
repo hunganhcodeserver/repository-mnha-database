@@ -15,7 +15,8 @@
         }
       ],
       "createdAt": "2026-12-03T17:15:48.899Z",
-      "updatedAt": "2026-12-03T17:15:48.899Z"
+      "updatedAt": "2026-12-03T17:15:48.899Z",
+      "public": true
     },
     "CH05-COA10e.pptx": {
       "name": "CH05-COA10e.pptx",
@@ -37,7 +38,8 @@
         }
       ],
       "createdAt": "2026-12-04T05:55:14.735Z",
-      "updatedAt": "2026-12-04T05:55:14.735Z"
+      "updatedAt": "2026-12-04T05:55:14.735Z",
+      "public": true
     },
     "CH06-COA10e.pptx": {
       "name": "CH06-COA10e.pptx",
@@ -64,7 +66,8 @@
         }
       ],
       "createdAt": "2026-12-04T05:55:37.224Z",
-      "updatedAt": "2026-12-04T05:55:37.224Z"
+      "updatedAt": "2026-12-04T05:55:37.224Z",
+      "public": true
     },
     "CH04-COA10e.pptx": {
       "name": "CH04-COA10e.pptx",
@@ -91,9 +94,10 @@
         }
       ],
       "createdAt": "2026-12-04T05:55:59.328Z",
-      "updatedAt": "2026-12-04T05:55:59.328Z"
+      "updatedAt": "2026-12-04T05:55:59.328Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T05:55:59.426Z"
+  "updatedAt": "2026-12-04T05:57:52.637Z"
 }
