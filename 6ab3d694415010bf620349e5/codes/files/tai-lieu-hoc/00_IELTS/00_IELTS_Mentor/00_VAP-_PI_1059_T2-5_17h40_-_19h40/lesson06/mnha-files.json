@@ -53,8 +53,25 @@
       "createdAt": "2026-12-04T14:50:28.771Z",
       "updatedAt": "2026-12-04T14:50:28.771Z",
       "public": true
+    },
+    "bai-6-ly-thuyet.pdf": {
+      "name": "bai-6-ly-thuyet.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 99805,
+      "id": "9bff03d68c85b4ec4d36d029f284baa1",
+      "key": "TU5IQUVOQzEBrfuXj0bbElOt8se7H0beIQAAACDnLSD3FbXzFv4MNslDzFby+Oa4CJZoMlJOZ6u0/DRK6vsxsnqtL4s/14of2bMbAKlc6LwM/8Vn0aSRz/w=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 99805,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T15:30:39.781Z",
+      "updatedAt": "2026-12-04T15:30:39.781Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T14:56:39.281Z"
+  "updatedAt": "2026-12-04T15:30:39.881Z"
 }
