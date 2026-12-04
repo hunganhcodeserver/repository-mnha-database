@@ -15,15 +15,19 @@ public:
     ~Dathuc() {}
 
     friend istream& operator>>(istream& is, Dathuc& dt) {
-        do {
-            cout << "Nhap bac (0-99): ";
-            is >> dt.bac;
-        } while (is && (dt.bac < 0 || dt.bac > 99));
+        cout << "Nhap bac (0-99): ";
+        is >> dt.bac;
 
-        for (int i = 0; is && i <= dt.bac; i++) {
+        if (dt.bac < 0 || dt.bac > 99) {
+            cout << "Loi: Bac da thuc phai tu 0 den 99!\n";
+            exit(1);
+        }
+
+        for (int i = 0; i <= dt.bac; i++) {
             cout << "He so bac " << i << ": ";
             is >> dt.hs[i];
         }
+
         return is;
     }
 
