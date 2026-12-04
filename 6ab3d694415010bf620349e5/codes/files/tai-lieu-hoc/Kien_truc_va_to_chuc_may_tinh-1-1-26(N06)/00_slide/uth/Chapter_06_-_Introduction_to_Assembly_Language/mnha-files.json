@@ -80,8 +80,25 @@
       ],
       "createdAt": "2026-12-04T06:15:31.783Z",
       "updatedAt": "2026-12-04T06:15:31.783Z"
+    },
+    "Chuong 5 Tong Quan Ve Hop Ngu.pdf": {
+      "name": "Chuong 5 Tong Quan Ve Hop Ngu.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 504469,
+      "id": "fdfab838df14297d803bf587b1be6d19",
+      "key": "TU5IQUVOQzEBHNxiQl1kK0elYmP9b+/OKAAAACDXoUbfSXYcZLtgqcYNmTY1lF95bOsUDFnnw81y2yTd+9oKtPQCt78a8SekOLPABPA4whbtaJyQgaMs+80=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 504469,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:15:42.616Z",
+      "updatedAt": "2026-12-04T06:15:42.616Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T06:15:31.891Z"
+  "updatedAt": "2026-12-04T06:15:42.711Z"
 }
