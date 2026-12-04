@@ -1,0 +1,23 @@
+{
+  "files": {
+    "Ly_thuyet.pdf": {
+      "name": "Ly_thuyet.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 666317,
+      "id": "a81df67e66e289ea345eb9ec78d42243",
+      "key": "TU5IQUVOQzEBuNvhZNcua0Fc0DdZqTfFMwAAACBhZYt5OqezBwQpCYJq/pkFwjTJgcf5ULCcgba5LLLnsvy2NFE+fg1YJER439hJMGe6KqqTbRQtWEHbfeM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 666317,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T10:03:53.178Z",
+      "updatedAt": "2026-12-04T10:03:53.178Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-04T10:03:53.260Z"
+}
