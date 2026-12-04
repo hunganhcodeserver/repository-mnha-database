@@ -42,6 +42,12 @@ class ToaDo : public Diem{
             // getline(cin >> ws, ten); //nhieu ky tu
             Diem::nhap();
         }
+        
+        void xuat(){
+            cout << endl;
+            cout << "Diem " << ten;
+            Diem::xuat();
+        }
 };
 
 int main() {
@@ -49,7 +55,7 @@ int main() {
     int n;
     cout << "Nhap so diem n (n <= 100) = ";
     cin >> n;
-    if(n > 100){
+    if(n < 0 || n > 100){
         cout << "n vuot qua cho phep!\n";
         return 1;
     }
