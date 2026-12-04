@@ -118,8 +118,25 @@
       ],
       "createdAt": "2026-12-04T10:01:23.338Z",
       "updatedAt": "2026-12-04T10:01:23.338Z"
+    },
+    "ontap-2.jpg": {
+      "name": "ontap-2.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 110915,
+      "id": "1c1c6365bb70933dfaff14658a0def20",
+      "key": "TU5IQUVOQzEBopAJ4I/pNL22lwBnAhzlpgAAACA3UO70Q4OsgxY3uNAwAlW7/q5nu0t1agixfwVg3TB8pKe8pCHcDAnlTfxy5ommNSc2cv+3b67CRaZK8yw=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 110915,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T10:01:34.437Z",
+      "updatedAt": "2026-12-04T10:01:34.437Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T10:01:23.456Z"
+  "updatedAt": "2026-12-04T10:01:34.546Z"
 }
