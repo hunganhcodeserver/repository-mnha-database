@@ -29,7 +29,7 @@ class Diem{
         double getX(){
             return x;
         }
-}
+};
 
 class Toado : public Diem{
     private:
@@ -42,7 +42,7 @@ class Toado : public Diem{
             // getline(cin >> ws, ten); //nhieu ky tu
             Diem::nhap();
         }
-}
+};
 
 int main() {
     
