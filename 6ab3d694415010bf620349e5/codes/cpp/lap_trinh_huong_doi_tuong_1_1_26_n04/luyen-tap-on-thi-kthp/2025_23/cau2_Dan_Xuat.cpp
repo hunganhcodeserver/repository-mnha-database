@@ -10,25 +10,42 @@ class Diem{
             x = 0.0;
             y = 0.0;
         }
+        
         void nhap(){
             cout << "Nhap x = ";
             cin >> x;
             cout << "Nhap y = ";
             cin >> y;
         }
+        
         void xuat(){
             cout << "(" << x << ", " << y << ")";
         }
+        
+        double kcTrucTung(){
+            return abs(x);
+        }
+        
+        double getX(){
+            return x;
+        }
 }
 
-// class Toado : public Diem{
-//     private:
-//         string tenDiem;
-//     public:
-        
-// }
+class Toado : public Diem{
+    private:
+        char ten;
+        // string tenDiem; //nhieu ki tu
+    public:
+        void nhap(){
+            cout << "Nhap ten diem (1 ky tu): ";
+            cin >> ten; //1 ky tu
+            // getline(cin >> ws, ten); //nhieu ky tu
+            Diem::nhap();
+        }
+}
 
 int main() {
+    
     int n;
     cout << "Nhap so diem n (n <= 100) = ";
     cin >> n;
@@ -36,5 +53,46 @@ int main() {
         cout << "n vuot qua cho phep!\n";
         return 1;
     }
+    cout << endl;
+    
+    ToaDo a[n];
+    
+    for(int i = 0; i < n; i++){
+        cout << "Nhap diem thu " << i + 1 << ":\n";
+        a[i].nhap();
+    }
+    
+    cout << "\n==========BAN DAU==========\n";
+    for(int i = 0; i < n; i++){
+        a[i].xuat();
+    }
+    
+    //xep tang dan
+    sort(a, a+n, [](ToaDo x, ToaDo y)){
+        return x.kcTrucTung() < y.kcTrucTung();
+    }
+    
+    cout << "\n==========SAU KHI XEP TANG DAN==========\n";
+    for(int i = 0; i < n; i++){
+        a[i].xuat();
+    }
+    
+    //xep giam dan
+    sort(a, a+n, [](ToaDo x, ToaDo y)){
+        return x.kcTrucTung() > y.kcTrucTung();
+    }
+    
+    cout << "\n==========SAU KHI XEP GIAM DAN==========\n";
+    for(int i = 0; i < n; i++){
+        a[i].xuat();
+    }
+    
+    cout << "\n==========CAC DIEM CAT TRUC TUNG==========\n";
+    for(int i = 0; i < n; i++){
+        if(a[i].getX == 0){
+            a[i].xuat();
+        }
+    }
+    
     return 0;
 }
