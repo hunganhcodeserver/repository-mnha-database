@@ -1,12 +1,26 @@
-#include <bits/stdc++.h>
+#include <iostream>
 using namespace std;
 
+class SinhVien {
+private:
+    string ten;
+    int tuoi;
+
+public:
+    // Hàm tạo không đối số
+    SinhVien() {
+        ten = "Chua co ten";
+        tuoi = 18;
+        cout << "Da goi ham tao khong doi so!\n";
+    }
+
+    void hienThi() {
+        cout << "Ten: " << ten << ", Tuoi: " << tuoi << endl;
+    }
+};
+
 int main() {
-    // freopen("input.txt", "r", stdin);
-    // freopen("output.txt", "w", stdout);
-    int a, b;
-    cout << "Nhap a, b: ";
-    cin >> a >> b;
-    cout << "Tong = " << a + b << endl;
+    SinhVien sv1; // Tự động gọi hàm tạo không đối số
+    sv1.hienThi();
     return 0;
 }
