@@ -18,24 +18,6 @@
       "updatedAt": "2026-12-04T10:08:38.400Z",
       "public": true
     },
-    "DE_Maujpg.jpg": {
-      "name": "DE_Maujpg.jpg",
-      "kind": "image",
-      "mime": "image/jpeg",
-      "size": 102072,
-      "id": "2700c7f1173b0b2852f1812d50030fb8",
-      "key": "TU5IQUVOQzEBJK2pcgbDdxTqFI9x2Y3eIgAAACCYI3It0Rdg/om3kZHs3SZx2DzFvQRDYxC7tUJrEk7VJb8R3uaR+VpNXLqdRbo0hpnL/dlxJ1TgofY831I=",
-      "parts": [
-        {
-          "i": 0,
-          "size": 102072,
-          "repo": "repository-mnha-database-2"
-        }
-      ],
-      "createdAt": "2026-12-04T10:08:53.058Z",
-      "updatedAt": "2026-12-04T10:08:53.058Z",
-      "public": true
-    },
     "z4995525019959_48fc2e6838f3627033f769dd2006f3cf.jpg": {
       "name": "z4995525019959_48fc2e6838f3627033f769dd2006f3cf.jpg",
       "kind": "image",
@@ -110,7 +92,7 @@
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T10:11:05.124Z",
+  "updatedAt": "2026-12-04T10:14:19.060Z",
   "shared": true,
   "pass": {
     "s": "1ba589f1ec7175506b277f0507b09fab",
