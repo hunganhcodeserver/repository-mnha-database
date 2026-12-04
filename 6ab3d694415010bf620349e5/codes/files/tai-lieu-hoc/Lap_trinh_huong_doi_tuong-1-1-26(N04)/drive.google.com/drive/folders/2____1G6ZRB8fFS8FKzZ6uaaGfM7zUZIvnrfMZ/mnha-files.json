@@ -16,8 +16,25 @@
       ],
       "createdAt": "2026-12-04T10:00:20.719Z",
       "updatedAt": "2026-12-04T10:00:20.719Z"
+    },
+    "Đề 2019_16.jpg": {
+      "name": "Đề 2019_16.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 118909,
+      "id": "9b7ec823c5ef18b5865570aeea2f483a",
+      "key": "TU5IQUVOQzEB/v4UGp9XIQm52IL8uvciMQAAACDM+iXtP9gqZaBHVlS8/4ZeX93qm+8ZfTy1Z2oh5BSnEMUbP16RDXx9qrT3oLasnNDFwQwJUxwUpUDxpYk=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 118909,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T10:00:30.279Z",
+      "updatedAt": "2026-12-04T10:00:30.279Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T10:00:20.797Z"
+  "updatedAt": "2026-12-04T10:00:30.404Z"
 }
