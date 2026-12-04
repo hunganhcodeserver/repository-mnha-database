@@ -1,0 +1,23 @@
+{
+  "files": {
+    "Đề 2019_06.jpg": {
+      "name": "Đề 2019_06.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 144773,
+      "id": "c83e9015f9d8f6547b350c411fad2a43",
+      "key": "TU5IQUVOQzEBnyXg06d13WC/e0O3/mrpJAAAACAuZ3sIVyABnltMGmRiFIYtAPJuaM74RShNkPdjcgwJDMnPaeXQH4ht7uQM1SfVP8jxLz8+IYYiUMEDBaM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 144773,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T10:00:20.719Z",
+      "updatedAt": "2026-12-04T10:00:20.719Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-04T10:00:20.797Z"
+}
