@@ -30,3 +30,25 @@ void heapSort(int a[], int n){
         vunDong(a,i,0);
     }
 }
+
+
+
+
+
+
+
+
+int main(){
+    int a[] = {64, 25, 12, 22, 11, 35, 18, 40};
+    int n = sizeof(a) / sizeof(a[0]);
+    cout << "Mang truoc khi sap xep: ";
+    for(int i = 0; i < n; i++){
+        cout << a[i] << " ";
+    }
+    heapSort(a, n);
+    cout << "\nMang sau khi sap xep: ";
+    for(int i = 0; i < n; i++){
+        cout << a[i] << " ";
+    }
+    return 0;
+}
