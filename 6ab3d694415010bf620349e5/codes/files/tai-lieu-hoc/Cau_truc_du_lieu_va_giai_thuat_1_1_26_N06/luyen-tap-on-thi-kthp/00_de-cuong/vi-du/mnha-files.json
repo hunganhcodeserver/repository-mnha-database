@@ -51,7 +51,8 @@
         }
       ],
       "createdAt": "2026-12-05T19:37:10.246Z",
-      "updatedAt": "2026-12-05T19:42:44.386Z"
+      "updatedAt": "2026-12-05T19:42:44.386Z",
+      "public": true
     },
     "bai-1-cau-2-cach2.pdf": {
       "name": "bai-1-cau-2-cach2.pdf",
@@ -68,9 +69,10 @@
         }
       ],
       "createdAt": "2026-12-05T19:42:19.618Z",
-      "updatedAt": "2026-12-05T19:42:19.618Z"
+      "updatedAt": "2026-12-05T19:42:19.618Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T19:42:44.564Z"
+  "updatedAt": "2026-12-05T19:42:56.606Z"
 }
