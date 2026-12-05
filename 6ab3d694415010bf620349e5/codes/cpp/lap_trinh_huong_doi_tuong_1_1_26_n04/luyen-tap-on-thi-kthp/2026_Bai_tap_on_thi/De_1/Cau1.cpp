@@ -48,7 +48,7 @@ class PS{
 };
 
 int main(){
-    DaThuc p1,p2,p3;
+    PS p1,p2,p3;
     
     cout << "\n===========NHAP DU LIEU===========\n";
     cout << "Nhap du lieu p1:\n";
