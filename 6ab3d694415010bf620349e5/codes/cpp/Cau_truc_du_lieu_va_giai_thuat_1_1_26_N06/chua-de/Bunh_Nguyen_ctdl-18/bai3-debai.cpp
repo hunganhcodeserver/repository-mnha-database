@@ -1,12 +1,12 @@
-#include <bits/stdc++.h>
-using namespace std;
+/*Câu 3. (3.0 điểm) Thực hiện các yêu cầu sau đây:
 
-int main() {
-    // freopen("input.txt", "r", stdin);
-    // freopen("output.txt", "w", stdout);
-    int a, b;
-    cout << "Nhap a, b: ";
-    cin >> a >> b;
-    cout << "Tong = " << a + b << endl;
-    return 0;
-}
+Xây dựng lớp biểu diễn các đối tượng thí sinh gồm các thuộc tính: 
+số báo danh (SBD), họ tên, năm sinh, giới tính, điểm thi toán, lý, hóa; 
+các toán tử nhập >>, xuất <<, phương thức lấy SBD.
+Xây dựng lớp Quản lý một danh sách thí sinh của một cuộc thi bằng danh sách liên kết 
+(sử dụng lớp list của C++), có các phương thức sau: 
+Thêm một thí sinh, Xóa một thí sinh theo mã, 
+In danh sách thí sinh lên màn hình, 
+Tìm kiếm thí sinh theo SBD bằng thuật toán tìm kiếm tuần tự.
+
+*/
