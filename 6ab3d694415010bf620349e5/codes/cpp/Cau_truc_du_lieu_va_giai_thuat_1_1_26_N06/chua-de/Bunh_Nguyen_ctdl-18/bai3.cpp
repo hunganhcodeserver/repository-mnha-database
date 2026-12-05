@@ -49,9 +49,11 @@ class ThiSinh{
             return is;
         }
         friend ostream& operator <<(ostream& os, const ThiSinh& ts){
-            os << "SBD: " << ts.sbd << ", Ho ten: " << ts.ht << ", Nam sinh: " << ts.ns
+            os << "SBD: " << ts.sbd << ", Ho ten: " 
+            << ts.ht << ", Nam sinh: " << ts.ns
             << ", Gioi tinh: " << ts.gt
-            << ", Diem Toan: " << ts.toan << ", Diem Ly: " << ts.ly << ", Diem Hoa: " << ts.hoa;
+            << ", Diem Toan: " << ts.toan << ", Diem Ly: " << ts.ly 
+            << ", Diem Hoa: " << ts.hoa;
             return os;
         }
 };
@@ -95,6 +97,13 @@ class QLDSTS{
 };
 
 int main() {
-    
+    QLDSTS ds;
+    ThiSinh ts;
+    int n;
+    cout << "Nhap so luong thi sinh: ";
+    cin >> n;
+    for(int i = 0; i < n; i++){
+        
+    }
     return 0;
 }
