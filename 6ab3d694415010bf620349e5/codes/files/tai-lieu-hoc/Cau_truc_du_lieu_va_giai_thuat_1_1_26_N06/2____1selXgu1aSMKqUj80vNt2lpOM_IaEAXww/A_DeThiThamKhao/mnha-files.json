@@ -33,8 +33,25 @@
       ],
       "createdAt": "2026-12-05T02:54:42.122Z",
       "updatedAt": "2026-12-05T02:54:42.122Z"
+    },
+    "IMG_2803.JPG": {
+      "name": "IMG_2803.JPG",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 533577,
+      "id": "93d6450748d610eafabc1c8bb5a895ab",
+      "key": "TU5IQUVOQzEB6XdwFrwMFRoMTPpliTA7PAAAACC9KJ+aT7CXHgy/CXykv7QiEiyFChpuiDwMxrhxNlvo29VzIYqSPq8+NbSWZXcxVAUk8xfZAiO31aywwwc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 533577,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T02:54:52.177Z",
+      "updatedAt": "2026-12-05T02:54:52.177Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T02:54:42.207Z"
+  "updatedAt": "2026-12-05T02:54:52.267Z"
 }
