@@ -35,8 +35,25 @@
       "createdAt": "2026-12-05T18:25:59.901Z",
       "updatedAt": "2026-12-05T19:24:11.785Z",
       "public": true
+    },
+    "bai-1-cau-3.pdf": {
+      "name": "bai-1-cau-3.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 244751,
+      "id": "1ab27e4645a7f6ab21d93b4b396cbd1f",
+      "key": "TU5IQUVOQzEBDYarn9x5x8zsSpLbrlKthQAAACDxH0vRMmmDdAdeQ0aCkHiE2o4fJ1CBDruTDfzG4FBuWATtetgnv/xtzqM0j8WPn3Ukb7iRnNbLXp/LXmg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 244751,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T19:37:10.246Z",
+      "updatedAt": "2026-12-05T19:37:10.246Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T19:24:11.785Z"
+  "updatedAt": "2026-12-05T19:37:10.381Z"
 }
