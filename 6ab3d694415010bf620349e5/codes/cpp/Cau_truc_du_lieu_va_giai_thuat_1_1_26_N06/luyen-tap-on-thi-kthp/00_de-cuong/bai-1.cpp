@@ -26,7 +26,7 @@ return P; //1 phép trả về
 
 Câu 3:
 
-max = 0;
+max = 0; //1 phép gán
 for(j=0;j<=n-1;j++){
     tongcot = 0;
     for (i = 1 ;i<n;i+=3)
