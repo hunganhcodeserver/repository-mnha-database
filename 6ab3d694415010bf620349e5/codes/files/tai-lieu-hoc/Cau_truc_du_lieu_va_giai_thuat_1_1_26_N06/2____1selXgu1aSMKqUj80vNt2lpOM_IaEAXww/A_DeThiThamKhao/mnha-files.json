@@ -237,8 +237,25 @@
       ],
       "createdAt": "2026-12-05T02:56:45.971Z",
       "updatedAt": "2026-12-05T02:56:45.971Z"
+    },
+    "Đề thi thử 5.png": {
+      "name": "Đề thi thử 5.png",
+      "kind": "image",
+      "mime": "image/png",
+      "size": 452665,
+      "id": "3559da052907b296d011697a24885181",
+      "key": "TU5IQUVOQzEBSvMLRFwxyOHo3/7i3Sr8hQAAACBa18QvFlE7nhoNYgJ3+vB/oGvLK/zGbuEXUWp2kcDq1iglFCPD1i1rrKK9n4pQYNXAGRk8PFG5vmjfHps=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 452665,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T02:56:56.275Z",
+      "updatedAt": "2026-12-05T02:56:56.275Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T02:56:46.070Z"
+  "updatedAt": "2026-12-05T02:56:56.359Z"
 }
