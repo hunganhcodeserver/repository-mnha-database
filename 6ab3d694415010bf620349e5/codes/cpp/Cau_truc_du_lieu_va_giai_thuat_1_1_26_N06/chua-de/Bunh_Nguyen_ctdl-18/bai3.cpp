@@ -111,7 +111,7 @@ int main() {
     getline(cin >> ws, sbd);
     int kq = ds.timKiem(sbd);
     if(kq != -1){
-        cout << "Tim thay sinh vien tai ket qua " << kq+1 << "!\n";
+        cout << "Tim thay thi sinh tai vi tri " << kq+1 << "!\n";
     }
     else{
         cout << "Khong tim thay thi sinh!\n";
@@ -121,7 +121,7 @@ int main() {
     //xoa bang sbd
     cout << "Nhap SBD can xoa: ";
     getline(cin >> ws, sbd);
-    ds.xoa(x);
+    ds.xoa(sbd);
     cout << "\n=====DANH SACH SAU KHI XOA=====\n";
     ds.in();
     
