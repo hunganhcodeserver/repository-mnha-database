@@ -32,9 +32,11 @@ class ThiSinh{
             ns = 0;
             toan = ly = hoa = 0.0;
         }
+        
         string getSBD(){
             return sbd;
         }
+        
         friend istream& operator >>(istream& is, ThiSinh& ts){
             cout << "Nhap SBD: " << endl;
             getline(is>>ws, ts.sbd);
@@ -48,6 +50,7 @@ class ThiSinh{
             is >> ts.toan >> ts.ly >> ts.hoa;
             return is;
         }
+        
         friend ostream& operator <<(ostream& os, const ThiSinh& ts){
             os << "SBD: " << ts.sbd << ", Ho ten: " 
             << ts.ht << ", Nam sinh: " << ts.ns
@@ -83,9 +86,9 @@ class QLDSTS{
             }
         }
         
-        int timKiemTuanTu(string sbd){
+        //timKiemTuanTu
+        int timKiem(string sbd){
             int i = 0;
-            
             for(ThiSinh a : ds){
                 if(a.getSBD() == sbd){
                     return i;
@@ -99,11 +102,42 @@ class QLDSTS{
 int main() {
     QLDSTS ds;
     ThiSinh ts;
+    
     int n;
     cout << "Nhap so luong thi sinh: ";
     cin >> n;
+    cout << endl;
+    
+    //nhap ds
     for(int i = 0; i < n; i++){
-        
+        cout << "Nhap thi sinh thu " << i+1 << ":\n";
+        cin >> ts;
+        ds.them(ts);
     }
+    
+    //in ds
+    cout << "\n=====DANH SACH THI SINH=====\n";
+    ds.in();
+    cout << endl;
+    
+    //tim kiem
+    string sbd;
+    cout << "\nNhap SBD can tim: ";
+    getline(cin >> ws, sbd);
+    int kq = ds.timKiem(sbd);
+    if(kq != -1){
+        cout << "Tim thay sinh vien tai ket qua " << i+1 << "!\n";
+    }
+    else{
+        cout << "Khong tim thay thi sinh!\n";
+    }
+    cout << endl;
+    
+    //xoa bang sbd
+    ThiSinh x;
+    ds.xoa(x);
+    cout << "\n=====DANH SACH SAU KHI XOA=====\n";
+    ds.in();
+    
     return 0;
 }
