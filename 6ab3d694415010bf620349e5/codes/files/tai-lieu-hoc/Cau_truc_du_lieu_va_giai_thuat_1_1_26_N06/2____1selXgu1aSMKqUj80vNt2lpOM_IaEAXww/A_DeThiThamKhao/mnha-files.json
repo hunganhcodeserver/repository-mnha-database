@@ -186,8 +186,25 @@
       ],
       "createdAt": "2026-12-05T02:56:14.688Z",
       "updatedAt": "2026-12-05T02:56:14.688Z"
+    },
+    "ctdl-28.jpg": {
+      "name": "ctdl-28.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 114956,
+      "id": "968593ac1cda1a2eb1a498f1d474fd77",
+      "key": "TU5IQUVOQzEBkkKuU8jKr+bj5YdQp+1aFgAAACB3dETy5kSrzEZw01/3MNq57jRuHD5aCnK0xXWOFpI9tKexSP2bJStKXkvIZZL+/T3V/VluZiCT5R59wv0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 114956,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T02:56:24.825Z",
+      "updatedAt": "2026-12-05T02:56:24.825Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T02:56:14.786Z"
+  "updatedAt": "2026-12-05T02:56:24.910Z"
 }
