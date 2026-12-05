@@ -1,0 +1,23 @@
+{
+  "files": {
+    "de55.jpg": {
+      "name": "de55.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 227497,
+      "id": "c232eb29c8fa4aec79f5864c641bda55",
+      "key": "TU5IQUVOQzEBGJOXj5U/okXqix79Mtw3PAAAACDArR0+mwBwIZY+zxtcK/pmR8JV/yddDwbBtgJhchl6RWVFGPUM0BmZdRU+WuLAGo9D7j1zER4UZFZH3xU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 227497,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T02:54:31.728Z",
+      "updatedAt": "2026-12-05T02:54:31.728Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-05T02:54:31.808Z"
+}
