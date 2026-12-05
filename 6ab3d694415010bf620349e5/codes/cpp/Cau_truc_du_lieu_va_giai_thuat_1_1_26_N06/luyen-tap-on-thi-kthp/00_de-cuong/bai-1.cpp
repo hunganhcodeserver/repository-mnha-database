@@ -29,10 +29,10 @@ Câu 3:
 max = 0; //1 phép gán
 for(j=0;j<=n-1;j++){ //1 phép gán, n+1 so sánh, n phép lặp
     tongcot = 0; //n phép gán
-    for (i = 1; i<n; i+=3)
-        tongcot = tongcot + fabs(a[i][j]);
-    if(max<tongcot)
-        max = tongcot;
+    for (i = 1; i<n; i+=3) //n phép gán, n(n-1)/3+n phép so sánh, n(n-1)/3 phép lặp
+        tongcot = tongcot + fabs(a[i][j]); //2 phép toán, nhiều nhất n(n-1)/3 phép gán
+    if(max<tongcot) //n phép so sánh
+        max = tongcot; //nhiều nhất n phép gán
 }
 return max; //1 phép trả về
 
