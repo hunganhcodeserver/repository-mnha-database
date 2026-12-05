@@ -26,7 +26,7 @@ Dãy: 12, 23, 65 (x), 75, 76, 86, 65 (key), 24, 57, 38
 * Lần lặp 6: key = 65        So sánh:    86 > 65 --) dịch 86 sang phải
                                          76 > 65 --) dịch 76 sang phải
                                          75 > 75 --) dịch 86 sang phải
-                                         65 = 65 --) [chèn 23 vào vị trí 3]
+                                         65 = 65 --) [chèn 65 vào vị trí 3]
 Dãy: 12, 23 (x), 65, 65, 75, 76, 86, 24 (key), 57, 38
 
 * Lần lặp 7: key = 24        So sánh:    86 > 24 --) dịch 86 sang phải
@@ -35,4 +35,24 @@ Dãy: 12, 23 (x), 65, 65, 75, 76, 86, 24 (key), 57, 38
                                          65 > 24 --) dịch 65 sang phải
                                          65 > 24 --) dịch 65 sang phải
                                          23 < 24 --) [chèn 24 vào vị trí 2]
+Dãy: 12, 23, 24 (x), 65, 65, 75, 76, 86, 57 (key), 38
+
+* Lần lặp 7: key = 57        So sánh:    86 > 57 --) dịch 86 sang phải
+                                         76 > 57 --) dịch 76 sang phải
+                                         75 > 57 --) dịch 75 sang phải
+                                         65 > 57 --) dịch 65 sang phải
+                                         65 > 57 --) dịch 65 sang phải
+                                         24 < 57 --) [chèn 57 vào vị trí 3]
+Dãy: 12, 23, 24 (x), 57, 65, 65, 75, 76, 86, 38 (key)
+
+* Lần lặp 7: key = 38        So sánh:    86 > 38 --) dịch 86 sang phải
+                                         76 > 38 --) dịch 76 sang phải
+                                         75 > 38 --) dịch 75 sang phải
+                                         65 > 38 --) dịch 65 sang phải
+                                         65 > 38 --) dịch 65 sang phải
+                                         57 > 38 --) dịch 57 sang phải
+                                         24 < 27 --) [chèn 38 vào vị trí 3]
+Dãy: 12, 23, 24, 38, 57, 65, 65, 75, 76, 86
+
+==> Kết quả dãy sau khi tìm kiếm: 12, 23, 24, 38, 57, 65, 65, 75, 76, 86
 
