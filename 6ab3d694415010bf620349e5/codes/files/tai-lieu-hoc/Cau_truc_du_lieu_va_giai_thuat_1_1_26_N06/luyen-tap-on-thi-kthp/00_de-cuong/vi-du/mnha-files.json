@@ -40,18 +40,18 @@
       "name": "bai-1-cau-3.pdf",
       "kind": "pdf",
       "mime": "application/pdf",
-      "size": 244751,
-      "id": "1ab27e4645a7f6ab21d93b4b396cbd1f",
-      "key": "TU5IQUVOQzEBDYarn9x5x8zsSpLbrlKthQAAACDxH0vRMmmDdAdeQ0aCkHiE2o4fJ1CBDruTDfzG4FBuWATtetgnv/xtzqM0j8WPn3Ukb7iRnNbLXp/LXmg=",
+      "size": 244678,
+      "id": "8fa4851b6f9ed3d702b8d068aa83f419",
+      "key": "TU5IQUVOQzEBaIOGaF59vJjTpB7Qy7vQlgAAACACrt4QSZ0DVhAK3GDdbTto1Xw323OYJ+CseP7wCXR6RHGOd/eS/EddF0HFM5ORIpSq2EQjr1adK9k0lmQ=",
       "parts": [
         {
           "i": 0,
-          "size": 244751,
+          "size": 244678,
           "repo": "repository-mnha-database-2"
         }
       ],
       "createdAt": "2026-12-05T19:37:10.246Z",
-      "updatedAt": "2026-12-05T19:37:10.246Z"
+      "updatedAt": "2026-12-05T19:42:44.386Z"
     },
     "bai-1-cau-2-cach2.pdf": {
       "name": "bai-1-cau-2-cach2.pdf",
@@ -72,5 +72,5 @@
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T19:42:19.712Z"
+  "updatedAt": "2026-12-05T19:42:44.564Z"
 }
