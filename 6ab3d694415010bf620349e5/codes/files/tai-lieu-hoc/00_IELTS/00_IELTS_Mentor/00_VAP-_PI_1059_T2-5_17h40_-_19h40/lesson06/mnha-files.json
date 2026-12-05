@@ -177,7 +177,8 @@
         }
       ],
       "createdAt": "2026-12-05T04:27:08.174Z",
-      "updatedAt": "2026-12-05T04:27:08.174Z"
+      "updatedAt": "2026-12-05T04:27:08.174Z",
+      "public": true
     },
     "bai-9-pptx.pptx": {
       "name": "bai-9-pptx.pptx",
@@ -194,9 +195,10 @@
         }
       ],
       "createdAt": "2026-12-05T04:29:08.525Z",
-      "updatedAt": "2026-12-05T04:29:08.525Z"
+      "updatedAt": "2026-12-05T04:29:08.525Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T04:29:08.627Z"
+  "updatedAt": "2026-12-05T04:29:23.866Z"
 }
