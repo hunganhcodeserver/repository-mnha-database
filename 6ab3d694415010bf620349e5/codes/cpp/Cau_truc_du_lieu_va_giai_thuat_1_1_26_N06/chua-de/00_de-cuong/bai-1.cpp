@@ -70,10 +70,9 @@ return Found;
 Câu 6:
 
 for (int i=1;i<=10;i++)
-
-for(j=i;j<=n;j++)
-if((a[i]+b[j])%2==0)
-{
-    if(a[i]>b[j]) return false;
-}
+    for(j=i;j<=n;j++)
+        if((a[i]+b[j])%2==0)
+        {
+            if(a[i]>b[j]) return false;
+        }
 return true;
