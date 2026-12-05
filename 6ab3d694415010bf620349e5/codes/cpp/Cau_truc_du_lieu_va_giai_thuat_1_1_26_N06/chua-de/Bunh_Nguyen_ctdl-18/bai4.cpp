@@ -12,7 +12,7 @@ void vunDong(int a[], int n, int i){
         max = phai;
     }
     if(max != i){
-        int tmp = a[0];
+        int tmp = a[i];
         a[i] = a[max];
         a[max] = tmp;
         vunDong(a, n, max);
@@ -25,8 +25,8 @@ void heapSort(int a[], int n){
     }
     for(int i = n - 1; i > 0; i--){
         int tmp = a[0];
-        a[i] = a[max];
-        a[max] = tmp;
+        a[0] = a[i];
+        a[i] = tmp;
         vunDong(a,i,0);
     }
 }
