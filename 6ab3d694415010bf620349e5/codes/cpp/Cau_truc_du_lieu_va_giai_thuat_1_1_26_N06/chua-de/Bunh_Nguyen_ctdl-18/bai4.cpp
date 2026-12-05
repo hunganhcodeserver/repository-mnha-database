@@ -24,8 +24,8 @@ void heapSort(int a[], int n){
     }
     for(int i = n - 1; i > 0; i--){
         int tmp = a[0];
-        a[0] = a[i];
-        a[i] = tmp;
+        a[i] = a[max];
+        a[max] = tmp;
         vunDong(a,i,0);
     }
 }
