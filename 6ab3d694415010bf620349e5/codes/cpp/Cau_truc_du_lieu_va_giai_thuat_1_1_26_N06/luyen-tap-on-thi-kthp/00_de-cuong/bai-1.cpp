@@ -17,12 +17,12 @@ Câu 2:
 
 P = y[0] + t*D[0]; //1 phép gán, 2 phép toán
 for(j=2; j<=n; j++){  //1 phép gán, n phép so sánh, n-1 phép lặp
-    for(i=0; i<=n-j; i+=2) //1 phép gán, n^2/4 phép so sánh, n^2/4+(n-1) phép lặp
-        D[i] = D[i+1] - D[i]; // phép gán
-    t = t*(t-j+1)/j;
-    P = P + t*D[0];
+    for(i=0; i<=n-j; i+=2) //1 phép gán, n^2/4+(n-1) phép so sánh, n^2/4 phép lặp
+        D[i] = D[i+1] - D[i]; // n^2/4 phép gán, n^2/4 phép toán
+    t = t*(t-j+1)/j; //n-1 phép gán, 4(n-1) phép toán
+    P = P + t*D[0]; //n-1 phép gán, 4 phép toán
 }
-return P;
+return P; //1 phép trả về
 
 Câu 3:
 
