@@ -38,9 +38,9 @@ return max; //1 phép trả về
 
 Câu 4:
 
-for (i = 0; i<=n/2; i++){
-    posmin = i ;
-    for (j = i+1; j<=n-1; j++){
+for (i = 0; i<=n/2; i++){ //1 phép gán, n/2+2 phép so sánh, n/2+1 phép lặp
+    posmin = i; //n/2 phép gán
+    for (j = i+1; j<=n-1; j++){ //n/2+1 phép gán, 3()+1 phép so sánh, 2n+(n+1/2) phép lặp
         if (A[p].Key > A[j].Key)
             posmin = j ;
         if (posmin == i ){
