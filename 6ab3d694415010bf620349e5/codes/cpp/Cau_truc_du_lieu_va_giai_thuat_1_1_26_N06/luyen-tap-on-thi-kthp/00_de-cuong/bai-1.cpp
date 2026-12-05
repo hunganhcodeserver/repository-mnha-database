@@ -3,9 +3,9 @@ Xác định độ phức tạp tiệm cận của thuật toán.*/
 
 Câu 1:
 
-f=0;
-for (i = 0 ; i<= n-1; i++){
-    p = 1;
+f = 0; // 1 phép gán
+for (i = 0 ; i<= n-1; i++){ //1 phép gán, n phép so sánh, n-1 phép lặp
+    p = 1; 
     for (j = 1 ;j<n;j+=2)
         if(i!=j)
             p = p *(u-x[j])/(x[i]-x[j])+x[i];
