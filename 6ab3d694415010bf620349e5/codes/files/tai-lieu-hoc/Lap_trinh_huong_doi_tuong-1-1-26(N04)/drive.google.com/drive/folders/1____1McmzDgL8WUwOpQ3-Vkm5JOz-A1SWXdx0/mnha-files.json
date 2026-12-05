@@ -195,7 +195,8 @@
         }
       ],
       "createdAt": "2026-12-05T01:31:07.186Z",
-      "updatedAt": "2026-12-05T01:31:07.186Z"
+      "updatedAt": "2026-12-05T01:31:07.186Z",
+      "public": true
     },
     "2026_Bài tập ôn thi.docx": {
       "name": "2026_Bài tập ôn thi.docx",
@@ -212,11 +213,12 @@
         }
       ],
       "createdAt": "2026-12-05T01:31:15.619Z",
-      "updatedAt": "2026-12-05T01:31:15.619Z"
+      "updatedAt": "2026-12-05T01:31:15.619Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T01:31:15.715Z",
+  "updatedAt": "2026-12-05T01:31:33.774Z",
   "pass": {
     "s": "b1f1568bb7b38b22202c3fe10df1450a",
     "h": "9fed874f0276fa4e444ac5615160f8d94a9b69024fecd529d33334b38886ba84",
