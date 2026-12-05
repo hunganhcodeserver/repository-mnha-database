@@ -1,1 +1,30 @@
-65, 12, 75, 76, 86, 23, 65, 24, 57, 38
+InsertSort
+
+* Lần lặp 0:
+Dãy: 65, 12 (key), 75, 76, 86, 23, 65, 24, 57, 38
+
+* Lần lặp 1: key = 12; 65 > 12 --) dịch 65 sang phải && chèn 12 vào vị trí 0
+Dãy: 12, 65, 75 (key), 76, 86, 23, 65, 24, 57, 38
+
+* Lần lặp 2: key = 75 --) giữ nguyên 
+Dãy: 12, 65, 75, 76 (key), 86, 23, 65, 24, 57, 38
+
+* Lần lặp 3: key = 76 --) giữ nguyên 
+Dãy: 12, 65, 75, 76, 86 (key), 23, 65, 24, 57, 38
+
+* Lần lặp 4: key = 86 --) giữ nguyên 
+Dãy: 12 (x), 65, 75, 76, 86, 23 (key), 65, 24, 57, 38
+
+* Lần lặp 5: key = 23        So sánh:    86 > 23 --) dịch 86 sang phải
+                                         76 > 23 --) dịch 76 sang phải
+                                         75 > 23 --) dịch 75 sang phải
+                                         65 > 23 --) dịch 65 sang phải
+                                         12 < 23 --) [chèn 23 vào vị trí 1]
+Dãy: 12, 23, 65, 75, 76, 86, 65 (key), 24, 57, 38
+
+* Lần lặp 6: key = 65        So sánh:    86 > 65 --) dịch 86 sang phải
+                                         76 > 65 --) dịch 76 sang phải
+                                         75 > 75 --) dịch 86 sang phải
+                                         65 = 65 --) [chèn 23 vào vị trí 3]
+Dãy: 12, 23, 65, 65, 75, 76, 86, 24 (key), 57, 38
+
