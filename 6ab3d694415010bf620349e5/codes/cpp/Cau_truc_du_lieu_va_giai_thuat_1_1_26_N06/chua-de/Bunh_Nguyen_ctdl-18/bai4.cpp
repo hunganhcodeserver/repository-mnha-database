@@ -12,7 +12,7 @@ void vunDong(int a[], int n, int i){
         max = phai;
     }
     if(max != i){
-        int tmp = a[i];
+        int tmp = a[0];
         a[i] = a[max];
         a[max] = tmp;
         vunDong(a, n, max);
