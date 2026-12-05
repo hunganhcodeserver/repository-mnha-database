@@ -271,8 +271,25 @@
       ],
       "createdAt": "2026-12-05T02:57:05.478Z",
       "updatedAt": "2026-12-05T02:57:05.478Z"
+    },
+    "DE_THI_1.pdf": {
+      "name": "DE_THI_1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1333194,
+      "id": "b7e5bb1117e7877b443d0f9dc695f43e",
+      "key": "TU5IQUVOQzEB+ra+lqPZHaQ4ZljtIN4h0gAAACDDkpMGtO+WDkn8fe1REUUndwuJcEG+ysdwpeCfWz85fDA9/r/Uo3rmqRoxYcq70DmFMh3OEBbcboYeiA8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1333194,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T02:57:16.795Z",
+      "updatedAt": "2026-12-05T02:57:16.795Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T02:57:05.572Z"
+  "updatedAt": "2026-12-05T02:57:16.889Z"
 }
