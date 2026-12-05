@@ -17,8 +17,25 @@
       "createdAt": "2026-12-04T10:03:53.178Z",
       "updatedAt": "2026-12-04T10:03:53.178Z",
       "public": true
+    },
+    "Ly_thuyet.docx": {
+      "name": "Ly_thuyet.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 838379,
+      "id": "71457d006344387b19162b42756bea02",
+      "key": "TU5IQUVOQzEBNWQ/pMjkmWwnUiCIg9amLAAAACC9uYRKypVzAvbNy9eKMlPKcXA9ahKqCMzi5U2cSjgDfmCRAh0XC8spIKtpWWeVH2hL598OzN1aJLLy9zQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 838379,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T03:02:01.857Z",
+      "updatedAt": "2026-12-05T03:02:01.857Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-04T10:08:09.663Z"
+  "updatedAt": "2026-12-05T03:02:01.952Z"
 }
