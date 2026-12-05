@@ -196,10 +196,27 @@
       ],
       "createdAt": "2026-12-05T01:31:07.186Z",
       "updatedAt": "2026-12-05T01:31:07.186Z"
+    },
+    "2026_Bài tập ôn thi.docx": {
+      "name": "2026_Bài tập ôn thi.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 30043,
+      "id": "6f97969d09a51ca2e221bfd5d2b25bd2",
+      "key": "TU5IQUVOQzEBX+ihvsIXip0ysqoZURPERgAAACDojs6/GLlt3dInPojPGYemvI2dp6lXTvHg0Os6MWh4fh4X3oDUpYUpOuQbSANCssi5QsFvfgDBLk2Ro98=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 30043,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T01:31:15.619Z",
+      "updatedAt": "2026-12-05T01:31:15.619Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T01:31:07.284Z",
+  "updatedAt": "2026-12-05T01:31:15.715Z",
   "pass": {
     "s": "b1f1568bb7b38b22202c3fe10df1450a",
     "h": "9fed874f0276fa4e444ac5615160f8d94a9b69024fecd529d33334b38886ba84",
