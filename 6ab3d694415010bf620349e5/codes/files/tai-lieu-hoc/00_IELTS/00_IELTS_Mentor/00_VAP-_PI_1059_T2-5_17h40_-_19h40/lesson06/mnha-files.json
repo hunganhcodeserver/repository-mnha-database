@@ -178,8 +178,25 @@
       ],
       "createdAt": "2026-12-05T04:27:08.174Z",
       "updatedAt": "2026-12-05T04:27:08.174Z"
+    },
+    "bai-9-pptx.pptx": {
+      "name": "bai-9-pptx.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 35836,
+      "id": "7b6f756774ba13c7cf0bce71f9248963",
+      "key": "TU5IQUVOQzEB220jUrs4dmi7kPDw4ehZZAAAACCke0/a7l6d3cdjrXuqBIZIBcclZxOg4HcuVDvV05qq/LZ4XxDlNvO8dW2N1ckPQAOcR1n/aFyHyxu8Qcg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 35836,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T04:29:08.525Z",
+      "updatedAt": "2026-12-05T04:29:08.525Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T04:27:08.271Z"
+  "updatedAt": "2026-12-05T04:29:08.627Z"
 }
