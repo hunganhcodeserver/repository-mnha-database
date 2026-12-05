@@ -58,10 +58,10 @@ int main(){
     cout << endl;
     
     cout << "\n===========XUAT DU LIEU===========\n";
-    cout << "p1 = " << p1;
-    cout << "p2 = " << p2;
+    cout << "p1 = " << p1 << endl;
+    cout << "p2 = " << p2 << endl;
     p3 = p1 + p2;
-    cout << "p3 = p1 + p2 = " << p3;
+    cout << "p3 = p1 + p2 = " << p3 << endl;
     cout << endl;
     return 0;
 }
