@@ -118,8 +118,25 @@
       ],
       "createdAt": "2026-12-05T02:55:30.668Z",
       "updatedAt": "2026-12-05T02:55:30.668Z"
+    },
+    "Bai 4.pdf": {
+      "name": "Bai 4.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 135660,
+      "id": "a5a47d603de74b3a426e149c4958f6dc",
+      "key": "TU5IQUVOQzEBZOp0JAktcRCyc9IydYwaoQAAACCLRw+S2DK6SFFJB/97wxVIXYautHHsofprGWTGEL+fJ7YM180RytaZtYgph2gN3B6nBPItHWHq4hDa/nE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 135660,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T02:55:40.095Z",
+      "updatedAt": "2026-12-05T02:55:40.095Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T02:55:30.765Z"
+  "updatedAt": "2026-12-05T02:55:40.183Z"
 }
