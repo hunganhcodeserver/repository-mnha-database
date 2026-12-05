@@ -220,8 +220,25 @@
       ],
       "createdAt": "2026-12-05T02:56:35.178Z",
       "updatedAt": "2026-12-05T02:56:35.178Z"
+    },
+    "đề 3.jpg": {
+      "name": "đề 3.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 241463,
+      "id": "71f6fab74d29e028c87a4e1458667234",
+      "key": "TU5IQUVOQzEBweMkGurw7MONJalch/wDfQAAACA8t9ULu1+i8D6jUfKXqhvinEfPGCWzEbtsuuu7nI8qc6ViERO4WCt9Gi43rIIsc68E7iwWQQ1ZV5/agLc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 241463,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T02:56:45.971Z",
+      "updatedAt": "2026-12-05T02:56:45.971Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T02:56:35.264Z"
+  "updatedAt": "2026-12-05T02:56:46.070Z"
 }
