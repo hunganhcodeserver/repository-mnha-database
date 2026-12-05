@@ -1,0 +1,23 @@
+{
+  "files": {
+    "bai-1-cau-1.pptx": {
+      "name": "bai-1-cau-1.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 44952,
+      "id": "5da07c2885450497565ec1a93a54554a",
+      "key": "TU5IQUVOQzEBcYToFw0v/0JNtdh2RzVwpQAAACCwRGkbr/0KWhxHrL2wgcDJmHHV6kH5dEKHKrH9BMmEb2gXAnduAnFAKy/IRnOfLEQdsSf9dMMNZXbwOG8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 44952,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T15:41:21.527Z",
+      "updatedAt": "2026-12-05T15:41:21.527Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-05T15:41:21.620Z"
+}
