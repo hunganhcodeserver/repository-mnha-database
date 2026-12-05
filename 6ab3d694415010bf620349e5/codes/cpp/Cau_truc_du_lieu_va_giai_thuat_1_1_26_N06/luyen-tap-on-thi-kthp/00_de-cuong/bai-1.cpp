@@ -5,8 +5,8 @@ Câu 1:
 
 f = 0; // 1 phép gán
 for (i = 0 ; i<= n-1; i++){ //1 phép gán, n phép so sánh, n-1 phép lặp
-    p = 1; 
-    for (j = 1 ;j<n;j+=2)
+    p = 1; //n-1 phép gán
+    for (j = 1; j<n; j+=2)
         if(i!=j)
             p = p *(u-x[j])/(x[i]-x[j])+x[i];
     f = f + p*y[i];
