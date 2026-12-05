@@ -39,10 +39,30 @@ class DIENTU : public QLH{
         DIENTU(){
             tgbh = 0;
         }
-        void nhap
+        void nhap(){
+            QLH::nhap();
+            cout << "Nhap thoi gian bao hanh: ";
+            cin >> tgbh;
+        }
+        int getTGBH(){
+            return tgbh;
+        }
+        void xuat(){
+            QLH::xuat();
+            cout << ", thoi gian bao hanh (thang): " << tgbh << endl;
+        }
 }
 
 int main() {
-    
+    do{
+        cout << "Nhap so luong n (1 < n < 100) = ";
+        cin >> n;
+    } while(n <= 1 || n => 100);
+    DIENTU dt[100];
+    cout << "\n=================NHAP DU LIEU=================\n";
+    for(int i = 0; i < n; i++){
+        cout << "Nhap hang thu " << i + 1 << ":\n";
+        dt[i].nhap();
+    }
     return 0;
 }
