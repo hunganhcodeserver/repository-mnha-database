@@ -65,7 +65,7 @@ class QLDSTS{
             ds.push_back(ts);
         }
         
-        void xoa(ThiSinh ts){
+        void xoa(string sbd){
             for(auto it = ds.begin(); it != ds.end(); it++){
                 if(it->getSBD() == ts.getSBD()){
                     ds.erase(it);
