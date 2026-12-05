@@ -4,20 +4,20 @@
       "name": "bai-1-cau-1.pptx",
       "kind": "powerpoint",
       "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "size": 44952,
-      "id": "5da07c2885450497565ec1a93a54554a",
-      "key": "TU5IQUVOQzEBcYToFw0v/0JNtdh2RzVwpQAAACCwRGkbr/0KWhxHrL2wgcDJmHHV6kH5dEKHKrH9BMmEb2gXAnduAnFAKy/IRnOfLEQdsSf9dMMNZXbwOG8=",
+      "size": 50732,
+      "id": "f55f9076d3363eb0a4f293dc85f5ce85",
+      "key": "TU5IQUVOQzEBL7YWw8b83UjzA6gCJmru7gAAACBKyFzPYtA5QukrYfJ2YqyUfJ/9LJRhyawdv/hQfnHacn7NQC78icdCRbNGHymeTDuVtCYHsbcvbJ469SQ=",
       "parts": [
         {
           "i": 0,
-          "size": 44952,
+          "size": 50732,
           "repo": "repository-mnha-database-2"
         }
       ],
       "createdAt": "2026-12-05T15:41:21.527Z",
-      "updatedAt": "2026-12-05T15:41:21.527Z"
+      "updatedAt": "2026-12-05T15:43:13.429Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T15:41:21.620Z"
+  "updatedAt": "2026-12-05T15:43:13.511Z"
 }
