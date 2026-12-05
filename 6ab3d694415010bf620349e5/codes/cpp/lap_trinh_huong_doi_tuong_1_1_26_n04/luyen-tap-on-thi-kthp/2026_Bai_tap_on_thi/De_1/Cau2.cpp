@@ -51,18 +51,49 @@ class DIENTU : public QLH{
             QLH::xuat();
             cout << ", thoi gian bao hanh (thang): " << tgbh << endl;
         }
+};
+
+void maxTGBHL1(DIENTU dt[], int n){
+    int maxTGBH = -1;
+    for(int i = 0; i < n; i++){
+        if(dt[i].getLoaiHang() == 1){
+            if(maxTGBH == -1 || dt[i].getTGBH() > dt[maxTGBH].getTGBH())
+            maxTGBH = i;
+        }
+    }
+    if(maxTGBH == -1){
+        cout << "Khong co hang loai 1!\n";
+    }
+    else{
+        cout << "=> Hang dien tu co thoi gian bao hanh lau nhat:\n";
+        dt[maxTGBH].xuat();
+    }
 }
 
 int main() {
+    
+    int n;
     do{
         cout << "Nhap so luong n (1 < n < 100) = ";
         cin >> n;
-    } while(n <= 1 || n => 100);
+    } while(n <= 1 || n >= 100);
     DIENTU dt[100];
+    
     cout << "\n=================NHAP DU LIEU=================\n";
     for(int i = 0; i < n; i++){
         cout << "Nhap hang thu " << i + 1 << ":\n";
         dt[i].nhap();
     }
+    cout << endl;
+    
+    cout << "\n=================XUAT DU LIEU=================\n";
+    for(int i = 0; i < n; i++){
+        cout << "Hang thu " << i + 1 << ": ";
+        dt[i].xuat();
+    }
+    cout << endl;
+    maxTGBHL1(dt, n);
+    cout << endl;
+    
     return 0;
 }
