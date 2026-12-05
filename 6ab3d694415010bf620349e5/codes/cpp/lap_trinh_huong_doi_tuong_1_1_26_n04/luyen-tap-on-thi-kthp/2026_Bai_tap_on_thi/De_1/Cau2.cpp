@@ -28,9 +28,19 @@ class QLH{
         void xuat(){
             cout << "Ma hang: " << maHang << ", ten hang: " << tenHang
             << ", xuat xu: " << xuatXu << ", loai hang: " << loaiHang
-            << ", so luong: " << soLuong << endl;
+            << ", so luong: " << soLuong;
         }
 };
+
+class DIENTU : public QLH{
+    private:
+        int tgbh;
+    public:
+        DIENTU(){
+            tgbh = 0;
+        }
+        void nhap
+}
 
 int main() {
     
