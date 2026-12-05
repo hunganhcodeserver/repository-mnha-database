@@ -57,7 +57,7 @@ class QLDSTS{
         
         void xoa(string sbd){
             for(auto it = ds.begin(); it != ds.end(); it++){
-                if(it->getSBD() == ts.getSBD()){
+                if(it->getSBD() == sbd){
                     ds.erase(it);
                     return;
                 }
@@ -111,7 +111,7 @@ int main() {
     getline(cin >> ws, sbd);
     int kq = ds.timKiem(sbd);
     if(kq != -1){
-        cout << "Tim thay sinh vien tai ket qua " << i+1 << "!\n";
+        cout << "Tim thay sinh vien tai ket qua " << kq+1 << "!\n";
     }
     else{
         cout << "Khong tim thay thi sinh!\n";
@@ -119,7 +119,8 @@ int main() {
     cout << endl;
     
     //xoa bang sbd
-    ThiSinh x;
+    cout << "Nhap SBD can xoa: ";
+    getline(cin >> ws, sbd);
     ds.xoa(x);
     cout << "\n=====DANH SACH SAU KHI XOA=====\n";
     ds.in();
