@@ -21,6 +21,8 @@ class QLH{
                 cout << "Nhap loai hang (co 3 loai: 1, 2, 3): ";
                 cin >> loaiHang;
             } while(loaiHang < 1 || loaiHang > 3);
+            cout << "Nhap so luong: ";
+            cin >> soLuong;
         }
         int getLoaiHang(){
             return loaiHang;
