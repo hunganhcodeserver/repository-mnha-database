@@ -1,0 +1,23 @@
+{
+  "files": {
+    "bai-1-cau-1.pdf": {
+      "name": "bai-1-cau-1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 338784,
+      "id": "eaa5baa1e1749865cc18bc0666228386",
+      "key": "TU5IQUVOQzEBHVJ7Yn6S4gKEMQJ8k11V2gAAACC1GEVjIO0gk+5uo4DzRlROzkMhIA/DHfiSaKvFOjdivVtX0LWULDi7WJPISJ6wtpjDWc4yytBkwm3myHM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 338784,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T16:23:02.883Z",
+      "updatedAt": "2026-12-05T16:23:02.883Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-05T16:23:02.971Z"
+}
