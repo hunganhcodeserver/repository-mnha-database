@@ -15,7 +15,8 @@
         }
       ],
       "createdAt": "2026-12-05T05:59:44.053Z",
-      "updatedAt": "2026-12-05T05:59:44.053Z"
+      "updatedAt": "2026-12-05T05:59:44.053Z",
+      "public": true
     },
     "Đề cương KT và TCMT_18KrmuUoxqgmnkB3FRUtQ6C3pyLz_culC.pdf": {
       "name": "Đề cương KT và TCMT_18KrmuUoxqgmnkB3FRUtQ6C3pyLz_culC.pdf",
@@ -32,7 +33,8 @@
         }
       ],
       "createdAt": "2026-12-05T05:59:57.052Z",
-      "updatedAt": "2026-12-05T05:59:57.052Z"
+      "updatedAt": "2026-12-05T05:59:57.052Z",
+      "public": true
     }
   },
   "v": 1,
@@ -41,5 +43,5 @@
     "h": "b75d5ee32edb1bd35c12e79f480f23831a15b92e4e59188480c4fd3fc1961b13",
     "v": "b5cf9194ca71"
   },
-  "updatedAt": "2026-12-05T05:59:57.136Z"
+  "updatedAt": "2026-12-05T06:00:35.742Z"
 }
