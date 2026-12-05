@@ -1,0 +1,23 @@
+{
+  "files": {
+    "A_LyThuyet.pdf": {
+      "name": "A_LyThuyet.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 900338,
+      "id": "fc55e6266038a54d4faffb0857b39557",
+      "key": "TU5IQUVOQzEB7NLyi7DR5ZCgClgs6uu6PgAAACBvfVCGQtgJrkOtkt79VVHoRmOXeIBmCJxUVyUrVfpYLgvpA7WmCaHgR97Ss4+D+CdDP+gOlLAzb0AY8vg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 900338,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T02:55:55.305Z",
+      "updatedAt": "2026-12-05T02:55:55.305Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-05T02:55:55.401Z"
+}
