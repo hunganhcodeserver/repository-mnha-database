@@ -4,14 +4,14 @@ Xác định độ phức tạp tiệm cận của thuật toán.*/
 Câu 1:
 
 f = 0; // 1 phép gán
-for (i = 0 ; i<= n-1; i++){ //1 phép gán, n+1 phép so sánh, n phép lặp
+for (i = 0 ; i<= n-1; i++){ //1 phép gán, n+1 phép so sánh, n phép tăng
     p = 1; //n phép gán
-    for (j = 1; j<n; j+=2)
-        if(i!=j)
-            p = p *(u-x[j])/(x[i]-x[j])+x[i];
-    f = f + p*y[i];
+    for (j = 1; j<n; j+=2) //n phép gán, n(n-1)/2+1 phép so sánh, n(n-1)/2 phép lặp
+        if(i!=j) //n(n-1)/2 phép kiểm tra
+            p = p *(u-x[j])/(x[i]-x[j])+x[i]; //5 phép toán, nhiều nhất n(n-1)/2 phép gán
+    f = f + p*y[i]; //n phép gán, 2 phép toán
 }
-return f;
+return f; //1 phép trả về
 
 Câu 2:
 
