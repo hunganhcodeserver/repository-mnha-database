@@ -1,44 +1,48 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-class PhanSo{
+class PS{
     private:
-        double tu;
-        double mau;
+        int tu;
+        int mau;
     public:
-        PhanSo(){
-            tu = mau = 0.0;
+        PS(){
+            tu = 0;
+            mau = 1;
         }
-        void rutGon(PhanSo& ps){
-            double uc = gcd(abs(ps.tu),abs(ps.mau));
-            ps.tu /= uc;
-            ps.mau /= uc;
-            if(ps.mau < 0){
-                ps.tu = -ps.tu;
-                ps.mau = -ps.mau;
+        void rutGon(){
+            int uc = gcd(abs(tu), abs(mau));
+            if(uc != 0){
+                tu /= uc;
+                mau /= uc;
+            }
+            if(mau < 0){
+                tu = -tu;
+                mau = -mau;
             }
         }
-        friend istream& operator >> (istream& is, PhanSo& ps){
+        friend istream& operator >> (istream& is, PS& ps){
             cout << "Nhap tu so = ";
             is >> ps.tu;
             cout << "Nhap mau so = ";
             is >> ps.mau;
-            if(ps.mau == 0 && ps.tu != 0){
-                cout << "Loi phan so, tu dong thoat chuong trinh!\n";
-                return 1;
+            if(ps.mau == 0){
+                cout << "Loi: Mau so phai khac 0!\n";
+                exit(1);
+                return is;
             }
-            rutGon(ps);
+            ps.rutGon();
             return is;
         }
-        friend ostream& operator << (ostream& os, const PhanSo& ps){
-            os << "Phan so = " << ps.tu << "/" << ps.mau << endl;
+        friend ostream& operator << (ostream& os, const PS& ps){
+            os << ps.tu << "/" << ps.mau;
             return os;
         }
-        friend PhanSo operator+(const PhanSo& p1, const PhanSo& p2){
-            DaThuc p3;
-            p3.tu = p1.tu + p2.tu;
-            p3.mau = p1.mau + p2.mau;
-            rutGon(ps);
+        friend PS operator + (const PS& p1, const PS& p2){
+            PS p3;
+            p3.tu = p1.tu * p2.mau + p2.tu * p1.mau;
+            p3.mau = p1.mau * p2.mau;
+            p3.rutGon();
             return p3;
         }
 };
