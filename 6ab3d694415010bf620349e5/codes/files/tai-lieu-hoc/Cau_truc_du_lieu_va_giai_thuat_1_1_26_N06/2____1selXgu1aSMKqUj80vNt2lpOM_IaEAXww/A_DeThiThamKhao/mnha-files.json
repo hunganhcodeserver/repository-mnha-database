@@ -203,8 +203,25 @@
       ],
       "createdAt": "2026-12-05T02:56:24.825Z",
       "updatedAt": "2026-12-05T02:56:24.825Z"
+    },
+    "ctdl-mau.jpg": {
+      "name": "ctdl-mau.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 150148,
+      "id": "cacf784732fdb860d6b4b63cbbb2c3f3",
+      "key": "TU5IQUVOQzEBWOi/c8r/7TGDdq0+YvRmJgAAACDnvHmJ2cw747OFlPOAyronFuw4G5Y2rXDbG6XOnOTYjBcJNCDkCan1Dy8sa2hikTJcKIElXWCmBjBkMHc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 150148,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T02:56:35.178Z",
+      "updatedAt": "2026-12-05T02:56:35.178Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T02:56:24.910Z"
+  "updatedAt": "2026-12-05T02:56:35.264Z"
 }
