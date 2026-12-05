@@ -46,3 +46,22 @@ class PS{
             return p3;
         }
 };
+
+int main(){
+    DaThuc p1,p2,p3;
+    
+    cout << "\n===========NHAP DU LIEU===========\n";
+    cout << "Nhap du lieu p1:\n";
+    cin >> p1;
+    cout << "Nhap du lieu p2:\n";
+    cin >> p2;
+    cout << endl;
+    
+    cout << "\n===========XUAT DU LIEU===========\n";
+    cout << "p1 = " << p1;
+    cout << "p2 = " << p2;
+    p3 = p1 + p2;
+    cout << "p3 = p1 + p2 = " << p3;
+    cout << endl;
+    return 0;
+}
