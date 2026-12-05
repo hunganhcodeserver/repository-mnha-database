@@ -1,12 +1,14 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
-    // freopen("input.txt", "r", stdin);
-    // freopen("output.txt", "w", stdout);
-    int a, b;
-    cout << "Nhap a, b: ";
-    cin >> a >> b;
-    cout << "Tong = " << a + b << endl;
-    return 0;
+void heapSort(int a[], int n){
+    for(int i = n / 2 - 1; i >= 0; i--){
+        vunDong(a, n, i);
+    }
+    for(int i = n - 1; i > 0; i--){
+        int tmp = a[0];
+        a[0] = a[i];
+        a[i] = tmp;
+        vunDong(a,i,0);
+    }
 }
