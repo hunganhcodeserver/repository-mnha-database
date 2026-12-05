@@ -161,8 +161,25 @@
       "createdAt": "2026-12-05T01:56:58.900Z",
       "updatedAt": "2026-12-05T01:56:58.900Z",
       "public": true
+    },
+    "bai-9.docx": {
+      "name": "bai-9.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 601265,
+      "id": "6f3b7bbf152250185a312e74392ab19f",
+      "key": "TU5IQUVOQzEBrKF22ZBResdas4zht2Yl2AAAACDTidrRWsXMDh585BSBKwSQ/Hj4OgeFGI6Wl1W7xZUmbpzkLdDCdkmziwHpir+IwTb7j1Tqg1kJA9k+LJ0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 601265,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T04:27:08.174Z",
+      "updatedAt": "2026-12-05T04:27:08.174Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-05T01:57:10.575Z"
+  "updatedAt": "2026-12-05T04:27:08.271Z"
 }
