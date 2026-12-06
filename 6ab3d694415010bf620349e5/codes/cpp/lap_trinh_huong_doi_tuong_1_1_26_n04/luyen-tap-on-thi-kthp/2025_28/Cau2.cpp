@@ -78,7 +78,11 @@ int main() {
         return a.getDonGia() < b.getDonGia();
     });
     cout << "==> Cac dien thoai re nhat o cua hang:\n";
-    
+    for(int i = 0; i < n; i++){
+        cout << "Dien thoai thu " << i+1 << ":\n";
+        cin >> dt[i].nhap();
+    }
+    cout << endl;
     
     return 0;
 }
