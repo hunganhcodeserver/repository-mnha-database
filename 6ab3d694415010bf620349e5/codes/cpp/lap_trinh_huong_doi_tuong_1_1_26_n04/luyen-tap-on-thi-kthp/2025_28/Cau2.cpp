@@ -70,10 +70,15 @@ int main() {
     
     cout << "\n===============XUAT DU LIEU===============\n";
     for(int i = 0; i < n; i++){
-        cout << "Dien thoai thu " << i+1 << ":\n";
-        cin >> dt[i].xuat();
+        cout << "Dien thoai thu " << i+1 << ":\n" << dt[i].xuat();
     }
     cout << endl;
+    
+    sort(a, a+n, [](DienThoai a, DienThoai b){
+        return a.getDonGia() < b.getDonGia();
+    });
+    cout << "==> Cac dien thoai re nhat o cua hang:\n";
+    
     
     return 0;
 }
