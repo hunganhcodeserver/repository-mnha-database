@@ -33,7 +33,10 @@ class MatHang{
         double getDonGia(){
             return donGia;
         }
-}
+        string getHangSX(){
+            return hangSX;
+        }
+};
 
 class DienThoai : public MatHang{
     private:
@@ -64,13 +67,14 @@ int main() {
     cout << "\n===============NHAP DU LIEU===============\n";
     for(int i = 0; i < n; i++){
         cout << "Dien thoai thu " << i+1 << ":\n";
-        cin >> dt[i].nhap();
+        dt[i].nhap();
     }
     cout << endl;
     
     cout << "\n===============XUAT DU LIEU===============\n";
     for(int i = 0; i < n; i++){
-        cout << "Dien thoai thu " << i+1 << ":\n" << dt[i].xuat();
+        cout << "Dien thoai thu " << i+1 << ":\n";
+        dt[i].xuat();
     }
     cout << endl;
     
@@ -80,9 +84,15 @@ int main() {
         cout << "Nhap doan gia tien xac dinh [a,b] (a > 0 && b > 0 && a < b): ";
         cin >> a >> b;
     } while(a <= 0 || b <= 0 || a >= b);
+    string hang;
+    do{
+        cout << "Nhap hang can tim: ";
+        cin >> hang;
+        if(!any_of(dt, dn+n, [&](DienThoai x){return x.getHangSX() == hang;})) cout << "Vui long nhap dung hang!\n";
+    } while(!any_of(dt, dn+n, [&](DienThoai x){return x.getHangSX() == hang;}));
     cout << "==> Cac dien thoai trong khoan [" << a << ", " << b << "]:\n";
-    for(int i = 0; i < 0; i++){
-        if(dt[i].getDonGia() => a && dt[i].getDonGia() <= b){
+    for(int i = 0; i < n; i++){
+        if(dt[i].getDonGia() => a && dt[i].getDonGia() <= b && dt[i].getHangSX() == hang){
             dt[i].xuat();
         }
     }
@@ -93,8 +103,10 @@ int main() {
     });
     cout << "==> Cac dien thoai re nhat o cua hang:\n";
     for(int i = 0; i < n; i++){
-        cout << "Dien thoai thu " << i+1 << ":\n";
-        cin >> dt[i].nhap();
+        if(dt[i].getDonGia() == dt[0].getDonGia()){
+            cout << "Dien thoai thu " << i+1 << ":\n";
+            cin >> dt[i].nhap();
+        }
     }
     cout << endl;
     
