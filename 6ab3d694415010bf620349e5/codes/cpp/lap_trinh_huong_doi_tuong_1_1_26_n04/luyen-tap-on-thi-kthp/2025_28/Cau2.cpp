@@ -82,7 +82,9 @@ int main() {
     } while(a <= 0 || b <= 0 || a >= b);
     cout << "==> Cac dien thoai trong khoan [" << a << ", " << b << "]:\n";
     for(int i = 0; i < 0; i++){
-        if(dt[i].getDonGia() > a)
+        if(dt[i].getDonGia() => a && dt[i].getDonGia() <= b){
+            dt[i].xuat();
+        }
     }
     cout << endl;
     
