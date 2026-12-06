@@ -53,16 +53,27 @@ class MayTinh : public MatHang{
         void nhap(){
             MatHang::nhap();
             cout << "Nhap loai CPU: ";
-            cin >> loaiCPU;
             getline(cin >> ws, loaiCPU);
-            cout << "Nhap he dieu hanh: ";
-            getline(cin >> ws, HDH);
+            int idHDH;
+            do{
+                cout << "Nhap id he dieu hanh (1: Windows, 2: Lunix, 3: Mac): ";
+                cin >> idHDH;
+                if(idHDH == 1){
+                    HDH = "Windows";
+                }
+                else if(idHDH == 2){
+                    HDH = "Lunix";
+                }
+                else if(idHDH == 3){
+                    HDH = "Mac";
+                }
+            } while(idHDH < 1 || idHDH > 3);
             cout << "Nhap trong luong: ";
             cin >> trongLuong;
         }
         void xuat(){
             MatHang::xuat();
-            cout << ", loai CPU: "<< loaiCPU;
+            cout << ", loai CPU: "<< loaiCPU
             << ", he dieu hanh: " << HDH
             << ", trong luong: " << trongLuong;
         }
@@ -87,11 +98,18 @@ int main() {
     
     cout << "\n==============XUAT DANH SACH MAY TINH HET HANG==============\n";
     for(int i = 0; i < n; i++){
-        if(mt[i].soLuong() == 0){
+        if(mt[i].getSL() == 0){
             cout << "May tinh thu " << i+1 << ":\n";
-            mt[i].nhap();
+            mt[i].xuat();
         }
     }
+    
+    int idMax = 0;
+    for(int i = 1; i < n; i++){
+        if(mt[idMax].getDG < mt[i].getDG && mt[i].getHDH() == "Windows") idMax = i;
+    }
+    cout << "\n==============XUAT DANH SACH WINDOWS GIA CAO NHAT==============\n";
+    mt[idMax].xuat();
     
     return 0;
 }
