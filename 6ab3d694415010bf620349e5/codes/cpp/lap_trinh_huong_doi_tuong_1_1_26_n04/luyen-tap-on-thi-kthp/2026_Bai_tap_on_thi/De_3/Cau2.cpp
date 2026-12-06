@@ -75,7 +75,7 @@ class MayTinh : public MatHang{
             MatHang::xuat();
             cout << ", loai CPU: "<< loaiCPU
             << ", he dieu hanh: " << HDH
-            << ", trong luong: " << trongLuong;
+            << ", trong luong: " << trongLuong << endl;
         }
         string getHDH(){
             return HDH;
@@ -95,21 +95,35 @@ int main() {
         cout << "May tinh thu " << i+1 << ":\n";
         mt[i].nhap();
     }
+    cout << endl;
     
     cout << "\n==============XUAT DANH SACH MAY TINH HET HANG==============\n";
+    bool kt = false;
     for(int i = 0; i < n; i++){
         if(mt[i].getSL() == 0){
             cout << "May tinh thu " << i+1 << ":\n";
             mt[i].xuat();
+            kt = true;
         }
     }
+    if(!kt) cout << "Khong co may tinh het hang!\n";
+    cout << endl;
     
-    int idMax = 0;
-    for(int i = 1; i < n; i++){
-        if(mt[idMax].getDG < mt[i].getDG && mt[i].getHDH() == "Windows") idMax = i;
+    int idMax = -1;
+    for(int i = 0; i < n; i++){
+        if(mt[i].getHDH() == "Windows"){
+            if(idMax == -1 || (mt[idMax].getDG() < mt[i].getDG())) idMax = i;
+        }
     }
     cout << "\n==============XUAT DANH SACH WINDOWS GIA CAO NHAT==============\n";
-    mt[idMax].xuat();
+    if(idMax != -1){
+        for(int i = 0; i < n; i++){
+            if(mt[i].getDG() == mt[idMax].getDG() && mt[i].getHDH() == "Windows") mt[i].xuat();
+        }
+    }else{
+        cout << "Khong co may tinh windows!";
+    }
+    cout << endl;
     
     return 0;
 }
