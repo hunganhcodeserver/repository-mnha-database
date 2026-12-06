@@ -48,7 +48,7 @@ int main() {
     
     cout <<"\n================XUAT DU LIEU================\n";
     for(int i = 0; i < n; i++){
-        cout << "Ham thu " << i+1 <<":\n";
+        cout << "Ham thu " << i+1 <<" = ";
         dt[i].xuat();
     }
     cout << endl;
