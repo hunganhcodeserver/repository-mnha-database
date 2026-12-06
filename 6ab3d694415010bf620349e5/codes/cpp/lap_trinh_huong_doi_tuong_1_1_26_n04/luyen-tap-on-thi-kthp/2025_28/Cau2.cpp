@@ -64,14 +64,14 @@ int main() {
     cout << "\n===============NHAP DU LIEU===============\n";
     for(int i = 0; i < n; i++){
         cout << "Dien thoai thu " << i+1 << ":\n";
-        cin >> dt[i].nhap;
+        cin >> dt[i].nhap();
     }
     cout << endl;
     
     cout << "\n===============XUAT DU LIEU===============\n";
     for(int i = 0; i < n; i++){
         cout << "Dien thoai thu " << i+1 << ":\n";
-        cin >> dt[i].nhap;
+        cin >> dt[i].xuat();
     }
     cout << endl;
     
