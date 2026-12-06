@@ -85,7 +85,7 @@ int main() {
     string timKiem;
     cout << "Nhap ma hang hoac ten hang cua may giat bat ki de tim kiem: ";
     getline(cin >> ws, timKiem);
-    cout << "==> Nhung may giat tim duoc: ";
+    cout << "==> Nhung may giat tim duoc:\n";
     bool checkTim = false;
     for(int i = 0; i < n; i++){
         if(mg[i].getMaHang() == timKiem || mg[i].getTenHang() == timKiem){
