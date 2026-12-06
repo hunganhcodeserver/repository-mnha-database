@@ -66,7 +66,7 @@ int main() {
     cout << "\n=================XUAT DU LIEU KHOANG CACH DEN GOC TOA DO=================\n";
     double tongKC = 0;
     for(int i = 0; i < n; i++){
-        cout << "Diem thu " << i+1 << " = " << d[i].getKC();
+        cout << "Diem thu " << i+1 << " = " << d[i].getKC() << endl;
         // cout << d[i].getKC(); neu class public dung int, double, ...
         // d[i].xuat; neu class public dung void 
         tongKC += d[i].getKC();
