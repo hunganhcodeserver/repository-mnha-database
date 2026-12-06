@@ -86,11 +86,27 @@ int main() {
         cin >> a >> b;
     } while(a <= 0 || b <= 0 || a >= b);
     string hang;
+    // ===================MANG CO SAN===================
+    // do{
+    //     cout << "Nhap hang can tim: ";
+    //     getline(cin >> ws, hang);
+    //     if(!any_of(dt, dt+n, [&](DienThoai x){return x.getHangSX() == hang;})) cout << "Vui long nhap dung hang!\n";
+    // } while(!any_of(dt, dt+n, [&](DienThoai x){return x.getHangSX() == hang;}));
+    // cout << "==> Cac dien thoai trong khoan [" << a << ", " << b << "]:\n";
+    // ===================TU VIET===================
+    bool check = false;
     do{
+        check = false;
         cout << "Nhap hang can tim: ";
         getline(cin >> ws, hang);
-        if(!any_of(dt, dt+n, [&](DienThoai x){return x.getHangSX() == hang;})) cout << "Vui long nhap dung hang!\n";
-    } while(!any_of(dt, dt+n, [&](DienThoai x){return x.getHangSX() == hang;}));
+        for(int i = 0; i < n; i++){
+            if(dt[i].getHangSX() == hang){
+                check = true;
+                break;
+            }
+        }
+        if(!check) cout << "Vui long nhap dung hang!\n";
+    } while(!check);
     cout << "==> Cac dien thoai trong khoan [" << a << ", " << b << "]:\n";
     for(int i = 0; i < n; i++){
         if(dt[i].getDonGia() >= a && dt[i].getDonGia() <= b && dt[i].getHangSX() == hang){
