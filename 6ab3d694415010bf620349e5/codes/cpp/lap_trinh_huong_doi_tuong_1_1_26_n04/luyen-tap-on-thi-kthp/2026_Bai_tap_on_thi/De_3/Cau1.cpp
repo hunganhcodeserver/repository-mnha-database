@@ -6,6 +6,13 @@ class DaThuc{
         int bac;
         double heSo[100];
     public:
+        //ham tao co tham so
+        DaThuc(int bac, double heSo[]){
+            this->bac = bac;
+            for(int i = 0; i < 100; i++) this->heSo[i] = 0.0;
+            for(int i = 0; i <= bac; i++) this->heSo[i] = heSo[i];
+        }
+        //ham tao khong tham so
         DaThuc(){
             bac = 0;
             for(int i = 0; i < 100; i++) heSo[i] = 0.0;
@@ -32,25 +39,20 @@ class DaThuc{
 };
 
 int main() {
-    int n;
-    do{
-        cout << "Nhap n (1<=n<=100): ";
-        cin >> n;
-    } while(n < 1 || n > 100);
-    DaThuc dt[100];
+    double a[] = {5, -2, 3, 4};
+    DaThuc dt1(3, a);
+    DaThuc dt2;
     
     cout <<"\n================NHAP DU LIEU================\n";
-    for(int i = 0; i < n; i++){
-        cout << "Ham thu " << i+1 <<":\n";
-        dt[i].nhap();
-    }
+    cout << "Ham thu 2:\n";
+    dt2.nhap();
     cout << endl;
     
     cout <<"\n================XUAT DU LIEU================\n";
-    for(int i = 0; i < n; i++){
-        cout << "Ham thu " << i+1 <<" = ";
-        dt[i].xuat();
-    }
+    cout << "Ham 1 = ";
+    dt1.xuat();
+    cout << "Ham 2 = ";
+    dt2.xuat();
     cout << endl;
     
     return 0;
