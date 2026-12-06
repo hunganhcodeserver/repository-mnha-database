@@ -7,6 +7,12 @@ sort(a, a+n, [](DienThoai a, DienThoai b){
 
 // ham so sanh
 
+/*==========in ra==========*/
 if(!any_of(dt, dt+n, [&](DienThoai x){
     return x.getHangSX() == hang;
 })) cout << "Vui long nhap dung hang!\n";
+/*==========kiem tra==========*/
+while(!any_of(dt, dt+n, [&](DienThoai x){
+    return x.getHangSX() == hang;
+}));
+
