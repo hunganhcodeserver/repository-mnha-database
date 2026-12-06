@@ -25,7 +25,8 @@ class MatHang{
             cin >> donGia;
         }
         void xuat(){
-            cout << "Ten hang" << tenHang
+            cout << "Ma hang: " << maHang 
+            << ", ten hang: " << tenHang
             << ", hang san xuat: " << hangSX
             << ", thoi gian bao hanh: " << tgbh
             << ", don gia: " << donGia;
@@ -87,7 +88,7 @@ int main() {
     string hang;
     do{
         cout << "Nhap hang can tim: ";
-        cin >> hang;
+        getline(cin >> ws, hang);
         if(!any_of(dt, dt+n, [&](DienThoai x){return x.getHangSX() == hang;})) cout << "Vui long nhap dung hang!\n";
     } while(!any_of(dt, dt+n, [&](DienThoai x){return x.getHangSX() == hang;}));
     cout << "==> Cac dien thoai trong khoan [" << a << ", " << b << "]:\n";
