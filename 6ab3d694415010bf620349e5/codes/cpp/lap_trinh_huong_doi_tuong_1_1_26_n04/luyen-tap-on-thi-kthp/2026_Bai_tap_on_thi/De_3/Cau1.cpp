@@ -34,9 +34,9 @@ class DaThuc{
 int main() {
     int n;
     do{
-        cout << "Nhap n (1<n<100): ";
+        cout << "Nhap n (1<=n<=100): ";
         cin >> n;
-    } while(n <= 1 || n >= 100);
+    } while(n < 1 || n > 100);
     DaThuc dt[100];
     
     cout <<"\n================NHAP DU LIEU================\n";
