@@ -19,7 +19,7 @@ class DaThuc{
         }
         void nhap(){
             do{
-                cout << "Vui long nhap ba (0 <= bac < 100): ";
+                cout << "Vui long nhap bac (0 <= bac < 100): ";
                 cin >> bac;
             } while(bac < 0 || bac >= 100);
             for(int i = 0; i <= bac; i++){
@@ -35,6 +35,13 @@ class DaThuc{
                 }
             }
             cout << endl;
+        }
+        double giaTriHam(double d){
+            double s = 0.0;
+            for(int i = 0; i <= bac; i++){
+                s += pow(d, i)*heSo[i];
+            }
+            return s;
         }
 };
 
@@ -53,6 +60,15 @@ int main() {
     dt1.xuat();
     cout << "Ham 2 = ";
     dt2.xuat();
+    cout << endl;
+    
+    cout <<"\n================TINH GIA TRI================\n";
+    double d;
+    cout << "Nhap d = ";
+    cin >> d;
+    cout << "=> Cac gia tri cua cac ham tai d = " << d << ":\n";
+    cout << "Ham 1 = " << dt1.giaTriHam(d) << endl;
+    cout << "Ham 2 = " << dt2.giaTriHam(d) << endl;
     cout << endl;
     
     return 0;
