@@ -74,6 +74,18 @@ int main() {
     }
     cout << endl;
     
+    cout << "\n===============TIM KIEM DU LIEU===============\n";
+    double a, b;
+    do{
+        cout << "Nhap doan gia tien xac dinh [a,b] (a > 0 && b > 0 && a < b): ";
+        cin >> a >> b;
+    } while(a <= 0 || b <= 0 || a >= b);
+    cout << "==> Cac dien thoai trong khoan [" << a << ", " << b << "]:\n";
+    for(int i = 0; i < 0; i++){
+        if(dt[i].getDonGia() > a)
+    }
+    cout << endl;
+    
     sort(a, a+n, [](DienThoai a, DienThoai b){
         return a.getDonGia() < b.getDonGia();
     });
