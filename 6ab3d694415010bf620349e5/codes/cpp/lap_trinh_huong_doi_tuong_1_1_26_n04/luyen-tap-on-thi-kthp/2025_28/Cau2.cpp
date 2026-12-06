@@ -54,6 +54,26 @@ class DienThoai : public MatHang{
 };
 
 int main() {
+    int n;
+    do{
+        cout << "Nhap n (1 < n < 100): ";
+        cin >> n;
+    } while(n <= 1 || n >= 100);
+    DienThoai dt[100];
+    
+    cout << "\n===============NHAP DU LIEU===============\n";
+    for(int i = 0; i < n; i++){
+        cout << "Dien thoai thu " << i+1 << ":\n";
+        cin >> dt[i].nhap;
+    }
+    cout << endl;
+    
+    cout << "\n===============XUAT DU LIEU===============\n";
+    for(int i = 0; i < n; i++){
+        cout << "Dien thoai thu " << i+1 << ":\n";
+        cin >> dt[i].nhap;
+    }
+    cout << endl;
     
     return 0;
 }
