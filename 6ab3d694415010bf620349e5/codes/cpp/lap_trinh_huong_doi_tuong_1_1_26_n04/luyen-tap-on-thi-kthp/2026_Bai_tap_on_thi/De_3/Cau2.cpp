@@ -118,7 +118,10 @@ int main() {
     cout << "\n==============XUAT DANH SACH WINDOWS GIA CAO NHAT==============\n";
     if(idMax != -1){
         for(int i = 0; i < n; i++){
-            if(mt[i].getDG() == mt[idMax].getDG() && mt[i].getHDH() == "Windows") mt[i].xuat();
+            if(mt[i].getDG() == mt[idMax].getDG() && mt[i].getHDH() == "Windows"){
+                cout << "May tinh thu " << i+1 << ":\n";
+                mt[i].xuat();
+            }
         }
     }else{
         cout << "Khong co may tinh windows!";
