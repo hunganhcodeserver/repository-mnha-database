@@ -88,24 +88,24 @@ int main() {
     do{
         cout << "Nhap hang can tim: ";
         cin >> hang;
-        if(!any_of(dt, dn+n, [&](DienThoai x){return x.getHangSX() == hang;})) cout << "Vui long nhap dung hang!\n";
-    } while(!any_of(dt, dn+n, [&](DienThoai x){return x.getHangSX() == hang;}));
+        if(!any_of(dt, dt+n, [&](DienThoai x){return x.getHangSX() == hang;})) cout << "Vui long nhap dung hang!\n";
+    } while(!any_of(dt, dt+n, [&](DienThoai x){return x.getHangSX() == hang;}));
     cout << "==> Cac dien thoai trong khoan [" << a << ", " << b << "]:\n";
     for(int i = 0; i < n; i++){
-        if(dt[i].getDonGia() => a && dt[i].getDonGia() <= b && dt[i].getHangSX() == hang){
+        if(dt[i].getDonGia() >= a && dt[i].getDonGia() <= b && dt[i].getHangSX() == hang){
             dt[i].xuat();
         }
     }
     cout << endl;
     
-    sort(a, a+n, [](DienThoai a, DienThoai b){
+    sort(dt, dt+n, [](DienThoai a, DienThoai b){
         return a.getDonGia() < b.getDonGia();
     });
     cout << "==> Cac dien thoai re nhat o cua hang:\n";
     for(int i = 0; i < n; i++){
         if(dt[i].getDonGia() == dt[0].getDonGia()){
             cout << "Dien thoai thu " << i+1 << ":\n";
-            cin >> dt[i].nhap();
+            dt[i].xuat();
         }
     }
     cout << endl;
