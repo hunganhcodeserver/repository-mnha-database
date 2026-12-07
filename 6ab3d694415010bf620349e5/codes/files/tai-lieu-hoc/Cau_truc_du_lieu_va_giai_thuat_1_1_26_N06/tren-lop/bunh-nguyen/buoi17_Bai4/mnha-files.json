@@ -125,9 +125,26 @@
       "public": true,
       "createdAt": "2026-12-07T05:49:19.030Z",
       "updatedAt": "2026-12-07T14:01:20.650Z"
+    },
+    "BinarySearch.pptx": {
+      "name": "BinarySearch.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 125540,
+      "id": "cf3a12697bee15eb03cde63aa5a15562",
+      "key": "TU5IQUVOQzEBoBHkI421M1zpxJAMoYlQuQAAACBZ6ss8uj4p4pWMVdzkUEJ3Lj0PGg/sgf86pcyv6ApLVoIkst2vpZND/RDXFFLjNR+tB03KVsIdEFXMQ+U=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 125540,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T15:58:16.213Z",
+      "updatedAt": "2026-12-07T15:58:16.213Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-07T14:01:44.468Z",
+  "updatedAt": "2026-12-07T15:58:16.324Z",
   "shared": true
 }
