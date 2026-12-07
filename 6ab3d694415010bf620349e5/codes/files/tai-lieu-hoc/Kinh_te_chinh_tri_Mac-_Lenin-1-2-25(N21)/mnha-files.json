@@ -1,0 +1,40 @@
+{
+  "files": {
+    "CÂU HỎI TỰ LUẬN MÔN KTCTMLN K66 (1).docx": {
+      "name": "CÂU HỎI TỰ LUẬN MÔN KTCTMLN K66 (1).docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 16623,
+      "id": "cb4b47c935e41770994ab6ec66283025",
+      "key": "TU5IQUVOQzEB1Gu7ieAFaznILp9KJzZjUgAAACDLFPWPrNu0ch95caxPLLvE8bunX1vP9hpIGMnFDbwYBTseoFenEq7F5HMR7QThpDWArbxT593h/McIJlg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 16623,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:18:46.617Z",
+      "updatedAt": "2026-12-07T04:18:46.617Z"
+    },
+    "CÂU HỎI TỰ LUẬN MÔN KTCTMLN K66.docx": {
+      "name": "CÂU HỎI TỰ LUẬN MÔN KTCTMLN K66.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 16623,
+      "id": "165665869503eac1a51a144f29f9ab28",
+      "key": "TU5IQUVOQzEBnjPmqT/VkLZ9ZU5dj+mxKQAAACCIDEBjsH6DWVm2nn4tNu9I7oYXvqhnaUdvk7i3Ec9B3qBslyUrO6/V0pK5bh1xXOj/myIsp+C7zq9blRE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 16623,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:18:56.143Z",
+      "updatedAt": "2026-12-07T04:18:56.143Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-07T04:18:56.232Z"
+}

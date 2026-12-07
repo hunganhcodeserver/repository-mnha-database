@@ -1,0 +1,23 @@
+{
+  "files": {
+    "example.jpg": {
+      "name": "example.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 85257,
+      "id": "dc140d8a1cfd5f4fe6613b16176ba37e",
+      "key": "TU5IQUVOQzEBOdCNnRg6jzpDwHhuEaNjlQAAACBqvqk2PhN1z/Ead4T3xNAJJ4phArvemd+X5L8Ad7pktinurQMuvXHABmeMPwpw0ibzfV8Z2XnOgEzcDyQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 85257,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:10:08.416Z",
+      "updatedAt": "2026-12-07T04:10:08.416Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-07T04:10:08.500Z"
+}

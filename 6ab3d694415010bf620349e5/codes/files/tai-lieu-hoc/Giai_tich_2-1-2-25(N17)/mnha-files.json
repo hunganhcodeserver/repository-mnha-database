@@ -1,0 +1,42 @@
+{
+  "files": {
+    "Bài tập Giải tích 2.pdf": {
+      "name": "Bài tập Giải tích 2.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 329798,
+      "id": "fa839a976cd3fcb2fa5fe1f891980bca",
+      "key": "TU5IQUVOQzEBz4+DYI0vIXlLR/PuDUvFpAAAACDU2njFTVkf8HF8FaiTLxhmhvhK8qR2rOn70M+yHn012E2EsGlFhjrOZPiDem11kQgAXYrFv5Xfw8nk07k=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 329798,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:12:51.072Z",
+      "updatedAt": "2026-12-07T04:12:51.072Z",
+      "public": true
+    },
+    "Định nghĩa Toán học.pdf": {
+      "name": "Định nghĩa Toán học.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 427940,
+      "id": "ced47441f6ebfb83e41027c3a9e70972",
+      "key": "TU5IQUVOQzEB7k7+9eMWnOHjkKbmclSx1wAAACAZW6WhTIvmMcFozTUp5qzNAj1VivPch193uXCrRVOEpLbI40oHOyO3zoZLCCtRsLfWVFkuyCP4YKnvGzc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 427940,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:14:35.539Z",
+      "updatedAt": "2026-12-07T04:14:35.539Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-07T04:14:52.555Z"
+}

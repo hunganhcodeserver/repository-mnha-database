@@ -1,0 +1,89 @@
+{
+  "files": {
+    "BÀI TẬP MÔN LÝ THUYẾT XÁC SUẤT.pdf": {
+      "name": "BÀI TẬP MÔN LÝ THUYẾT XÁC SUẤT.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 3806684,
+      "id": "26fe29e19142fc400f1244715617c6ce",
+      "key": "TU5IQUVOQzEBV0eqePQtN0EiIxIv5xDO3QAAACAZgPR1eN2U0awt2gj9xUzTxrm3JAD60x3PJ/sGTDZtULhk1KJZiy37RZZKWzXWGzIxLvNPx7R2C4gfkyE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 1,
+          "size": 136668,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:17:19.860Z",
+      "updatedAt": "2026-12-07T04:17:19.860Z",
+      "public": true
+    },
+    "kiemtra-Hoang-xstk05.pdf": {
+      "name": "kiemtra-Hoang-xstk05.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 532135,
+      "id": "25a999784d122e63eaa18e450875cb86",
+      "key": "TU5IQUVOQzEBIZNf3Hn5xMRxG+7YIuwz7AAAACDxzTpWNInleVJKAglh+jY+Dt1LitwvwhoLJVZ4MlOi6toDaO8FpqZfNmMjUVlPnGbH9vbccJYYcik8O9Y=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 532135,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:24:46.211Z",
+      "updatedAt": "2026-12-07T04:24:46.211Z",
+      "public": true
+    },
+    "De-on-tap-so-1.jpg": {
+      "name": "De-on-tap-so-1.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 129376,
+      "id": "20fee0cace3cc07688e15db792bc0bb1",
+      "key": "TU5IQUVOQzEB7/A6cN4OUQO6CdgAFnV5fgAAACCJ6EZyZgraHifIf9GB5tDwl/Cj/n6K1KzKnhArMdXnDx76kAHM+gt6bii7E1+irFc7sZcockCNVkv9Y20=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 129376,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:28:24.072Z",
+      "updatedAt": "2026-12-07T04:28:24.072Z",
+      "public": true
+    },
+    "De-on-tap-so-2.jpg": {
+      "name": "De-on-tap-so-2.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 159391,
+      "id": "3410ba3792c5c65cc24e9191b35a6295",
+      "key": "TU5IQUVOQzEBAAyV3qhrAHPJq36KxnD8UwAAACA0WLK16+bAhGVzsDzbLkXTiocpbUyt/W7OMcSYNwZpTBMv0gXfh7T9KjI+hNRKTN0A9eTsD7OSXJIUZPU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 159391,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:28:33.494Z",
+      "updatedAt": "2026-12-07T04:28:33.494Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-07T04:29:02.612Z",
+  "shared": true,
+  "pass": {
+    "s": "6a483b8e158e07cbc51b0e3c94b506d1",
+    "h": "bc73ec6c023550c6090885938c193cb6ac150ce390e21d52aa83ff3383294f05",
+    "v": "9ec3f93f9458"
+  }
+}

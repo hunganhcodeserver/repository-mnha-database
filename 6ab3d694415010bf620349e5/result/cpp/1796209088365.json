@@ -1,0 +1,27 @@
+{
+  "timestamp": 1796209088365,
+  "lang": "cpp",
+  "file": "b21.cpp",
+  "dir": "",
+  "origin": "https://github.com/hunganhcodeserver/repository-mnha-database/blob/main/6b0e8aa6ed3efd44d8782840/codes/cpp/b21.cpp",
+  "source": "#include <iostream>\n#include <vector>\n#include <stdexcept>\nusing namespace std;\n\nclass MaxHeap {\nprivate:\n    vector<long long> heap;\n\n    void siftUp(size_t i) {\n        while (i > 0) {\n            size_t parent = (i - 1) / 2;\n            if (heap[parent] >= heap[i]) break;\n            swap(heap[parent], heap[i]);\n            i = parent;\n        }\n    }\n\n    void siftDown(size_t i) {\n        while (true) {\n            size_t largest = i;\n            size_t left = 2 * i + 1;\n            size_t right = 2 * i + 2;\n\n            if (left < heap.size() && heap[left] > heap[largest])\n                largest = left;\n            if (right < heap.size() && heap[right] > heap[largest])\n                largest = right;\n\n            if (largest == i) break;\n            swap(heap[i], heap[largest]);\n            i = largest;\n        }\n    }\n\npublic:\n    bool empty() const {\n        return heap.empty();\n    }\n\n    void push(long long value) {\n        heap.push_back(value);\n        siftUp(heap.size() - 1);\n    }\n\n    long long pop() {\n        if (empty()) throw out_of_range(\"Heap rong\");\n\n        long long result = heap[0];\n        heap[0] = heap.back();\n        heap.pop_back();\n\n        if (!empty()) siftDown(0);\n        return result;\n    }\n};\n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int n;\n    if (!(cin >> n) || n < 0) return 0;\n\n    MaxHeap heap;\n\n    for (int i = 0; i < n; ++i) {\n        long long x;\n        cin >> x;\n        heap.push(x);\n    }\n\n    bool first = true;\n    while (!heap.empty()) {\n        if (!first) cout << ' ';\n        cout << heap.pop();\n        first = false;\n    }\n\n    cout << '\\n';\n    return 0;\n}\n",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "3\n8 4 6\n8 6 4\n",
+  "inputs": [
+    "3",
+    "8 4 6"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-02T10:58:08.364Z",
+  "durationMs": 5303,
+  "runMs": 32,
+  "waitMs": 5271,
+  "steps": 370,
+  "autoSaved": {
+    "saved": [],
+    "skipped": []
+  }
+}

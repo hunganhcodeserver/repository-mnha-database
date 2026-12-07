@@ -1,0 +1,349 @@
+{
+  "files": {
+    "Chuong_1_Gioi_thieu_chung_Phan_1.pdf": {
+      "name": "Chuong_1_Gioi_thieu_chung_Phan_1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 749794,
+      "id": "e08402e9f72a71a275b455e826fae311",
+      "key": "TU5IQUVOQzEBKi/hvIo8arbMv6LO8L3NuQAAACBYoQg4X0EvdWoERbj0+Zl5+oOWpzjHjDQbeOeTy9AzTbOSDMe6F5xlkfax3OGe/H0QlkiHQ1vFnh+Jxx4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 749794,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-02T13:14:05.593Z",
+      "updatedAt": "2026-12-03T00:58:32.622Z",
+      "public": true
+    },
+    "Chuong_1_Gioi_thieu_chung_Phan_2.pdf": {
+      "name": "Chuong_1_Gioi_thieu_chung_Phan_2.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 669746,
+      "id": "5f25964cf8985673cba5baa269a78c0e",
+      "key": "TU5IQUVOQzEBBNvuKC8eeS1yDe55zqSWLgAAACAeZQEgExEqlptHX/V0Ku9AgdwRlayvDwNbcvPOg4jxThWE3uE7gbZ91G+wkBYcZeYQo9WrUF0uQ+p2wBk=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 669746,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T01:53:13.839Z",
+      "updatedAt": "2026-12-03T01:53:13.839Z",
+      "public": true
+    },
+    "Chuong_1_Gioi_thieu_chung_Phan_3.pdf": {
+      "name": "Chuong_1_Gioi_thieu_chung_Phan_3.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 2127723,
+      "id": "05f9656965d56581e2b9d546033f0b10",
+      "key": "TU5IQUVOQzEBhMX6S/pyyFP0VnSMZOjdMAAAACAkJxGOK8QqLzhddPYglp2GQHD7oCBlczeguwjj4UoF6d1I8zcB6wmT0V3SFSpy6or0CEzwRUc/v4h5S8Q=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2127723,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T03:43:22.752Z",
+      "updatedAt": "2026-12-03T03:43:22.752Z",
+      "public": true
+    },
+    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_Cong_thuc.png": {
+      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_Cong_thuc.png",
+      "kind": "image",
+      "mime": "image/png",
+      "size": 109568,
+      "id": "b8d304be9fb8747b8b0fbc8ff680dc66",
+      "key": "TU5IQUVOQzEBh1MwrnAFKFufq3Nk8EdX+wAAACBXkrY+36imEjDZih+9sUbfAMUE4zSTdS/FJ56toJZ2zmaUR77MgDWbxcugqqyEFdTwj7vsh3HI8EOwZ1k=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 109568,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T04:35:11.115Z",
+      "updatedAt": "2026-12-03T04:35:11.115Z",
+      "public": true
+    },
+    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_0_Bang_4bit_sang_Hex.pdf": {
+      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_0_Bang_4bit_sang_Hex.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 42025,
+      "id": "918c8352893d48d2726748a2f7c1040b",
+      "key": "TU5IQUVOQzEBLr3nv8LT4VTp3PDyRl6o5QAAACCi3QBpFlFLlqnEJjO4QD61+Uc1sFlj+rG5n5+nVd3kGWFM/GgHoD3fHX6SZouIhQlFmN9GGobdOs1TQpE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 42025,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T09:42:15.243Z",
+      "updatedAt": "2026-12-03T09:42:15.243Z",
+      "public": true
+    },
+    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_1_10-to-hex_So_duong.pdf": {
+      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_1_10-to-hex_So_duong.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 64848,
+      "id": "00b6e8476a17e8a8298664f23396585f",
+      "key": "TU5IQUVOQzEBRvPzdfr5xtpqwm1+9KDSEQAAACA95BMjI9poquq6KO+aklueIJxdQYReCdqS8mwcKLotE3/H8MfdOu7HEL0V6hYy5n1loFvLLSCZNxyynTM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 64848,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T08:44:45.781Z",
+      "updatedAt": "2026-12-03T10:03:01.471Z",
+      "public": true
+    },
+    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_1_10-to-hex_So_am.pdf": {
+      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_1_10-to-hex_So_am.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 64857,
+      "id": "c6002e7bd7335e3674bcc1f117673194",
+      "key": "TU5IQUVOQzEBEBCmDfNDmN8Yw92Q69k0VgAAACAhCdTzlEzS76yFZIPtn2WGhNsTyR/fOSF3gcCvAH0wzLJkdKHJdFW2weGPH/Efs2QFL1UonVq0XJm7IQE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 64857,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T09:38:17.896Z",
+      "updatedAt": "2026-12-03T10:03:20.083Z",
+      "public": true
+    },
+    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_2_hex-to-10.pdf": {
+      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_2_hex-to-10.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 64927,
+      "id": "cf991b41f36f62511e9a1481b2199da8",
+      "key": "TU5IQUVOQzEBsjaXRm4LSu1/kGCZK2Vw9gAAACA0qtkLz/QmK8Tq6ZyPRgiSIz+l9gI52X4F9mR51/t9Copdf2jyVQ3aOofWux8KRMMekgmjQKjdYqfP5E0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 64927,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T10:04:34.932Z",
+      "updatedAt": "2026-12-03T10:04:34.932Z",
+      "public": true
+    },
+    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_3_thap-phan-to-hex_va_con_lai.pdf": {
+      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0_IEEE754_3_thap-phan-to-hex_va_con_lai.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 52569,
+      "id": "7ed7e786abdf13b5312343845b98196f",
+      "key": "TU5IQUVOQzEBFM4e8scfmjoGL/gNikYz3wAAACDNFY71t1A+L0kY84W96O6rqwZe9lIndd6EarLazaa4T60H8gbM1Ylp9XCjrlG6Ci+fbR/ne8e56qDweSs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 52569,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T10:10:31.672Z",
+      "updatedAt": "2026-12-03T10:10:31.672Z",
+      "public": true
+    },
+    "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0.pdf": {
+      "name": "CHUONG_2._BIEU_DIEN_DU_LIEU_VA_SO_HOC_MAY_TINH_Phan_0.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1697807,
+      "id": "5e19be5767608dc096769e2f6cf9e933",
+      "key": "TU5IQUVOQzEBp+J5UGWKF7sGdRJL+K3zeQAAACA4M4B9v34MCGf0YrdqnmjNHN+GBlCghuk2dLC12mPXoP88xDBibCrjH3X/reCtkzO+HhIcykdVLI8Vs/4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1697807,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T10:27:18.675Z",
+      "updatedAt": "2026-12-03T10:27:18.675Z",
+      "public": true
+    },
+    "CHUONG_3._BO_XU_LY_Phan_0.pdf": {
+      "name": "CHUONG_3._BO_XU_LY_Phan_0.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 601119,
+      "id": "45da93bce4433d1929c973e678748535",
+      "key": "TU5IQUVOQzEBMryI1yRGnfjPCBS/PKMBLgAAACC3b/kIVS/DlqockL/iT+yGTxnFHs4kfllrmId/xu6SDtCjoEH0x/afz2k+zxCGQ82S235M0rE0bbTkwaM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 601119,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T16:57:48.180Z",
+      "updatedAt": "2026-12-03T16:57:48.180Z",
+      "public": true
+    },
+    "CHUONG_3._BO_XU_LY_Phan_0_0_DDRAM.pdf": {
+      "name": "CHUONG_3._BO_XU_LY_Phan_0_0_DDRAM.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 445067,
+      "id": "63e0e31e871da26abb2c7feca8ad7ab5",
+      "key": "TU5IQUVOQzEB8NRHvDUYBa/i+QdXk/J8rgAAACCbIuKTia0t+t7KatJ0Fa/lfwBSEeqq0LWmtrAW8eCnrrXtAb+Dkczcbl/qmDeCberKGvfVosZE8G3s2tI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 445067,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "public": true,
+      "createdAt": "2026-12-03T17:17:00.530Z",
+      "updatedAt": "2026-12-03T17:31:00.353Z"
+    },
+    "CHUONG_6._HE_THONG_VAO_RA_Phan_0.pdf": {
+      "name": "CHUONG_6._HE_THONG_VAO_RA_Phan_0.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 674453,
+      "id": "7365b13d749770a2a7dd5414389f8aec",
+      "key": "TU5IQUVOQzEB5IForNCSIo01lRI/3T1mbAAAACCDcmwj6BToknqTHaM9L6mv8tyIhJ/DoXAWR852BR4tSxue82K7Xhuw4AOBlwclJCcVVIjn9jsFRGiyXX8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 674453,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T17:31:12.807Z",
+      "updatedAt": "2026-12-03T17:31:12.807Z",
+      "public": true
+    },
+    "CHUONG_5._HE_THONG_NHO_Phan_0.pdf": {
+      "name": "CHUONG_5._HE_THONG_NHO_Phan_0.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1098076,
+      "id": "f92aae4aa9d32fe0351ed93c46f586fd",
+      "key": "TU5IQUVOQzEBu+tRmeOks0hcKHK0553nkAAAACCBdqQyuVqbFEs8RykrC1LlsHawEFyoRWjS1qARZWmbNsFVFlkjCq/o9a3ZS/HACUEdQFAZ2PQWkrm6kcs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1098076,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T17:31:26.496Z",
+      "updatedAt": "2026-12-03T17:31:26.496Z",
+      "public": true
+    },
+    "CHUONG_4._KIEN_TRUC_TAP_LENH_Phan_0.pdf": {
+      "name": "CHUONG_4._KIEN_TRUC_TAP_LENH_Phan_0.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 661018,
+      "id": "6528921aba44c84dab5b5f365214ed4a",
+      "key": "TU5IQUVOQzEBTLXK1hWB57c1J8ZXn6dibgAAACAdVLEx96SzmkwnpIHQNVZuDNgvN16uGBSCRxHv56NCRDpK6LkmP89MXtnaGWvGiYDFGHSAJNnOsUefcpg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 661018,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T17:31:37.612Z",
+      "updatedAt": "2026-12-03T17:31:37.612Z",
+      "public": true
+    },
+    "CHUONG_3._BO_XU_LY_Phan_1.pdf": {
+      "name": "CHUONG_3._BO_XU_LY_Phan_1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 898135,
+      "id": "a0e75f9aea9b1b7b99e0fa474b29b97c",
+      "key": "TU5IQUVOQzEBK+zHA/s5FAKJa8Wrsb6PqAAAACCHf8eI3VH/La7qbMxpbwLpsB0T3IYHNQXU/sSQMBFLhLWkUG3b/R7u47a0aGkDAwpor82CiYJtKAEh8fc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 898135,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T18:16:49.077Z",
+      "updatedAt": "2026-12-03T18:16:49.077Z",
+      "public": true
+    },
+    "CHUONG_4._KIEN_TRUC_TAP_LENH_Phan_1.pdf": {
+      "name": "CHUONG_4._KIEN_TRUC_TAP_LENH_Phan_1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 488730,
+      "id": "0b2cbb329078a441eb66c8e188d4f190",
+      "key": "TU5IQUVOQzEBm48olBFdUyMQm6Hgm6n2/QAAACCthbgTU6ZMoEi4108i4xfCQbjFLOtIeaPdhewSK3IbJ17+4pe27rEoJ1WXvfsmr8oITv9//iWkkagrx3I=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 488730,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T18:51:47.018Z",
+      "updatedAt": "2026-12-03T18:51:47.018Z",
+      "public": true
+    },
+    "CHUONG_6._HE_THONG_VAO_RA_Phan_1.pdf": {
+      "name": "CHUONG_6._HE_THONG_VAO_RA_Phan_1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 828585,
+      "id": "92c05ecf75bcd6f9d73a61ae03aeeeb0",
+      "key": "TU5IQUVOQzEBQ6FnvuaLWFkLasEn3R6VHAAAACCspNeZU42mA7bPDQld1zSHd9HpvaxPUaHsURhlvtdsT41s+tbdMHyEv2/dt55nES43vfd7KmVdwx1Gh0c=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 828585,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T18:51:56.613Z",
+      "updatedAt": "2026-12-03T18:51:56.613Z",
+      "public": true
+    },
+    "CHUONG_5._HE_THONG_NHO_Phan_1.pdf": {
+      "name": "CHUONG_5._HE_THONG_NHO_Phan_1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 868622,
+      "id": "cfccf91078fc241c5336e34e151a2dfd",
+      "key": "TU5IQUVOQzEBNyQqFsBl5RwROYg4MrtIhgAAACCw1CzQGHQOuXTO2RClVDdE7Nj/uwk437GNvOqDHQ+C9FaTgWs6LhXqiEOr+4LR6aL3JOS0tkjuJB2RZ6o=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 868622,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T18:52:07.109Z",
+      "updatedAt": "2026-12-03T18:52:07.109Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-03T18:52:35.946Z",
+  "shared": true
+}

@@ -1,0 +1,80 @@
+{
+  "files": {
+    "CH01-COA10e_Stallings.pptx": {
+      "name": "CH01-COA10e_Stallings.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 13449133,
+      "id": "21458edb421b48fcfaeac5d5035ce6f1",
+      "key": "TU5IQUVOQzEBlJtTXL2uZvEfKMu5ooAbSwAAACBCl2siW+YntDUUEdtLWy9VTcSRoK6yaHBqCkbvq5vqDd2lXQi57JRBmczcHXN8IM1jPpocL8nM9RUFuaM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 2,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 3,
+          "size": 2439085,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T05:40:47.255Z",
+      "updatedAt": "2026-12-04T05:40:47.255Z",
+      "public": true
+    },
+    "CH02-COA10e.pptx": {
+      "name": "CH02-COA10e.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 4767622,
+      "id": "67630cb553c0c4c15ece97112dfcb3b4",
+      "key": "TU5IQUVOQzEBJRQOkPVyk1J8Tks4j1/n3wAAACDEfbIVTtdMFidSAyWYWRgEtbPFLqvRfMDAAiSEQnywPHgoURp7FoNpK37iDnOlw38O7fImzM+Vt+H+T3E=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 1,
+          "size": 1097606,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T05:41:11.108Z",
+      "updatedAt": "2026-12-04T05:41:11.108Z",
+      "public": true
+    },
+    "CH09-COA10e.pptx": {
+      "name": "CH09-COA10e.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 2175264,
+      "id": "6815f85067abcb513059d6e9d3a4ca81",
+      "key": "TU5IQUVOQzEBXE7mqi237z+zvVYf2PPPtwAAACCivdcCyvFS6Pdb801584MH18SaKZtucOTsxQOIInoTROKo4Fxj8oBfggafPsWVCcWt/pZIIBl2xGcJoB0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2175264,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T05:41:24.368Z",
+      "updatedAt": "2026-12-04T05:41:24.368Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-04T05:57:31.980Z"
+}

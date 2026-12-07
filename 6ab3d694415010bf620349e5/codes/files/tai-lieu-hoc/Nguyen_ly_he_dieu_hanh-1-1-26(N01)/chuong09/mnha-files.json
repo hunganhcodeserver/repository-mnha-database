@@ -1,0 +1,24 @@
+{
+  "files": {
+    "01-Tom-tat-Quan-ly-thiet-bi-IO.pdf": {
+      "name": "01-Tom-tat-Quan-ly-thiet-bi-IO.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 151188,
+      "id": "3fd794d7569bd7a536861cc516ad88c0",
+      "key": "TU5IQUVOQzEBBD84vgD4yca0j4gR22PmuwAAACCNevWCeJyOzVvabVJacbOOnP8UlhkWceafJ8ANVzDtlZs/q0CuWdb258onZCPlhHNSCCWAMqwp1ZASD/k=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 151188,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-01T01:48:34.233Z",
+      "updatedAt": "2026-12-01T01:48:34.233Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-01T01:49:15.113Z"
+}

@@ -1,0 +1,51 @@
+{
+  "timestamp": 1796310691252,
+  "lang": "emu8086",
+  "file": "In_tu_A_den_Z_(co_dung_lap).asm",
+  "dir": "MySource",
+  "source": ".model small\n.stack 100h\n.data\n    s db \" $\"\n.code\n    main proc\n        mov ax, @data\n        mov ds, ax        \n        \n        mov bl, \"A\"\n        mov cx, 26\n        \n        in:\n        mov dl, bl\n        mov ah, 2\n        int 21h\n        \n        mov ah, 9\n        lea dx, s\n        int 21h\n        \n        inc bl\n        loop in\n        \n        mov ah, 4ch\n        int 21h \n    main endp\nend main",
+  "kind": "emu8086",
+  "status": "ok",
+  "assemble": {
+    "ok": true,
+    "errors": []
+  },
+  "console": "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z ",
+  "screen": [
+    "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z"
+  ],
+  "inputs": [],
+  "regs": {
+    "AX": "4C5A",
+    "BX": "005B",
+    "CX": "0000",
+    "DX": "0000",
+    "SI": "0000",
+    "DI": "0000",
+    "BP": "0000",
+    "SP": "00FE",
+    "CS": "0711",
+    "DS": "0710",
+    "ES": "0700",
+    "SS": "0715",
+    "IP": "000E"
+  },
+  "flags": {
+    "CF": 0,
+    "PF": 0,
+    "AF": 0,
+    "ZF": 0,
+    "SF": 0,
+    "TF": 0,
+    "IF": 1,
+    "DF": 0,
+    "OF": 0
+  },
+  "steps": 213,
+  "exitCode": 90,
+  "error": null,
+  "startedAt": "2026-12-03T15:11:31.349Z",
+  "finishedAt": "2026-12-03T15:11:31.252Z",
+  "durationMs": 10,
+  "runIn": "browser"
+}
