@@ -16,8 +16,25 @@
       ],
       "createdAt": "2026-12-08T17:58:42.650Z",
       "updatedAt": "2026-12-08T17:58:42.650Z"
+    },
+    "Bài tập Giải tích Kinh tế.pdf": {
+      "name": "Bài tập Giải tích Kinh tế.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 362699,
+      "id": "ac34b3700320482aebc3ac5ebadb7e04",
+      "key": "TU5IQUVOQzEB8WB/8OnJw9Rr6e820jcuZgAAACARMxfOBky51aADfMw7jq3v37spaKgHq8M75WdUO/cnlLB9+AVIAUnmGmuZNFfP9RTPkIy/fuwTYU34I1A=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 362699,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-08T17:58:53.434Z",
+      "updatedAt": "2026-12-08T17:58:53.434Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-08T17:58:42.762Z"
+  "updatedAt": "2026-12-08T17:58:53.535Z"
 }
