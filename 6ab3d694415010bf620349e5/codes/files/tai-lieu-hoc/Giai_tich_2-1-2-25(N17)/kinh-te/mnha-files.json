@@ -15,7 +15,8 @@
         }
       ],
       "createdAt": "2026-12-08T17:58:42.650Z",
-      "updatedAt": "2026-12-08T17:58:42.650Z"
+      "updatedAt": "2026-12-08T17:58:42.650Z",
+      "public": true
     },
     "Bài tập Giải tích Kinh tế.pdf": {
       "name": "Bài tập Giải tích Kinh tế.pdf",
@@ -32,9 +33,10 @@
         }
       ],
       "createdAt": "2026-12-08T17:58:53.434Z",
-      "updatedAt": "2026-12-08T17:58:53.434Z"
+      "updatedAt": "2026-12-08T17:58:53.434Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-08T17:58:53.535Z"
+  "updatedAt": "2026-12-08T18:06:14.718Z"
 }
