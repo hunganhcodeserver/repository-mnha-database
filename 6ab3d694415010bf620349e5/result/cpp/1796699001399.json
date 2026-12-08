@@ -1,0 +1,19 @@
+{
+  "timestamp": 1796699001399,
+  "lang": "cpp",
+  "file": "vi-du-2026-12-08.cpp",
+  "dir": "Cau_truc_du_lieu_va_giai_thuat_1_1_26_N06/luyen-tap-on-thi-kthp/00_de-cuong/vi-du",
+  "source": "\n#include <bits/stdc++.h>\nusing namespace std;\n\nint main()\n{\n    int n = 5;\n    int a[100] = {0, 1, 2, 3, 4, 5};\n\n    int ganMe = 0, ssMe = 0, tangMe = 0, lapMe = 0;\n    int ganCon = 0, ssCon = 0, tangCon = 0, lapCon = 0;\n\n    int ganKhac = 0, ssKhac = 0, tangKhac = 0;\n\n    int k = 0;\n    ganKhac++; // k = 0\n\n    for(int i=2; i<=n; i++)\n    {\n        ssMe++; // i <= n\n        lapMe++; // thân vòng mẹ\n\n        int ok = 1;\n        ganKhac++; // ok = 1\n\n        for(int j=1; j<=k; j++)\n        {\n            ssCon++; // j <= k\n            lapCon++; // thân vòng con\n\n            ssKhac++; // a[i] == a[j]\n\n            if(a[i] == a[j])\n            {\n                ok = 0;\n                ganKhac++;\n                break;\n            }\n\n            tangCon++; // j++\n        }\n\n        ssCon++; // lần kiểm tra cuối j <= k\n\n        ssKhac++; // if(ok)\n\n        if(ok)\n        {\n            k++;\n            tangKhac++; // ++k\n\n            a[k] = a[i];\n            ganKhac++; // phép gán\n        }\n\n        tangMe++; // i++\n    }\n\n    ssMe++; // lần kiểm tra cuối i <= n\n\n    n = k;\n    ganKhac++; // n = k\n\n    cout << \"\\n===== FOR ME =====\\n\";\n    cout << \"So phep gan i: \" << 1 << endl;\n    cout << \"So phep so sanh: \" << ssMe << endl;\n    cout << \"So phep tang: \" << tangMe << endl;\n    cout << \"So lan lap: \" << lapMe << endl;\n\n    cout << \"\\n===== FOR CON =====\\n\";\n    cout << \"So phep gan j: \" << ganCon + lapMe << endl;\n    cout << \"So phep so sanh: \" << ssCon << endl;\n    cout << \"So phep tang: \" << tangCon << endl;\n    cout << \"So lan lap: \" << lapCon << endl;\n\n    cout << \"\\n===== CAC CAU LENH KHAC =====\\n\";\n    cout << \"So phep gan: \" << ganKhac << endl;\n    cout << \"So phep so sanh: \" << ssKhac << endl;\n    cout << \"So phep tang: \" << tangKhac << endl;\n\n    cout << \"\\n===== TONG KET =====\\n\";\n    cout << \"k = \" << k << endl;\n    cout << \"n = \" << n << endl;\n\n    return 0;\n}\n",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "\n===== FOR ME =====\nSo phep gan i: 1\nSo phep so sanh: 5\nSo phep tang: 4\nSo lan lap: 4\n\n===== FOR CON =====\nSo phep gan j: 4\nSo phep so sanh: 10\nSo phep tang: 6\nSo lan lap: 6\n\n===== CAC CAU LENH KHAC =====\nSo phep gan: 10\nSo phep so sanh: 10\nSo phep tang: 4\n\n===== TONG KET =====\nk = 4\nn = 4\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-08T03:03:21.399Z",
+  "durationMs": 11,
+  "runMs": 11,
+  "waitMs": 0,
+  "steps": 593
+}
