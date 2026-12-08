@@ -17,9 +17,26 @@
       "createdAt": "2026-12-01T16:35:21.257Z",
       "updatedAt": "2026-12-01T16:35:21.257Z",
       "public": true
+    },
+    "Cay_DeQuy_BST.pptx": {
+      "name": "Cay_DeQuy_BST.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 630321,
+      "id": "7045c2ef31687181b3754dd113aa3dd9",
+      "key": "TU5IQUVOQzEBUsP9PiYMK1kDats1dxsgSwAAACBuUS2jLpYLqQqj77AvgBAb67FLiYpZA7rI9e/l9/9Ca+kghKjt44MOUa/JCvaL4fLuIxryio8QRbxvZJc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 630321,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-08T04:36:54.639Z",
+      "updatedAt": "2026-12-08T04:36:54.639Z"
     }
   },
   "v": 1,
   "shared": true,
-  "updatedAt": "2026-12-01T16:37:07.519Z"
+  "updatedAt": "2026-12-08T04:36:54.740Z"
 }
