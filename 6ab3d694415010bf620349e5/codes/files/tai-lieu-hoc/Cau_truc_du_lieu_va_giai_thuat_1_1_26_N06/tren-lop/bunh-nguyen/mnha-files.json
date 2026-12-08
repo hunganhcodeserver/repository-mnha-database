@@ -58,9 +58,26 @@
       "createdAt": "2026-12-08T09:36:54.905Z",
       "updatedAt": "2026-12-08T09:36:54.905Z",
       "public": true
+    },
+    "00_phao_dsa.docx": {
+      "name": "00_phao_dsa.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 1649850,
+      "id": "77c1a06e6d3cd94816f760b5aefb3e14",
+      "key": "TU5IQUVOQzEBCje6i1cJBFHMEPO2raXC8wAAACDiwppAD57iIZWf512pgn5r6nirSA6fSPpBx9qbqiKfeVk5nr9WmOvNo6/oJD+23ajXBXRixt21twECooQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1649850,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-08T09:52:01.604Z",
+      "updatedAt": "2026-12-08T09:52:01.604Z"
     }
   },
   "v": 1,
   "shared": true,
-  "updatedAt": "2026-12-08T09:37:35.471Z"
+  "updatedAt": "2026-12-08T09:52:01.709Z"
 }
