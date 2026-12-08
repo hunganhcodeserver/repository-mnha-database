@@ -1,12 +1,19 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-int main() {
-    // freopen("input.txt", "r", stdin);
-    // freopen("output.txt", "w", stdout);
-    int a, b;
-    cout << "Nhap a, b: ";
-    cin >> a >> b;
-    cout << "Tong = " << a + b << endl;
+int main()
+{
+    int n = 5;
+
+    for(int i=2;i<=n;i++)
+    {
+        cout << "\n i = " << i << endl;
+
+        for(int j=1;j<=n;j++)
+        {
+            cout << "    j = " << j << endl;
+        }
+    }
+
     return 0;
 }
