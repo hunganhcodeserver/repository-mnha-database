@@ -1,0 +1,19 @@
+{
+  "timestamp": 1796698810944,
+  "lang": "cpp",
+  "file": "vi-du-2026-12-08.cpp",
+  "dir": "Cau_truc_du_lieu_va_giai_thuat_1_1_26_N06/luyen-tap-on-thi-kthp/00_de-cuong/vi-du",
+  "source": "\n#include <bits/stdc++.h>\nusing namespace std;\n\nint main()\n{\n    int n = 5;\n\n    int ganMe = 0, ssMe = 0, lapMe = 0;\n    int ganCon = 0, ssCon = 0, lapCon = 0;\n\n    for(int i=2, ganMe = ganMe + 1; i<=n; i++, lapMe++)\n    {\n        ssMe++;\n\n        cout << \"\\ni = \" << i << endl;\n\n        for(int j=1, ganCon = ganCon + 1; j<=n; j++, lapCon++)\n        {\n            ssCon++;\n\n            cout << \"    j = \" << j << endl;\n        }\n\n        ssCon++; // lần so sánh cuối cùng để thoát vòng con\n    }\n\n    ssMe++; // lần so sánh cuối cùng để thoát vòng mẹ\n\n    cout << \"\\n===== KET QUA =====\" << endl;\n\n    cout << \"\\nVONG FOR ME:\" << endl;\n    cout << \"So phep gan: \" << ganMe << endl;\n    cout << \"So phep so sanh: \" << ssMe << endl;\n    cout << \"So phep lap (i++): \" << lapMe << endl;\n\n    cout << \"\\nVONG FOR CON:\" << endl;\n    cout << \"So phep gan: \" << ganCon << endl;\n    cout << \"So phep so sanh: \" << ssCon << endl;\n    cout << \"So phep lap (j++): \" << lapCon << endl;\n\n    return 0;\n}\n",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "\ni = 2\n    j = 1\n    j = 2\n    j = 3\n    j = 4\n    j = 5\n\ni = 3\n    j = 1\n    j = 2\n    j = 3\n    j = 4\n    j = 5\n\ni = 4\n    j = 1\n    j = 2\n    j = 3\n    j = 4\n    j = 5\n\ni = 5\n    j = 1\n    j = 2\n    j = 3\n    j = 4\n    j = 5\n\n===== KET QUA =====\n\nVONG FOR ME:\nSo phep gan: 0\nSo phep so sanh: 5\nSo phep lap (i++): 4\n\nVONG FOR CON:\nSo phep gan: 0\nSo phep so sanh: 24\nSo phep lap (j++): 20\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-08T03:00:10.943Z",
+  "durationMs": 16,
+  "runMs": 16,
+  "waitMs": 0,
+  "steps": 536
+}
