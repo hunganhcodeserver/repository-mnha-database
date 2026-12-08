@@ -1,0 +1,23 @@
+{
+  "files": {
+    "Ly_thuyet_Phuong_trinh_vi_phan.pdf": {
+      "name": "Ly_thuyet_Phuong_trinh_vi_phan.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 548761,
+      "id": "f436727405d8e73dba811c2b5421b620",
+      "key": "TU5IQUVOQzEB/YvYcNYKYC0a8XnSCQj2xgAAACBnKC8Vg3pCzvbxzCB5N/Q0QnCoV+i2vtHl2eVFnjQPqyZvO4tp7nvMT6IyicizHEAl+EA3oe3QlkTgJuY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 548761,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-08T17:58:42.650Z",
+      "updatedAt": "2026-12-08T17:58:42.650Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-08T17:58:42.762Z"
+}
