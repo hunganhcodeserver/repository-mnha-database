@@ -1,12 +1,9 @@
-#include <bits/stdc++.h>
-using namespace std;
-
-int main() {
-    // freopen("input.txt", "r", stdin);
-    // freopen("output.txt", "w", stdout);
-    int a, b;
-    cout << "Nhap a, b: ";
-    cin >> a >> b;
-    cout << "Tong = " << a + b << endl;
-    return 0;
+max = 0;
+for(j=0;j<=n-1;j++){
+    tongcot = 0;
+    for (i = 0; i<=n-1; i++)
+        tongcot = tongcot + fabs(a[i][j]);
+    if(max<tongcot)
+        max = tongcot;
 }
+return max;
