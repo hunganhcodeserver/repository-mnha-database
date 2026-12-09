@@ -55,7 +55,7 @@ class QLDS{
 				cout << bks_class << endl;
 			}
 		}
-		int timKiem(string bien){
+		int timKiemNhiPhan(string bien){
 			int l = 0;
 			int r = (int)ds.size()-1;
 			while(l<=r){
