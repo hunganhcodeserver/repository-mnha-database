@@ -20,6 +20,43 @@ class ThiSinh{
             is >> ts.namSinh;
             cout << "Nhap gioi tinh: ";
             getline(is >> ws, ts.gioiTinh);
+            cout << "Nhap diem toan, ly, hoa: ";
+            is >> ts.toan >> ts.ly >> ts.hoa;
+            return is;
+        }
+        friend ostream& operator << (ostream& os, const ThiSinh& ts){
+            os << "SBD: " << ts.sbd << ", Ho ten: " << ts.ht
+            << ", Nam sinh: " << ts.namSinh << ", Gioi tinh: "
+            << ts.gioiTinh << ", Diem toan, li, hoa: " 
+            << ts.toan << " " << ts.ly << " " << ts.hoa << " " << endl;
+            return os;
+        }
+        string getSBD(){
+            return sbd;
+        }
+};
+
+class QLDS{
+    private:
+        vector<ThiSinh> ds;
+    public:
+        void them(ThiSinh ts){
+            for(auto it = ds.begin(); it != ds.end(); ++it){
+                if(it->getMa() == ts.getSBD()){
+                    cout << "Thi sinh nay da co nen khong them!\n";
+                    return;
+                } 
+            }
+            ds.push_back(it);
+        }
+        void xoa(string ma){
+            for(auto it = ds.begin(); it  != ds.end(); ++it){
+                if(it->getSBD() == ma){
+                    ds.erase(it);
+                    return;
+                } 
+            }
+            cout << "Khong tim thay thi sinh de xoa!\n";
         }
 };
 
