@@ -38,16 +38,16 @@ class ThiSinh{
 
 class QLDS{
     private:
-        vector<ThiSinh> ds;
+        list<ThiSinh> ds;
     public:
         void them(ThiSinh ts){
             for(auto it = ds.begin(); it != ds.end(); ++it){
-                if(it->getMa() == ts.getSBD()){
+                if(it->getSBD() == ts.getSBD()){
                     cout << "Thi sinh nay da co nen khong them!\n";
                     return;
                 } 
             }
-            ds.push_back(it);
+            ds.push_back(ts);
         }
         void xoa(string ma){
             for(auto it = ds.begin(); it  != ds.end(); ++it){
@@ -58,14 +58,67 @@ class QLDS{
             }
             cout << "Khong tim thay thi sinh de xoa!\n";
         }
+        void in(){
+            for(auto it = ds.begin(); it != ds.end(); ++it){
+                cout << *it << endl;
+            }
+        }
+        void timKiem(){
+            string maTK;
+            cout << "Nhap SBD can tim kiem: ";
+            getline(cin >> ws, maTK);
+            int viTri = timKiemTuanTu(maTK);
+            if(viTri == -1){
+                cout << "Khong tim duoc thi sinh day!\n";
+                return;
+            }
+            auto it = ds.begin();
+            for(int i = 0; i < viTri; i++){
+                ++it;
+            }
+            cout << "Info thi sinh tim duoc:\n" << *it;
+        }
+        int timKiemTuanTu(string maTK){
+            int i = 0;
+            for(auto it = ds.begin(); it != ds.end(); ++it, ++i){
+                if(it->getSBD() == maTK){
+                   return i;
+                }
+            }
+            return -1;
+        }
 };
 
+
+
+
+//======================INT MAIN TEST======================
 int main() {
-    // freopen("input.txt", "r", stdin);
-    // freopen("output.txt", "w", stdout);
-    int a, b;
-    cout << "Nhap a, b: ";
-    cin >> a >> b;
-    cout << "Tong = " << a + b << endl;
+    QLDS qlds;
+    int n;
+    cout << "Nhap so luong thi sinh: ";
+    cin >> n;
+    for(int i = 0; i < n; i++){
+        ThiSinh ts;
+        cout << "\nNhap thi sinh thu " << i + 1 << ":\n";
+        cin >> ts;
+        qlds.them(ts);
+    }
+    cout << "\n===== DANH SACH THI SINH =====\n";
+    qlds.in();
+    cout << "\n===== TIM KIEM THI SINH =====\n";
+    qlds.timKiem();
+    cout << "\n===== XOA THI SINH =====\n";
+    string ma;
+    cout << "Nhap SBD can xoa: ";
+    getline(cin >> ws, ma);
+    qlds.xoa(ma);
+    cout << "\n===== DANH SACH SAU KHI XOA =====\n";
+    qlds.in();
     return 0;
 }
+
+
+
+
+
