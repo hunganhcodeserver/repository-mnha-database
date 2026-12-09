@@ -71,9 +71,26 @@
       "public": true,
       "createdAt": "2026-12-08T09:52:01.604Z",
       "updatedAt": "2026-12-09T14:47:10.597Z"
+    },
+    "Bai_5_Vector.pptx": {
+      "name": "Bai_5_Vector.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 2410044,
+      "id": "bc93edd8ab13d4c87e4347581f8b811c",
+      "key": "TU5IQUVOQzEBh0RtxceGnIuTd1yv8RgYQgAAACAx8GDoiht/1J5v6ZzWU1d7+oiSyFnNWkMkKwHG6FpTlO7UgA4oiloG7Pwe0cBHR+s6ty41Fx9mY675mk8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2410044,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-09T17:56:39.616Z",
+      "updatedAt": "2026-12-09T17:56:39.616Z"
     }
   },
   "v": 1,
   "shared": true,
-  "updatedAt": "2026-12-09T14:47:28.899Z"
+  "updatedAt": "2026-12-09T17:56:39.729Z"
 }
