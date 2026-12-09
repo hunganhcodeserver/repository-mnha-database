@@ -31,7 +31,7 @@ class ThiSinh{
             << ts.toan << " " << ts.ly << " " << ts.hoa << " " << endl;
             return os;
         }
-        string getSBD(){
+        string getSBD() const{
             return sbd;
         }
 };
