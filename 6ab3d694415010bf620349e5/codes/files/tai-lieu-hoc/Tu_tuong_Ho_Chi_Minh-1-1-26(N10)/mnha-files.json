@@ -1,0 +1,23 @@
+{
+  "files": {
+    "2026.12.09_01-14.jpg": {
+      "name": "2026.12.09_01-14.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 3460906,
+      "id": "5f03d65e49b3b7981fd6283b58e87f07",
+      "key": "TU5IQUVOQzEBHvlRSU8niqNbOWfRMQVABAAAACDs9xpr/9hkXSd7QvpdkLqx2DauqIJ2DtHcobr7lnl/Vl1hwvCWhwwjK2toY+up6TpDar9egXZdYy0E2O0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3460906,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-09T10:39:04.468Z",
+      "updatedAt": "2026-12-09T10:39:04.468Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-09T10:39:04.590Z"
+}
