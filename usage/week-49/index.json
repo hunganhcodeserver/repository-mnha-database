@@ -12,9 +12,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-08": {
+          "in": 46228,
+          "out": 5088316,
+          "originIn": 8638819,
+          "originOut": 21460,
+          "req": 1439,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-08T00:19:30.066Z"
+      "updatedAt": "2026-12-09T00:19:30.060Z"
     },
     "data-node": {
       "days": {
@@ -28,9 +39,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-08": {
+          "in": 6949,
+          "out": 16719405,
+          "originIn": 17022978,
+          "originOut": 0,
+          "req": 162,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-08T00:19:30.066Z"
+      "updatedAt": "2026-12-09T00:19:30.060Z"
     },
     "data-node-5": {
       "days": {
@@ -44,9 +66,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-08": {
+          "in": 0,
+          "out": 655,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-08T00:19:30.066Z"
+      "updatedAt": "2026-12-09T00:19:30.060Z"
     },
     "data-node-6": {
       "days": {
@@ -60,9 +93,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-08": {
+          "in": 0,
+          "out": 775,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-08T00:19:30.066Z"
+      "updatedAt": "2026-12-09T00:19:30.060Z"
     },
     "data-node-3": {
       "days": {
@@ -76,9 +120,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-08": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-08T00:19:30.066Z"
+      "updatedAt": "2026-12-09T00:19:30.060Z"
     },
     "data-node-1": {
       "days": {
@@ -92,9 +147,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-08": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-08T00:19:30.066Z"
+      "updatedAt": "2026-12-09T00:19:30.060Z"
     },
     "data-node-4": {
       "days": {
@@ -108,9 +174,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-08": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-08T00:19:30.066Z"
+      "updatedAt": "2026-12-09T00:19:30.060Z"
     },
     "data-node-2": {
       "days": {
@@ -124,9 +201,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-08": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-08T00:19:30.066Z"
+      "updatedAt": "2026-12-09T00:19:30.060Z"
     },
     "data-node-8": {
       "days": {
@@ -165,5 +253,5 @@
   "week": 49,
   "from": "2026-12-07",
   "to": "2026-12-13",
-  "updatedAt": "2026-12-08T00:19:30.066Z"
+  "updatedAt": "2026-12-09T00:19:30.060Z"
 }
