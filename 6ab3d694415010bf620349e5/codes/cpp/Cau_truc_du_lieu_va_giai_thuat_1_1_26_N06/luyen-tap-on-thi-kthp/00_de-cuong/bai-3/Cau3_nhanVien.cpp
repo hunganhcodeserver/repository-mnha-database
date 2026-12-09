@@ -89,55 +89,40 @@ int main(){
     QLDSSV nv;
     NhanVien x;
     int n;
-
     cout << "Nhap so luong nhan vien: ";
     cin >> n;
-
     for(int i = 0; i < n; i++){
         cout << "\nNhap nhan vien thu " << i+1 << ":\n";
         cin >> x;
         nv.them(x);
     }
-
     cout << "\n===== DANH SACH NHAN VIEN =====\n";
     nv.in();
-
     // Sap xep danh sach tang dan theo ma
     nv.sapXep();
-
     string ma;
-
     // Tim kiem tuan tu
     cout << "\nNhap ma can tim (tuan tu): ";
     getline(cin >> ws, ma);
-
     int vt1 = nv.timKiemTuanTu(ma);
-
     if(vt1 == -1)
         cout << "Khong tim thay!\n";
     else
         cout << "Tim thay tai vi tri: " << vt1 << endl;
-
     // Tim kiem nhi phan
     cout << "\nNhap ma can tim (nhi phan): ";
     getline(cin >> ws, ma);
-
     int vt2 = nv.timKiemNhiPhan(ma);
-
     if(vt2 == -1)
         cout << "Khong tim thay!\n";
     else
         cout << "Tim thay tai vi tri: " << vt2 << endl;
-
     // Xoa
     cout << "\nNhap ma can xoa: ";
     getline(cin >> ws, ma);
-
     nv.xoa(ma);
-
     cout << "\n===== DANH SACH SAU KHI XOA =====\n";
     nv.in();
-
     return 0;
 }
 
