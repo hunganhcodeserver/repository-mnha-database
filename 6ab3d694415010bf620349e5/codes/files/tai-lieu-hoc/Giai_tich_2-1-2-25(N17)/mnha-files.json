@@ -35,8 +35,25 @@
       "createdAt": "2026-12-07T04:14:35.539Z",
       "updatedAt": "2026-12-07T04:14:35.539Z",
       "public": true
+    },
+    "GT1-Chuong 2 ngày 08_10.pdf": {
+      "name": "GT1-Chuong 2 ngày 08_10.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 3384753,
+      "id": "6725ce4715c7632025d3ddbcf0e557d5",
+      "key": "TU5IQUVOQzEBQ8enz0kYcyNihbYfXkwZ+AAAACBag6F5IxPXr37fwFIvrvWWOW580glEvHnspYU4Oh1Rlm0rYwZi6i2dFLzxHuGxk4PmGPVQz+yhJgKZSL0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3384753,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-09T16:51:29.713Z",
+      "updatedAt": "2026-12-09T16:51:29.713Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-07T04:14:52.555Z"
+  "updatedAt": "2026-12-09T16:51:29.846Z"
 }
