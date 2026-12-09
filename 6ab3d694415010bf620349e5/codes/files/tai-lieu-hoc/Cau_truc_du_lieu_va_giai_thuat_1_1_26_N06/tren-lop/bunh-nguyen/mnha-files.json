@@ -40,24 +40,19 @@
       "name": "00_phao_dsa.pdf",
       "kind": "pdf",
       "mime": "application/pdf",
-      "size": 5564509,
-      "id": "ce462d26253de37750f2b33e0f144e71",
-      "key": "TU5IQUVOQzEBi5/kslu+gOwwPurKYwigAgAAACAKnZslxPpC9jqzVvAyLcvoOEY9MyfSLCFp3L/5tlb3El5M8Hc85XilPRPu9ZjmcPRaF9nvXEQb0pB/BU8=",
+      "size": 2254272,
+      "id": "6f46571d3aef0986fb2fe8605bef9f22",
+      "key": "TU5IQUVOQzEBH0DmI6M8GTaaMVLLmHbu3wAAACA4GaFsEAjorp47/Gqk9/S0k0EByxbo2gp5cU2alAIKE1dt7x+kRQlug2+JgF22gXHrOLu0rGi1fH/3FJg=",
       "parts": [
         {
           "i": 0,
-          "size": 3670016,
-          "repo": "repository-mnha-database-2"
-        },
-        {
-          "i": 1,
-          "size": 1894493,
+          "size": 2254272,
           "repo": "repository-mnha-database-2"
         }
       ],
+      "public": true,
       "createdAt": "2026-12-08T09:36:54.905Z",
-      "updatedAt": "2026-12-08T09:36:54.905Z",
-      "public": true
+      "updatedAt": "2026-12-09T06:06:48.432Z"
     },
     "00_phao_dsa.docx": {
       "name": "00_phao_dsa.docx",
@@ -80,5 +75,5 @@
   },
   "v": 1,
   "shared": true,
-  "updatedAt": "2026-12-09T06:06:21.863Z"
+  "updatedAt": "2026-12-09T06:06:48.534Z"
 }
