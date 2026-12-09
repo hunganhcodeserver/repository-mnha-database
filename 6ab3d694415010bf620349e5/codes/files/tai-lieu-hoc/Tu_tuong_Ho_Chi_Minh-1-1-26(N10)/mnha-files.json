@@ -16,8 +16,25 @@
       ],
       "createdAt": "2026-12-09T10:39:04.468Z",
       "updatedAt": "2026-12-09T10:39:04.468Z"
+    },
+    "2026.12.09_17-45.jpg": {
+      "name": "2026.12.09_17-45.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 2407841,
+      "id": "005cb0daecc9197da76b3e791c8908db",
+      "key": "TU5IQUVOQzEBDQ0w2uxCDjejEnZi2c7T2QAAACDulW+AjOQ6yP/D52/NRWkZydDqF/o6smyBnlw8BJW0mwB4L1kVu2KVz9vlV+YoDYmUEQFbxASATD8YHS4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2407841,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-09T10:39:16.969Z",
+      "updatedAt": "2026-12-09T10:39:16.969Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-09T10:39:04.590Z"
+  "updatedAt": "2026-12-09T10:39:17.104Z"
 }
