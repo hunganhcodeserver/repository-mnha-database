@@ -102,6 +102,9 @@ int main(){
     cout << "\n===== DANH SACH NHAN VIEN =====\n";
     nv.in();
 
+    // Sap xep danh sach tang dan theo ma
+    nv.sapXep();
+
     string ma;
 
     // Tim kiem tuan tu
