@@ -22,19 +22,19 @@
       "name": "Cay_DeQuy_BST.pptx",
       "kind": "powerpoint",
       "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
-      "size": 653515,
-      "id": "c9efde672dea3b958dd9fdd77a1a35a8",
-      "key": "TU5IQUVOQzEBay3MdNRYZOJYzV4TF2r7+AAAACB+iDJ8mP7qeAsMGaiZXsm7WZSoiLnAmTqy+CjccMdpF+rIvt/EPuuHnHlMmy52KkzG09GnSpM/PJy/aDI=",
+      "size": 700043,
+      "id": "ed1168dbfee80f8d58a6f37a862bce0d",
+      "key": "TU5IQUVOQzEB4RVD6YlsgmyYXAdkoM6JkwAAACAa7E8X/7/dwa8n3BCLYlgppVTquwYnRc9vUuMac1BIgwKIcVKjep5TepCQYGe2b8R9XIiTs3ds03Sq5bo=",
       "parts": [
         {
           "i": 0,
-          "size": 653515,
+          "size": 700043,
           "repo": "repository-mnha-database-2"
         }
       ],
       "public": true,
       "createdAt": "2026-12-08T04:36:54.639Z",
-      "updatedAt": "2026-12-09T00:02:57.736Z"
+      "updatedAt": "2026-12-09T00:33:26.442Z"
     },
     "00_phao_dsa.pdf": {
       "name": "00_phao_dsa.pdf",
@@ -80,5 +80,5 @@
   },
   "v": 1,
   "shared": true,
-  "updatedAt": "2026-12-09T00:02:57.856Z"
+  "updatedAt": "2026-12-09T00:33:26.545Z"
 }
