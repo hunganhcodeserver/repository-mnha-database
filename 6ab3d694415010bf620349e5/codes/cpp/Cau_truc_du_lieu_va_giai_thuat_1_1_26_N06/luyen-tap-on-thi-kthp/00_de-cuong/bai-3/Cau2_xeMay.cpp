@@ -39,7 +39,7 @@ class QLDS{
 		}
 		
 		void xoa(string bien){
-			int viTri = timKiem(bien);
+			int viTri = timKiemNhiPhan(bien);
 			if(viTri == -1){
 				cout << "Khong tim thay";
 				return;
