@@ -1,0 +1,23 @@
+{
+  "files": {
+    "Cuoi_ki_Cac_pp_toi_uu.pdf": {
+      "name": "Cuoi_ki_Cac_pp_toi_uu.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 67983,
+      "id": "36bf94bf19334ac06a7784571bc4941f",
+      "key": "TU5IQUVOQzEB28Qy2aadtxx05JdlRFlt9AAAACAluKSQ826Trm6ukVx7UGvFz2kehbcRtxPvtxEqQ7nGnsxSAeYW1jQfrPKjX4huUybo773OvjZhdMLiqWo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 67983,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-10T06:31:51.697Z",
+      "updatedAt": "2026-12-10T06:31:51.697Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-10T06:31:51.777Z"
+}
