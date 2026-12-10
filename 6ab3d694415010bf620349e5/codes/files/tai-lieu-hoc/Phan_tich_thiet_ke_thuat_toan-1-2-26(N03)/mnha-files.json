@@ -1,0 +1,23 @@
+{
+  "files": {
+    "Tài liệu PTTKTK - TICHPX.pdf": {
+      "name": "Tài liệu PTTKTK - TICHPX.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1348608,
+      "id": "5e2fd39ad128a484d02a306ae79a909c",
+      "key": "TU5IQUVOQzEB9fRI07Et7CoPfNwFMQFjvQAAACAp/4FQBV1KLyxrzVO+AbxbYdpb0X2SzUFcLhtp7X3Eeg4fGsI1Gb3sXNu97IMU9Lwk4SBUxKFC78D6sew=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1348608,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-10T06:37:16.073Z",
+      "updatedAt": "2026-12-10T06:37:16.073Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-10T06:37:16.159Z"
+}
