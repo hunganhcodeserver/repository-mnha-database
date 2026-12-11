@@ -1,0 +1,23 @@
+{
+  "files": {
+    "bai-6.png": {
+      "name": "bai-6.png",
+      "kind": "image",
+      "mime": "image/png",
+      "size": 1897838,
+      "id": "7ca4db77ce9c086df6735052f54e384e",
+      "key": "TU5IQUVOQzEBcf/raVUr85151H1m1j9kfwAAACCyGJHT49cLwaVfJFtiIT8EocAUnVhMPLfUoQIMlV+atnENQdH+5ih6wyVAEvNq1wDZkuosjf1k8i7c2m4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1897838,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-11T13:39:11.802Z",
+      "updatedAt": "2026-12-11T13:39:11.802Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-11T13:39:11.889Z"
+}
