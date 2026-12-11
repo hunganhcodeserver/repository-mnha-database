@@ -71,8 +71,25 @@
       "createdAt": "2026-12-11T19:46:00.534Z",
       "updatedAt": "2026-12-11T19:46:00.534Z",
       "public": true
+    },
+    "Đánh dấu đã làm ở Chương 1 - Logic.pdf": {
+      "name": "Đánh dấu đã làm ở Chương 1 - Logic.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 827206,
+      "id": "d966211eefc5d248a245544530ebb563",
+      "key": "TU5IQUVOQzEBtVA7nxbE6uiUdUwGTrx0hAAAACDIs8RbAyggiR+07m/JTfb9AWy7v3XRj5HEuBlBRooNSphd3D5kqRLtEnIFVOTMB7V9HRVFehPaisFimSA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 827206,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-11T19:47:04.336Z",
+      "updatedAt": "2026-12-11T19:47:04.336Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-11T19:46:35.615Z"
+  "updatedAt": "2026-12-11T19:47:04.428Z"
 }
