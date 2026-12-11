@@ -53,8 +53,25 @@
       "createdAt": "2026-12-11T19:08:12.845Z",
       "updatedAt": "2026-12-11T19:08:12.845Z",
       "public": true
+    },
+    "Giai-chuong-1.docx": {
+      "name": "Giai-chuong-1.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 15509,
+      "id": "c3290b2ad69026a311e77474f4d17299",
+      "key": "TU5IQUVOQzEB9BcVYGFmhijM2Okq1qd+jAAAACD0xyqKjzK4W6bUpRuzgXXT27mFf+kqz+dFn9snkq4BpYnqVyRGqnhKoYSrQTko+A6ppHQPe0qBo97d4bU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 15509,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-11T19:46:00.534Z",
+      "updatedAt": "2026-12-11T19:46:00.534Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-11T19:14:56.731Z"
+  "updatedAt": "2026-12-11T19:46:00.639Z"
 }
