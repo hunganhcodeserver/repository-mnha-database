@@ -4,21 +4,21 @@
       "name": "Chuong1-bai1.png",
       "kind": "image",
       "mime": "image/png",
-      "size": 2005979,
-      "id": "af52ba4b5c807fd3d03eafaaebeba30f",
-      "key": "TU5IQUVOQzEBiZLOYlZOEkDgGSFDihX65QAAACCkNn9ekfUYqowRwggyk6f/xK1Hg7LMcBPhuv1uOXOi4kVtKAu+KTxjH/QyGRe2+Gk+NEdIy5NUfTxbZDg=",
+      "size": 1865140,
+      "id": "595eb2bb6c4469c488a421e5c3a0284d",
+      "key": "TU5IQUVOQzEBLeJiupJJnQ7f4UnlV+HrGAAAACAljEqz43i2BXclC6AF95xlxrPhOwk8p+3clHedgjHuqSS7NVLmoYDf6zGUK9W1MOSd9ysNgRVMRfF1lM8=",
       "parts": [
         {
           "i": 0,
-          "size": 2005979,
+          "size": 1865140,
           "repo": "repository-mnha-database-2"
         }
       ],
       "public": true,
       "createdAt": "2026-12-11T04:11:13.643Z",
-      "updatedAt": "2026-12-11T05:19:36.752Z"
+      "updatedAt": "2026-12-11T07:45:16.339Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-11T05:19:36.866Z"
+  "updatedAt": "2026-12-11T07:45:16.430Z"
 }
