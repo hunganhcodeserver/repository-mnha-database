@@ -4,19 +4,19 @@
       "name": "2026.12.12_005TT.png",
       "kind": "image",
       "mime": "image/png",
-      "size": 241015,
-      "id": "03bfd2a42dd0aa0c69db4f02109219ff",
-      "key": "TU5IQUVOQzEBs+oZZcpEUPXvKRErX4X49AAAACALoLgTd/rdyYQIANUTT48+WNY+tReHDL3wAPJXMRBvlBxHrS8wn/8JgvApobmFMAeUbRQxPjlK2jCdd4I=",
+      "size": 143862,
+      "id": "a94cc33e290e1cea639f5522023e77b5",
+      "key": "TU5IQUVOQzEBWL7vNfwYO917Z48HLbJxTgAAACD1s6wlAIVZ/vC95xYOuF1bRTpSiS6IPyCbGQyWE399hJEDCkVDMcW92TVbd/Dnns7uYO6tSnGMJR0A1wQ=",
       "parts": [
         {
           "i": 0,
-          "size": 241015,
+          "size": 143862,
           "repo": "repository-mnha-database-2"
         }
       ],
+      "public": true,
       "createdAt": "2026-12-12T08:51:58.196Z",
-      "updatedAt": "2026-12-12T08:51:58.196Z",
-      "public": true
+      "updatedAt": "2026-12-12T09:30:19.470Z"
     },
     "Loi_giai_de_Toan_roi_rac_001.pdf.pdf": {
       "name": "Loi_giai_de_Toan_roi_rac_001.pdf.pdf",
@@ -79,5 +79,5 @@
     "h": "cefef8e76de7418bc97bfd6322bb18c3d21067712be04ca9a6a0b4aa496d0cf5",
     "v": "92a77ce52d34"
   },
-  "updatedAt": "2026-12-12T09:28:01.390Z"
+  "updatedAt": "2026-12-12T09:30:19.578Z"
 }
