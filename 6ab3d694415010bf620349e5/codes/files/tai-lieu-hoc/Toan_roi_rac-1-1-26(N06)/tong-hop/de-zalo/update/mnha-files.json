@@ -17,6 +17,23 @@
       "createdAt": "2026-12-12T08:51:58.196Z",
       "updatedAt": "2026-12-12T08:51:58.196Z",
       "public": true
+    },
+    "Loi_giai_de_Toan_roi_rac_001.pdf.pdf": {
+      "name": "Loi_giai_de_Toan_roi_rac_001.pdf.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 296706,
+      "id": "735e1b516061fe788362b4dcb729a4a3",
+      "key": "TU5IQUVOQzEBtZQpZGWlfZ7LyY5LsRUtyAAAACDC3poe3BtleBzBpQtc6R71HtWLsPBY6HpUSL0at/7yaJfh8kYawMgPKGyrHUgNyehVmaJgh0Vq4dYXK7o=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 296706,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-12T09:22:45.130Z",
+      "updatedAt": "2026-12-12T09:22:45.130Z"
     }
   },
   "v": 1,
@@ -25,5 +42,5 @@
     "h": "cefef8e76de7418bc97bfd6322bb18c3d21067712be04ca9a6a0b4aa496d0cf5",
     "v": "92a77ce52d34"
   },
-  "updatedAt": "2026-12-12T08:52:33.525Z"
+  "updatedAt": "2026-12-12T09:22:45.226Z"
 }
