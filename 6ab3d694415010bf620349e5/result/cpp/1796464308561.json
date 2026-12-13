@@ -1,0 +1,19 @@
+{
+  "timestamp": 1796464308561,
+  "lang": "cpp",
+  "file": "Cau1.cpp",
+  "dir": "lap_trinh_huong_doi_tuong_1_1_26_n04/luyen-tap-on-thi-kthp/2026_Bai_tap_on_thi/De_1",
+  "source": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass PS{\n    private:\n        int tu;\n        int mau;\n    public:\n        PS(){\n            tu = 0;\n            mau = 1;\n        }\n        void rutGon(){\n            int uc = gcd(abs(tu), abs(mau));\n            if(uc != 0){\n                tu /= uc;\n                mau /= uc;\n            }\n            if(mau < 0){\n                tu = -tu;\n                mau = -mau;\n            }\n        }\n        friend istream& operator >> (istream& is, PS& ps){\n            cout << \"Nhap tu so = \";\n            is >> ps.tu;\n            cout << \"Nhap mau so = \";\n            is >> ps.mau;\n            if(ps.mau == 0){\n                cout << \"Loi: Mau so phai khac 0!\\n\";\n                exit(1);\n                return is;\n            }\n            ps.rutGon();\n            return is;\n        }\n        friend ostream& operator << (ostream& os, const PS& ps){\n            os << ps.tu << \"/\" << ps.mau;\n            return os;\n        }\n        friend PS operator + (const PS& p1, const PS& p2){\n            PS p3;\n            p3.tu = p1.tu * p2.mau + p2.tu * p1.mau;\n            p3.mau = p1.mau * p2.mau;\n            p3.rutGon();\n            return p3;\n        }\n};\n\nint main(){\n    DaThuc p1,p2,p3;\n    \n    cout << \"\\n===========NHAP DU LIEU===========\\n\";\n    cout << \"Nhap du lieu p1:\\n\";\n    cin >> p1;\n    cout << \"Nhap du lieu p2:\\n\";\n    cin >> p2;\n    cout << endl;\n    \n    cout << \"\\n===========XUAT DU LIEU===========\\n\";\n    cout << \"p1 = \" << p1;\n    cout << \"p2 = \" << p2;\n    p3 = p1 + p2;\n    cout << \"p3 = p1 + p2 = \" << p3;\n    cout << endl;\n    return 0;\n}",
+  "kind": "cpp-browser",
+  "status": "error",
+  "console": "Cau1.cpp:51:11: error: expected ‘;’ before ‘p1’\n   51 |     DaThuc p1,p2,p3;\n      |           ^\n      |           ;\n",
+  "inputs": [],
+  "exitCode": null,
+  "error": "Cau1.cpp:51:11: error: expected ‘;’ before ‘p1’",
+  "files": {},
+  "finishedAt": "2026-12-05T09:51:48.561Z",
+  "durationMs": 5,
+  "runMs": 5,
+  "waitMs": 0,
+  "steps": 0
+}

@@ -1,0 +1,96 @@
+{
+  "files": {
+    "lesson5-bai1.pdf": {
+      "name": "lesson5-bai1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 205091,
+      "id": "25ba8ef2f6105617e07ec81ef830916d",
+      "key": "TU5IQUVOQzEBj36DLu/W0UcgSU7JWh+VOQAAACC6ijquazUawpJia6NVEh+bknijzyn8q3E+OS83iBkAxkjhwRwuWDu1XN63LPLb+px581sj20hDcHd4oSQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 205091,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-01T17:27:46.942Z",
+      "updatedAt": "2026-12-01T17:27:46.942Z",
+      "public": true
+    },
+    "lesson5-bai2-3.pdf": {
+      "name": "lesson5-bai2-3.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 253200,
+      "id": "502ae1e16ab60f74c8280d26a5a65d11",
+      "key": "TU5IQUVOQzEBpkLPZGWZuZM8Xp8pojOPvQAAACDSGsDdBQpVPVQ51QeYxYvmJAgCevx6glhznRAJ+yLrSyszj8VtoE3niRC5Ugz78qTkcWFaZr211h+QAwk=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 253200,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-01T17:59:00.216Z",
+      "updatedAt": "2026-12-01T17:59:00.216Z",
+      "public": true
+    },
+    "lesson5-bai4.pdf": {
+      "name": "lesson5-bai4.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 239201,
+      "id": "387acab65c6e53e50b65605b627f8103",
+      "key": "TU5IQUVOQzEBvBDBMQlp1KMLpVRzR6eDqAAAACAjUgcnfgmrO7xwqONl5JOYXs1VL8OLlM3fEXXmsjYCttoFmU8a6KAz36T8hzttCm7Df86+IlHu/VBnwVg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 239201,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-01T18:12:17.951Z",
+      "updatedAt": "2026-12-01T18:12:17.951Z",
+      "public": true
+    },
+    "lesson5-bai5.pdf": {
+      "name": "lesson5-bai5.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 241993,
+      "id": "37be95d18ae56fc7851907b22d13eb81",
+      "key": "TU5IQUVOQzEBnf1ojxDNvnNYOsiSYWBcmQAAACDKOo83pS53So44a60YEYU6j0nZ5ZM8mhTsdZgk2UIOqP182jPG6KSX6TeqvcBdW0WrUT22zrZS/WijElE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 241993,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-02T05:17:25.419Z",
+      "updatedAt": "2026-12-02T05:17:25.419Z",
+      "public": true
+    },
+    "lesson5-bai6.pdf": {
+      "name": "lesson5-bai6.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 162429,
+      "id": "a2a31ca464b6be08a1a679b1ad83416f",
+      "key": "TU5IQUVOQzEBGEII5fKfJ+kMuCQbca7EVgAAACB1qYtBOWy2hJeTZH43l/062Btj5VihmPsmrqsXSDgMBB1BzGBq4+IdiD+KQrsiCMjgeQXkbL5QVU51DJ4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 162429,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-02T05:21:17.209Z",
+      "updatedAt": "2026-12-02T05:21:17.209Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-02T05:21:24.181Z"
+}

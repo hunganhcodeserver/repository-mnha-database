@@ -1,0 +1,19 @@
+{
+  "timestamp": 1796452760446,
+  "lang": "cpp",
+  "file": "bai4-codecpp.cpp",
+  "dir": "Cau_truc_du_lieu_va_giai_thuat_1_1_26_N06/chua-de/Bunh_Nguyen_ctdl-18",
+  "source": "#include <bits/stdc++.h>\nusing namespace std;\n\nvoid vunDong(int a[], int n, int i){\n    int max = i;\n    int trai = 2 * i + 1;\n    int phai = 2 * i + 2;\n    if(trai < n && a[trai] > a[max]){\n        max = trai;\n    }\n    if(phai < n && a[phai] > a[max]){\n        max = phai;\n    }\n    if(max != i){\n        int tmp = a[i];\n        a[i] = a[max];\n        a[max] = tmp;\n        vunDong(a, n, max);\n    }\n}\n\nvoid heapSort(int a[], int n){\n    for(int i = n / 2 - 1; i >= 0; i--){\n        vunDong(a, n, i);\n    }\n    for(int i = n - 1; i > 0; i--){\n        int tmp = a[0];\n        a[0] = a[i];\n        a[i] = tmp;\n        vunDong(a,i,0);\n    }\n}\n\n\n\n\n\n\n\n\nint main(){\n    int a[] = {64, 25, 12, 22, 11, 35, 18, 40};\n    int n = sizeof(a) / sizeof(a[0]);\n    cout << \"Mang truoc khi sap xep: \";\n    for(int i = 0; i < n; i++){\n        cout << a[i] << \" \";\n    }\n    heapSort(a, n);\n    cout << \"\\nMang sau khi sap xep: \";\n    for(int i = 0; i < n; i++){\n        cout << a[i] << \" \";\n    }\n    return 0;\n}",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "Mang truoc khi sap xep: 64 25 12 22 11 35 18 40 \nMang sau khi sap xep: 11 12 18 22 25 35 40 64 ",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-05T06:39:20.445Z",
+  "durationMs": 26,
+  "runMs": 26,
+  "waitMs": 0,
+  "steps": 1627
+}

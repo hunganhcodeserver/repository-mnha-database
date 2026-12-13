@@ -1,0 +1,60 @@
+{
+  "files": {
+    "book_ML_color.pdf": {
+      "name": "book_ML_color.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 24468471,
+      "id": "55acc28e65d8b8c29510b2cb0e7962d1",
+      "key": "TU5IQUVOQzEBH2PYl/3oEPpE0TNh684sAwAAACAxUMEguioW7MZ8ldICQZQrEm8kx2DmjcfwQJtbOwPuF7Nlafl5Zua730zRHEWDWgmlHxD9BHcEnBxuUdY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 2,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 3,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 4,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 5,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 6,
+          "size": 2448375,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-13T04:02:59.028Z",
+      "updatedAt": "2026-12-13T04:02:59.028Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-13T04:03:47.318Z",
+  "pass": {
+    "s": "13e64d6da2a2f653c2071eab7d85fc17",
+    "h": "e91a057b6c58114d4e4f9c588a78a249e298c9e61ce7cf59a6e507a75def6c79",
+    "v": "2f9f0f49a4ab"
+  },
+  "shared": true
+}
