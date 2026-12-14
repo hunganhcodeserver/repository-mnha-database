@@ -17,8 +17,25 @@
       "createdAt": "2026-12-14T07:45:57.874Z",
       "updatedAt": "2026-12-14T08:20:26.917Z",
       "public": true
+    },
+    "Chuong3-4.docx": {
+      "name": "Chuong3-4.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 194188,
+      "id": "128ba6f119b683b8ff2579c6d38b875d",
+      "key": "TU5IQUVOQzEBOPeRQf/6hXhd5LoPmIKbfwAAACBnxhSXoRVM3AGg4r3buyD5YtqG2sqTONIdeeiUfdklbOFqrhjFt4hrxeTZO07ORCuy6eFL3U7DTsZvYEE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 194188,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-14T13:34:12.576Z",
+      "updatedAt": "2026-12-14T13:34:12.576Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-14T13:10:24.708Z"
+  "updatedAt": "2026-12-14T13:34:12.671Z"
 }
