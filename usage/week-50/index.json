@@ -1,0 +1,137 @@
+{
+  "nodes": {
+    "main": {
+      "days": {
+        "2026-12-14": {
+          "in": 21187,
+          "out": 5399777,
+          "originIn": 10419167,
+          "originOut": 0,
+          "req": 1510,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
+        }
+      },
+      "updatedAt": "2026-12-15T00:19:30.035Z"
+    },
+    "data-node-5": {
+      "days": {
+        "2026-12-14": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
+        }
+      },
+      "updatedAt": "2026-12-15T00:19:30.035Z"
+    },
+    "data-node-6": {
+      "days": {
+        "2026-12-14": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
+        }
+      },
+      "updatedAt": "2026-12-15T00:19:30.035Z"
+    },
+    "data-node": {
+      "days": {
+        "2026-12-14": {
+          "in": 13542,
+          "out": 4689023,
+          "originIn": 5003100,
+          "originOut": 0,
+          "req": 156,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
+        }
+      },
+      "updatedAt": "2026-12-15T00:19:30.035Z"
+    },
+    "data-node-3": {
+      "days": {
+        "2026-12-14": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
+        }
+      },
+      "updatedAt": "2026-12-15T00:19:30.035Z"
+    },
+    "data-node-1": {
+      "days": {
+        "2026-12-14": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
+        }
+      },
+      "updatedAt": "2026-12-15T00:19:30.035Z"
+    },
+    "data-node-4": {
+      "days": {
+        "2026-12-14": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
+        }
+      },
+      "updatedAt": "2026-12-15T00:19:30.035Z"
+    },
+    "data-node-2": {
+      "days": {
+        "2026-12-14": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
+        }
+      },
+      "updatedAt": "2026-12-15T00:19:30.035Z"
+    }
+  },
+  "v": 2,
+  "week": 50,
+  "from": "2026-12-14",
+  "to": "2026-12-20",
+  "updatedAt": "2026-12-15T00:19:30.035Z"
+}
