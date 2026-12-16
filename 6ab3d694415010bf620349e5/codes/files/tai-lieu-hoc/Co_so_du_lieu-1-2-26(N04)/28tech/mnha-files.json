@@ -33,6 +33,23 @@
       ],
       "createdAt": "2026-12-16T08:40:56.187Z",
       "updatedAt": "2026-12-16T08:40:56.187Z"
+    },
+    "0. khoahocgiahoi.com website bán khóa học uy tín, chất lượng, giá rẻ.txt": {
+      "name": "0. khoahocgiahoi.com website bán khóa học uy tín, chất lượng, giá rẻ.txt",
+      "kind": "text",
+      "mime": "text/plain",
+      "size": 365,
+      "id": "7872bf773cd1767d4d546787a4a5d586",
+      "key": "TU5IQUVOQzEBjNfjJ9mzVfL5WPrtRrEQVgAAACBITXYXnOnH8YGCifQQCXZwxFrKrdKvPdTdsYS/+S4AL7xnxr2hzFcU43ic3/ahki5KFPfLT4SRXNcZ4R4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 365,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:41:05.336Z",
+      "updatedAt": "2026-12-16T08:41:05.336Z"
     }
   },
   "v": 1,
@@ -41,5 +58,5 @@
     "h": "f4b138f3469316fd6cec125bf562d5a33c8401c8a67e5e5865a3e96481f90e70",
     "v": "e518cdaa0d40"
   },
-  "updatedAt": "2026-12-16T08:40:56.424Z"
+  "updatedAt": "2026-12-16T08:41:05.486Z"
 }
