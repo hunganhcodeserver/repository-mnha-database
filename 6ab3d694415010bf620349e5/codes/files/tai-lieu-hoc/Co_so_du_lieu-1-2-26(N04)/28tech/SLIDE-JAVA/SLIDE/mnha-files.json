@@ -169,8 +169,25 @@
       ],
       "createdAt": "2026-12-16T08:35:12.456Z",
       "updatedAt": "2026-12-16T08:35:12.456Z"
+    },
+    "GUI.pdf": {
+      "name": "GUI.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 525145,
+      "id": "26808f0709890619a59f86d82e64ef9c",
+      "key": "TU5IQUVOQzEB2QbmlyuPWAhbX/yvVcNYbQAAACCaUVb5ukZtzEIUN54Q0gFPzK1W2MICMKMD8W27XheFojYcEW0GBZyZE3j1IOMKVImjxaBWp2T1I1gJSzM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 525145,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:35:22.665Z",
+      "updatedAt": "2026-12-16T08:35:22.665Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T08:35:12.566Z"
+  "updatedAt": "2026-12-16T08:35:22.769Z"
 }
