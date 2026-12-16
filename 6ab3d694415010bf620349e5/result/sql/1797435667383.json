@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797435667383,
+  "lang": "sql",
+  "file": "test123-2.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07/ly-thuyet",
+  "source": "CREATE TABLE Persons(\n    Name varchar(255),\n    Age int,\n    City varchar(255) NOT NULL DEFAULT 'Sandnes'\n);\n\nalter table Persons\nadd column address VARCHAR(255) DEFAULT 'Hanoi';\n\ninsert into Persons (Name)\nvalues('Nam'), ('Quang');\n\nselect * from Persons;",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: Câu lệnh 1: table Persons already exists\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 1: table Persons already exists",
+  "files": {},
+  "finishedAt": "2026-12-16T15:41:07.383Z",
+  "durationMs": 0.9
+}
