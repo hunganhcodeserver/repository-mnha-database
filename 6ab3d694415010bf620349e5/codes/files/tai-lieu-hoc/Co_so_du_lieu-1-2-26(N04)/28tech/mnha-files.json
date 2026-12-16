@@ -342,6 +342,28 @@
       ],
       "createdAt": "2026-12-16T08:44:12.667Z",
       "updatedAt": "2026-12-16T08:44:12.667Z"
+    },
+    "Slide B18_ Chuẩn hóa.pptx": {
+      "name": "Slide B18_ Chuẩn hóa.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 4591849,
+      "id": "ec540ee51dbcca5e462e78d244597bca",
+      "key": "TU5IQUVOQzEBYd4TNKidpj7Oi6G3nZ/OLQAAACB+47YPGfpXulkNtU1qk5CT36h6/Ixwpk8Ujjn9Omuin7gBHNBeuajXao+TOUqjhFQUQG/CD/FOJio9ovM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 1,
+          "size": 921833,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:44:28.548Z",
+      "updatedAt": "2026-12-16T08:44:28.548Z"
     }
   },
   "v": 1,
@@ -350,5 +372,5 @@
     "h": "f4b138f3469316fd6cec125bf562d5a33c8401c8a67e5e5865a3e96481f90e70",
     "v": "e518cdaa0d40"
   },
-  "updatedAt": "2026-12-16T08:44:12.777Z"
+  "updatedAt": "2026-12-16T08:44:28.633Z"
 }
