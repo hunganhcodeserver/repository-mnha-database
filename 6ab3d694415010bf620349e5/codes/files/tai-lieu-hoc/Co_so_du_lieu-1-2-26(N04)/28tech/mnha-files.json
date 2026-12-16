@@ -381,6 +381,23 @@
       ],
       "createdAt": "2026-12-16T08:44:41.411Z",
       "updatedAt": "2026-12-16T08:44:41.411Z"
+    },
+    "Slide B23. Application Development.pptx": {
+      "name": "Slide B23. Application Development.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1751822,
+      "id": "c65b80c67d4b835be1ce22a695facde5",
+      "key": "TU5IQUVOQzEBKp4dc3pfX11LNsgvIzioQgAAACB0Y4ThHBT0RHMPNhQYXEWGvm48v+2AmOV+HDQ5M5UE095IkhJw3ql3Aiu0MldUgarHSVf6afHjfgUY8Io=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1751822,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:44:52.790Z",
+      "updatedAt": "2026-12-16T08:44:52.790Z"
     }
   },
   "v": 1,
@@ -389,5 +406,5 @@
     "h": "f4b138f3469316fd6cec125bf562d5a33c8401c8a67e5e5865a3e96481f90e70",
     "v": "e518cdaa0d40"
   },
-  "updatedAt": "2026-12-16T08:44:41.531Z"
+  "updatedAt": "2026-12-16T08:44:52.894Z"
 }
