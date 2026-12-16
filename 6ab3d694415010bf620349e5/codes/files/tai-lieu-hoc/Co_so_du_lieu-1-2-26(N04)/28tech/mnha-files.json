@@ -50,6 +50,23 @@
       ],
       "createdAt": "2026-12-16T08:41:05.336Z",
       "updatedAt": "2026-12-16T08:41:05.336Z"
+    },
+    "NHÓM ZALO HỖ TRỢ KHÁCH HÀNG  - QUÉT MÃ QR VÀO NHÓM.png": {
+      "name": "NHÓM ZALO HỖ TRỢ KHÁCH HÀNG  - QUÉT MÃ QR VÀO NHÓM.png",
+      "kind": "image",
+      "mime": "image/png",
+      "size": 248882,
+      "id": "d78b5cf5b983e5bcaf53f17cda57e149",
+      "key": "TU5IQUVOQzEBxRqUkpL3MXTy7bAVFd/VsQAAACDZQ0GZCUY7gz+F+RaZh2u7Jhh0/lVWXbMjZWGnIlUrgi6dW8YaaCzjjQcuaJD1fGvnTkw0BDDq/SkDcAc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 248882,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:41:15.545Z",
+      "updatedAt": "2026-12-16T08:41:15.545Z"
     }
   },
   "v": 1,
@@ -58,5 +75,5 @@
     "h": "f4b138f3469316fd6cec125bf562d5a33c8401c8a67e5e5865a3e96481f90e70",
     "v": "e518cdaa0d40"
   },
-  "updatedAt": "2026-12-16T08:41:05.486Z"
+  "updatedAt": "2026-12-16T08:41:15.658Z"
 }
