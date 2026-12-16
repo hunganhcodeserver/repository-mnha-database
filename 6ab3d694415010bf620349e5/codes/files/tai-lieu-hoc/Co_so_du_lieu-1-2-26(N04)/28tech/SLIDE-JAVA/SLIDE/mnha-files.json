@@ -135,8 +135,25 @@
       ],
       "createdAt": "2026-12-16T08:34:49.461Z",
       "updatedAt": "2026-12-16T08:34:49.461Z"
+    },
+    "CHÚ Ý KHI SUBMIT TRÊN NỀN TẢNG CHẤM BÀI ONLINE_NoCopy.pdf": {
+      "name": "CHÚ Ý KHI SUBMIT TRÊN NỀN TẢNG CHẤM BÀI ONLINE_NoCopy.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 380385,
+      "id": "344024098f6a221c7c38cbea22a32d02",
+      "key": "TU5IQUVOQzEBAKQzze/xvvLx4NLvyU/6pAAAACDviuP+vgJnAmlqETtSatpcXa+IcMpeygTIrCigIzobOM2P0gxtvN6rbqk7ZHfm2ZtZh2l5fKsuSHzgN7A=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 380385,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:35:00.200Z",
+      "updatedAt": "2026-12-16T08:35:00.200Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T08:34:49.583Z"
+  "updatedAt": "2026-12-16T08:35:00.292Z"
 }
