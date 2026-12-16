@@ -1,0 +1,23 @@
+{
+  "files": {
+    "exercise01.pdf": {
+      "name": "exercise01.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 52623,
+      "id": "7a68331bcbd6a3e92cd4a8787ec88963",
+      "key": "TU5IQUVOQzEBjSssy3MtIKLG6sCpTpnrewAAACAlLyXlJDo+8OgzsNQymsymT7Q74atvwOHZL4k4Sxuzep26qUITuJiw4BssjofwLP/3ZLDIVEQEkClJGzo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 52623,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T02:06:03.530Z",
+      "updatedAt": "2026-12-16T02:06:03.530Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-16T02:06:03.618Z"
+}
