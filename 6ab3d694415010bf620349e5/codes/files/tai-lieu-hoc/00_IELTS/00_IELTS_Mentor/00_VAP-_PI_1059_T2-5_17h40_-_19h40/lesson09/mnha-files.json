@@ -16,8 +16,25 @@
       ],
       "createdAt": "2026-12-16T02:06:03.530Z",
       "updatedAt": "2026-12-16T02:08:38.536Z"
+    },
+    "exercise02.pdf": {
+      "name": "exercise02.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 49646,
+      "id": "6dce526ff05520cc730a8e441fd3cb48",
+      "key": "TU5IQUVOQzEB0REf9C+huw4kexuTz4vLbwAAACA3ns6vCk4AsQxQ7oYG6CvP12sNQHy58Fs+IxdTZmBKqtjhof/+2JjO12/uhe0s7+QpiYQxUY2JRJVnrZA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 49646,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T03:32:48.414Z",
+      "updatedAt": "2026-12-16T03:32:48.414Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T02:08:38.624Z"
+  "updatedAt": "2026-12-16T03:32:48.526Z"
 }
