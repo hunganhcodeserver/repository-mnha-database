@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797438854881,
+  "lang": "sql",
+  "file": "northwind_bai_33_san_pham_tiem_nang.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-08",
+  "source": "create table PremiumProducts(\n    ProductID INT PRIMARY KEY,\n    ProductName NVARCHAR(40) NOT NULL,\n    UnitPrice DECIMAL(10,2),\n    UnitsInStock INT, \n    CategoryID INT\n);\n\ninsert into PremiumProducts\nselect ProductID, ProductName, UnitPrice, UnitsInStock, CategoryID\nfrom Product\nwhere unitprice > 50",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T16:34:14.881Z",
+  "durationMs": 29.9
+}
