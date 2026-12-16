@@ -1,8 +1,8 @@
-CREATE TABLE Customers (
-    customer_id INT,
-    year INT,
-    revenue INT
-);
+-- CREATE TABLE Customers (
+--     customer_id INT,
+--     year INT,
+--     revenue INT
+-- );
 
 INSERT INTO Customers (customer_id, year, revenue)
 VALUES
@@ -16,3 +16,8 @@ VALUES
 
 -- Kiểm tra dữ liệu
 SELECT * FROM Customers;
+
+-- Truy vấn
+SELECT customer_id
+FROM Customers
+WHERE year = 2021 AND revenue > 0;
