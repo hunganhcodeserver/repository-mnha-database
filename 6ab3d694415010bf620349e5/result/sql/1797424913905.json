@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797424913905,
+  "lang": "sql",
+  "file": "northwind_bai_29_them_san_pham.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "INSERT Product (productName, unitPrice, unitsInStock, discontinued)\nVALUES ('Organic Tea', 18.50, 50, 'Y');",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T12:41:53.905Z",
+  "durationMs": 19.9
+}
