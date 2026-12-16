@@ -106,6 +106,28 @@
       ],
       "createdAt": "2026-12-16T08:41:40.720Z",
       "updatedAt": "2026-12-16T08:41:40.720Z"
+    },
+    "Slide B3.pptx": {
+      "name": "Slide B3.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 5299927,
+      "id": "f1008bea43d4e9a2d7d7d8ba01da4a47",
+      "key": "TU5IQUVOQzEBi5qSvHNm7isnA1D7H4IovQAAACBaYBcaSlan2C06Lkp6FyF/uXTCMOtjmNZzF85rgsAoCxmAset0851AyBy/J6FGBVD6jeEIlmghVl5+9/Q=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 1,
+          "size": 1629911,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:41:54.980Z",
+      "updatedAt": "2026-12-16T08:41:54.980Z"
     }
   },
   "v": 1,
@@ -114,5 +136,5 @@
     "h": "f4b138f3469316fd6cec125bf562d5a33c8401c8a67e5e5865a3e96481f90e70",
     "v": "e518cdaa0d40"
   },
-  "updatedAt": "2026-12-16T08:41:40.837Z"
+  "updatedAt": "2026-12-16T08:41:55.107Z"
 }
