@@ -1,0 +1,28 @@
+{
+  "files": {
+    "2026.12.16_27.png": {
+      "name": "2026.12.16_27.png",
+      "kind": "image",
+      "mime": "image/png",
+      "size": 5434860,
+      "id": "ede20193be8142e5225aa61e6a564e12",
+      "key": "TU5IQUVOQzEBuldXq+xYak3vi3XUheVz2QAAACDkK7c6AMRaWN+4KQn40zkFa9ueMmmNqPJsstWVYL4qFIkmmLW287PqRzwoYAPkM4Lpi60rRmxfxjPtHeI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 1,
+          "size": 1764844,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T07:11:52.345Z",
+      "updatedAt": "2026-12-16T07:11:52.345Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-16T07:11:52.444Z"
+}
