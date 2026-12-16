@@ -1,3 +1,2 @@
-select custID
-from Customer
-where CustId IN (1,2)
+INSERT Product (ProductNamem UnitPrice, UnitsInStock, discotinued)
+VALUES ('Organic Tea', 18.50, 50, 'Y')
