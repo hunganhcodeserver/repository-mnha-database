@@ -13,5 +13,6 @@ create table registrations{
     reg_id int primary key auto_increment,
     student_id int,
     subject_id int,
-    
+    foreign key (student_id) references students (id),
+    foreign key (subject_id) references subjects (id)
 };
