@@ -67,8 +67,25 @@
       ],
       "createdAt": "2026-12-16T08:34:03.680Z",
       "updatedAt": "2026-12-16T08:34:03.680Z"
+    },
+    "VÒNG LẶP.pdf": {
+      "name": "VÒNG LẶP.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 574162,
+      "id": "0ea223029fc68d1a860344c065cd7ab0",
+      "key": "TU5IQUVOQzEBcKRWtA0GTGT6cmB7n/9VLgAAACC6ANKvxt9WNH6GXwx6Q8oZyb+KSw5Rd57vecjecIhk2Esp3MkI3FCypGG636H6cAE3Y0DZhFhpYbPS9WE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 574162,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:34:14.944Z",
+      "updatedAt": "2026-12-16T08:34:14.944Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T08:34:03.790Z"
+  "updatedAt": "2026-12-16T08:34:15.029Z"
 }
