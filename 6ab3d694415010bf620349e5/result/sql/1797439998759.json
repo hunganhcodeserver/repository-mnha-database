@@ -1,0 +1,112 @@
+{
+  "timestamp": 1797439998759,
+  "lang": "sql",
+  "file": "northwind_bai_18.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-08",
+  "source": "select *\nfrom Customer\nwhere companyName like '%H__'",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | companyName | contactName | contactTitle | address | city | region | postalCode | country | phone | mobile | email | fax\n8 | Customer QUHWH | Ilyina, Julia | Owner | C/ Araquil, 0123 | Madrid | NULL | 10104 | Spain | (91) 345 67 89 | NULL | NULL | (91) 012 34 56\n11 | Customer UBHAU | Jaffe, David | Sales Representative | Fauntleroy Circus 4567 | London | NULL | 10064 | UK | (171) 789-0123 | NULL | NULL | NULL\n20 | Customer THHDP | Kane, John | Sales Manager | Kirchgasse 9012 | Graz | NULL | 10059 | Austria | 1234-5678 | NULL | NULL | 9012-3456\n74 | Customer YSHXL | O’Brien, Dave | Marketing Manager | 9012, rue Lauriston | Paris | NULL | 10058 | France | (1) 23.45.67.89 | NULL | NULL | (1) 23.45.67.80\n82 | Customer EYHKM | Veninga, Tjeerd | Sales Associate | 1234 DaVinci Blvd. | Kirkland | WA | 10119 | USA | (206) 555-0124 | NULL | NULL | (206) 555-0133\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T16:53:18.759Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "companyName",
+        "contactName",
+        "contactTitle",
+        "address",
+        "city",
+        "region",
+        "postalCode",
+        "country",
+        "phone",
+        "mobile",
+        "email",
+        "fax"
+      ],
+      "values": [
+        [
+          8,
+          "Customer QUHWH",
+          "Ilyina, Julia",
+          "Owner",
+          "C/ Araquil, 0123",
+          "Madrid",
+          null,
+          "10104",
+          "Spain",
+          "(91) 345 67 89",
+          null,
+          null,
+          "(91) 012 34 56"
+        ],
+        [
+          11,
+          "Customer UBHAU",
+          "Jaffe, David",
+          "Sales Representative",
+          "Fauntleroy Circus 4567",
+          "London",
+          null,
+          "10064",
+          "UK",
+          "(171) 789-0123",
+          null,
+          null,
+          null
+        ],
+        [
+          20,
+          "Customer THHDP",
+          "Kane, John",
+          "Sales Manager",
+          "Kirchgasse 9012",
+          "Graz",
+          null,
+          "10059",
+          "Austria",
+          "1234-5678",
+          null,
+          null,
+          "9012-3456"
+        ],
+        [
+          74,
+          "Customer YSHXL",
+          "O’Brien, Dave",
+          "Marketing Manager",
+          "9012, rue Lauriston",
+          "Paris",
+          null,
+          "10058",
+          "France",
+          "(1) 23.45.67.89",
+          null,
+          null,
+          "(1) 23.45.67.80"
+        ],
+        [
+          82,
+          "Customer EYHKM",
+          "Veninga, Tjeerd",
+          "Sales Associate",
+          "1234 DaVinci Blvd.",
+          "Kirkland",
+          "WA",
+          "10119",
+          "USA",
+          "(206) 555-0124",
+          null,
+          null,
+          "(206) 555-0133"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 6.7
+}
