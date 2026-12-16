@@ -12,9 +12,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-15": {
+          "in": 2009,
+          "out": 437391,
+          "originIn": 476047,
+          "originOut": 0,
+          "req": 103,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-15T00:19:30.035Z"
+      "updatedAt": "2026-12-16T00:04:28.187Z"
     },
     "data-node-5": {
       "days": {
@@ -28,9 +39,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-15": {
+          "in": 0,
+          "out": 654,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-15T00:19:30.035Z"
+      "updatedAt": "2026-12-16T00:04:28.187Z"
     },
     "data-node-6": {
       "days": {
@@ -44,9 +66,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-15": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-15T00:19:30.035Z"
+      "updatedAt": "2026-12-16T00:04:28.187Z"
     },
     "data-node": {
       "days": {
@@ -60,9 +93,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-15": {
+          "in": 2787,
+          "out": 4408,
+          "originIn": 35464,
+          "originOut": 0,
+          "req": 20,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-15T00:19:30.035Z"
+      "updatedAt": "2026-12-16T00:04:28.187Z"
     },
     "data-node-3": {
       "days": {
@@ -76,9 +120,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-15": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-15T00:19:30.035Z"
+      "updatedAt": "2026-12-16T00:04:28.187Z"
     },
     "data-node-1": {
       "days": {
@@ -92,9 +147,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-15": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-15T00:19:30.035Z"
+      "updatedAt": "2026-12-16T00:04:28.187Z"
     },
     "data-node-4": {
       "days": {
@@ -108,9 +174,20 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-15": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-15T00:19:30.035Z"
+      "updatedAt": "2026-12-16T00:04:28.187Z"
     },
     "data-node-2": {
       "days": {
@@ -124,14 +201,25 @@
           "cfDown": 0,
           "cfReq": 0,
           "fbUp": 0
+        },
+        "2026-12-15": {
+          "in": 0,
+          "out": 652,
+          "originIn": 0,
+          "originOut": 0,
+          "req": 2,
+          "cfUp": 0,
+          "cfDown": 0,
+          "cfReq": 0,
+          "fbUp": 0
         }
       },
-      "updatedAt": "2026-12-15T00:19:30.035Z"
+      "updatedAt": "2026-12-16T00:04:28.187Z"
     }
   },
   "v": 2,
   "week": 50,
   "from": "2026-12-14",
   "to": "2026-12-20",
-  "updatedAt": "2026-12-15T00:19:30.035Z"
+  "updatedAt": "2026-12-16T00:04:28.187Z"
 }
