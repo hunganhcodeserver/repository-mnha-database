@@ -308,6 +308,23 @@
       ],
       "createdAt": "2026-12-16T08:43:50.005Z",
       "updatedAt": "2026-12-16T08:43:50.005Z"
+    },
+    "Slide B16_ Tham chiếu, phụ thuộc hàm.pptx": {
+      "name": "Slide B16_ Tham chiếu, phụ thuộc hàm.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 2047485,
+      "id": "bcd21d16f5a197a87e359bfdac66aae8",
+      "key": "TU5IQUVOQzEBW4uicGBt2M4dHrMOGmcyigAAACBk/fb9+p9UVtTXk3gIKHlWG/PxmAejB9uAFSJATFMgaYdMrWKFewpGB6bjjmQD2EvstxYrjiIA4SAqiOM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2047485,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:44:00.822Z",
+      "updatedAt": "2026-12-16T08:44:00.822Z"
     }
   },
   "v": 1,
@@ -316,5 +333,5 @@
     "h": "f4b138f3469316fd6cec125bf562d5a33c8401c8a67e5e5865a3e96481f90e70",
     "v": "e518cdaa0d40"
   },
-  "updatedAt": "2026-12-16T08:43:50.098Z"
+  "updatedAt": "2026-12-16T08:44:00.924Z"
 }
