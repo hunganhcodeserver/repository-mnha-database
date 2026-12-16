@@ -364,6 +364,23 @@
       ],
       "createdAt": "2026-12-16T08:44:28.548Z",
       "updatedAt": "2026-12-16T08:44:28.548Z"
+    },
+    "Slide B19_ INDEX.pptx": {
+      "name": "Slide B19_ INDEX.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1414226,
+      "id": "6c56b2ad411d396c26535422744d3df1",
+      "key": "TU5IQUVOQzEBqDw2j16fDCpZ+UMYe5+sqAAAACAdsFcOQvAARpGuLvHiXznoy0MozHpRrW/W8E+o3d9ozYaqwmc/l336bvBfdcrlLSGJJ/nzP9w5xfoZBc4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1414226,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:44:41.411Z",
+      "updatedAt": "2026-12-16T08:44:41.411Z"
     }
   },
   "v": 1,
@@ -372,5 +389,5 @@
     "h": "f4b138f3469316fd6cec125bf562d5a33c8401c8a67e5e5865a3e96481f90e70",
     "v": "e518cdaa0d40"
   },
-  "updatedAt": "2026-12-16T08:44:28.633Z"
+  "updatedAt": "2026-12-16T08:44:41.531Z"
 }
