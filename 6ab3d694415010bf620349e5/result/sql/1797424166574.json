@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797424166574,
+  "lang": "sql",
+  "file": "northwind_bai_29_them_san_pham.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "INSERT Product (ProductNamem UnitPrice, UnitsInStock, discotinued)\nVALUES ('Organic Tea', 18.50, 50, 'Y')",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: Câu lệnh 1: near \"UnitPrice\": syntax error\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 1: near \"UnitPrice\": syntax error",
+  "files": {},
+  "finishedAt": "2026-12-16T12:29:26.574Z",
+  "durationMs": 2.8
+}
