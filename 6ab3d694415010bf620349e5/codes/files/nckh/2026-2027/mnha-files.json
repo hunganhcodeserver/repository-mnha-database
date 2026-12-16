@@ -1,0 +1,23 @@
+{
+  "files": {
+    "De_cuong_nghien_cuu_DG_RDD_RDD2022.docx": {
+      "name": "De_cuong_nghien_cuu_DG_RDD_RDD2022.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 42910,
+      "id": "7ba0d93e99aaf5c74f7fa89985601b0a",
+      "key": "TU5IQUVOQzEBgH+r7xZjIJCDx2t0AM7A3AAAACD8HCT2OAbdXjUhaNfso5k5POrLezYbiS8AAm31ZbnHa5twzlUCyxgM3kfflrKv6vgl0XA3B2Cxfx7QWkI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 42910,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T07:18:37.917Z",
+      "updatedAt": "2026-12-16T07:18:37.917Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-16T07:18:38.011Z"
+}
