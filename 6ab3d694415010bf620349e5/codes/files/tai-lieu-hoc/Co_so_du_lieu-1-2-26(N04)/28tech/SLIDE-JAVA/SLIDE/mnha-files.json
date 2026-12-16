@@ -15,7 +15,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:33:32.506Z",
-      "updatedAt": "2026-12-16T08:33:32.506Z"
+      "updatedAt": "2026-12-16T08:33:32.506Z",
+      "public": true
     },
     "THUẬT TOÁN SẮP XẾP.pdf": {
       "name": "THUẬT TOÁN SẮP XẾP.pdf",
@@ -32,7 +33,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:33:43.130Z",
-      "updatedAt": "2026-12-16T08:33:43.130Z"
+      "updatedAt": "2026-12-16T08:33:43.130Z",
+      "public": true
     },
     "THUẬT TOÁN TÌM KIẾM.pdf": {
       "name": "THUẬT TOÁN TÌM KIẾM.pdf",
@@ -49,7 +51,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:33:52.872Z",
-      "updatedAt": "2026-12-16T08:33:52.872Z"
+      "updatedAt": "2026-12-16T08:33:52.872Z",
+      "public": true
     },
     "TRY - CATCH.pdf": {
       "name": "TRY - CATCH.pdf",
@@ -66,7 +69,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:34:03.680Z",
-      "updatedAt": "2026-12-16T08:34:03.680Z"
+      "updatedAt": "2026-12-16T08:34:03.680Z",
+      "public": true
     },
     "VÒNG LẶP.pdf": {
       "name": "VÒNG LẶP.pdf",
@@ -83,7 +87,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:34:14.944Z",
-      "updatedAt": "2026-12-16T08:34:14.944Z"
+      "updatedAt": "2026-12-16T08:34:14.944Z",
+      "public": true
     },
     "ARRAY LIST.pdf": {
       "name": "ARRAY LIST.pdf",
@@ -100,7 +105,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:34:27.214Z",
-      "updatedAt": "2026-12-16T08:34:27.214Z"
+      "updatedAt": "2026-12-16T08:34:27.214Z",
+      "public": true
     },
     "BT_GUI_1.pdf": {
       "name": "BT_GUI_1.pdf",
@@ -117,7 +123,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:34:38.742Z",
-      "updatedAt": "2026-12-16T08:34:38.742Z"
+      "updatedAt": "2026-12-16T08:34:38.742Z",
+      "public": true
     },
     "CÁC HỆ ĐẾM PHỔ BIẾN_NoCopy.pdf": {
       "name": "CÁC HỆ ĐẾM PHỔ BIẾN_NoCopy.pdf",
@@ -134,7 +141,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:34:49.461Z",
-      "updatedAt": "2026-12-16T08:34:49.461Z"
+      "updatedAt": "2026-12-16T08:34:49.461Z",
+      "public": true
     },
     "CHÚ Ý KHI SUBMIT TRÊN NỀN TẢNG CHẤM BÀI ONLINE_NoCopy.pdf": {
       "name": "CHÚ Ý KHI SUBMIT TRÊN NỀN TẢNG CHẤM BÀI ONLINE_NoCopy.pdf",
@@ -151,7 +159,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:35:00.200Z",
-      "updatedAt": "2026-12-16T08:35:00.200Z"
+      "updatedAt": "2026-12-16T08:35:00.200Z",
+      "public": true
     },
     "ĐA HÌNH - TRỰU TƯỢNG.pdf": {
       "name": "ĐA HÌNH - TRỰU TƯỢNG.pdf",
@@ -168,7 +177,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:35:12.456Z",
-      "updatedAt": "2026-12-16T08:35:12.456Z"
+      "updatedAt": "2026-12-16T08:35:12.456Z",
+      "public": true
     },
     "GUI.pdf": {
       "name": "GUI.pdf",
@@ -185,7 +195,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:35:22.665Z",
-      "updatedAt": "2026-12-16T08:35:22.665Z"
+      "updatedAt": "2026-12-16T08:35:22.665Z",
+      "public": true
     },
     "HÀM.pdf": {
       "name": "HÀM.pdf",
@@ -202,7 +213,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:35:33.432Z",
-      "updatedAt": "2026-12-16T08:35:33.432Z"
+      "updatedAt": "2026-12-16T08:35:33.432Z",
+      "public": true
     },
     "JOIN_QUERY.pdf": {
       "name": "JOIN_QUERY.pdf",
@@ -219,7 +231,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:35:45.158Z",
-      "updatedAt": "2026-12-16T08:35:45.158Z"
+      "updatedAt": "2026-12-16T08:35:45.158Z",
+      "public": true
     },
     "KẾ THỪA.pdf": {
       "name": "KẾ THỪA.pdf",
@@ -236,7 +249,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:35:58.242Z",
-      "updatedAt": "2026-12-16T08:35:58.242Z"
+      "updatedAt": "2026-12-16T08:35:58.242Z",
+      "public": true
     },
     "KIỂU DỮ LIỆU - BIẾN - TOÁN TỬ - CẤU TRÚC RẼ NHÁNH.pdf": {
       "name": "KIỂU DỮ LIỆU - BIẾN - TOÁN TỬ - CẤU TRÚC RẼ NHÁNH.pdf",
@@ -253,7 +267,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:36:10.301Z",
-      "updatedAt": "2026-12-16T08:36:10.301Z"
+      "updatedAt": "2026-12-16T08:36:10.301Z",
+      "public": true
     },
     "MẢNG 2 CHIỀU .pdf": {
       "name": "MẢNG 2 CHIỀU .pdf",
@@ -270,7 +285,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:36:21.581Z",
-      "updatedAt": "2026-12-16T08:36:21.581Z"
+      "updatedAt": "2026-12-16T08:36:21.581Z",
+      "public": true
     },
     "MẢNG MỘT CHIỀU.pdf": {
       "name": "MẢNG MỘT CHIỀU.pdf",
@@ -287,7 +303,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:36:32.593Z",
-      "updatedAt": "2026-12-16T08:36:32.593Z"
+      "updatedAt": "2026-12-16T08:36:32.593Z",
+      "public": true
     },
     "MAP.pdf": {
       "name": "MAP.pdf",
@@ -304,7 +321,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:36:43.439Z",
-      "updatedAt": "2026-12-16T08:36:43.439Z"
+      "updatedAt": "2026-12-16T08:36:43.439Z",
+      "public": true
     },
     "OOP 1.pdf": {
       "name": "OOP 1.pdf",
@@ -321,7 +339,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:36:54.204Z",
-      "updatedAt": "2026-12-16T08:36:54.204Z"
+      "updatedAt": "2026-12-16T08:36:54.204Z",
+      "public": true
     },
     "SET.pdf": {
       "name": "SET.pdf",
@@ -338,7 +357,8 @@
         }
       ],
       "createdAt": "2026-12-16T08:37:04.489Z",
-      "updatedAt": "2026-12-16T08:37:04.489Z"
+      "updatedAt": "2026-12-16T08:37:04.489Z",
+      "public": true
     },
     "SQL_Query.pdf": {
       "name": "SQL_Query.pdf",
@@ -355,9 +375,10 @@
         }
       ],
       "createdAt": "2026-12-16T08:37:14.072Z",
-      "updatedAt": "2026-12-16T08:37:14.072Z"
+      "updatedAt": "2026-12-16T08:37:14.072Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T08:37:14.175Z"
+  "updatedAt": "2026-12-16T08:37:23.753Z"
 }
