@@ -237,8 +237,25 @@
       ],
       "createdAt": "2026-12-16T08:35:58.242Z",
       "updatedAt": "2026-12-16T08:35:58.242Z"
+    },
+    "KIỂU DỮ LIỆU - BIẾN - TOÁN TỬ - CẤU TRÚC RẼ NHÁNH.pdf": {
+      "name": "KIỂU DỮ LIỆU - BIẾN - TOÁN TỬ - CẤU TRÚC RẼ NHÁNH.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1458088,
+      "id": "1ca6808b84b256713e71ec4772ec43a5",
+      "key": "TU5IQUVOQzEBbtTIfUohPvALjCV12U7GFQAAACCzpjKLy4KskaWvRu2X2bB3VhYS0hEQrYKYN7gpEQU1nX+eXPOwnCgCBiK/UlpWNseyeDf5YnqnCEcCujk=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1458088,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:36:10.301Z",
+      "updatedAt": "2026-12-16T08:36:10.301Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T08:35:58.379Z"
+  "updatedAt": "2026-12-16T08:36:10.398Z"
 }
