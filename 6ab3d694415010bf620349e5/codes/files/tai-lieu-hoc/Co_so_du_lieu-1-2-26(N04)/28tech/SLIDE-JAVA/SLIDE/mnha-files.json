@@ -1,0 +1,23 @@
+{
+  "files": {
+    "STRING.pdf": {
+      "name": "STRING.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1419080,
+      "id": "14ecae2cdb7c6c6206fd999de98b2f5c",
+      "key": "TU5IQUVOQzEBJG61W2GYhojwMlKwP+n5JwAAACC3P3nXFUhGqQAfc0YznBNLVQVpFQvIS5qcOIx2R8v4FWaT0aIdluwm1u4Adf0pWiuS2KNX5YuZZ5L4QEw=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1419080,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:33:32.506Z",
+      "updatedAt": "2026-12-16T08:33:32.506Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-16T08:33:32.597Z"
+}
