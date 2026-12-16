@@ -1,0 +1,67 @@
+{
+  "timestamp": 1797439517151,
+  "lang": "sql",
+  "file": "northwind_bai_16.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-08",
+  "source": "select *\nfrom Customer\nwhere contactName like 'B%e'",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | companyName | contactName | contactTitle | address | city | region | postalCode | country | phone | mobile | email | fax\n10 | Customer EEALV | Bassols, Pilar Colome | Accounting Manager | 8901 Tsawassen Blvd. | Tsawassen | BC | 10111 | Canada | (604) 901-2345 | NULL | NULL | (604) 678-9012\n22 | Customer DTDMN | Bueno, Janaina Burdan, Neville | Accounting Manager | C/ Moralzarzal, 5678 | Madrid | NULL | 10080 | Spain | (91) 890 12 34 | NULL | NULL | (91) 567 89 01\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T16:45:17.151Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "companyName",
+        "contactName",
+        "contactTitle",
+        "address",
+        "city",
+        "region",
+        "postalCode",
+        "country",
+        "phone",
+        "mobile",
+        "email",
+        "fax"
+      ],
+      "values": [
+        [
+          10,
+          "Customer EEALV",
+          "Bassols, Pilar Colome",
+          "Accounting Manager",
+          "8901 Tsawassen Blvd.",
+          "Tsawassen",
+          "BC",
+          "10111",
+          "Canada",
+          "(604) 901-2345",
+          null,
+          null,
+          "(604) 678-9012"
+        ],
+        [
+          22,
+          "Customer DTDMN",
+          "Bueno, Janaina Burdan, Neville",
+          "Accounting Manager",
+          "C/ Moralzarzal, 5678",
+          "Madrid",
+          null,
+          "10080",
+          "Spain",
+          "(91) 890 12 34",
+          null,
+          null,
+          "(91) 567 89 01"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 5
+}
