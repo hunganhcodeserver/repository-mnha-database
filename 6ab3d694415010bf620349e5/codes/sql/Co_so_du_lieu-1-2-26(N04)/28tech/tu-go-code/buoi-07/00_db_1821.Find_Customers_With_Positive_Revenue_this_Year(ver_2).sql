@@ -1,4 +1,4 @@
-CREATE TABLE Customer (
+CREATE TABLE Customers (
     customer_id INT,
     year INT,
     revenue INT
