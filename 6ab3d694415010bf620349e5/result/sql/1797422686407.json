@@ -1,0 +1,236 @@
+{
+  "timestamp": 1797422686407,
+  "lang": "sql",
+  "file": "00_db_bai34_dan_so_nuoc_Phap.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "\n-- ==========================================\n-- 1. THEM DU LIEU DAN SO NHIEU QUOC GIA\n-- ==========================================\n\nUPDATE world SET population = 68000000 WHERE name = 'France';\nUPDATE world SET population = 84000000 WHERE name = 'Germany';\nUPDATE world SET population = 59000000 WHERE name = 'Italy';\nUPDATE world SET population = 48000000 WHERE name = 'Spain';\nUPDATE world SET population = 67000000 WHERE name = 'United Kingdom';\nUPDATE world SET population = 38000000 WHERE name = 'Poland';\nUPDATE world SET population = 19000000 WHERE name = 'Romania';\nUPDATE world SET population = 10500000 WHERE name = 'Sweden';\nUPDATE world SET population = 5500000 WHERE name = 'Norway';\n\nUPDATE world SET population = 1410000000 WHERE name = 'China';\nUPDATE world SET population = 1420000000 WHERE name = 'India';\nUPDATE world SET population = 124000000 WHERE name = 'Japan';\nUPDATE world SET population = 52000000 WHERE name = 'South Korea';\nUPDATE world SET population = 100000000 WHERE name = 'Vietnam';\nUPDATE world SET population = 277000000 WHERE name = 'Indonesia';\nUPDATE world SET population = 115000000 WHERE name = 'Philippines';\nUPDATE world SET population = 71000000 WHERE name = 'Thailand';\n\nUPDATE world SET population = 335000000 WHERE name = 'United States';\nUPDATE world SET population = 40000000 WHERE name = 'Canada';\nUPDATE world SET population = 130000000 WHERE name = 'Mexico';\nUPDATE world SET population = 216000000 WHERE name = 'Brazil';\nUPDATE world SET population = 46000000 WHERE name = 'Argentina';\nUPDATE world SET population = 19600000 WHERE name = 'Chile';\n\nUPDATE world SET population = 112000000 WHERE name = 'Egypt';\nUPDATE world SET population = 223000000 WHERE name = 'Nigeria';\nUPDATE world SET population = 60000000 WHERE name = 'South Africa';\nUPDATE world SET population = 55000000 WHERE name = 'Kenya';\nUPDATE world SET population = 37000000 WHERE name = 'Morocco';\n\nUPDATE world SET population = 26000000 WHERE name = 'Australia';\nUPDATE world SET population = 5100000 WHERE name = 'New Zealand';\n\n-- ==========================================\n-- 2. TRUY VAN DAN SO PHAP\n-- ==========================================\n\nSELECT population\nFROM world\nWHERE name = 'France';\n\n-- ==========================================\n-- 3. TRUY VAN DAN SO NHIEU QUOC GIA\n-- ==========================================\n\nSELECT name, population\nFROM world\nORDER BY population DESC;\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "population\n68000000\nname | population\nIndia | 1420000000\nChina | 1410000000\nUnited States | 335000000\nIndonesia | 277000000\nNigeria | 223000000\nBrazil | 216000000\nMexico | 130000000\nJapan | 124000000\nPhilippines | 115000000\nEgypt | 112000000\nVietnam | 100000000\nGermany | 84000000\nThailand | 71000000\nFrance | 68000000\nUnited Kingdom | 67000000\nSouth Africa | 60000000\nItaly | 59000000\nMyanmar | 55000000\nKenya | 55000000\nSouth Korea | 52000000\nColombia | 52000000\nSpain | 48000000\nArgentina | 46000000\nCanada | 40000000\nPoland | 38000000\nUkraine | 37000000\nMorocco | 37000000\nMalaysia | 34000000\nGhana | 34000000\nPeru | 34000000\nNorth Korea | 26000000\nAustralia | 26000000\nBurkina Faso | 22000000\nChile | 19600000\nRomania | 19000000\nEcuador | 18000000\nCambodia | 17000000\nCuba | 11000000\nSweden | 10500000\nGreece | 10400000\nPortugal | 10000000\nLaos | 7500000\nSingapore | 6000000\nFinland | 5600000\nNorway | 5500000\nNew Zealand | 5100000\nPanama | 4500000\nMongolia | 3400000\nGabon | 2300000\nFiji | 930000\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T12:04:46.407Z",
+  "tables": [
+    {
+      "columns": [
+        "population"
+      ],
+      "values": [
+        [
+          68000000
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "name",
+        "population"
+      ],
+      "values": [
+        [
+          "India",
+          1420000000
+        ],
+        [
+          "China",
+          1410000000
+        ],
+        [
+          "United States",
+          335000000
+        ],
+        [
+          "Indonesia",
+          277000000
+        ],
+        [
+          "Nigeria",
+          223000000
+        ],
+        [
+          "Brazil",
+          216000000
+        ],
+        [
+          "Mexico",
+          130000000
+        ],
+        [
+          "Japan",
+          124000000
+        ],
+        [
+          "Philippines",
+          115000000
+        ],
+        [
+          "Egypt",
+          112000000
+        ],
+        [
+          "Vietnam",
+          100000000
+        ],
+        [
+          "Germany",
+          84000000
+        ],
+        [
+          "Thailand",
+          71000000
+        ],
+        [
+          "France",
+          68000000
+        ],
+        [
+          "United Kingdom",
+          67000000
+        ],
+        [
+          "South Africa",
+          60000000
+        ],
+        [
+          "Italy",
+          59000000
+        ],
+        [
+          "Myanmar",
+          55000000
+        ],
+        [
+          "Kenya",
+          55000000
+        ],
+        [
+          "South Korea",
+          52000000
+        ],
+        [
+          "Colombia",
+          52000000
+        ],
+        [
+          "Spain",
+          48000000
+        ],
+        [
+          "Argentina",
+          46000000
+        ],
+        [
+          "Canada",
+          40000000
+        ],
+        [
+          "Poland",
+          38000000
+        ],
+        [
+          "Ukraine",
+          37000000
+        ],
+        [
+          "Morocco",
+          37000000
+        ],
+        [
+          "Malaysia",
+          34000000
+        ],
+        [
+          "Ghana",
+          34000000
+        ],
+        [
+          "Peru",
+          34000000
+        ],
+        [
+          "North Korea",
+          26000000
+        ],
+        [
+          "Australia",
+          26000000
+        ],
+        [
+          "Burkina Faso",
+          22000000
+        ],
+        [
+          "Chile",
+          19600000
+        ],
+        [
+          "Romania",
+          19000000
+        ],
+        [
+          "Ecuador",
+          18000000
+        ],
+        [
+          "Cambodia",
+          17000000
+        ],
+        [
+          "Cuba",
+          11000000
+        ],
+        [
+          "Sweden",
+          10500000
+        ],
+        [
+          "Greece",
+          10400000
+        ],
+        [
+          "Portugal",
+          10000000
+        ],
+        [
+          "Laos",
+          7500000
+        ],
+        [
+          "Singapore",
+          6000000
+        ],
+        [
+          "Finland",
+          5600000
+        ],
+        [
+          "Norway",
+          5500000
+        ],
+        [
+          "New Zealand",
+          5100000
+        ],
+        [
+          "Panama",
+          4500000
+        ],
+        [
+          "Mongolia",
+          3400000
+        ],
+        [
+          "Gabon",
+          2300000
+        ],
+        [
+          "Fiji",
+          930000
+        ]
+      ]
+    }
+  ],
+  "durationMs": 28.7
+}
