@@ -118,8 +118,25 @@
       ],
       "createdAt": "2026-12-16T08:34:38.742Z",
       "updatedAt": "2026-12-16T08:34:38.742Z"
+    },
+    "CÁC HỆ ĐẾM PHỔ BIẾN_NoCopy.pdf": {
+      "name": "CÁC HỆ ĐẾM PHỔ BIẾN_NoCopy.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 708861,
+      "id": "9eb51c870a914dab405880e88b152447",
+      "key": "TU5IQUVOQzEBeC/zd0fMPKJkQxLdrzXjuQAAACCY+vn0D7U1ewTsS92lD+n2/XYItsFKqdZNPIFB2+gqv+5hwj0WGXS/kJdRtfXRJHKaqw54IwgtNeVcaDQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 708861,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:34:49.461Z",
+      "updatedAt": "2026-12-16T08:34:49.461Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T08:34:38.848Z"
+  "updatedAt": "2026-12-16T08:34:49.583Z"
 }
