@@ -4,7 +4,7 @@ CREATE TABLE Customers (
     revenue INT
 );
 
-INSERT INTO Customer (customer_id, year, revenue)
+INSERT INTO Customers (customer_id, year, revenue)
 VALUES
 (1, 2018, 50),
 (1, 2021, 30),
@@ -15,4 +15,4 @@ VALUES
 (4, 2021, 20);
 
 -- Kiểm tra dữ liệu
-SELECT * FROM Customer;
+SELECT * FROM Customers;
