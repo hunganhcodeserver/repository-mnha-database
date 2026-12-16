@@ -152,8 +152,25 @@
       ],
       "createdAt": "2026-12-16T08:35:00.200Z",
       "updatedAt": "2026-12-16T08:35:00.200Z"
+    },
+    "ĐA HÌNH - TRỰU TƯỢNG.pdf": {
+      "name": "ĐA HÌNH - TRỰU TƯỢNG.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 874186,
+      "id": "51f221324c183945064000c5f4de9e7a",
+      "key": "TU5IQUVOQzEBffCzMM+PCg3pvyMLJ4BcGAAAACAiSDFTQ6qofg1EOo/e0I5Tmab6Y2gVrfjwP1VB/2LEwdqLDGVjvzkcbp6jqGbHFh4gxEVJIxEpmoDP7vs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 874186,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:35:12.456Z",
+      "updatedAt": "2026-12-16T08:35:12.456Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T08:35:00.292Z"
+  "updatedAt": "2026-12-16T08:35:12.566Z"
 }
