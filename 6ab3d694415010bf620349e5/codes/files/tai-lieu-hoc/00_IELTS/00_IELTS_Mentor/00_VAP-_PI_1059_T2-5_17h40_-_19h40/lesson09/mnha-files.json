@@ -60,8 +60,25 @@
       ],
       "createdAt": "2026-12-16T03:55:24.308Z",
       "updatedAt": "2026-12-16T03:55:24.308Z"
+    },
+    "00_ly_thuyet_must_have_to.pdf": {
+      "name": "00_ly_thuyet_must_have_to.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 47682,
+      "id": "5dd4fb14a0020213f218e396fd9c6195",
+      "key": "TU5IQUVOQzEBBqr/J1SK6vIcQiWuKmOvYgAAACCaJgFkVJfnRMJcDvG1Xq2lpvaQfxEVaz6TyYUrLnD516N4j2rM0yKGU7p2zgp4ozKi6CazS77j7Y7XnQM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 47682,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T03:58:17.094Z",
+      "updatedAt": "2026-12-16T03:58:17.094Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T03:55:24.411Z"
+  "updatedAt": "2026-12-16T03:58:17.197Z"
 }
