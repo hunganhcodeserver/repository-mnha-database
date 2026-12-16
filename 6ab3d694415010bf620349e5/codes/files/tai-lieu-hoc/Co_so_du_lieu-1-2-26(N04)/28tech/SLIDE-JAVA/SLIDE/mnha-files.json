@@ -271,8 +271,25 @@
       ],
       "createdAt": "2026-12-16T08:36:21.581Z",
       "updatedAt": "2026-12-16T08:36:21.581Z"
+    },
+    "MẢNG MỘT CHIỀU.pdf": {
+      "name": "MẢNG MỘT CHIỀU.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 666312,
+      "id": "6109d10c56892d20c4b88029edc5d85f",
+      "key": "TU5IQUVOQzEBhQdWu63gSWm6qu6ntTDbSQAAACBLHl5MSHMPxN8puQg1YT+gps0BOacNxQgD5lG/aKD7I40Gk2Q09icjEGELGWkfs8Cg/GhognuGAdUjv+U=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 666312,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:36:32.593Z",
+      "updatedAt": "2026-12-16T08:36:32.593Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T08:36:21.664Z"
+  "updatedAt": "2026-12-16T08:36:32.704Z"
 }
