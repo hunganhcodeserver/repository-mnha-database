@@ -1,4 +1,44 @@
 
+-- =================================
+-- 1. XOA CAC BANG CU NEU CO
+-- =================================
+
+DROP TABLE IF EXISTS registrations;
+DROP TABLE IF EXISTS subjects;
+DROP TABLE IF EXISTS students;
+
+-- =================================
+-- 2. TAO BANG STUDENTS
+-- =================================
+
+CREATE TABLE students (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name VARCHAR(255)
+);
+
+-- =================================
+-- 3. TAO BANG SUBJECTS
+-- =================================
+
+CREATE TABLE subjects (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name VARCHAR(255),
+    credit INTEGER DEFAULT 3
+);
+
+-- =================================
+-- 4. TAO BANG REGISTRATIONS
+-- =================================
+
+CREATE TABLE registrations (
+    reg_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    student_id INTEGER,
+    subject_id INTEGER,
+    FOREIGN KEY (student_id) REFERENCES students(id),
+    FOREIGN KEY (subject_id) REFERENCES subjects(id)
+);
+
+
 -- ==========================================
 -- 1. THEM 30 SINH VIEN
 -- ==========================================
