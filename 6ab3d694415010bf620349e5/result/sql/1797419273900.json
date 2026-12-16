@@ -1,0 +1,597 @@
+{
+  "timestamp": 1797419273900,
+  "lang": "sql",
+  "file": "test123.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech",
+  "source": "\n-- ==========================================\n-- 1. TAO DATABASE\n-- ==========================================\n\nCREATE DATABASE IF NOT EXISTS test123\nCHARACTER SET utf8mb4\nCOLLATE utf8mb4_unicode_ci;\n\nUSE test123;\n\n-- ==========================================\n-- 2. CAU HINH MYSQL\n-- ==========================================\n\nSET FOREIGN_KEY_CHECKS = 0;\nSET UNIQUE_CHECKS = 0;\n\n-- ==========================================\n-- 3. XOA CAC BANG CU NEU DA TON TAI\n-- ==========================================\n\nDROP TABLE IF EXISTS `messages`;\nDROP TABLE IF EXISTS `product_images`;\nDROP TABLE IF EXISTS `products`;\nDROP TABLE IF EXISTS `users`;\nDROP TABLE IF EXISTS `categories`;\n\n-- ==========================================\n-- 4. TAO BANG CATEGORIES\n-- ==========================================\n\nCREATE TABLE `categories` (\n    `id` int NOT NULL AUTO_INCREMENT,\n    `categoryName` varchar(50) NOT NULL,\n    PRIMARY KEY (`id`)\n) ENGINE=InnoDB\nDEFAULT CHARSET=utf8mb4\nCOLLATE=utf8mb4_0900_ai_ci;\n\n-- ==========================================\n-- 5. TAO BANG USERS\n-- ==========================================\n\nCREATE TABLE `users` (\n    `id` int NOT NULL AUTO_INCREMENT,\n    `username` varchar(255) NOT NULL,\n    `password` varchar(255) NOT NULL,\n    `first_name` varchar(50) DEFAULT NULL,\n    `last_name` varchar(50) DEFAULT NULL,\n    `date_of_birth` date DEFAULT NULL,\n    `created_at` datetime DEFAULT CURRENT_TIMESTAMP,\n    PRIMARY KEY (`id`),\n    UNIQUE KEY `username` (`username`)\n) ENGINE=InnoDB\nDEFAULT CHARSET=utf8mb4\nCOLLATE=utf8mb4_0900_ai_ci;\n\n-- ==========================================\n-- 6. TAO BANG PRODUCTS\n-- ==========================================\n\nCREATE TABLE `products` (\n    `id` int NOT NULL AUTO_INCREMENT,\n    `product_name` varchar(40) NOT NULL,\n    `description` text,\n    `category_id` int DEFAULT NULL,\n    `unit_price` decimal(10,2) NOT NULL,\n    `units_in_stock` smallint DEFAULT NULL,\n    `created_at` datetime DEFAULT CURRENT_TIMESTAMP,\n    PRIMARY KEY (`id`),\n    KEY `category_id` (`category_id`),\n    CONSTRAINT `products_ibfk_1`\n        FOREIGN KEY (`category_id`)\n        REFERENCES `categories` (`id`)\n) ENGINE=InnoDB\nDEFAULT CHARSET=utf8mb4\nCOLLATE=utf8mb4_0900_ai_ci;\n\n-- ==========================================\n-- 7. TAO BANG PRODUCT_IMAGES\n-- ==========================================\n\nCREATE TABLE `product_images` (\n    `id` int NOT NULL AUTO_INCREMENT,\n    `url_path` varchar(255) NOT NULL,\n    `product_id` int DEFAULT NULL,\n    `created_at` datetime DEFAULT CURRENT_TIMESTAMP,\n    PRIMARY KEY (`id`),\n    KEY `product_id` (`product_id`),\n    CONSTRAINT `product_images_ibfk_1`\n        FOREIGN KEY (`product_id`)\n        REFERENCES `products` (`id`)\n) ENGINE=InnoDB\nDEFAULT CHARSET=utf8mb4\nCOLLATE=utf8mb4_0900_ai_ci;\n\n-- ==========================================\n-- 8. TAO BANG MESSAGES\n-- ==========================================\n\nCREATE TABLE `messages` (\n    `id` int NOT NULL AUTO_INCREMENT,\n    `source_user` int DEFAULT NULL,\n    `content` text NOT NULL,\n    `created_at` datetime DEFAULT CURRENT_TIMESTAMP,\n    PRIMARY KEY (`id`),\n    KEY `source_user` (`source_user`),\n    CONSTRAINT `messages_ibfk_1`\n        FOREIGN KEY (`source_user`)\n        REFERENCES `users` (`id`)\n) ENGINE=InnoDB\nDEFAULT CHARSET=utf8mb4\nCOLLATE=utf8mb4_0900_ai_ci;\n\n-- ==========================================\n-- 9. THEM DU LIEU CATEGORIES\n-- ==========================================\n\nINSERT INTO `categories` VALUES\n(1,'Điện thoại'),\n(2,'Laptop'),\n(3,'Máy tính bảng'),\n(4,'Tai nghe'),\n(5,'Phụ kiện');\n\n-- ==========================================\n-- 10. THEM DU LIEU USERS\n-- ==========================================\n\nINSERT INTO `users` VALUES\n(1,'user1','$2a$12$1Dl8pU9T/P3QGYoNnA9fKebpvFG4Eib/c7sQrBGjEz6XHmEoYBs/6','Nguyễn','Văn A','1990-01-15','2025-05-14 20:54:08'),\n(2,'user2','$2a$12$OY23pP9nJX5Wk1g4S2C4NeXpfJNuwZKt6P/XnMl/iq38L0XiQHI0.','Trần','Thị B','1992-05-20','2025-05-14 20:54:08'),\n(3,'user3','$2a$12$0kvNlBx4/uG9IhOZ.JGuzOc3v.e8vUZ6n7LBhSsvNRFqGz/67WECO','Lê','Hoàng C','1988-11-10','2025-05-14 20:54:08'),\n(4,'user4','$2b$12$/NKB5xAkQhBX6yjKbsk/.OEow0fMV7Nn5kKFIzzx2qaZDMXlS37Si','Vinh','Bui','2001-11-11','2025-05-15 00:13:51'),\n(5,'namnv','123456','Nam','Nguyen Van','2001-11-11','2025-05-15 00:13:51');\n\n-- ==========================================\n-- 11. THEM DU LIEU PRODUCTS\n-- ==========================================\n\nINSERT INTO `products` VALUES\n(1,'iPhone 15 Pro','Điện thoại iPhone 15 Pro với chip A17 Pro và camera 48MP',1,28990000.00,50,'2025-05-14 20:54:08'),\n(2,'Samsung Galaxy S24','Điện thoại Samsung Galaxy S24 với chip Snapdragon 8 Gen 3',1,22990000.00,60,'2025-05-14 20:54:08'),\n(3,'Xiaomi 14','Điện thoại Xiaomi 14 với chip Snapdragon 8 Gen 3',1,18990000.00,70,'2025-05-14 20:54:08'),\n(4,'OPPO Find X7','Điện thoại OPPO Find X7 với chip Dimensity 9300',1,21990000.00,45,'2025-05-14 20:54:08'),\n(5,'Google Pixel 8 Pro','Điện thoại Google Pixel 8 Pro với chip Tensor G3',1,23990000.00,30,'2025-05-14 20:54:08'),\n(6,'Vivo X100 Pro','Điện thoại Vivo X100 Pro với chip Dimensity 9300',1,19990000.00,55,'2025-05-14 20:54:08'),\n(7,'MacBook Pro M3','Laptop MacBook Pro với chip M3 và màn hình Liquid Retina XDR',2,45990000.00,20,'2025-05-14 20:54:08'),\n(8,'Dell XPS 13','Laptop Dell XPS 13 với Intel Core i7 thế hệ 13',2,35990000.00,25,'2025-05-14 20:54:08'),\n(9,'Lenovo ThinkPad X1 Carbon','Laptop Lenovo ThinkPad X1 Carbon thế hệ 11',2,38990000.00,15,'2025-05-14 20:54:08'),\n(10,'HP Spectre x360','Laptop HP Spectre x360 với Intel Evo',2,32990000.00,18,'2025-05-14 20:54:08'),\n(11,'Asus ROG Zephyrus G14','Laptop gaming Asus ROG Zephyrus G14 với AMD Ryzen 9',2,39990000.00,22,'2025-05-14 20:54:08'),\n(12,'Acer Swift 5','Laptop Acer Swift 5 với Intel Core i7 thế hệ 13',2,29990000.00,30,'2025-05-14 20:54:08'),\n(13,'iPad Pro M2','Máy tính bảng iPad Pro với chip M2 và màn hình Liquid Retina XDR',3,25990000.00,40,'2025-05-14 20:54:08'),\n(14,'Samsung Galaxy Tab S9 Ultra','Máy tính bảng Samsung Galaxy Tab S9 Ultra với S Pen',3,23990000.00,35,'2025-05-14 20:54:08'),\n(15,'Xiaomi Pad 6 Pro','Máy tính bảng Xiaomi Pad 6 Pro với chip Snapdragon 8+ Gen 1',3,12990000.00,45,'2025-05-14 20:54:08'),\n(16,'Lenovo Tab P12 Pro','Máy tính bảng Lenovo Tab P12 Pro với màn hình AMOLED 12.6 inch',3,14990000.00,25,'2025-05-14 20:54:08'),\n(17,'Microsoft Surface Pro 9','Máy tính bảng Microsoft Surface Pro 9 với Intel Core i7',3,27990000.00,20,'2025-05-14 20:54:08'),\n(18,'OPPO Pad 2','Máy tính bảng OPPO Pad 2 với chip Dimensity 9000',3,11990000.00,38,'2025-05-14 20:54:08'),\n(19,'AirPods Pro 2','Tai nghe AirPods Pro 2 với khả năng chống ồn chủ động',4,5990000.00,100,'2025-05-14 20:54:08'),\n(20,'Samsung Galaxy Buds3 Pro','Tai nghe Samsung Galaxy Buds3 Pro với âm thanh 360',4,4990000.00,110,'2025-05-14 20:54:08'),\n(21,'Sony WH-1000XM5','Tai nghe chụp tai Sony WH-1000XM5 với LDAC',4,8490000.00,75,'2025-05-14 20:54:08'),\n(22,'Bose QuietComfort Ultra','Tai nghe chụp tai Bose QuietComfort Ultra với khả năng chống ồn hàng đầu',4,9990000.00,60,'2025-05-14 20:54:08'),\n(23,'JBL Tour One M2','Tai nghe chụp tai JBL Tour One M2 với Hi-Res Audio',4,7490000.00,80,'2025-05-14 20:54:08'),\n(24,'Sennheiser Momentum 4','Tai nghe chụp tai Sennheiser Momentum 4 với thời lượng pin 60 giờ',4,8190000.00,65,'2025-05-14 20:54:08'),\n(25,'Sạc Apple 20W','Bộ sạc Apple 20W chuẩn USB-C',5,590000.00,200,'2025-05-14 20:54:08'),\n(26,'Sạc Samsung 45W','Bộ sạc Samsung 45W chuẩn USB-C cho điện thoại và máy tính bảng',5,790000.00,180,'2025-05-14 20:54:08'),\n(27,'Pin sạc dự phòng Anker PowerCore','Pin sạc dự phòng Anker PowerCore 20000mAh',5,1190000.00,150,'2025-05-14 20:54:08'),\n(28,'Ốp lưng iPhone 15 Pro','Ốp lưng silicone cho iPhone 15 Pro',5,290000.00,250,'2025-05-14 20:54:08'),\n(29,'Kính cường lực Galaxy S24','Kính cường lực Galaxy S24 chống xước và chống va đập',5,190000.00,300,'2025-05-14 20:54:08'),\n(30,'Dock sạc không dây Belkin','Dock sạc không dây Belkin 15W cho điện thoại và tai nghe',5,890000.00,120,'2025-05-14 20:54:08');\n\n-- ==========================================\n-- 12. THEM DU LIEU PRODUCT_IMAGES\n-- ==========================================\n\nINSERT INTO `product_images` VALUES\n(1,'/images/iphone15pro_1.jpg',1,'2025-05-14 20:54:08'),\n(2,'/images/iphone15pro_2.jpg',1,'2025-05-14 20:54:08'),\n(3,'/images/galaxys24_1.jpg',2,'2025-05-14 20:54:08'),\n(4,'/images/galaxys24_2.jpg',2,'2025-05-14 20:54:08'),\n(5,'/images/xiaomi14_1.jpg',3,'2025-05-14 20:54:08'),\n(6,'/images/macbookprom3_1.jpg',7,'2025-05-14 20:54:08'),\n(7,'/images/macbookprom3_2.jpg',7,'2025-05-14 20:54:08'),\n(8,'/images/dellxps13_1.jpg',8,'2025-05-14 20:54:08'),\n(9,'/images/ipadprom2_1.jpg',13,'2025-05-14 20:54:08'),\n(10,'/images/galaxytabs9ultra_1.jpg',14,'2025-05-14 20:54:08'),\n(11,'/images/airpodspro2_1.jpg',19,'2025-05-14 20:54:08'),\n(12,'/images/sonyxm5_1.jpg',21,'2025-05-14 20:54:08'),\n(13,'/images/applecharger_1.jpg',25,'2025-05-14 20:54:08'),\n(14,'/images/ankerpowercore_1.jpg',27,'2025-05-14 20:54:08'),\n(15,'/images/iphonecase_1.jpg',28,'2025-05-14 20:54:08');\n\n-- ==========================================\n-- 13. THEM DU LIEU MESSAGES\n-- ==========================================\n\nINSERT INTO `messages` VALUES\n(1,1,'Xin chào, tôi cần tư vấn về sản phẩm iPhone 15 Pro','2025-05-11 20:54:08'),\n(2,2,'Chúng tôi đã có sản phẩm iPhone 15 Pro, bạn cần tư vấn cụ thể về vấn đề gì?','2025-05-11 20:54:08'),\n(3,1,'Tôi muốn biết sự khác biệt giữa phiên bản 128GB và 256GB','2025-05-11 20:54:08'),\n(4,2,'Phiên bản 256GB sẽ cho bạn nhiều không gian lưu trữ hơn, phù hợp nếu bạn quay video 4K nhiều','2025-05-11 20:54:08'),\n(5,3,'Tôi đang tìm mua một chiếc laptop để làm đồ họa, bạn có thể tư vấn mẫu nào tốt không?','2025-05-12 20:54:08'),\n(6,1,'MacBook Pro M3 là lựa chọn tốt cho công việc đồ họa với hiệu năng GPU mạnh mẽ','2025-05-12 20:54:08'),\n(7,3,'Cảm ơn bạn, mức giá của MacBook Pro M3 hiện tại là bao nhiêu?','2025-05-12 20:54:08'),\n(8,1,'Hiện tại giá của MacBook Pro M3 là 45.990.000đ cho phiên bản 14 inch','2025-05-12 20:54:08'),\n(9,2,'Tôi có thể mua Galaxy Tab S9 Ultra ở đâu?','2025-05-13 20:54:08'),\n(10,3,'Bạn có thể mua Galaxy Tab S9 Ultra tại cửa hàng chính hãng Samsung hoặc đặt online','2025-05-13 20:54:08'),\n(11,4,'hello','2025-05-15 00:37:42'),\n(12,4,'aaaa','2025-05-15 00:38:12');\n\n-- ==========================================\n-- 14. KHOI PHUC CAU HINH MYSQL\n-- ==========================================\n\nSET FOREIGN_KEY_CHECKS = 1;\nSET UNIQUE_CHECKS = 1;\n\n-- ==========================================\n-- 15. KIEM TRA DU LIEU\n-- ==========================================\n\nSELECT * FROM categories;\nSELECT * FROM users;\nSELECT * FROM products;\nSELECT * FROM product_images;\nSELECT * FROM messages;\n\n-- DEM SO LUONG BAN GHI\nSELECT 'categories' AS table_name, COUNT(*) AS total FROM categories\nUNION ALL\nSELECT 'users', COUNT(*) FROM users\nUNION ALL\nSELECT 'products', COUNT(*) FROM products\nUNION ALL\nSELECT 'product_images', COUNT(*) FROM product_images\nUNION ALL\nSELECT 'messages', COUNT(*) FROM messages;\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "id | categoryName\n1 | Điện thoại\n2 | Laptop\n3 | Máy tính bảng\n4 | Tai nghe\n5 | Phụ kiện\nid | username | password | first_name | last_name | date_of_birth | created_at\n1 | user1 | $2a$12$1Dl8pU9T/P3QGYoNnA9fKebpvFG4Eib/c7sQrBGjEz6XHmEoYBs/6 | Nguyễn | Văn A | 1990-01-15 | 2025-05-14 20:54:08\n2 | user2 | $2a$12$OY23pP9nJX5Wk1g4S2C4NeXpfJNuwZKt6P/XnMl/iq38L0XiQHI0. | Trần | Thị B | 1992-05-20 | 2025-05-14 20:54:08\n3 | user3 | $2a$12$0kvNlBx4/uG9IhOZ.JGuzOc3v.e8vUZ6n7LBhSsvNRFqGz/67WECO | Lê | Hoàng C | 1988-11-10 | 2025-05-14 20:54:08\n4 | user4 | $2b$12$/NKB5xAkQhBX6yjKbsk/.OEow0fMV7Nn5kKFIzzx2qaZDMXlS37Si | Vinh | Bui | 2001-11-11 | 2025-05-15 00:13:51\n5 | namnv | 123456 | Nam | Nguyen Van | 2001-11-11 | 2025-05-15 00:13:51\nid | product_name | description | category_id | unit_price | units_in_stock | created_at\n1 | iPhone 15 Pro | Điện thoại iPhone 15 Pro với chip A17 Pro và camera 48MP | 1 | 28990000 | 50 | 2025-05-14 20:54:08\n2 | Samsung Galaxy S24 | Điện thoại Samsung Galaxy S24 với chip Snapdragon 8 Gen 3 | 1 | 22990000 | 60 | 2025-05-14 20:54:08\n3 | Xiaomi 14 | Điện thoại Xiaomi 14 với chip Snapdragon 8 Gen 3 | 1 | 18990000 | 70 | 2025-05-14 20:54:08\n4 | OPPO Find X7 | Điện thoại OPPO Find X7 với chip Dimensity 9300 | 1 | 21990000 | 45 | 2025-05-14 20:54:08\n5 | Google Pixel 8 Pro | Điện thoại Google Pixel 8 Pro với chip Tensor G3 | 1 | 23990000 | 30 | 2025-05-14 20:54:08\n6 | Vivo X100 Pro | Điện thoại Vivo X100 Pro với chip Dimensity 9300 | 1 | 19990000 | 55 | 2025-05-14 20:54:08\n7 | MacBook Pro M3 | Laptop MacBook Pro với chip M3 và màn hình Liquid Retina XDR | 2 | 45990000 | 20 | 2025-05-14 20:54:08\n8 | Dell XPS 13 | Laptop Dell XPS 13 với Intel Core i7 thế hệ 13 | 2 | 35990000 | 25 | 2025-05-14 20:54:08\n9 | Lenovo ThinkPad X1 Carbon | Laptop Lenovo ThinkPad X1 Carbon thế hệ 11 | 2 | 38990000 | 15 | 2025-05-14 20:54:08\n10 | HP Spectre x360 | Laptop HP Spectre x360 với Intel Evo | 2 | 32990000 | 18 | 2025-05-14 20:54:08\n11 | Asus ROG Zephyrus G14 | Laptop gaming Asus ROG Zephyrus G14 với AMD Ryzen 9 | 2 | 39990000 | 22 | 2025-05-14 20:54:08\n12 | Acer Swift 5 | Laptop Acer Swift 5 với Intel Core i7 thế hệ 13 | 2 | 29990000 | 30 | 2025-05-14 20:54:08\n13 | iPad Pro M2 | Máy tính bảng iPad Pro với chip M2 và màn hình Liquid Retina XDR | 3 | 25990000 | 40 | 2025-05-14 20:54:08\n14 | Samsung Galaxy Tab S9 Ultra | Máy tính bảng Samsung Galaxy Tab S9 Ultra với S Pen | 3 | 23990000 | 35 | 2025-05-14 20:54:08\n15 | Xiaomi Pad 6 Pro | Máy tính bảng Xiaomi Pad 6 Pro với chip Snapdragon 8+ Gen 1 | 3 | 12990000 | 45 | 2025-05-14 20:54:08\n16 | Lenovo Tab P12 Pro | Máy tính bảng Lenovo Tab P12 Pro với màn hình AMOLED 12.6 inch | 3 | 14990000 | 25 | 2025-05-14 20:54:08\n17 | Microsoft Surface Pro 9 | Máy tính bảng Microsoft Surface Pro 9 với Intel Core i7 | 3 | 27990000 | 20 | 2025-05-14 20:54:08\n18 | OPPO Pad 2 | Máy tính bảng OPPO Pad 2 với chip Dimensity 9000 | 3 | 11990000 | 38 | 2025-05-14 20:54:08\n19 | AirPods Pro 2 | Tai nghe AirPods Pro 2 với khả năng chống ồn chủ động | 4 | 5990000 | 100 | 2025-05-14 20:54:08\n20 | Samsung Galaxy Buds3 Pro | Tai nghe Samsung Galaxy Buds3 Pro với âm thanh 360 | 4 | 4990000 | 110 | 2025-05-14 20:54:08\n21 | Sony WH-1000XM5 | Tai nghe chụp tai Sony WH-1000XM5 với LDAC | 4 | 8490000 | 75 | 2025-05-14 20:54:08\n22 | Bose QuietComfort Ultra | Tai nghe chụp tai Bose QuietComfort Ultra với khả năng chống ồn hàng đầu | 4 | 9990000 | 60 | 2025-05-14 20:54:08\n23 | JBL Tour One M2 | Tai nghe chụp tai JBL Tour One M2 với Hi-Res Audio | 4 | 7490000 | 80 | 2025-05-14 20:54:08\n24 | Sennheiser Momentum 4 | Tai nghe chụp tai Sennheiser Momentum 4 với thời lượng pin 60 giờ | 4 | 8190000 | 65 | 2025-05-14 20:54:08\n25 | Sạc Apple 20W | Bộ sạc Apple 20W chuẩn USB-C | 5 | 590000 | 200 | 2025-05-14 20:54:08\n26 | Sạc Samsung 45W | Bộ sạc Samsung 45W chuẩn USB-C cho điện thoại và máy tính bảng | 5 | 790000 | 180 | 2025-05-14 20:54:08\n27 | Pin sạc dự phòng Anker PowerCore | Pin sạc dự phòng Anker PowerCore 20000mAh | 5 | 1190000 | 150 | 2025-05-14 20:54:08\n28 | Ốp lưng iPhone 15 Pro | Ốp lưng silicone cho iPhone 15 Pro | 5 | 290000 | 250 | 2025-05-14 20:54:08\n29 | Kính cường lực Galaxy S24 | Kính cường lực Galaxy S24 chống xước và chống va đập | 5 | 190000 | 300 | 2025-05-14 20:54:08\n30 | Dock sạc không dây Belkin | Dock sạc không dây Belkin 15W cho điện thoại và tai nghe | 5 | 890000 | 120 | 2025-05-14 20:54:08\nid | url_path | product_id | created_at\n1 | /images/iphone15pro_1.jpg | 1 | 2025-05-14 20:54:08\n2 | /images/iphone15pro_2.jpg | 1 | 2025-05-14 20:54:08\n3 | /images/galaxys24_1.jpg | 2 | 2025-05-14 20:54:08\n4 | /images/galaxys24_2.jpg | 2 | 2025-05-14 20:54:08\n5 | /images/xiaomi14_1.jpg | 3 | 2025-05-14 20:54:08\n6 | /images/macbookprom3_1.jpg | 7 | 2025-05-14 20:54:08\n7 | /images/macbookprom3_2.jpg | 7 | 2025-05-14 20:54:08\n8 | /images/dellxps13_1.jpg | 8 | 2025-05-14 20:54:08\n9 | /images/ipadprom2_1.jpg | 13 | 2025-05-14 20:54:08\n10 | /images/galaxytabs9ultra_1.jpg | 14 | 2025-05-14 20:54:08\n11 | /images/airpodspro2_1.jpg | 19 | 2025-05-14 20:54:08\n12 | /images/sonyxm5_1.jpg | 21 | 2025-05-14 20:54:08\n13 | /images/applecharger_1.jpg | 25 | 2025-05-14 20:54:08\n14 | /images/ankerpowercore_1.jpg | 27 | 2025-05-14 20:54:08\n15 | /images/iphonecase_1.jpg | 28 | 2025-05-14 20:54:08\nid | source_user | content | created_at\n1 | 1 | Xin chào, tôi cần tư vấn về sản phẩm iPhone 15 Pro | 2025-05-11 20:54:08\n2 | 2 | Chúng tôi đã có sản phẩm iPhone 15 Pro, bạn cần tư vấn cụ thể về vấn đề gì? | 2025-05-11 20:54:08\n3 | 1 | Tôi muốn biết sự khác biệt giữa phiên bản 128GB và 256GB | 2025-05-11 20:54:08\n4 | 2 | Phiên bản 256GB sẽ cho bạn nhiều không gian lưu trữ hơn, phù hợp nếu bạn quay video 4K nhiều | 2025-05-11 20:54:08\n5 | 3 | Tôi đang tìm mua một chiếc laptop để làm đồ họa, bạn có thể tư vấn mẫu nào tốt không? | 2025-05-12 20:54:08\n6 | 1 | MacBook Pro M3 là lựa chọn tốt cho công việc đồ họa với hiệu năng GPU mạnh mẽ | 2025-05-12 20:54:08\n7 | 3 | Cảm ơn bạn, mức giá của MacBook Pro M3 hiện tại là bao nhiêu? | 2025-05-12 20:54:08\n8 | 1 | Hiện tại giá của MacBook Pro M3 là 45.990.000đ cho phiên bản 14 inch | 2025-05-12 20:54:08\n9 | 2 | Tôi có thể mua Galaxy Tab S9 Ultra ở đâu? | 2025-05-13 20:54:08\n10 | 3 | Bạn có thể mua Galaxy Tab S9 Ultra tại cửa hàng chính hãng Samsung hoặc đặt online | 2025-05-13 20:54:08\n11 | 4 | hello | 2025-05-15 00:37:42\n12 | 4 | aaaa | 2025-05-15 00:38:12\ntable_name | total\ncategories | 5\nusers | 5\nproducts | 30\nproduct_images | 15\nmessages | 12\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T11:07:53.900Z",
+  "tables": [
+    {
+      "columns": [
+        "id",
+        "categoryName"
+      ],
+      "values": [
+        [
+          1,
+          "Điện thoại"
+        ],
+        [
+          2,
+          "Laptop"
+        ],
+        [
+          3,
+          "Máy tính bảng"
+        ],
+        [
+          4,
+          "Tai nghe"
+        ],
+        [
+          5,
+          "Phụ kiện"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "id",
+        "username",
+        "password",
+        "first_name",
+        "last_name",
+        "date_of_birth",
+        "created_at"
+      ],
+      "values": [
+        [
+          1,
+          "user1",
+          "$2a$12$1Dl8pU9T/P3QGYoNnA9fKebpvFG4Eib/c7sQrBGjEz6XHmEoYBs/6",
+          "Nguyễn",
+          "Văn A",
+          "1990-01-15",
+          "2025-05-14 20:54:08"
+        ],
+        [
+          2,
+          "user2",
+          "$2a$12$OY23pP9nJX5Wk1g4S2C4NeXpfJNuwZKt6P/XnMl/iq38L0XiQHI0.",
+          "Trần",
+          "Thị B",
+          "1992-05-20",
+          "2025-05-14 20:54:08"
+        ],
+        [
+          3,
+          "user3",
+          "$2a$12$0kvNlBx4/uG9IhOZ.JGuzOc3v.e8vUZ6n7LBhSsvNRFqGz/67WECO",
+          "Lê",
+          "Hoàng C",
+          "1988-11-10",
+          "2025-05-14 20:54:08"
+        ],
+        [
+          4,
+          "user4",
+          "$2b$12$/NKB5xAkQhBX6yjKbsk/.OEow0fMV7Nn5kKFIzzx2qaZDMXlS37Si",
+          "Vinh",
+          "Bui",
+          "2001-11-11",
+          "2025-05-15 00:13:51"
+        ],
+        [
+          5,
+          "namnv",
+          "123456",
+          "Nam",
+          "Nguyen Van",
+          "2001-11-11",
+          "2025-05-15 00:13:51"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "id",
+        "product_name",
+        "description",
+        "category_id",
+        "unit_price",
+        "units_in_stock",
+        "created_at"
+      ],
+      "values": [
+        [
+          1,
+          "iPhone 15 Pro",
+          "Điện thoại iPhone 15 Pro với chip A17 Pro và camera 48MP",
+          1,
+          28990000,
+          50,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          2,
+          "Samsung Galaxy S24",
+          "Điện thoại Samsung Galaxy S24 với chip Snapdragon 8 Gen 3",
+          1,
+          22990000,
+          60,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          3,
+          "Xiaomi 14",
+          "Điện thoại Xiaomi 14 với chip Snapdragon 8 Gen 3",
+          1,
+          18990000,
+          70,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          4,
+          "OPPO Find X7",
+          "Điện thoại OPPO Find X7 với chip Dimensity 9300",
+          1,
+          21990000,
+          45,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          5,
+          "Google Pixel 8 Pro",
+          "Điện thoại Google Pixel 8 Pro với chip Tensor G3",
+          1,
+          23990000,
+          30,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          6,
+          "Vivo X100 Pro",
+          "Điện thoại Vivo X100 Pro với chip Dimensity 9300",
+          1,
+          19990000,
+          55,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          7,
+          "MacBook Pro M3",
+          "Laptop MacBook Pro với chip M3 và màn hình Liquid Retina XDR",
+          2,
+          45990000,
+          20,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          8,
+          "Dell XPS 13",
+          "Laptop Dell XPS 13 với Intel Core i7 thế hệ 13",
+          2,
+          35990000,
+          25,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          9,
+          "Lenovo ThinkPad X1 Carbon",
+          "Laptop Lenovo ThinkPad X1 Carbon thế hệ 11",
+          2,
+          38990000,
+          15,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          10,
+          "HP Spectre x360",
+          "Laptop HP Spectre x360 với Intel Evo",
+          2,
+          32990000,
+          18,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          11,
+          "Asus ROG Zephyrus G14",
+          "Laptop gaming Asus ROG Zephyrus G14 với AMD Ryzen 9",
+          2,
+          39990000,
+          22,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          12,
+          "Acer Swift 5",
+          "Laptop Acer Swift 5 với Intel Core i7 thế hệ 13",
+          2,
+          29990000,
+          30,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          13,
+          "iPad Pro M2",
+          "Máy tính bảng iPad Pro với chip M2 và màn hình Liquid Retina XDR",
+          3,
+          25990000,
+          40,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          14,
+          "Samsung Galaxy Tab S9 Ultra",
+          "Máy tính bảng Samsung Galaxy Tab S9 Ultra với S Pen",
+          3,
+          23990000,
+          35,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          15,
+          "Xiaomi Pad 6 Pro",
+          "Máy tính bảng Xiaomi Pad 6 Pro với chip Snapdragon 8+ Gen 1",
+          3,
+          12990000,
+          45,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          16,
+          "Lenovo Tab P12 Pro",
+          "Máy tính bảng Lenovo Tab P12 Pro với màn hình AMOLED 12.6 inch",
+          3,
+          14990000,
+          25,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          17,
+          "Microsoft Surface Pro 9",
+          "Máy tính bảng Microsoft Surface Pro 9 với Intel Core i7",
+          3,
+          27990000,
+          20,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          18,
+          "OPPO Pad 2",
+          "Máy tính bảng OPPO Pad 2 với chip Dimensity 9000",
+          3,
+          11990000,
+          38,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          19,
+          "AirPods Pro 2",
+          "Tai nghe AirPods Pro 2 với khả năng chống ồn chủ động",
+          4,
+          5990000,
+          100,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          20,
+          "Samsung Galaxy Buds3 Pro",
+          "Tai nghe Samsung Galaxy Buds3 Pro với âm thanh 360",
+          4,
+          4990000,
+          110,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          21,
+          "Sony WH-1000XM5",
+          "Tai nghe chụp tai Sony WH-1000XM5 với LDAC",
+          4,
+          8490000,
+          75,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          22,
+          "Bose QuietComfort Ultra",
+          "Tai nghe chụp tai Bose QuietComfort Ultra với khả năng chống ồn hàng đầu",
+          4,
+          9990000,
+          60,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          23,
+          "JBL Tour One M2",
+          "Tai nghe chụp tai JBL Tour One M2 với Hi-Res Audio",
+          4,
+          7490000,
+          80,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          24,
+          "Sennheiser Momentum 4",
+          "Tai nghe chụp tai Sennheiser Momentum 4 với thời lượng pin 60 giờ",
+          4,
+          8190000,
+          65,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          25,
+          "Sạc Apple 20W",
+          "Bộ sạc Apple 20W chuẩn USB-C",
+          5,
+          590000,
+          200,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          26,
+          "Sạc Samsung 45W",
+          "Bộ sạc Samsung 45W chuẩn USB-C cho điện thoại và máy tính bảng",
+          5,
+          790000,
+          180,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          27,
+          "Pin sạc dự phòng Anker PowerCore",
+          "Pin sạc dự phòng Anker PowerCore 20000mAh",
+          5,
+          1190000,
+          150,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          28,
+          "Ốp lưng iPhone 15 Pro",
+          "Ốp lưng silicone cho iPhone 15 Pro",
+          5,
+          290000,
+          250,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          29,
+          "Kính cường lực Galaxy S24",
+          "Kính cường lực Galaxy S24 chống xước và chống va đập",
+          5,
+          190000,
+          300,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          30,
+          "Dock sạc không dây Belkin",
+          "Dock sạc không dây Belkin 15W cho điện thoại và tai nghe",
+          5,
+          890000,
+          120,
+          "2025-05-14 20:54:08"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "id",
+        "url_path",
+        "product_id",
+        "created_at"
+      ],
+      "values": [
+        [
+          1,
+          "/images/iphone15pro_1.jpg",
+          1,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          2,
+          "/images/iphone15pro_2.jpg",
+          1,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          3,
+          "/images/galaxys24_1.jpg",
+          2,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          4,
+          "/images/galaxys24_2.jpg",
+          2,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          5,
+          "/images/xiaomi14_1.jpg",
+          3,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          6,
+          "/images/macbookprom3_1.jpg",
+          7,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          7,
+          "/images/macbookprom3_2.jpg",
+          7,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          8,
+          "/images/dellxps13_1.jpg",
+          8,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          9,
+          "/images/ipadprom2_1.jpg",
+          13,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          10,
+          "/images/galaxytabs9ultra_1.jpg",
+          14,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          11,
+          "/images/airpodspro2_1.jpg",
+          19,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          12,
+          "/images/sonyxm5_1.jpg",
+          21,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          13,
+          "/images/applecharger_1.jpg",
+          25,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          14,
+          "/images/ankerpowercore_1.jpg",
+          27,
+          "2025-05-14 20:54:08"
+        ],
+        [
+          15,
+          "/images/iphonecase_1.jpg",
+          28,
+          "2025-05-14 20:54:08"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "id",
+        "source_user",
+        "content",
+        "created_at"
+      ],
+      "values": [
+        [
+          1,
+          1,
+          "Xin chào, tôi cần tư vấn về sản phẩm iPhone 15 Pro",
+          "2025-05-11 20:54:08"
+        ],
+        [
+          2,
+          2,
+          "Chúng tôi đã có sản phẩm iPhone 15 Pro, bạn cần tư vấn cụ thể về vấn đề gì?",
+          "2025-05-11 20:54:08"
+        ],
+        [
+          3,
+          1,
+          "Tôi muốn biết sự khác biệt giữa phiên bản 128GB và 256GB",
+          "2025-05-11 20:54:08"
+        ],
+        [
+          4,
+          2,
+          "Phiên bản 256GB sẽ cho bạn nhiều không gian lưu trữ hơn, phù hợp nếu bạn quay video 4K nhiều",
+          "2025-05-11 20:54:08"
+        ],
+        [
+          5,
+          3,
+          "Tôi đang tìm mua một chiếc laptop để làm đồ họa, bạn có thể tư vấn mẫu nào tốt không?",
+          "2025-05-12 20:54:08"
+        ],
+        [
+          6,
+          1,
+          "MacBook Pro M3 là lựa chọn tốt cho công việc đồ họa với hiệu năng GPU mạnh mẽ",
+          "2025-05-12 20:54:08"
+        ],
+        [
+          7,
+          3,
+          "Cảm ơn bạn, mức giá của MacBook Pro M3 hiện tại là bao nhiêu?",
+          "2025-05-12 20:54:08"
+        ],
+        [
+          8,
+          1,
+          "Hiện tại giá của MacBook Pro M3 là 45.990.000đ cho phiên bản 14 inch",
+          "2025-05-12 20:54:08"
+        ],
+        [
+          9,
+          2,
+          "Tôi có thể mua Galaxy Tab S9 Ultra ở đâu?",
+          "2025-05-13 20:54:08"
+        ],
+        [
+          10,
+          3,
+          "Bạn có thể mua Galaxy Tab S9 Ultra tại cửa hàng chính hãng Samsung hoặc đặt online",
+          "2025-05-13 20:54:08"
+        ],
+        [
+          11,
+          4,
+          "hello",
+          "2025-05-15 00:37:42"
+        ],
+        [
+          12,
+          4,
+          "aaaa",
+          "2025-05-15 00:38:12"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "table_name",
+        "total"
+      ],
+      "values": [
+        [
+          "categories",
+          5
+        ],
+        [
+          "users",
+          5
+        ],
+        [
+          "products",
+          30
+        ],
+        [
+          "product_images",
+          15
+        ],
+        [
+          "messages",
+          12
+        ]
+      ]
+    }
+  ],
+  "durationMs": 24.7
+}
