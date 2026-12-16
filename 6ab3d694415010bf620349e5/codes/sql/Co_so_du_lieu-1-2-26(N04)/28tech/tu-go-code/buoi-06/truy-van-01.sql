@@ -1,18 +1,17 @@
 
 -- =============================================
--- 1. XOA DATABASE CU NEU DA TON TAI
+-- 1. TAO DATABASE
 -- =============================================
 DROP DATABASE IF EXISTS csdl_28tech;
 
--- =============================================
--- 2. TAO DATABASE
--- =============================================
-CREATE DATABASE csdl_28tech;
+CREATE DATABASE csdl_28tech
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
 
 USE csdl_28tech;
 
 -- =============================================
--- 3. TAO BANG STUDENTS
+-- 2. TAO BANG STUDENTS
 -- =============================================
 CREATE TABLE students (
     id INT PRIMARY KEY,
@@ -24,7 +23,7 @@ CREATE TABLE students (
 );
 
 -- =============================================
--- 4. TAO BANG SUBJECTS
+-- 3. TAO BANG SUBJECTS
 -- =============================================
 CREATE TABLE subjects (
     id INT PRIMARY KEY,
@@ -33,7 +32,7 @@ CREATE TABLE subjects (
 );
 
 -- =============================================
--- 5. TAO BANG REGISTRATIONS
+-- 4. TAO BANG REGISTRATIONS
 -- =============================================
 CREATE TABLE registrations (
     student_id INT,
@@ -48,10 +47,9 @@ CREATE TABLE registrations (
 );
 
 -- =============================================
--- 6. THEM DU LIEU STUDENTS
+-- 5. INSERT STUDENTS
 -- =============================================
-INSERT INTO students (id, first_name, last_name, gpa, date_of_birth, gender)
-VALUES
+INSERT INTO students VALUES
 (1, 'An', 'Nguyen', 3.5, '2004-01-15', 1),
 (2, 'Binh', 'Tran', 3.2, '2004-05-20', 0),
 (3, 'Cuong', 'Le', 3.8, '2003-11-10', 1),
@@ -64,10 +62,9 @@ VALUES
 (10, 'Trang', 'Dang', 3.4, '2004-02-28', 0);
 
 -- =============================================
--- 7. THEM DU LIEU SUBJECTS
+-- 6. INSERT SUBJECTS
 -- =============================================
-INSERT INTO subjects (id, name, credits)
-VALUES
+INSERT INTO subjects VALUES
 (101, 'Database Systems', 3),
 (102, 'Data Structures', 4),
 (103, 'Programming Fundamentals', 3),
@@ -78,48 +75,36 @@ VALUES
 (108, 'Web Development', 2);
 
 -- =============================================
--- 8. THEM DU LIEU REGISTRATIONS
+-- 7. INSERT REGISTRATIONS
 -- =============================================
-INSERT INTO registrations (student_id, subject_id, term, access_time)
-VALUES
+INSERT INTO registrations VALUES
 (1, 101, '2026A', '2026-01-05 08:00:00'),
 (1, 102, '2026A', '2026-01-05 09:00:00'),
 (1, 103, '2026A', '2026-01-06 10:00:00'),
-
 (2, 101, '2026A', '2026-01-05 08:30:00'),
 (2, 104, '2026A', '2026-01-06 09:00:00'),
-
 (3, 102, '2026A', '2026-01-05 10:00:00'),
 (3, 105, '2026A', '2026-01-07 08:00:00'),
 (3, 106, '2026A', '2026-01-07 09:00:00'),
-
 (4, 103, '2026A', '2026-01-06 08:00:00'),
 (4, 107, '2026A', '2026-01-06 09:00:00'),
-
 (5, 101, '2026A', '2026-01-05 11:00:00'),
 (5, 108, '2026A', '2026-01-08 08:00:00'),
-
 (6, 104, '2026A', '2026-01-06 10:00:00'),
 (6, 105, '2026A', '2026-01-07 10:00:00'),
-
 (7, 103, '2026A', '2026-01-06 11:00:00'),
 (7, 107, '2026A', '2026-01-08 09:00:00'),
-
 (8, 101, '2026A', '2026-01-05 13:00:00'),
 (8, 102, '2026A', '2026-01-05 14:00:00'),
 (8, 108, '2026A', '2026-01-08 10:00:00'),
-
 (9, 105, '2026A', '2026-01-07 11:00:00'),
 (9, 106, '2026A', '2026-01-07 12:00:00'),
-
 (10, 104, '2026A', '2026-01-06 13:00:00'),
 (10, 108, '2026A', '2026-01-08 11:00:00');
 
 -- =============================================
--- 9. KIEM TRA DU LIEU
+-- 8. KIEM TRA DU LIEU
 -- =============================================
 SELECT * FROM students;
-
 SELECT * FROM subjects;
-
 SELECT * FROM registrations;
