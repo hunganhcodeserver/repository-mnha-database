@@ -128,8 +128,25 @@
       ],
       "createdAt": "2026-12-16T06:46:12.956Z",
       "updatedAt": "2026-12-16T06:46:12.956Z"
+    },
+    "01_tu_vung_bo_sung.pdf": {
+      "name": "01_tu_vung_bo_sung.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 51490,
+      "id": "0fa8c3f03e4b008c30a15fca09df3ad1",
+      "key": "TU5IQUVOQzEBodrFwYfYNVoJJWSzuKY1sAAAACBw0Q6KNXseOL0qNvCYQQN/8jxaUfxlLGJQaubzeips7ahcgWtmpkx2qmRSRp08Dd/elwpq/YoNfkdBcWo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 51490,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T06:48:17.470Z",
+      "updatedAt": "2026-12-16T06:48:17.470Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T06:46:13.041Z"
+  "updatedAt": "2026-12-16T06:48:17.580Z"
 }
