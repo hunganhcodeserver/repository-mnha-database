@@ -274,6 +274,23 @@
       ],
       "createdAt": "2026-12-16T08:43:27.492Z",
       "updatedAt": "2026-12-16T08:43:27.492Z"
+    },
+    "Slide B14 - Temporary Table, View, CTE.pptx": {
+      "name": "Slide B14 - Temporary Table, View, CTE.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 774613,
+      "id": "c288d8aba737df46239bfd842e19d379",
+      "key": "TU5IQUVOQzEBIvk6klTxQpJJuLFiQHxwYwAAACCsyO/YWL21Y8ZSiHeHdIMjT4KXmobNg6iYUhobs6afATmYAPZwlJHuXx+/Knx07No3yT0L5Fd/4zNiDBg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 774613,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:43:38.939Z",
+      "updatedAt": "2026-12-16T08:43:38.939Z"
     }
   },
   "v": 1,
@@ -282,5 +299,5 @@
     "h": "f4b138f3469316fd6cec125bf562d5a33c8401c8a67e5e5865a3e96481f90e70",
     "v": "e518cdaa0d40"
   },
-  "updatedAt": "2026-12-16T08:43:27.623Z"
+  "updatedAt": "2026-12-16T08:43:39.040Z"
 }
