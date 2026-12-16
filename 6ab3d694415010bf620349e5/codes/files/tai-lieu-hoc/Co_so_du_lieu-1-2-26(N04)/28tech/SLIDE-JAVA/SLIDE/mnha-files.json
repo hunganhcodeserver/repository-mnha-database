@@ -203,8 +203,25 @@
       ],
       "createdAt": "2026-12-16T08:35:33.432Z",
       "updatedAt": "2026-12-16T08:35:33.432Z"
+    },
+    "JOIN_QUERY.pdf": {
+      "name": "JOIN_QUERY.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 486586,
+      "id": "bf043b8302664a2e094c0eab549bbd2b",
+      "key": "TU5IQUVOQzEBpgkcqVV3HQ0oy19UsgwmXgAAACD1XySiGmBc+eOOjmh7QNU2b2GQnpNTDEaxi2NFYlGu/T1HoGr4m5qL3peLndlj9YFL/heYhOvVzNg6onA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 486586,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:35:45.158Z",
+      "updatedAt": "2026-12-16T08:35:45.158Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T08:35:33.579Z"
+  "updatedAt": "2026-12-16T08:35:45.255Z"
 }
