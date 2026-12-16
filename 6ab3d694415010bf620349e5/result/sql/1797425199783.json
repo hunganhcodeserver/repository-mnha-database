@@ -1,0 +1,31 @@
+{
+  "timestamp": 1797425199783,
+  "lang": "sql",
+  "file": "san_pham_tai_che_va_it_beo.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "select product_id\nfrom products\nwhere low_fats = 'Y'\nand recyclable = 'Y'",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "product_id\n1\n3\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T12:46:39.782Z",
+  "tables": [
+    {
+      "columns": [
+        "product_id"
+      ],
+      "values": [
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ]
+    }
+  ],
+  "durationMs": 11.3
+}
