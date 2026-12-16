@@ -291,6 +291,23 @@
       ],
       "createdAt": "2026-12-16T08:43:38.939Z",
       "updatedAt": "2026-12-16T08:43:38.939Z"
+    },
+    "Slide B15_ Window Function.pptx": {
+      "name": "Slide B15_ Window Function.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1236121,
+      "id": "73e4c5c3b0c64ba1d40b5cbe0399ea0b",
+      "key": "TU5IQUVOQzEBFYHIN1eQTn+WDEWV3HHADgAAACBzMw087zg1cYukJIm1FsanrsClBTft98XR+/mqDHn2I0UiCdUGGqBvpokv0vYpTRpp33t5w25Y6DILYbs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1236121,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:43:50.005Z",
+      "updatedAt": "2026-12-16T08:43:50.005Z"
     }
   },
   "v": 1,
@@ -299,5 +316,5 @@
     "h": "f4b138f3469316fd6cec125bf562d5a33c8401c8a67e5e5865a3e96481f90e70",
     "v": "e518cdaa0d40"
   },
-  "updatedAt": "2026-12-16T08:43:39.040Z"
+  "updatedAt": "2026-12-16T08:43:50.098Z"
 }
