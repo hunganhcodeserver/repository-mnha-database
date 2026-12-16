@@ -235,6 +235,28 @@
       ],
       "createdAt": "2026-12-16T08:43:03.094Z",
       "updatedAt": "2026-12-16T08:43:03.094Z"
+    },
+    "Slide B11 - JOIN.pptx": {
+      "name": "Slide B11 - JOIN.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 4089308,
+      "id": "4c5bad2d25c7cc12277c77151e96ab6e",
+      "key": "TU5IQUVOQzEBa4/7rfA5o8LRs4adY5UA4wAAACB46NAc34qOcyxqWE1a95xbvQdwC0flW7GX02rr1YdlNPMEt8BUc3rXXOfKwKiaPf7fLYkTjJxp3P9jLEc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 1,
+          "size": 419292,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:43:16.254Z",
+      "updatedAt": "2026-12-16T08:43:16.254Z"
     }
   },
   "v": 1,
@@ -243,5 +265,5 @@
     "h": "f4b138f3469316fd6cec125bf562d5a33c8401c8a67e5e5865a3e96481f90e70",
     "v": "e518cdaa0d40"
   },
-  "updatedAt": "2026-12-16T08:43:03.188Z"
+  "updatedAt": "2026-12-16T08:43:16.355Z"
 }
