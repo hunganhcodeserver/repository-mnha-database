@@ -33,8 +33,25 @@
       ],
       "createdAt": "2026-12-16T08:33:43.130Z",
       "updatedAt": "2026-12-16T08:33:43.130Z"
+    },
+    "THUẬT TOÁN TÌM KIẾM.pdf": {
+      "name": "THUẬT TOÁN TÌM KIẾM.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 434337,
+      "id": "e357e99e00fdf79af5c90bfc5ed776ea",
+      "key": "TU5IQUVOQzEBBnhMH3aDxaKMTTFpnY7XvgAAACCngyKKMpe7jgyGANnrGEOaqqIt5z4wAAZVlmuXZ4hb6GUvzCA0ok2mWowj9paFybI2v0Ok88wLuCmDyxg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 434337,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:33:52.872Z",
+      "updatedAt": "2026-12-16T08:33:52.872Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T08:33:43.261Z"
+  "updatedAt": "2026-12-16T08:33:52.990Z"
 }
