@@ -186,8 +186,25 @@
       ],
       "createdAt": "2026-12-16T08:35:22.665Z",
       "updatedAt": "2026-12-16T08:35:22.665Z"
+    },
+    "HÀM.pdf": {
+      "name": "HÀM.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 731250,
+      "id": "c3361dbd1a42087b825aa10cbc14364d",
+      "key": "TU5IQUVOQzEBnK007SHHK7P5iuTe62Y3ewAAACDJMD41jBaQ6MPVV9tXpvjyokGcqc2WTJOyFLKRw9pfZMVXckzusqq4HMLQhF/L+R0oIUZTugPhYM3ua98=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 731250,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:35:33.432Z",
+      "updatedAt": "2026-12-16T08:35:33.432Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T08:35:22.769Z"
+  "updatedAt": "2026-12-16T08:35:33.579Z"
 }
