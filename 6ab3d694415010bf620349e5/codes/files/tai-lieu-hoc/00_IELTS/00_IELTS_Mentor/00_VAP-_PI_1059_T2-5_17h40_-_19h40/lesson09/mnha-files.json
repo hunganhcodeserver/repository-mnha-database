@@ -33,8 +33,35 @@
       ],
       "createdAt": "2026-12-16T03:32:48.414Z",
       "updatedAt": "2026-12-16T03:32:48.414Z"
+    },
+    "00_tu_vung_quan_ao.pdf": {
+      "name": "00_tu_vung_quan_ao.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 9372266,
+      "id": "27e5df4a2c75a3be7a7b813f8945742d",
+      "key": "TU5IQUVOQzEB5l1djpBrc5dWvmQjGMC6AgAAACAxLSDnx/0i7yTcd9ndpPFP7DMlekQXv0SmdHL3+A0Kumn3zcbpCb48K4gFbjK91F0woCWvADSlJIGpp/8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 2,
+          "size": 2032234,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T03:55:24.308Z",
+      "updatedAt": "2026-12-16T03:55:24.308Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-16T03:32:48.526Z"
+  "updatedAt": "2026-12-16T03:55:24.411Z"
 }
