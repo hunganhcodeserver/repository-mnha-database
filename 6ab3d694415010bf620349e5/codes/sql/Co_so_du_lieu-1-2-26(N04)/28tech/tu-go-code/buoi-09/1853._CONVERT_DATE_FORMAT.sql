@@ -19,7 +19,8 @@ FROM Days;
 
 
 select DATE_FORMAT(day, '%W, %M %e, %Y') as day_1
+from Days
 select DATE_FORMAT(day, '%W, %m %e, %Y') as day_2
+from Days
 select DATE_FORMAT(day, '%w, %m %e, %Y') as day_3
-
 from Days
