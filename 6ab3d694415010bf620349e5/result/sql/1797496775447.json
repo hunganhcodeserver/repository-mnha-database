@@ -1,0 +1,82 @@
+{
+  "timestamp": 1797496775447,
+  "lang": "sql",
+  "file": "1853._CONVERT_DATE_FORMAT.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "-- 1. Xóa bảng cũ nếu đã tồn tại\nDROP TABLE IF EXISTS Days;\n\n-- 2. Tạo bảng Days\nCREATE TABLE Days (\n    day DATE\n);\n\n-- 3. Thêm dữ liệu\nINSERT INTO Days (day)\nVALUES\n('2022-04-12'),\n('2021-08-09'),\n('2020-06-26');\n\n-- 4. Kiểm tra dữ liệu\nSELECT *\nFROM Days;\n\n\nselect DATE_FORMAT(day, '%W, %M %e, %Y') as day_1\nfrom Days;\nselect DATE_FORMAT(day, '%W, %m %e, %Y') as day_2\nfrom Days;\nselect DATE_FORMAT(day, '%w, %m %e, %Y') as day_3\nfrom Days;\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "day\n2022-04-12\n2021-08-09\n2020-06-26\nday_1\nTuesday, April 12, 2022\nMonday, August 9, 2021\nFriday, June 26, 2020\nday_2\nTuesday, 04 12, 2022\nMonday, 08 9, 2021\nFriday, 06 26, 2020\nday_3\n2, 04 12, 2022\n1, 08 9, 2021\n5, 06 26, 2020\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T08:39:35.446Z",
+  "tables": [
+    {
+      "columns": [
+        "day"
+      ],
+      "values": [
+        [
+          "2022-04-12"
+        ],
+        [
+          "2021-08-09"
+        ],
+        [
+          "2020-06-26"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "day_1"
+      ],
+      "values": [
+        [
+          "Tuesday, April 12, 2022"
+        ],
+        [
+          "Monday, August 9, 2021"
+        ],
+        [
+          "Friday, June 26, 2020"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "day_2"
+      ],
+      "values": [
+        [
+          "Tuesday, 04 12, 2022"
+        ],
+        [
+          "Monday, 08 9, 2021"
+        ],
+        [
+          "Friday, 06 26, 2020"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "day_3"
+      ],
+      "values": [
+        [
+          "2, 04 12, 2022"
+        ],
+        [
+          "1, 08 9, 2021"
+        ],
+        [
+          "5, 06 26, 2020"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 30.2
+}
