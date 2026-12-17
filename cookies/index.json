@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": "2026-12-17T10:13:17.709Z",
+  "updatedAt": "2026-12-17T10:13:20.062Z",
   "sessions": {
     "456ce461ff0bbf0377fa725b3c7b11244a68ba6e85d91cf66d9f4a3231126361": {
       "exp": 1797562692399,
@@ -729,6 +729,10 @@
     "6f9ba41edd9cf29ec921f78ee9910015a6c1b8f50614189376ddd3939ace4855": {
       "exp": 1797588791021,
       "data": "v1.ntKr1947vcs8ARpv.VldbaNi9k5VhP3nNUQB_sA.2ldMa7NwE8xESlmCa1H8YcP88mxP_CSgsjAAJs-0xp3_yByEZl6ZLBcRI75yiXf-KPWbsiS-e5iSUZINUHc3jbsCbmHMPPL2AiY5QXqrCq222zDkgrXUQESVC4k1bx2n4HfQ807yoZZ34tlYUoXR12PjuWUfYkvCcGJdAGKy8xPdeWXVlJkM7cy9kjDY-94HgCN4HA"
+    },
+    "3c3e5dd541f34253564d169afa2a858c3a36608e42d2862237dd0e8433e5b337": {
+      "exp": 1797588795191,
+      "data": "v1.Gv4Vh1P-Bfdaemi2.4Lu1VsbDAGfSdpnhzkYtxA.FYIVCI5DYBkBfmtPJXMGtOcAdp9D0HfqMDWvuG36__5hM2cNPXV0Y3orzhWZd6uOiWRHb1hIf_zrOafjhXw-GpsKUW0km3oMTge1XGhmq3B5Op8Y7aZ6jOv8nZ5u-3xkSvRWdMwlGrme8oAldE9nLT4o9YHp2WCdcdG8ztzIXOW-g3_miWJqyOmF8eBhfDljpCtUrQ"
     }
   }
 }
