@@ -1,0 +1,482 @@
+{
+  "timestamp": 1797493783640,
+  "lang": "sql",
+  "file": "northwind_v3_bai_5.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select custId, contactName, ifnull(fax, 'Chưa có') as Phone\nfrom customer",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | contactName | Phone\n1 | Allen, Michael | 030-0123456\n2 | Hassall, Mark | (5) 456-7890\n3 | Peoples, John | Chưa có\n4 | Arndt, Torsten | (171) 456-7891\n5 | Higginbotham, Tom | 0921-23 45 67\n6 | Poland, Carole | 0621-12345\n7 | Bansal, Dushyant | 67.89.01.24\n8 | Ilyina, Julia | (91) 012 34 56\n9 | Raghav, Amritansh | 23.45.67.80\n10 | Bassols, Pilar Colome | (604) 678-9012\n11 | Jaffe, David | Chưa có\n12 | Ray, Mike | (1) 567-8901\n13 | Benito, Almudena | (5) 123-4567\n14 | Jelitto, Jacek | Chưa có\n15 | Richardson, Shawn | Chưa có\n16 | Birkby, Dana | (171) 234-5679\n17 | Jones, TiAnna | 0241-345678\n18 | Rizaldy, Arif | 89.01.23.46\n19 | Boseman, Randall | (171) 345-6780\n20 | Kane, John | 9012-3456\n21 | Russo, Giuseppe | Chưa có\n22 | Bueno, Janaina Burdan, Neville | (91) 567 89 01\n23 | Khanna, Karan | 45.67.89.02\n24 | San Juan, Patricia | Chưa có\n25 | Carlson, Jason | 089-5678901\n26 | Koch, Paul | 34.56.78.91\n27 | Schmöllerl, Martin | 011-9012345\n28 | Cavaglieri, Giorgio | (1) 123-4567\n29 | Kolesnikova, Katerina | (93) 456 7890\n30 | Shabalin, Rostislav | Chưa có\n31 | Cheng, Yao-Qiang | Chưa có\n32 | Krishnan, Venky | Chưa có\n33 | Sigurdarson, Hallur  | (2) 456-7890\n34 | Cohen, Shy | (21) 789-0124\n35 | Langohr, Kris | (5) 234-5678\n36 | Smith, Denise | (503) 555-0135\n37 | Crăciun, Ovidiu V. | 5678 9012\n38 | Lee, Frank | Chưa có\n39 | Song, Lolan | Chưa có\n40 | De Oliveira, Jose | 12.34.56.79\n41 | Litton, Tim | 90.12.34.57\n42 | Steiner, Dominik | (604) 234-5678\n43 | Deshpande, Anu | (509) 555-0130\n44 | Louverdis, George | 069-4567890\n45 | Sunkammurali,  Krishna | Chưa có\n46 | Dressler, Marlies | (9) 456-7890\n47 | Lupu, Cornel | (8) 67-89-01\n48 | Szymczak, Radosław | (503) 555-0129\n49 | Duerr, Bernard | 035-901234\n50 | Mace, Donald | (02) 567 89 01\n51 | Taylor, Maurice | (514) 012-3456\n52 | Dupont-Roc, Patrice | Chưa có\n53 | Mallit, Ken | (171) 890-1235\n54 | Tiano, Mike | (1) 890-1234\n55 | Egelund-Muller, Anja | (907) 555-0128\n56 | Marinova, Nadejda | 0221-7890123\n57 | Tollevsen, Bjørn | (1) 89.01.23.46\n58 | Fakhouri, Fadi | (5) 567-8901\n59 | Meston, Tosh | 2345-6789\n60 | Uppal, Sunil | Chưa có\n61 | Florczyk, Krzysztof | (21) 678-9013\n62 | Misiec, Anna | Chưa có\n63 | Veronesi, Giorgio | Chưa có\n64 | Gaffney, Lawrie | (1) 901-2345\n65 | Moore, Michael | (505) 555-0134\n66 | Voss, Florian | 0522-678901\n67 | Garden, Euan | Chưa có\n68 | Myrcha, Jacek | Chưa có\n69 | Watters, Jason M. | (91) 234 5678\n70 | Ginters, Kaspars | 07-45 67 89\n71 | Navarro, Tomás | Chưa có\n72 | Welcker, Brian | (171) 901-2346\n73 | Gonzalez, Nuria | 90 12 34 56\n74 | O’Brien, Dave | (1) 23.45.67.80\n75 | Wojciechowska, Agnieszka | (307) 555-0127\n76 | Gulbis, Katrin | (071) 34 56 78 90\n77 | Osorio, Cristian | Chưa có\n78 | Young, Robin | (406) 555-0131\n79 | Wickham, Jim | 0251-012345\n80 | Geschwandtner, Jens | Chưa có\n81 | Nagel, Jean-Philippe | (11) 234-5678\n82 | Veninga, Tjeerd | (206) 555-0133\n83 | Fonteneau, Karl | 01 23 45 67\n84 | Tuntisangaroon, Sittichai | 78.90.12.35\n85 | McLin, Nkenge | 56.78.90.13\n86 | Syamala, Manoj | 0711-901234\n87 | Ludwig, Michael | 981-789012\n88 | Li, Yan | Chưa có\n89 | Smith Jr., Ronaldo | (206) 555-0132\n90 | Larsson, Katarina | 90-789 0123\n91 | Conn, Steve | (26) 901-2345\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T07:49:43.640Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "contactName",
+        "Phone"
+      ],
+      "values": [
+        [
+          1,
+          "Allen, Michael",
+          "030-0123456"
+        ],
+        [
+          2,
+          "Hassall, Mark",
+          "(5) 456-7890"
+        ],
+        [
+          3,
+          "Peoples, John",
+          "Chưa có"
+        ],
+        [
+          4,
+          "Arndt, Torsten",
+          "(171) 456-7891"
+        ],
+        [
+          5,
+          "Higginbotham, Tom",
+          "0921-23 45 67"
+        ],
+        [
+          6,
+          "Poland, Carole",
+          "0621-12345"
+        ],
+        [
+          7,
+          "Bansal, Dushyant",
+          "67.89.01.24"
+        ],
+        [
+          8,
+          "Ilyina, Julia",
+          "(91) 012 34 56"
+        ],
+        [
+          9,
+          "Raghav, Amritansh",
+          "23.45.67.80"
+        ],
+        [
+          10,
+          "Bassols, Pilar Colome",
+          "(604) 678-9012"
+        ],
+        [
+          11,
+          "Jaffe, David",
+          "Chưa có"
+        ],
+        [
+          12,
+          "Ray, Mike",
+          "(1) 567-8901"
+        ],
+        [
+          13,
+          "Benito, Almudena",
+          "(5) 123-4567"
+        ],
+        [
+          14,
+          "Jelitto, Jacek",
+          "Chưa có"
+        ],
+        [
+          15,
+          "Richardson, Shawn",
+          "Chưa có"
+        ],
+        [
+          16,
+          "Birkby, Dana",
+          "(171) 234-5679"
+        ],
+        [
+          17,
+          "Jones, TiAnna",
+          "0241-345678"
+        ],
+        [
+          18,
+          "Rizaldy, Arif",
+          "89.01.23.46"
+        ],
+        [
+          19,
+          "Boseman, Randall",
+          "(171) 345-6780"
+        ],
+        [
+          20,
+          "Kane, John",
+          "9012-3456"
+        ],
+        [
+          21,
+          "Russo, Giuseppe",
+          "Chưa có"
+        ],
+        [
+          22,
+          "Bueno, Janaina Burdan, Neville",
+          "(91) 567 89 01"
+        ],
+        [
+          23,
+          "Khanna, Karan",
+          "45.67.89.02"
+        ],
+        [
+          24,
+          "San Juan, Patricia",
+          "Chưa có"
+        ],
+        [
+          25,
+          "Carlson, Jason",
+          "089-5678901"
+        ],
+        [
+          26,
+          "Koch, Paul",
+          "34.56.78.91"
+        ],
+        [
+          27,
+          "Schmöllerl, Martin",
+          "011-9012345"
+        ],
+        [
+          28,
+          "Cavaglieri, Giorgio",
+          "(1) 123-4567"
+        ],
+        [
+          29,
+          "Kolesnikova, Katerina",
+          "(93) 456 7890"
+        ],
+        [
+          30,
+          "Shabalin, Rostislav",
+          "Chưa có"
+        ],
+        [
+          31,
+          "Cheng, Yao-Qiang",
+          "Chưa có"
+        ],
+        [
+          32,
+          "Krishnan, Venky",
+          "Chưa có"
+        ],
+        [
+          33,
+          "Sigurdarson, Hallur ",
+          "(2) 456-7890"
+        ],
+        [
+          34,
+          "Cohen, Shy",
+          "(21) 789-0124"
+        ],
+        [
+          35,
+          "Langohr, Kris",
+          "(5) 234-5678"
+        ],
+        [
+          36,
+          "Smith, Denise",
+          "(503) 555-0135"
+        ],
+        [
+          37,
+          "Crăciun, Ovidiu V.",
+          "5678 9012"
+        ],
+        [
+          38,
+          "Lee, Frank",
+          "Chưa có"
+        ],
+        [
+          39,
+          "Song, Lolan",
+          "Chưa có"
+        ],
+        [
+          40,
+          "De Oliveira, Jose",
+          "12.34.56.79"
+        ],
+        [
+          41,
+          "Litton, Tim",
+          "90.12.34.57"
+        ],
+        [
+          42,
+          "Steiner, Dominik",
+          "(604) 234-5678"
+        ],
+        [
+          43,
+          "Deshpande, Anu",
+          "(509) 555-0130"
+        ],
+        [
+          44,
+          "Louverdis, George",
+          "069-4567890"
+        ],
+        [
+          45,
+          "Sunkammurali,  Krishna",
+          "Chưa có"
+        ],
+        [
+          46,
+          "Dressler, Marlies",
+          "(9) 456-7890"
+        ],
+        [
+          47,
+          "Lupu, Cornel",
+          "(8) 67-89-01"
+        ],
+        [
+          48,
+          "Szymczak, Radosław",
+          "(503) 555-0129"
+        ],
+        [
+          49,
+          "Duerr, Bernard",
+          "035-901234"
+        ],
+        [
+          50,
+          "Mace, Donald",
+          "(02) 567 89 01"
+        ],
+        [
+          51,
+          "Taylor, Maurice",
+          "(514) 012-3456"
+        ],
+        [
+          52,
+          "Dupont-Roc, Patrice",
+          "Chưa có"
+        ],
+        [
+          53,
+          "Mallit, Ken",
+          "(171) 890-1235"
+        ],
+        [
+          54,
+          "Tiano, Mike",
+          "(1) 890-1234"
+        ],
+        [
+          55,
+          "Egelund-Muller, Anja",
+          "(907) 555-0128"
+        ],
+        [
+          56,
+          "Marinova, Nadejda",
+          "0221-7890123"
+        ],
+        [
+          57,
+          "Tollevsen, Bjørn",
+          "(1) 89.01.23.46"
+        ],
+        [
+          58,
+          "Fakhouri, Fadi",
+          "(5) 567-8901"
+        ],
+        [
+          59,
+          "Meston, Tosh",
+          "2345-6789"
+        ],
+        [
+          60,
+          "Uppal, Sunil",
+          "Chưa có"
+        ],
+        [
+          61,
+          "Florczyk, Krzysztof",
+          "(21) 678-9013"
+        ],
+        [
+          62,
+          "Misiec, Anna",
+          "Chưa có"
+        ],
+        [
+          63,
+          "Veronesi, Giorgio",
+          "Chưa có"
+        ],
+        [
+          64,
+          "Gaffney, Lawrie",
+          "(1) 901-2345"
+        ],
+        [
+          65,
+          "Moore, Michael",
+          "(505) 555-0134"
+        ],
+        [
+          66,
+          "Voss, Florian",
+          "0522-678901"
+        ],
+        [
+          67,
+          "Garden, Euan",
+          "Chưa có"
+        ],
+        [
+          68,
+          "Myrcha, Jacek",
+          "Chưa có"
+        ],
+        [
+          69,
+          "Watters, Jason M.",
+          "(91) 234 5678"
+        ],
+        [
+          70,
+          "Ginters, Kaspars",
+          "07-45 67 89"
+        ],
+        [
+          71,
+          "Navarro, Tomás",
+          "Chưa có"
+        ],
+        [
+          72,
+          "Welcker, Brian",
+          "(171) 901-2346"
+        ],
+        [
+          73,
+          "Gonzalez, Nuria",
+          "90 12 34 56"
+        ],
+        [
+          74,
+          "O’Brien, Dave",
+          "(1) 23.45.67.80"
+        ],
+        [
+          75,
+          "Wojciechowska, Agnieszka",
+          "(307) 555-0127"
+        ],
+        [
+          76,
+          "Gulbis, Katrin",
+          "(071) 34 56 78 90"
+        ],
+        [
+          77,
+          "Osorio, Cristian",
+          "Chưa có"
+        ],
+        [
+          78,
+          "Young, Robin",
+          "(406) 555-0131"
+        ],
+        [
+          79,
+          "Wickham, Jim",
+          "0251-012345"
+        ],
+        [
+          80,
+          "Geschwandtner, Jens",
+          "Chưa có"
+        ],
+        [
+          81,
+          "Nagel, Jean-Philippe",
+          "(11) 234-5678"
+        ],
+        [
+          82,
+          "Veninga, Tjeerd",
+          "(206) 555-0133"
+        ],
+        [
+          83,
+          "Fonteneau, Karl",
+          "01 23 45 67"
+        ],
+        [
+          84,
+          "Tuntisangaroon, Sittichai",
+          "78.90.12.35"
+        ],
+        [
+          85,
+          "McLin, Nkenge",
+          "56.78.90.13"
+        ],
+        [
+          86,
+          "Syamala, Manoj",
+          "0711-901234"
+        ],
+        [
+          87,
+          "Ludwig, Michael",
+          "981-789012"
+        ],
+        [
+          88,
+          "Li, Yan",
+          "Chưa có"
+        ],
+        [
+          89,
+          "Smith Jr., Ronaldo",
+          "(206) 555-0132"
+        ],
+        [
+          90,
+          "Larsson, Katarina",
+          "90-789 0123"
+        ],
+        [
+          91,
+          "Conn, Steve",
+          "(26) 901-2345"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 10
+}
