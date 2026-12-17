@@ -20,3 +20,10 @@ VALUES
 -- 4. Kiểm tra dữ liệu
 SELECT *
 FROM Employees;
+
+select employee_id,
+    case
+        when employee_id % 2 = 1 and name not like 'M%' then salary
+        else
+    end as bonus
+from Employees
