@@ -6,5 +6,7 @@ INTERSECT
 select country
 form Customer
 
+INTERSECT
+
 select country
 from Employee
