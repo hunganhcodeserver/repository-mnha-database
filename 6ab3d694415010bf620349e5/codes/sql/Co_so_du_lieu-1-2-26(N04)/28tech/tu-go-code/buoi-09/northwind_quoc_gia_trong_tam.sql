@@ -4,7 +4,7 @@ from Supplier
 INTERSECT
 
 select country
-form Customer
+from Customer
 
 INTERSECT
 
