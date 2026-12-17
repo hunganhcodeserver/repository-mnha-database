@@ -1,0 +1,66 @@
+{
+  "timestamp": 1797494880288,
+  "lang": "sql",
+  "file": "northwind_bai_13.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select *\nfrom Employee\nwhere MONTH(birthDate) = 2",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "employeeId | lastname | firstname | title | titleOfCourtesy | birthDate | hireDate | address | city | region | postalCode | country | phone | extension | mobile | email | photo | notes | mgrId | photoPath\n2 | Funk | Don | Vice President, Sales | Dr. | 1962-02-19 00:00:00 | 2002-08-14 00:00:00 | 9012 W. Capital Way | Tacoma | WA | 10001 | USA | (206) 555-0100 | NULL | NULL | NULL | NULL | NULL | 1 | NULL\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T08:08:00.287Z",
+  "tables": [
+    {
+      "columns": [
+        "employeeId",
+        "lastname",
+        "firstname",
+        "title",
+        "titleOfCourtesy",
+        "birthDate",
+        "hireDate",
+        "address",
+        "city",
+        "region",
+        "postalCode",
+        "country",
+        "phone",
+        "extension",
+        "mobile",
+        "email",
+        "photo",
+        "notes",
+        "mgrId",
+        "photoPath"
+      ],
+      "values": [
+        [
+          2,
+          "Funk",
+          "Don",
+          "Vice President, Sales",
+          "Dr.",
+          "1962-02-19 00:00:00",
+          "2002-08-14 00:00:00",
+          "9012 W. Capital Way",
+          "Tacoma",
+          "WA",
+          "10001",
+          "USA",
+          "(206) 555-0100",
+          null,
+          null,
+          null,
+          null,
+          null,
+          1,
+          null
+        ]
+      ]
+    }
+  ],
+  "durationMs": 5.7
+}
