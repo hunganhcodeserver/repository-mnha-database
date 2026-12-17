@@ -19,4 +19,6 @@ FROM Days;
 
 
 select DATE_FORMAT(day, '%W, %M %e, %Y') as day
+select DATE_FORMAT(day, '%W, %m %e, %Y') as day
+select DATE_FORMAT(day, '%w, %m %e, %Y') as day
 from Days
