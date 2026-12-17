@@ -26,4 +26,4 @@ select employee_id,
         when employee_id % 2 = 1 and name not like 'M%' then salary
         else
     end as bonus
-from Employees
+from Employees;
