@@ -1,0 +1,40 @@
+{
+  "timestamp": 1797492674674,
+  "lang": "sql",
+  "file": "00_db_invalid_tweets.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "-- Xóa bảng cũ nếu đã tồn tại\nDROP TABLE IF EXISTS Tweets;\n\n-- Tạo bảng\nCREATE TABLE Tweets (\n    tweet_id INT PRIMARY KEY,\n    content VARCHAR(255)\n);\n\n-- Thêm dữ liệu\nINSERT INTO Tweets (tweet_id, content)\nVALUES\n(1, 'Let us Code'),\n(2, 'More than fifteen chars are here!');\n\n-- Kiểm tra toàn bộ dữ liệu\nSELECT * FROM Tweets;\n\n-- Bài tập yêu cầu\nSELECT tweet_id\nFROM Tweets\nWHERE LENGTH(content) > 15;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "tweet_id | content\n1 | Let us Code\n2 | More than fifteen chars are here!\ntweet_id\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T07:31:14.674Z",
+  "tables": [
+    {
+      "columns": [
+        "tweet_id",
+        "content"
+      ],
+      "values": [
+        [
+          1,
+          "Let us Code"
+        ],
+        [
+          2,
+          "More than fifteen chars are here!"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "tweet_id"
+      ],
+      "values": []
+    }
+  ],
+  "durationMs": 14.8
+}
