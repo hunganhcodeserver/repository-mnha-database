@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797498916646,
+  "lang": "sql",
+  "file": "northwind_quoc_gia_trong_tam.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select country\nfrom Supplier\n\nINTERSECT\n\nselect country\nform Customer\n\nINTERSECT\n\nselect country\nfrom Employee",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: Câu lệnh 1: near \"Customer\": syntax error\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 1: near \"Customer\": syntax error",
+  "files": {},
+  "finishedAt": "2026-12-17T09:15:16.646Z",
+  "durationMs": 0.3
+}
