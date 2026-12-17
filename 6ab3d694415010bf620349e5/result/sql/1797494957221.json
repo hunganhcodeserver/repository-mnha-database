@@ -1,0 +1,66 @@
+{
+  "timestamp": 1797494957221,
+  "lang": "sql",
+  "file": "northwind_bai_12.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select *\nfrom Employee\nwhere YEAR(birthDate) = 1968",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "employeeId | lastname | firstname | title | titleOfCourtesy | birthDate | hireDate | address | city | region | postalCode | country | phone | extension | mobile | email | photo | notes | mgrId | photoPath\n8 | Cameron | Maria | Sales Representative | Ms. | 1968-01-09 00:00:00 | 2004-03-05 00:00:00 | 4567 - 11th Ave. N.E. | Seattle | WA | 10006 | USA | (206) 555-0102 | NULL | NULL | NULL | NULL | NULL | 3 | NULL\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T08:09:17.221Z",
+  "tables": [
+    {
+      "columns": [
+        "employeeId",
+        "lastname",
+        "firstname",
+        "title",
+        "titleOfCourtesy",
+        "birthDate",
+        "hireDate",
+        "address",
+        "city",
+        "region",
+        "postalCode",
+        "country",
+        "phone",
+        "extension",
+        "mobile",
+        "email",
+        "photo",
+        "notes",
+        "mgrId",
+        "photoPath"
+      ],
+      "values": [
+        [
+          8,
+          "Cameron",
+          "Maria",
+          "Sales Representative",
+          "Ms.",
+          "1968-01-09 00:00:00",
+          "2004-03-05 00:00:00",
+          "4567 - 11th Ave. N.E.",
+          "Seattle",
+          "WA",
+          "10006",
+          "USA",
+          "(206) 555-0102",
+          null,
+          null,
+          null,
+          null,
+          null,
+          3,
+          null
+        ]
+      ]
+    }
+  ],
+  "durationMs": 4.9
+}
