@@ -1,11 +1,21 @@
--- MNHA Offline SQL: JOIN, GROUP BY, subquery, index
-DROP TABLE IF EXISTS sinh_vien;
-DROP TABLE IF EXISTS lop;
-CREATE TABLE lop (id INTEGER, ten TEXT);
-CREATE TABLE sinh_vien (id INTEGER, ten TEXT, lop_id INTEGER, diem REAL);
-INSERT INTO lop VALUES (1, 'CNTT'), (2, 'ATTT');
-INSERT INTO sinh_vien VALUES (1, 'An', 1, 9.5), (2, 'Binh', 1, 8.0), (3, 'Lan', 2, 9.0);
-CREATE INDEX idx_sv_lop ON sinh_vien(lop_id);
-SELECT sv.ten, l.ten AS lop, sv.diem FROM sinh_vien sv LEFT JOIN lop l ON sv.lop_id = l.id ORDER BY sv.diem DESC;
-SELECT lop_id, COUNT(*) AS si_so, AVG(diem) AS diem_tb FROM sinh_vien GROUP BY lop_id HAVING COUNT(*) >= 1;
-SELECT ten FROM sinh_vien WHERE lop_id IN (SELECT id FROM lop WHERE ten = 'CNTT');
+-- 1. Xóa bảng cũ nếu đã tồn tại
+DROP TABLE IF EXISTS Orders;
+
+-- 2. Tạo bảng Orders
+CREATE TABLE Orders (
+    order_id INT PRIMARY KEY,
+    item_count INT,
+    order_occurrences INT
+);
+
+-- 3. Thêm dữ liệu
+INSERT INTO Orders (order_id, item_count, order_occurrences)
+VALUES
+(10, 1, 500),
+(11, 2, 1000),
+(12, 3, 800),
+(13, 4, 1000);
+
+-- 4. Kiểm tra dữ liệu
+SELECT *
+FROM Orders;
