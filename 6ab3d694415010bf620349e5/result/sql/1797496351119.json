@@ -1,0 +1,34 @@
+{
+  "timestamp": 1797496351119,
+  "lang": "sql",
+  "file": "1853._CONVERT_DATE_FORMAT.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "-- 1. Xóa bảng cũ nếu đã tồn tại\nDROP TABLE IF EXISTS Days;\n\n-- 2. Tạo bảng Days\nCREATE TABLE Days (\n    day DATE\n);\n\n-- 3. Thêm dữ liệu\nINSERT INTO Days (day)\nVALUES\n('2022-04-12'),\n('2021-08-09'),\n('2020-06-26');\n\n-- 4. Kiểm tra dữ liệu\nSELECT *\nFROM Days;\n\n\nselect DATE_FORMAT(day, '%W, %M %e, %Y') as day_1\nfrom Days\nselect DATE_FORMAT(day, '%W, %m %e, %Y') as day_2\nfrom Days\nselect DATE_FORMAT(day, '%w, %m %e, %Y') as day_3\nfrom Days\n",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "day\n2022-04-12\n2021-08-09\n2020-06-26\nSQL Error: Câu lệnh 5: near \"select\": syntax error\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 5: near \"select\": syntax error",
+  "files": {},
+  "finishedAt": "2026-12-17T08:32:31.119Z",
+  "tables": [
+    {
+      "columns": [
+        "day"
+      ],
+      "values": [
+        [
+          "2022-04-12"
+        ],
+        [
+          "2021-08-09"
+        ],
+        [
+          "2020-06-26"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 4.6
+}
