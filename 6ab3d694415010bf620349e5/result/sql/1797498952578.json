@@ -1,0 +1,31 @@
+{
+  "timestamp": 1797498952578,
+  "lang": "sql",
+  "file": "northwind_quoc_gia_trong_tam.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select country\nfrom Supplier\n\nINTERSECT\n\nselect country\nfrom Customer\n\nINTERSECT\n\nselect country\nfrom Employee",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "country\nUK\nUSA\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T09:15:52.578Z",
+  "tables": [
+    {
+      "columns": [
+        "country"
+      ],
+      "values": [
+        [
+          "UK"
+        ],
+        [
+          "USA"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 1.6
+}
