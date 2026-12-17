@@ -1,0 +1,1 @@
+{"v":1,"db":{"v":3,"tables":{"days":{"name":"Days","columns":[{"name":"day","type":"DATE","notNull":false,"primary":false,"unique":false,"ai":false,"dflt":null,"collate":"BINARY","checks":[]}],"pk":[],"uniques":[],"checks":[],"file":"Days.csv","rowids":[1,2,3]}},"indexes":{},"views":{},"seq":{}}}
