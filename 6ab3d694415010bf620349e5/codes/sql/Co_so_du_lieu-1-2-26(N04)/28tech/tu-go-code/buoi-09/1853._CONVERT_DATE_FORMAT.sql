@@ -16,3 +16,7 @@ VALUES
 -- 4. Kiểm tra dữ liệu
 SELECT *
 FROM Days;
+
+
+select DATE_FORMAT(day, '%W, %M %e, %Y') as day
+from Days
