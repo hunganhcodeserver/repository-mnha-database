@@ -1,0 +1,30 @@
+{
+  "timestamp": 1797583317689,
+  "lang": "sql",
+  "file": "northwind_khach_hang_chi_mua_nam_2006.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select custId, companyName\nfrom Customer\nwhere custId in\n(select custId from SalesOrder\nexcept\nselect custId from SalesOrder\nwhere YEAR(orderDate) != '2006')",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | companyName\n13 | Customer VMLOG\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-18T08:41:57.689Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "companyName"
+      ],
+      "values": [
+        [
+          13,
+          "Customer VMLOG"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 14.2
+}
