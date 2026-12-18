@@ -198,8 +198,25 @@
       ],
       "createdAt": "2026-12-18T17:00:38.873Z",
       "updatedAt": "2026-12-18T17:00:38.873Z"
+    },
+    "Lesson8_ed-endings-listening.pptx": {
+      "name": "Lesson8_ed-endings-listening.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 785299,
+      "id": "47665262d5c2349a112f2bee89ce1409",
+      "key": "TU5IQUVOQzEB4XDRS/Kr3sZ8NXLfSrAXtwAAACBgGBEFiQ8jNGfAtPHt6OrBofECd90+5arwy3nohNcSneZ2rHJNaId/uHfOHgog+n0jwPIUfTqbqx97eq8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 785299,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-18T17:26:56.945Z",
+      "updatedAt": "2026-12-18T17:26:56.945Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-18T17:00:38.965Z"
+  "updatedAt": "2026-12-18T17:26:57.036Z"
 }
