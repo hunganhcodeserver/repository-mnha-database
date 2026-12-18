@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797585183188,
+  "lang": "sql",
+  "file": "lythuyet01.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09/ly-thuyet",
+  "source": "SELECT OrderID, CustomerID, OrderDate\nFROM SalesOrder\nORDER BY YEAR(OrderDate), MONTH(OrderDate);",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1054 (42S22) at line 1: Unknown column 'CustomerID' in 'field list'\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1054 (42S22) at line 1: Unknown column 'CustomerID' in 'field list'",
+  "files": {},
+  "finishedAt": "2026-12-18T09:13:03.188Z",
+  "durationMs": 8.2
+}
