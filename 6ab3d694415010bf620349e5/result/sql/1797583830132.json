@@ -1,0 +1,168 @@
+{
+  "timestamp": 1797583830132,
+  "lang": "sql",
+  "file": "00_test_northwind_khach_hang_chi_mua_nam_2006.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "-- =========================================================\n-- FILE: TestCustomerDB.sql\n-- Muc dich: Tao database mau va thu nghiem cac truy van\n-- Yeu cau: MySQL 8.0.31 tro len (ho tro EXCEPT)\n-- =========================================================\n\n-- 1. Tao database moi\nDROP DATABASE IF EXISTS TestCustomerDB;\nCREATE DATABASE TestCustomerDB\n    CHARACTER SET utf8mb4\n    COLLATE utf8mb4_unicode_ci;\n\nUSE TestCustomerDB;\n\n-- 2. Tao bang Customer\nCREATE TABLE Customer (\n    custId      VARCHAR(10) PRIMARY KEY,\n    companyName VARCHAR(100) NOT NULL\n);\n\n-- 3. Tao bang SalesOrder\nCREATE TABLE SalesOrder (\n    orderId   INT PRIMARY KEY,\n    custId    VARCHAR(10) NOT NULL,\n    orderDate DATE NOT NULL,\n    CONSTRAINT fk_salesorder_customer\n        FOREIGN KEY (custId) REFERENCES Customer(custId)\n);\n\n-- 4. Them du lieu vao Customer\nINSERT INTO Customer (custId, companyName) VALUES\n('C01', 'Company A'),\n('C02', 'Company B'),\n('C03', 'Company C'),\n('C04', 'Company D'),\n('C05', 'Company E'),\n('C06', 'Company F');\n\n-- 5. Them du lieu vao SalesOrder\nINSERT INTO SalesOrder (orderId, custId, orderDate) VALUES\n(1, 'C01', '2006-01-15'),\n(2, 'C01', '2006-05-20'),\n(3, 'C02', '2006-03-10'),\n(4, 'C02', '2007-04-15'),\n(5, 'C03', '2007-06-20'),\n(6, 'C04', '2006-08-12'),\n(7, 'C04', '2008-09-10'),\n(8, 'C05', '2006-11-25'),\n(9, 'C06', '2005-12-20');\n\n-- =========================================================\n-- 6. KIEM TRA DU LIEU\n-- Chay tung SELECT rieng neu muon xem tung bang.\n-- =========================================================\n\nSELECT * FROM Customer ORDER BY custId;\n\nSELECT * FROM SalesOrder ORDER BY orderId;\n\n-- =========================================================\n-- 7. CACH 1: IN + EXCEPT\n-- Khach hang co don hang, nhung khong co don ngoai nam 2006.\n-- =========================================================\n\nSELECT custId, companyName\nFROM Customer\nWHERE custId IN (\n    SELECT custId\n    FROM SalesOrder\n\n    EXCEPT\n\n    SELECT custId\n    FROM SalesOrder\n    WHERE YEAR(orderDate) != 2006\n);\n\n-- =========================================================\n-- 8. CACH 2: BANG TAM TRONG FROM + EXCEPT\n-- =========================================================\n\nSELECT C.custId, C.companyName\nFROM Customer AS C,\n(\n    SELECT custId\n    FROM SalesOrder\n\n    EXCEPT\n\n    SELECT custId\n    FROM SalesOrder\n    WHERE YEAR(orderDate) != 2006\n) AS TMP\nWHERE C.custId = TMP.custId;\n\n-- =========================================================\n-- 9. CACH 3: JOIN + EXCEPT\n-- =========================================================\n\nSELECT C.custId, C.companyName\nFROM Customer AS C\nJOIN SalesOrder AS SO\n    ON C.custId = SO.custId\n\nEXCEPT\n\nSELECT C.custId, C.companyName\nFROM Customer AS C\nJOIN SalesOrder AS SO\n    ON C.custId = SO.custId\nWHERE YEAR(SO.orderDate) != 2006;\n\n-- =========================================================\n-- 10. CACH TUONG DUONG: EXISTS + NOT EXISTS\n-- Cach nay dung duoc tren cac phien ban MySQL cu hon.\n-- =========================================================\n\nSELECT C.custId, C.companyName\nFROM Customer AS C\nWHERE EXISTS (\n    SELECT 1\n    FROM SalesOrder AS SO\n    WHERE SO.custId = C.custId\n      AND YEAR(SO.orderDate) = 2006\n)\nAND NOT EXISTS (\n    SELECT 1\n    FROM SalesOrder AS SO\n    WHERE SO.custId = C.custId\n      AND YEAR(SO.orderDate) != 2006\n);\n\n-- =========================================================\n-- 11. KET QUA MONG DOI\n-- C01 - Company A\n-- C05 - Company E\n-- =========================================================\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | companyName\nC01 | Company A\nC02 | Company B\nC03 | Company C\nC04 | Company D\nC05 | Company E\nC06 | Company F\norderId | custId | orderDate\n1 | C01 | 2006-01-15\n2 | C01 | 2006-05-20\n3 | C02 | 2006-03-10\n4 | C02 | 2007-04-15\n5 | C03 | 2007-06-20\n6 | C04 | 2006-08-12\n7 | C04 | 2008-09-10\n8 | C05 | 2006-11-25\n9 | C06 | 2005-12-20\ncustId | companyName\nC01 | Company A\nC05 | Company E\ncustId | companyName\nC01 | Company A\nC05 | Company E\ncustId | companyName\nC01 | Company A\nC05 | Company E\ncustId | companyName\nC01 | Company A\nC05 | Company E\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-18T08:50:30.132Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "companyName"
+      ],
+      "values": [
+        [
+          "C01",
+          "Company A"
+        ],
+        [
+          "C02",
+          "Company B"
+        ],
+        [
+          "C03",
+          "Company C"
+        ],
+        [
+          "C04",
+          "Company D"
+        ],
+        [
+          "C05",
+          "Company E"
+        ],
+        [
+          "C06",
+          "Company F"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "orderId",
+        "custId",
+        "orderDate"
+      ],
+      "values": [
+        [
+          1,
+          "C01",
+          "2006-01-15"
+        ],
+        [
+          2,
+          "C01",
+          "2006-05-20"
+        ],
+        [
+          3,
+          "C02",
+          "2006-03-10"
+        ],
+        [
+          4,
+          "C02",
+          "2007-04-15"
+        ],
+        [
+          5,
+          "C03",
+          "2007-06-20"
+        ],
+        [
+          6,
+          "C04",
+          "2006-08-12"
+        ],
+        [
+          7,
+          "C04",
+          "2008-09-10"
+        ],
+        [
+          8,
+          "C05",
+          "2006-11-25"
+        ],
+        [
+          9,
+          "C06",
+          "2005-12-20"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "custId",
+        "companyName"
+      ],
+      "values": [
+        [
+          "C01",
+          "Company A"
+        ],
+        [
+          "C05",
+          "Company E"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "custId",
+        "companyName"
+      ],
+      "values": [
+        [
+          "C01",
+          "Company A"
+        ],
+        [
+          "C05",
+          "Company E"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "custId",
+        "companyName"
+      ],
+      "values": [
+        [
+          "C01",
+          "Company A"
+        ],
+        [
+          "C05",
+          "Company E"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "custId",
+        "companyName"
+      ],
+      "values": [
+        [
+          "C01",
+          "Company A"
+        ],
+        [
+          "C05",
+          "Company E"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 24.2
+}
