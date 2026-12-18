@@ -8,7 +8,7 @@
 
 
 
-select custId, companyName
+select C.custId, companyName
 from Customer as C,
 (
 select custId from SalesOrder
