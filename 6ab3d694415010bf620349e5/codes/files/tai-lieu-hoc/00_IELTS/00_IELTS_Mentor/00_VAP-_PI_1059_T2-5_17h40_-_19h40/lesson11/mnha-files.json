@@ -163,7 +163,8 @@
         }
       ],
       "createdAt": "2026-12-18T16:57:00.484Z",
-      "updatedAt": "2026-12-18T16:57:00.484Z"
+      "updatedAt": "2026-12-18T16:57:00.484Z",
+      "public": true
     },
     "Lesson2_Tu_vung_trai_nghiem.pdf": {
       "name": "Lesson2_Tu_vung_trai_nghiem.pdf",
@@ -180,7 +181,8 @@
         }
       ],
       "createdAt": "2026-12-18T16:57:11.496Z",
-      "updatedAt": "2026-12-18T16:57:11.496Z"
+      "updatedAt": "2026-12-18T16:57:11.496Z",
+      "public": true
     },
     "Ly_thuyet_Intensifiers.pdf": {
       "name": "Ly_thuyet_Intensifiers.pdf",
@@ -197,7 +199,8 @@
         }
       ],
       "createdAt": "2026-12-18T17:00:38.873Z",
-      "updatedAt": "2026-12-18T17:00:38.873Z"
+      "updatedAt": "2026-12-18T17:00:38.873Z",
+      "public": true
     },
     "Lesson8_ed-endings-listening.pptx": {
       "name": "Lesson8_ed-endings-listening.pptx",
@@ -214,9 +217,10 @@
         }
       ],
       "createdAt": "2026-12-18T17:26:56.945Z",
-      "updatedAt": "2026-12-18T17:26:56.945Z"
+      "updatedAt": "2026-12-18T17:26:56.945Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-18T17:26:57.036Z"
+  "updatedAt": "2026-12-18T17:36:45.024Z"
 }
