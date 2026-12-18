@@ -147,8 +147,25 @@
       "createdAt": "2026-12-18T06:48:08.877Z",
       "updatedAt": "2026-12-18T06:48:08.877Z",
       "public": true
+    },
+    "Lesson1_Tu_vung_chuyen_di_va_dia_diem.pdf": {
+      "name": "Lesson1_Tu_vung_chuyen_di_va_dia_diem.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 80317,
+      "id": "bf4db3fa67ae03407a643c35bbc5297e",
+      "key": "TU5IQUVOQzEBCUhPtCMmlyqAHBwzw1JX0QAAACBiFgXDIakmPZilcViVAU+3jij+9tIHi74ywKKMRzNbH8K9Flc3f4ElV2dse5HLVQpzbW17T1fRrc+w8JI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 80317,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-18T16:57:00.484Z",
+      "updatedAt": "2026-12-18T16:57:00.484Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-18T06:50:05.335Z"
+  "updatedAt": "2026-12-18T16:57:00.576Z"
 }
