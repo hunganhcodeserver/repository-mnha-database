@@ -181,8 +181,25 @@
       ],
       "createdAt": "2026-12-18T16:57:11.496Z",
       "updatedAt": "2026-12-18T16:57:11.496Z"
+    },
+    "Ly_thuyet_Intensifiers.pdf": {
+      "name": "Ly_thuyet_Intensifiers.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 100002,
+      "id": "27d926c29202617d64fb973157b441a2",
+      "key": "TU5IQUVOQzEB3aPGdkJYo8KgttE8B4499AAAACBQjqieUjGxHhFhJRUo3lp9NTQmKt3WbboK1ShO1vkFejfQTOuM3oagK9p/YqTBW58CGFvD6v3T3+fXNow=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 100002,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-18T17:00:38.873Z",
+      "updatedAt": "2026-12-18T17:00:38.873Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-18T16:57:11.597Z"
+  "updatedAt": "2026-12-18T17:00:38.965Z"
 }
