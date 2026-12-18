@@ -219,8 +219,25 @@
       "createdAt": "2026-12-18T17:26:56.945Z",
       "updatedAt": "2026-12-18T17:26:56.945Z",
       "public": true
+    },
+    "Speaking_Vacation.docx": {
+      "name": "Speaking_Vacation.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 10127,
+      "id": "3fdd6d0360d5c7b5cbc027972134399e",
+      "key": "TU5IQUVOQzEBN1joevbz9PePdYQoewNoSgAAACDmoETv0Fo7kn/W6QBlMU0z3xItRGgtehlTgBNK/iHXp6lWvNelAqyGLs7LKzqgrPNAHcvJnf5rK52lUuI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 10127,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-18T18:43:49.899Z",
+      "updatedAt": "2026-12-18T18:43:49.899Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-18T17:36:45.024Z"
+  "updatedAt": "2026-12-18T18:43:50.009Z"
 }
