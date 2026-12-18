@@ -164,8 +164,25 @@
       ],
       "createdAt": "2026-12-18T16:57:00.484Z",
       "updatedAt": "2026-12-18T16:57:00.484Z"
+    },
+    "Lesson2_Tu_vung_trai_nghiem.pdf": {
+      "name": "Lesson2_Tu_vung_trai_nghiem.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 80734,
+      "id": "970c552377e4c67ea0dd3d43a8fde09c",
+      "key": "TU5IQUVOQzEBGI5Utk50lGVfMegxa/2SOQAAACASNF8M1aEfUpAhYsLlC5QsQkiycAX/Dovxg36WLcs192DjxLVGAldUkltyVKjYkZB/KdExR/FtQ119GiY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 80734,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-18T16:57:11.496Z",
+      "updatedAt": "2026-12-18T16:57:11.496Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-18T16:57:00.576Z"
+  "updatedAt": "2026-12-18T16:57:11.597Z"
 }
