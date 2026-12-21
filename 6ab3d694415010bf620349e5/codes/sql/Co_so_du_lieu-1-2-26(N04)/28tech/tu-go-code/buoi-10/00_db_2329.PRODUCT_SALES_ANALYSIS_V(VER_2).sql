@@ -1,11 +1,37 @@
--- MNHA Offline SQL: JOIN, GROUP BY, subquery, index
-DROP TABLE IF EXISTS sinh_vien;
-DROP TABLE IF EXISTS lop;
-CREATE TABLE lop (id INTEGER, ten TEXT);
-CREATE TABLE sinh_vien (id INTEGER, ten TEXT, lop_id INTEGER, diem REAL);
-INSERT INTO lop VALUES (1, 'CNTT'), (2, 'ATTT');
-INSERT INTO sinh_vien VALUES (1, 'An', 1, 9.5), (2, 'Binh', 1, 8.0), (3, 'Lan', 2, 9.0);
-CREATE INDEX idx_sv_lop ON sinh_vien(lop_id);
-SELECT sv.ten, l.ten AS lop, sv.diem FROM sinh_vien sv LEFT JOIN lop l ON sv.lop_id = l.id ORDER BY sv.diem DESC;
-SELECT lop_id, COUNT(*) AS si_so, AVG(diem) AS diem_tb FROM sinh_vien GROUP BY lop_id HAVING COUNT(*) >= 1;
-SELECT ten FROM sinh_vien WHERE lop_id IN (SELECT id FROM lop WHERE ten = 'CNTT');
+CREATE DATABASE IF NOT EXISTS test_sales;
+USE test_sales;
+
+-- Bảng Product
+CREATE TABLE Product (
+    product_id INT PRIMARY KEY,
+    price DECIMAL(10, 2) NOT NULL
+);
+
+-- Bảng Sales
+CREATE TABLE Sales (
+    sale_id INT PRIMARY KEY,
+    product_id INT NOT NULL,
+    user_id INT NOT NULL,
+    quantity INT NOT NULL,
+    FOREIGN KEY (product_id) REFERENCES Product(product_id)
+);
+
+-- Thêm dữ liệu bảng Product
+INSERT INTO Product (product_id, price)
+VALUES
+(1, 10),
+(2, 25),
+(3, 15);
+
+-- Thêm dữ liệu bảng Sales
+INSERT INTO Sales (sale_id, product_id, user_id, quantity)
+VALUES
+(1, 1, 101, 10),
+(2, 2, 101, 1),
+(3, 3, 102, 3),
+(4, 3, 102, 2),
+(5, 2, 103, 3);
+
+-- Kiểm tra dữ liệu
+SELECT * FROM Sales;
+SELECT * FROM Product;
