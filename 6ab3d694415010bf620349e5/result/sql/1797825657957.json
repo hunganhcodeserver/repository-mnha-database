@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797825657957,
+  "lang": "sql",
+  "file": "2356.NUMBER_OF_UNIQUE_SUBJECTS_TAUGHT_BY_EACH_TEACHER(VER_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select teacher_id, count(distinct subject_id) cnt\nfrom Teacher",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1140 (42000) at line 1: In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'mnha.Teacher.teacher_id'; this is incompatible with sql_mode=only_full_group_by\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1140 (42000) at line 1: In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'mnha.Teacher.teacher_id'; this is incompatible with sql_mode=only_full_group_by",
+  "files": {},
+  "finishedAt": "2026-12-21T04:00:57.957Z",
+  "durationMs": 19.3
+}
