@@ -1,0 +1,25 @@
+{
+  "timestamp": 1797824433572,
+  "lang": "sql",
+  "file": "northwind_v2_bai_1.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "-- select city, count(*) CustomerCount\n-- select city, count(0) CustomerCount\n-- select city, count(1) CustomerCount\nselect city, sum(0) CustomerCount\nfrom Customer\ngroup by city\nhaving CustomerCount >= 2",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "city | CustomerCount\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-21T03:40:33.572Z",
+  "tables": [
+    {
+      "columns": [
+        "city",
+        "CustomerCount"
+      ],
+      "values": []
+    }
+  ],
+  "durationMs": 1.2
+}
