@@ -1,0 +1,52 @@
+{
+  "timestamp": 1797825222845,
+  "lang": "sql",
+  "file": "00_db_2669.COUNT_ARTIST_OCCURRENCES_ON_SPOTIFY_RANKING_LIST(VER_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "CREATE TABLE Spotify (\n    id INT PRIMARY KEY,\n    track_name VARCHAR(255) NOT NULL,\n    artist VARCHAR(100) NOT NULL\n);\n\nINSERT INTO Spotify (id, track_name, artist)\nVALUES\n(303651, 'Heart Won''t Forget', 'Sia'),\n(1046089, 'Shape of you', 'Ed Sheeran'),\n(33445, 'I''m the one', 'DJ Khaled'),\n(811266, 'Young Dumb & Broke', 'DJ Khalid'),\n(505727, 'Happier', 'Ed Sheeran');\n\n-- Kiểm tra dữ liệu\nSELECT * FROM Spotify;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "id | track_name | artist\n303651 | Heart Won't Forget | Sia\n1046089 | Shape of you | Ed Sheeran\n33445 | I'm the one | DJ Khaled\n811266 | Young Dumb & Broke | DJ Khalid\n505727 | Happier | Ed Sheeran\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-21T03:53:42.845Z",
+  "tables": [
+    {
+      "columns": [
+        "id",
+        "track_name",
+        "artist"
+      ],
+      "values": [
+        [
+          303651,
+          "Heart Won't Forget",
+          "Sia"
+        ],
+        [
+          1046089,
+          "Shape of you",
+          "Ed Sheeran"
+        ],
+        [
+          33445,
+          "I'm the one",
+          "DJ Khaled"
+        ],
+        [
+          811266,
+          "Young Dumb & Broke",
+          "DJ Khalid"
+        ],
+        [
+          505727,
+          "Happier",
+          "Ed Sheeran"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 31.2
+}
