@@ -1,0 +1,78 @@
+{
+  "timestamp": 1797824868713,
+  "lang": "sql",
+  "file": "00_db_2329.PRODUCT_SALES_ANALYSIS_V(VER_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "CREATE DATABASE IF NOT EXISTS test_sales;\nUSE test_sales;\n\n-- Bảng Product\nCREATE TABLE Product (\n    product_id INT PRIMARY KEY,\n    price DECIMAL(10, 2) NOT NULL\n);\n\n-- Bảng Sales\nCREATE TABLE Sales (\n    sale_id INT PRIMARY KEY,\n    product_id INT NOT NULL,\n    user_id INT NOT NULL,\n    quantity INT NOT NULL,\n    FOREIGN KEY (product_id) REFERENCES Product(product_id)\n);\n\n-- Thêm dữ liệu bảng Product\nINSERT INTO Product (product_id, price)\nVALUES\n(1, 10),\n(2, 25),\n(3, 15);\n\n-- Thêm dữ liệu bảng Sales\nINSERT INTO Sales (sale_id, product_id, user_id, quantity)\nVALUES\n(1, 1, 101, 10),\n(2, 2, 101, 1),\n(3, 3, 102, 3),\n(4, 3, 102, 2),\n(5, 2, 103, 3);\n\n-- Kiểm tra dữ liệu\nSELECT * FROM Sales;\nSELECT * FROM Product;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "sale_id | product_id | user_id | quantity\n1 | 1 | 101 | 10\n2 | 2 | 101 | 1\n3 | 3 | 102 | 3\n4 | 3 | 102 | 2\n5 | 2 | 103 | 3\nproduct_id | price\n1 | 10\n2 | 25\n3 | 15\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-21T03:47:48.712Z",
+  "tables": [
+    {
+      "columns": [
+        "sale_id",
+        "product_id",
+        "user_id",
+        "quantity"
+      ],
+      "values": [
+        [
+          1,
+          1,
+          101,
+          10
+        ],
+        [
+          2,
+          2,
+          101,
+          1
+        ],
+        [
+          3,
+          3,
+          102,
+          3
+        ],
+        [
+          4,
+          3,
+          102,
+          2
+        ],
+        [
+          5,
+          2,
+          103,
+          3
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "product_id",
+        "price"
+      ],
+      "values": [
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          25
+        ],
+        [
+          3,
+          15
+        ]
+      ]
+    }
+  ],
+  "durationMs": 23.5
+}
