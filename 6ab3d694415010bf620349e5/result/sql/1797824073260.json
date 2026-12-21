@@ -1,0 +1,28 @@
+{
+  "timestamp": 1797824073260,
+  "lang": "sql",
+  "file": "test_bai_5_don_hang_cuoi_nam_3.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select ROUND(AVG(SalesOrder2.custId), 1) as result\nfrom (\n    select custId from SalesOrder\n    where YEAR(orderDate) = 2007\n    and YEAR(shippedDate) = 2008\n) as SalesOrder2, (\n    select custId from Customer where city NOT LIKE 'L%'\n) as Customer2\nwhere SalesOrder2.custId = Customer2.custId\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "result\n43.9\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-21T03:34:33.260Z",
+  "tables": [
+    {
+      "columns": [
+        "result"
+      ],
+      "values": [
+        [
+          43.9
+        ]
+      ]
+    }
+  ],
+  "durationMs": 13.6
+}
