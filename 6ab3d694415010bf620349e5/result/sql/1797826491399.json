@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797826491399,
+  "lang": "sql",
+  "file": "ARTICLE_VIEWS_I.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select distinct author_id\nfrom Views\nwheree author_id = viewer_id",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'author_id = viewer_id' at line 3\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'author_id = viewer_id' at line 3",
+  "files": {},
+  "finishedAt": "2026-12-21T04:14:51.399Z",
+  "durationMs": 13.6
+}
