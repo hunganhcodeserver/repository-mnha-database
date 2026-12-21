@@ -1,3 +1,3 @@
-select distinct author_id
+select distinct author_id as id
 from Views
-wheree author_id = viewer_id
+where author_id = viewer_id
