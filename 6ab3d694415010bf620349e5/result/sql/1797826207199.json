@@ -1,0 +1,38 @@
+{
+  "timestamp": 1797826207199,
+  "lang": "sql",
+  "file": "northwind_v2_bai_8.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select YEAR(orderDate) OrderYear, count(*) OrderCount\nfrom SalesOrder\ngroup by OrderYear",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "OrderYear | OrderCount\n2006 | 152\n2007 | 408\n2008 | 270\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-21T04:10:07.199Z",
+  "tables": [
+    {
+      "columns": [
+        "OrderYear",
+        "OrderCount"
+      ],
+      "values": [
+        [
+          2006,
+          152
+        ],
+        [
+          2007,
+          408
+        ],
+        [
+          2008,
+          270
+        ]
+      ]
+    }
+  ],
+  "durationMs": 10.5
+}
