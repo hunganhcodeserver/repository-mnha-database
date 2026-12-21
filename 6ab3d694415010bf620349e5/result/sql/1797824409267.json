@@ -1,0 +1,66 @@
+{
+  "timestamp": 1797824409267,
+  "lang": "sql",
+  "file": "northwind_v2_bai_1.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "-- select city, count(*) CustomerCount\nselect city, count(0) CustomerCount\nfrom Customer\ngroup by city\nhaving CustomerCount >= 2",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "city | CustomerCount\nMéxico D.F. | 5\nLondon | 6\nMadrid | 3\nBuenos Aires | 3\nSao Paulo | 4\nNantes | 2\nLisboa | 2\nRio de Janeiro | 3\nPortland | 2\nParis | 2\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-21T03:40:09.267Z",
+  "tables": [
+    {
+      "columns": [
+        "city",
+        "CustomerCount"
+      ],
+      "values": [
+        [
+          "México D.F.",
+          5
+        ],
+        [
+          "London",
+          6
+        ],
+        [
+          "Madrid",
+          3
+        ],
+        [
+          "Buenos Aires",
+          3
+        ],
+        [
+          "Sao Paulo",
+          4
+        ],
+        [
+          "Nantes",
+          2
+        ],
+        [
+          "Lisboa",
+          2
+        ],
+        [
+          "Rio de Janeiro",
+          3
+        ],
+        [
+          "Portland",
+          2
+        ],
+        [
+          "Paris",
+          2
+        ]
+      ]
+    }
+  ],
+  "durationMs": 2.5
+}
