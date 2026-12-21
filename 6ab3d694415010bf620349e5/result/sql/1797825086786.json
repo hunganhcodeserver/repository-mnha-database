@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797825086786,
+  "lang": "sql",
+  "file": "2329.PRODUCT_SALES_ANALYSIS_V(VER_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select S.user_id, SUM(S.quatity * P.price) as spending\nfrom Sales as S, Product as P\nwhere S.product_id = P.product_id \ngroup by S.user_id\norder by spending DESC, user_id",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1054 (42S22) at line 1: Unknown column 'S.quatity' in 'field list'\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1054 (42S22) at line 1: Unknown column 'S.quatity' in 'field list'",
+  "files": {},
+  "finishedAt": "2026-12-21T03:51:26.786Z",
+  "durationMs": 14.5
+}
