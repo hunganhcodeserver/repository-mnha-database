@@ -1,0 +1,47 @@
+{
+  "timestamp": 1797493212505,
+  "lang": "sql",
+  "file": "00_db_3053.CLASSIFYING_TRIANGLES_BY_LENGTHS(VER_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "-- 1. Xóa bảng cũ nếu đã tồn tại\nDROP TABLE IF EXISTS Triangles;\n\n-- 2. Tạo bảng Triangles\nCREATE TABLE Triangles (\n    A INT,\n    B INT,\n    C INT\n);\n\n-- 3. Thêm dữ liệu\nINSERT INTO Triangles (A, B, C)\nVALUES\n(20, 20, 23),\n(20, 20, 20),\n(20, 21, 22),\n(13, 14, 30);\n\n-- 4. Kiểm tra dữ liệu\nSELECT *\nFROM Triangles;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "A | B | C\n20 | 20 | 23\n20 | 20 | 20\n20 | 21 | 22\n13 | 14 | 30\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T07:40:12.504Z",
+  "tables": [
+    {
+      "columns": [
+        "A",
+        "B",
+        "C"
+      ],
+      "values": [
+        [
+          20,
+          20,
+          23
+        ],
+        [
+          20,
+          20,
+          20
+        ],
+        [
+          20,
+          21,
+          22
+        ],
+        [
+          13,
+          14,
+          30
+        ]
+      ]
+    }
+  ],
+  "durationMs": 15.4
+}

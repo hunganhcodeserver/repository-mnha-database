@@ -1,0 +1,16 @@
+{
+  "timestamp": 1795971784969,
+  "lang": "sql",
+  "file": "test.sql",
+  "dir": "test",
+  "source": "-- MNHA Offline SQL: JOIN, GROUP BY, subquery, index\nCREATE TABLE IF NOT EXISTS lop (id INTEGER, ten TEXT);\nCREATE TABLE IF NOT EXISTS sinh_vien (id INTEGER, ten TEXT, lop_id INTEGER, diem REAL);\nINSERT INTO lop VALUES (1, 'CNTT'), (2, 'ATTT');\nINSERT INTO sinh_vien VALUES (1, 'An', 1, 9.5), (2, 'Binh', 1, 8.0), (3, 'Lan', 2, 9.0);\nCREATE INDEX idx_sv_lop ON sinh_vien(lop_id);\nSELECT sv.ten, l.ten AS lop, sv.diem FROM sinh_vien sv LEFT JOIN lop l ON sv.lop_id = l.id ORDER BY sv.diem DESC;\nSELECT lop_id, COUNT(*) AS si_so, AVG(diem) AS diem_tb FROM sinh_vien GROUP BY lop_id HAVING COUNT(*) >= 1;\nSELECT ten FROM sinh_vien WHERE lop_id IN (SELECT id FROM lop WHERE ten = 'CNTT');\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "ten | lop | diem\nAn | CNTT | 9.5\nLan | ATTT | 9\nBinh | CNTT | 8\n\nlop_id | si_so | diem_tb\n1 | 2 | 8.75\n2 | 1 | 9\n\nten\nAn\nBinh\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-11-29T17:03:04.969Z",
+  "durationMs": 9.7
+}

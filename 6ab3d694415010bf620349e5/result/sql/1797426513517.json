@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797426513517,
+  "lang": "sql",
+  "file": "00_db_1821.Find_Customers_With_Positive_Revenue_this_Year(ver_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "CREATE TABLE Customers (\n    customer_id INT,\n    year INT,\n    revenue INT\n);\n\nINSERT INTO Customers (customer_id, year, revenue)\nVALUES\n(1, 2018, 50),\n(1, 2021, 30),\n(1, 2020, 70),\n(2, 2021, -50),\n(3, 2018, 10),\n(3, 2016, 50),\n(4, 2021, 20);\n\n-- Kiểm tra dữ liệu\nSELECT * FROM Customers;",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: Câu lệnh 1: table Customers already exists\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 1: table Customers already exists",
+  "files": {},
+  "finishedAt": "2026-12-16T13:08:33.517Z",
+  "durationMs": 3.8
+}

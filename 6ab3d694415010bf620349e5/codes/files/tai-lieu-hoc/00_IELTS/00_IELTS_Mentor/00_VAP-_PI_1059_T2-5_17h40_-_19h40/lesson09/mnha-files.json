@@ -1,0 +1,152 @@
+{
+  "files": {
+    "exercise01.pdf": {
+      "name": "exercise01.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 52925,
+      "id": "bbac150f0482623ac9c49e13147c82cf",
+      "key": "TU5IQUVOQzEBza35/YapaZZN7QJyal0BZwAAACDvaMqnkfoc3y+sZlEG7V1tkK+w7rOGyHJTspgS9shkBZLLlwV15IE/vEh8SCMInfvK9Aq3hMmQEEQUN7s=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 52925,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T02:06:03.530Z",
+      "updatedAt": "2026-12-16T02:08:38.536Z"
+    },
+    "exercise02.pdf": {
+      "name": "exercise02.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 49646,
+      "id": "6dce526ff05520cc730a8e441fd3cb48",
+      "key": "TU5IQUVOQzEB0REf9C+huw4kexuTz4vLbwAAACA3ns6vCk4AsQxQ7oYG6CvP12sNQHy58Fs+IxdTZmBKqtjhof/+2JjO12/uhe0s7+QpiYQxUY2JRJVnrZA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 49646,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T03:32:48.414Z",
+      "updatedAt": "2026-12-16T03:32:48.414Z"
+    },
+    "00_ly_thuyet_must_have_to.pdf": {
+      "name": "00_ly_thuyet_must_have_to.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 47682,
+      "id": "5dd4fb14a0020213f218e396fd9c6195",
+      "key": "TU5IQUVOQzEBBqr/J1SK6vIcQiWuKmOvYgAAACCaJgFkVJfnRMJcDvG1Xq2lpvaQfxEVaz6TyYUrLnD516N4j2rM0yKGU7p2zgp4ozKi6CazS77j7Y7XnQM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 47682,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T03:58:17.094Z",
+      "updatedAt": "2026-12-16T03:58:17.094Z"
+    },
+    "00_ly_thuyet_so_sanh_nhat.pdf": {
+      "name": "00_ly_thuyet_so_sanh_nhat.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 100218,
+      "id": "8354e60c7d3afb0c78cc850eafc8491b",
+      "key": "TU5IQUVOQzEBgua/wIVh2Pmkh4QwC0yRJwAAACBNMzz44kXMDn1ZnebmTHTacJZ6h6blmxhL/AmyrlNCqa6bllGdIzLQAppZxqD1wZUqv0uk3VuPFnQoPFs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 100218,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T04:52:19.827Z",
+      "updatedAt": "2026-12-16T04:52:19.827Z"
+    },
+    "01_tu_vung_quan_ao.pdf": {
+      "name": "01_tu_vung_quan_ao.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 9372266,
+      "id": "27e5df4a2c75a3be7a7b813f8945742d",
+      "key": "TU5IQUVOQzEB5l1djpBrc5dWvmQjGMC6AgAAACAxLSDnx/0i7yTcd9ndpPFP7DMlekQXv0SmdHL3+A0Kumn3zcbpCb48K4gFbjK91F0woCWvADSlJIGpp/8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 2,
+          "size": 2032234,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T03:55:24.308Z",
+      "updatedAt": "2026-12-16T06:11:56.043Z"
+    },
+    "exercise07.pdf": {
+      "name": "exercise07.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 50979,
+      "id": "db964b4aa88679502896e320f499a7d3",
+      "key": "TU5IQUVOQzEBK2xKnD0Kl2/ogf4fifIAswAAACDOz8hnYulXziEbJZKCw40pDEfHQ2s9iTU+fdKqsfoYQm7+5R/pJqmKtmGibIN9kZTqcUmZ8hrc5zIo9Z8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 50979,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T06:12:14.391Z",
+      "updatedAt": "2026-12-16T06:12:14.391Z"
+    },
+    "exercise05.pdf": {
+      "name": "exercise05.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 208024,
+      "id": "107827483e5b33b2539dc84fd820d080",
+      "key": "TU5IQUVOQzEBlTqGRGcUv0IhkTcPhJDlNwAAACDFxriRBnHRD+1XTIn5OfYl7yuemP97590s6B4ye/kTJehMWtkhyNIkMvQ6FulwA3zZBamxFGIKsvIngeI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 208024,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T06:46:12.956Z",
+      "updatedAt": "2026-12-16T06:46:12.956Z"
+    },
+    "01_tu_vung_bo_sung.pdf": {
+      "name": "01_tu_vung_bo_sung.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 51490,
+      "id": "0fa8c3f03e4b008c30a15fca09df3ad1",
+      "key": "TU5IQUVOQzEBodrFwYfYNVoJJWSzuKY1sAAAACBw0Q6KNXseOL0qNvCYQQN/8jxaUfxlLGJQaubzeips7ahcgWtmpkx2qmRSRp08Dd/elwpq/YoNfkdBcWo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 51490,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T06:48:17.470Z",
+      "updatedAt": "2026-12-16T06:48:17.470Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-16T06:48:17.580Z"
+}

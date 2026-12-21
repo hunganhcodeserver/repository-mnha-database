@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797748081286,
+  "lang": "java",
+  "file": "HocLapTrinh.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-02/hoclaptrinhjava",
+  "source": "package hoclaptrinhjava;\n\nimport java.util.Scanner;\n\npublic class HocLapTrinh{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int n = 10;\n        n++;\n        System.out.println(n);\n    }\n}",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "11\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-20T06:28:01.286Z",
+  "durationMs": 46.5
+}

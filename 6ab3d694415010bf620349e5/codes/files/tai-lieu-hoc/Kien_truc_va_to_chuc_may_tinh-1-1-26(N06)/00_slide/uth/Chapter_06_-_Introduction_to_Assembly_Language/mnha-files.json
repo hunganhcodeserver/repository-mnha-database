@@ -1,0 +1,180 @@
+{
+  "files": {
+    "CH11-Digital Logic.pptx": {
+      "name": "CH11-Digital Logic.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 15780337,
+      "id": "df27f792ca288a6588b976d91abff437",
+      "key": "TU5IQUVOQzEBRphfSJQ/Hphn9cW8/rQ4aAAAACBgP82VWY6SXvnHL6nCVd4qb1CEXyhTgghu9TziVthMwYLCKlr/K3T8OU8SY7+DweQNcQGyskL8bPfdNGM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 2,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 3,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 4,
+          "size": 1100273,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:14:58.355Z",
+      "updatedAt": "2026-12-04T06:14:58.355Z",
+      "public": true
+    },
+    "CH12-COA10e.pptx": {
+      "name": "CH12-COA10e.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 5883007,
+      "id": "17f611acca794545ef88ac5f4352f379",
+      "key": "TU5IQUVOQzEBnX2eiPY4hoJgbPkNjVs0yQAAACB7X6j4ZbkIupyiY9B1ejAcvYVNwMrudry47re/H+htn92DvO1ZyPTZutpXK/cflPdE3wAfo3yd6geDixs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 1,
+          "size": 2212991,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:15:14.496Z",
+      "updatedAt": "2026-12-04T06:15:14.496Z",
+      "public": true
+    },
+    "CH13-COA10e.pptx": {
+      "name": "CH13-COA10e.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 6836599,
+      "id": "3417793f6cf0876aa3cf0c8dc13b4058",
+      "key": "TU5IQUVOQzEB/jqp01ScqE3yzkPZrJZlWQAAACD9iCOF6lDiH23U3vcPvzlhTp/MkPgRuHpI15LMYvDdvuMmD1HVznCWQv/2jV/zPRQb+AgSQh9fLBdlagg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 1,
+          "size": 3166583,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:15:31.783Z",
+      "updatedAt": "2026-12-04T06:15:31.783Z",
+      "public": true
+    },
+    "Chuong 5 Tong Quan Ve Hop Ngu.pdf": {
+      "name": "Chuong 5 Tong Quan Ve Hop Ngu.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 504469,
+      "id": "fdfab838df14297d803bf587b1be6d19",
+      "key": "TU5IQUVOQzEBHNxiQl1kK0elYmP9b+/OKAAAACDXoUbfSXYcZLtgqcYNmTY1lF95bOsUDFnnw81y2yTd+9oKtPQCt78a8SekOLPABPA4whbtaJyQgaMs+80=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 504469,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:15:42.616Z",
+      "updatedAt": "2026-12-04T06:15:42.616Z",
+      "public": true
+    },
+    "Chuong 6 Nhom lenh chuyen Du Lieu.pdf": {
+      "name": "Chuong 6 Nhom lenh chuyen Du Lieu.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 565005,
+      "id": "f0500ee9a875b05e38307263011657f7",
+      "key": "TU5IQUVOQzEBppInIOU+m5yNgLUUp7RQnAAAACBGt+QpBo5ZzceEKWYHUidDHLhRfMr5fxBz4IbcWdeoTp+dO0ip6i4HjC/VbGDeiYXlvhNJ4cPsfO5yRS4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 565005,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:15:55.040Z",
+      "updatedAt": "2026-12-04T06:15:55.040Z",
+      "public": true
+    },
+    "Chuong 7 Nhom Lenh Chuyen Dieu Khien.pdf": {
+      "name": "Chuong 7 Nhom Lenh Chuyen Dieu Khien.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 671346,
+      "id": "3e4f7ad3e3e8369cd9c07f74094c7bc5",
+      "key": "TU5IQUVOQzEBk1I+Hq2F1HuMZfcC9NIdYQAAACBMPmc9M0G8dwlSza7XqeB5arYwfQnz3oFnokn3AT0PXd3uHJwgQBfoepBAuzhPuMlDUAXlplgHeQHB/80=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 671346,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:16:06.111Z",
+      "updatedAt": "2026-12-04T06:16:06.111Z",
+      "public": true
+    },
+    "Chuong 8 Nhom Lenh Tinh Toan So Hoc Va Logic.pdf": {
+      "name": "Chuong 8 Nhom Lenh Tinh Toan So Hoc Va Logic.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 472326,
+      "id": "01adbb686c8f11aa14e68fa89e72fe0e",
+      "key": "TU5IQUVOQzEBcii7eKskuRHJNiOMqsz8NAAAACBjMiTvPalxBKIDGEOnGYlv8sKeR0iS6Iz89LOzwamZvScyuCl2Sh2aKx/cvQELP/2DGZQ2XeSER3LM9os=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 472326,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:16:17.422Z",
+      "updatedAt": "2026-12-04T06:16:17.422Z",
+      "public": true
+    },
+    "TẬP LỆNH VI XỬ LÝ 8086_8088.pdf": {
+      "name": "TẬP LỆNH VI XỬ LÝ 8086_8088.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 505687,
+      "id": "0e7a282c852dfae5c8eeeab0b23a78db",
+      "key": "TU5IQUVOQzEBK4Glsbt6N+ipSPsisezENAAAACDGlFX0Th/3dbpfQOlf1o6Bi10D0vXMOAXxqAjUWJ4GXndsmqmQiaIki5OP582WmmKZThIFuxAezyvOv/w=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 505687,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T06:16:28.492Z",
+      "updatedAt": "2026-12-04T06:16:28.492Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-04T06:16:42.135Z"
+}

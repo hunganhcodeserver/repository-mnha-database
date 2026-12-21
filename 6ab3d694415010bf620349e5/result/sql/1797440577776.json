@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797440577776,
+  "lang": "sql",
+  "file": "northwind_v2_bai_12.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-08",
+  "source": "select employeeID, lastname, firstname, title, birthDate\nform Employee\nwhere birthDate between '1950-01-01' and '1965-12-31'",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: Câu lệnh 1: near \"Employee\": syntax error\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 1: near \"Employee\": syntax error",
+  "files": {},
+  "finishedAt": "2026-12-16T17:02:57.776Z",
+  "durationMs": 4.6
+}

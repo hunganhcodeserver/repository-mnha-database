@@ -1,0 +1,30 @@
+{
+  "files": {
+    "password.txt": {
+      "name": "password.txt",
+      "kind": "text",
+      "mime": "text/plain",
+      "size": 16,
+      "id": "4eeb2b5748267ff289514aefb44215e5",
+      "key": "TU5IQUVOQzEB4doHOkWK8xIP/KMMEx3l9wAAACDbx2BeC/z9HB2m/XYcKUiLvaJzSzWgtRzwqEMITQpPGpiWHOLbLXlI+c/SZxxANQGNAKkuXmua5gken18=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 16,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:44:53.328Z",
+      "updatedAt": "2026-12-20T05:44:53.328Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "pass": {
+    "s": "928642062b25a474e11512f3b64ee31c",
+    "h": "af759ae17bf35930e289f5769ff4a39f788bc978f60d3de2e7e1e1b97ffd4b55",
+    "v": "9c323dfff8e5"
+  },
+  "updatedAt": "2026-12-20T05:45:16.601Z",
+  "shared": true
+}

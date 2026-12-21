@@ -1,0 +1,120 @@
+{
+  "timestamp": 1797585090636,
+  "lang": "sql",
+  "file": "test.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09/ly-thuyet",
+  "source": "\n-- ==========================================\n-- 1. TAO DATABASE\n-- ==========================================\n\nDROP DATABASE IF EXISTS TestCustomer2028;\n\nCREATE DATABASE TestCustomer2028\nCHARACTER SET utf8mb4;\n\nUSE TestCustomer2028;\n\n-- ==========================================\n-- 2. TAO BANG CUSTOMER\n-- ==========================================\n\nCREATE TABLE Customer (\n    custId VARCHAR(10) PRIMARY KEY,\n    companyName VARCHAR(100)\n);\n\n-- ==========================================\n-- 3. TAO BANG SALESORDER\n-- ==========================================\n\nCREATE TABLE SalesOrder (\n    orderId INT PRIMARY KEY,\n    custId VARCHAR(10),\n    orderDate DATE,\n    FOREIGN KEY (custId) REFERENCES Customer(custId)\n);\n\n-- ==========================================\n-- 4. THEM DU LIEU CUSTOMER\n-- ==========================================\n\nINSERT INTO Customer VALUES\n('C01', 'Company A'),\n('C02', 'Company B'),\n('C03', 'Company C'),\n('C04', 'Company D'),\n('C05', 'Company E'),\n('C06', 'Company F');\n\n-- ==========================================\n-- 5. THEM DU LIEU SALESORDER\n-- ==========================================\n\nINSERT INTO SalesOrder VALUES\n(1, 'C01', '2028-01-15'),\n(2, 'C01', '2028-05-20'),\n\n(3, 'C02', '2028-03-10'),\n(4, 'C02', '2029-04-15'),\n\n(5, 'C03', '2027-06-20'),\n\n(6, 'C04', '2028-08-12'),\n(7, 'C04', '2030-09-10'),\n\n(8, 'C05', '2028-11-25'),\n\n(9, 'C06', '2025-12-20');\n\n-- ==========================================\n-- 6. KIEM TRA DU LIEU\n-- ==========================================\n\nSELECT * FROM Customer;\n\nSELECT * FROM SalesOrder;\n\n-- ==========================================\n-- 7. TRUY VAN BANG EXCEPT\n-- Khach hang chi dat hang nam 2028\n-- Trong khoang nam 2025 - 2030\n-- ==========================================\n\nSELECT C.custId, C.companyName\nFROM Customer C\nWHERE C.custId IN (\n\n    SELECT custId\n    FROM SalesOrder\n    WHERE YEAR(orderDate) BETWEEN 2025 AND 2030\n\n    EXCEPT\n\n    SELECT custId\n    FROM SalesOrder\n    WHERE YEAR(orderDate) BETWEEN 2025 AND 2030\n    AND YEAR(orderDate) != 2028\n\n);\n\n-- ==========================================\n-- 8. KET QUA MONG DOI\n-- ==========================================\n\n-- C01 - Company A\n-- C05 - Company E\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | companyName\nC01 | Company A\nC02 | Company B\nC03 | Company C\nC04 | Company D\nC05 | Company E\nC06 | Company F\norderId | custId | orderDate\n1 | C01 | 2028-01-15\n2 | C01 | 2028-05-20\n3 | C02 | 2028-03-10\n4 | C02 | 2029-04-15\n5 | C03 | 2027-06-20\n6 | C04 | 2028-08-12\n7 | C04 | 2030-09-10\n8 | C05 | 2028-11-25\n9 | C06 | 2025-12-20\ncustId | companyName\nC01 | Company A\nC05 | Company E\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-18T09:11:30.635Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "companyName"
+      ],
+      "values": [
+        [
+          "C01",
+          "Company A"
+        ],
+        [
+          "C02",
+          "Company B"
+        ],
+        [
+          "C03",
+          "Company C"
+        ],
+        [
+          "C04",
+          "Company D"
+        ],
+        [
+          "C05",
+          "Company E"
+        ],
+        [
+          "C06",
+          "Company F"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "orderId",
+        "custId",
+        "orderDate"
+      ],
+      "values": [
+        [
+          1,
+          "C01",
+          "2028-01-15"
+        ],
+        [
+          2,
+          "C01",
+          "2028-05-20"
+        ],
+        [
+          3,
+          "C02",
+          "2028-03-10"
+        ],
+        [
+          4,
+          "C02",
+          "2029-04-15"
+        ],
+        [
+          5,
+          "C03",
+          "2027-06-20"
+        ],
+        [
+          6,
+          "C04",
+          "2028-08-12"
+        ],
+        [
+          7,
+          "C04",
+          "2030-09-10"
+        ],
+        [
+          8,
+          "C05",
+          "2028-11-25"
+        ],
+        [
+          9,
+          "C06",
+          "2025-12-20"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "custId",
+        "companyName"
+      ],
+      "values": [
+        [
+          "C01",
+          "Company A"
+        ],
+        [
+          "C05",
+          "Company E"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 33.2
+}

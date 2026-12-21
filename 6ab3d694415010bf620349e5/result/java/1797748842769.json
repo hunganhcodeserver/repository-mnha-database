@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797748842769,
+  "lang": "java",
+  "file": "HocLapTrinh.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-02/hoclaptrinhjava",
+  "source": "package hoclaptrinhjava;\n\nimport java.util.Scanner;\n\npublic class HocLapTrinh{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int n = 10;\n        n++;\n        System.out.println(n++);\n        System.out.println(n);\n        System.out.println(++n);\n        System.out.println(n);\n        // toán tử\n        int n1 = true ? 100 : 200;\n        System.out.println(n1);\n        int n2 = false ? 100 : 200;\n        System.out.println(n2);\n        // rẽ nhánh\n        int n3 = 10;\n        if(n3 > 0){\n            System.out.println(\"28tech\");\n            System.out.println(\"Spring\");\n        }\n        System.out.println(\"end\");\n        //điều kiện\n        System.out.println(\"\");\n        if((n % 2) == 0){\n            System.out.println(\"a\");\n            if(n / 2 == 5){\n                System.out.println(\"b\");\n                if(n % 3 == 0){\n                    System.out.println(\"c\");\n                }\n                System.out.println(\"d\");\n            }\n            System.out.println(\"e\");\n            if(!(n != 10)){\n                System.out.println(\"f\");\n            }\n            System.out.println(\"g\");\n        }\n        System.out.println(\"h\");\n    }\n}",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "11\n12\n13\n13\n100\n200\n28tech\nSpring\nend\n\nh\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-20T06:40:42.769Z",
+  "durationMs": 42.9
+}

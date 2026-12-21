@@ -1,0 +1,24 @@
+{
+  "files": {
+    "Bai_1_Do_thi_G_va_H.pptx": {
+      "name": "Bai_1_Do_thi_G_va_H.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 64159,
+      "id": "9783f15897154819f142e2deef65d1d4",
+      "key": "TU5IQUVOQzEB9W0uH+EXevLXYANbKCjJMwAAACCyWejBSDfDq+FI3ammX2kTTq8BqcfWyrmeUF7g30M8PxOpbCdRg8wZB7B/yCj6+aHwq/5+OjKPEIHavmU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 64159,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-14T05:57:59.431Z",
+      "updatedAt": "2026-12-14T05:57:59.431Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-14T22:19:43.333Z"
+}

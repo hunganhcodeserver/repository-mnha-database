@@ -1,0 +1,28 @@
+{
+  "timestamp": 1797495604687,
+  "lang": "sql",
+  "file": "2985._CALCULATE_COMPRESSED_MEAN.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select ROUND(SUM(item_count * order_occurrences) / SUM(order_occurrences), 2) as averange_items_per_order\nfrom Orders",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "averange_items_per_order\n2.7\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T08:20:04.687Z",
+  "tables": [
+    {
+      "columns": [
+        "averange_items_per_order"
+      ],
+      "values": [
+        [
+          2.7
+        ]
+      ]
+    }
+  ],
+  "durationMs": 7
+}

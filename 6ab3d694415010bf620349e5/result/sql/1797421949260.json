@@ -1,0 +1,52 @@
+{
+  "timestamp": 1797421949260,
+  "lang": "sql",
+  "file": "northwind_bai_2.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "select * from customer\nwhere city = \"Berlin\"",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | companyName | contactName | contactTitle | address | city | region | postalCode | country | phone | mobile | email | fax\n1 | Customer NRZBB | Allen, Michael | Sales Representative | Obere Str. 0123 | Berlin | NULL | 10092 | Germany | 030-3456789 | NULL | NULL | 030-0123456\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T11:52:29.260Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "companyName",
+        "contactName",
+        "contactTitle",
+        "address",
+        "city",
+        "region",
+        "postalCode",
+        "country",
+        "phone",
+        "mobile",
+        "email",
+        "fax"
+      ],
+      "values": [
+        [
+          1,
+          "Customer NRZBB",
+          "Allen, Michael",
+          "Sales Representative",
+          "Obere Str. 0123",
+          "Berlin",
+          null,
+          "10092",
+          "Germany",
+          "030-3456789",
+          null,
+          null,
+          "030-0123456"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 5.4
+}

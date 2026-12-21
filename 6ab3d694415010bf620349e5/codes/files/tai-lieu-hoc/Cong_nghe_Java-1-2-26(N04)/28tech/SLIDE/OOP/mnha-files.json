@@ -1,0 +1,348 @@
+{
+  "files": {
+    "ĐỘ PHỨC TẠP CỦA THUẬT TOÁN.pdf": {
+      "name": "ĐỘ PHỨC TẠP CỦA THUẬT TOÁN.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 544677,
+      "id": "37f32d26a7232b7bd88225d6bdb45c12",
+      "key": "TU5IQUVOQzEByJ8rjv6vRKXrIdC36mvMOgAAACCZwA9h4KOEFNJgRqLA6te2bFrLyrcugrIcU4rD51Lt/HzmLTFlY7HwipTIFm6RDQsbdYeVoYC1Dltg/Ms=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 544677,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:47:30.129Z",
+      "updatedAt": "2026-12-20T05:47:30.129Z",
+      "public": true
+    },
+    "HÀM.pdf": {
+      "name": "HÀM.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 731250,
+      "id": "b97e2b53af064b75a640e44c55d94b05",
+      "key": "TU5IQUVOQzEBl2phati6xf0cM3PCeBQuFAAAACAikOpHz191azcHoZZRMKpUZHygDeasX21cIvmtD6flV0YC4GJoSCzr0NizXJ4zocvKt2tCigM21KUnqTo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 731250,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:47:41.166Z",
+      "updatedAt": "2026-12-20T05:47:41.166Z",
+      "public": true
+    },
+    "KẾ THỪA.pdf": {
+      "name": "KẾ THỪA.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 668452,
+      "id": "7f5843e18747f8bcc533a9cb4602bd37",
+      "key": "TU5IQUVOQzEBmf59rNIUvZbrKFsvE09adgAAACChFFh9fyv5WLTu00Gi9U1JDIQIqLBYzgsl2fMz+oX6KSHMY7gKJrLirYGfnBxZ7KH2WjEG1trEZg5ETxA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 668452,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:47:50.879Z",
+      "updatedAt": "2026-12-20T05:47:50.879Z",
+      "public": true
+    },
+    "KIỂU DỮ LIỆU - BIẾN - TOÁN TỬ - CẤU TRÚC RẼ NHÁNH.pdf": {
+      "name": "KIỂU DỮ LIỆU - BIẾN - TOÁN TỬ - CẤU TRÚC RẼ NHÁNH.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1458088,
+      "id": "bbdd470319205583b3be71ecb2ad300d",
+      "key": "TU5IQUVOQzEBJFCS6POqHb5od7ZBh4dr0gAAACCVuTds26W9+1dGHICA3c4Dm2stgPHtLVzffU/C8YgkmNJWTA1yGy/93jJbxzRko3wmwqIA9aKIOQkiz/U=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1458088,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:48:01.754Z",
+      "updatedAt": "2026-12-20T05:48:01.754Z",
+      "public": true
+    },
+    "MẢNG 2 CHIỀU .pdf": {
+      "name": "MẢNG 2 CHIỀU .pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 924608,
+      "id": "5a81408c6e5d76ce3606d8fec1066b49",
+      "key": "TU5IQUVOQzEBHNyRrCnSXDL7mo6NYUiuEAAAACBmtwZ1LHYf0Rz5D+lxB+1ZlCx3IjKGTxqjtRMaDN4JBFQ9x6H7QrMmf7RDTHWJjhZi9U4zmhlOSWZv9hM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 924608,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:48:11.928Z",
+      "updatedAt": "2026-12-20T05:48:11.928Z",
+      "public": true
+    },
+    "MẢNG MỘT CHIỀU.pdf": {
+      "name": "MẢNG MỘT CHIỀU.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 666312,
+      "id": "2e515e5e19871adcf35728c2675e12ae",
+      "key": "TU5IQUVOQzEBRU5d3dSr0QJCrkv2THm0KgAAACCxmssn/72S7wicptcNDxUJKfNsCcYOM8HSPER9RAphJyK4hG/gApwLAjB71NILz32RuHZYDwXt2dUrGk8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 666312,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:48:21.908Z",
+      "updatedAt": "2026-12-20T05:48:21.908Z",
+      "public": true
+    },
+    "MAP.pdf": {
+      "name": "MAP.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 716482,
+      "id": "99f31fd3d673f8cc1fc7abea534aff93",
+      "key": "TU5IQUVOQzEBuxZmHFyz4SHDC/GG813dMQAAACBYOAK/0RbyJgbdzo5Y0XYWNNrXxgQ7PmsWkOVHraiWy3n8eZ2xg6SiiZVkGS7AB8m0pPb7QN3WqsFr2uo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 716482,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:48:33.532Z",
+      "updatedAt": "2026-12-20T05:48:33.532Z",
+      "public": true
+    },
+    "NHÓM ZALO HỖ TRỢ KHÁCH HÀNG  - QUÉT MÃ QR VÀO NHÓM.png": {
+      "name": "NHÓM ZALO HỖ TRỢ KHÁCH HÀNG  - QUÉT MÃ QR VÀO NHÓM.png",
+      "kind": "image",
+      "mime": "image/png",
+      "size": 248882,
+      "id": "70e5f162ce754a3b7233ef84152854ae",
+      "key": "TU5IQUVOQzEBuAKBErpglAsb1slqLw4b+gAAACDYKFyJuxZDw3Okf0T+ytbp/YHty0iGbsOo3ipJ2wOi2RnIP7tlKDiTu6o1yQk+jV9sbtp3ppgUn++AT0g=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 248882,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:48:43.927Z",
+      "updatedAt": "2026-12-20T05:48:43.927Z",
+      "public": true
+    },
+    "OOP 1.pdf": {
+      "name": "OOP 1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 994799,
+      "id": "93de3c014beb1b9729b83637b54efeff",
+      "key": "TU5IQUVOQzEBs5jvEzbtIympa1U97rMR0AAAACDO/DLqfoK1z85Uk2xUhlP7ZFQAjrJAUWISqgv1SGNZ9FdSpZ5zSWXUPNf8155skpwxFFCSdKQyOZMxKbs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 994799,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:48:56.805Z",
+      "updatedAt": "2026-12-20T05:48:56.805Z",
+      "public": true
+    },
+    "SET.pdf": {
+      "name": "SET.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 761758,
+      "id": "fe11a22d9baa6dcd5fdb937183ba74ef",
+      "key": "TU5IQUVOQzEB22WQQdzcP5X0PWU3zsAuegAAACAUxeU4eM2icrVxLt0B6ea0CBuBcXPzVrLviPpYVjB+sH6Mwm926Oy5gJQV2MqjQeZQQjEF54qWXhT80eU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 761758,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:49:06.248Z",
+      "updatedAt": "2026-12-20T05:49:06.248Z",
+      "public": true
+    },
+    "STRING.pdf": {
+      "name": "STRING.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1419080,
+      "id": "7572fed92da79608ba30dd86684aa1e0",
+      "key": "TU5IQUVOQzEB/vTx4sGsFO6MAb06PphElAAAACDmqexuRwfarQ45r2bkauT3niiIQK2ukuAnke8A2yFSY6Qc6LrCFGyZrQWlJ0z4FjmtkggxFx3zYaQf0kw=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1419080,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:49:16.829Z",
+      "updatedAt": "2026-12-20T05:49:16.829Z",
+      "public": true
+    },
+    "THUẬT TOÁN SẮP XẾP.pdf": {
+      "name": "THUẬT TOÁN SẮP XẾP.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 522860,
+      "id": "29038fed78e69ea66fce232ff5606da7",
+      "key": "TU5IQUVOQzEBscE+bfJ4+x2W3odBxXPSNgAAACAVtAVsPxgXotWDetk+jGUeICMfSSmymEJV5KYX6jBGMS1tNj5COGN7qkz/y0ybzs+cO3Tz1Jb/6QDFEmo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 522860,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:49:27.115Z",
+      "updatedAt": "2026-12-20T05:49:27.115Z",
+      "public": true
+    },
+    "THUẬT TOÁN TÌM KIẾM.pdf": {
+      "name": "THUẬT TOÁN TÌM KIẾM.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 434337,
+      "id": "58c6e811b44f668e0fc978419eb5df87",
+      "key": "TU5IQUVOQzEBn4F76vW3BTGGZI45LUL05wAAACAhELyxZpvLU5FZnsS6merMDJLYOmgJ/MjQbgtXhIl8s5SwfhBNK/Zb9tR01WAxdCVenx5FPEftzx85MTk=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 434337,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:49:38.891Z",
+      "updatedAt": "2026-12-20T05:49:38.891Z",
+      "public": true
+    },
+    "VÒNG LẶP.pdf": {
+      "name": "VÒNG LẶP.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 574162,
+      "id": "25d7cb38a229adf57079c9ad19677c96",
+      "key": "TU5IQUVOQzEBS8uOTkLc4EUq09qN2jB6/wAAACCEAokPLFR956wqeKkBsttLzgJzgjS1MsJy0hHOZPMmGGX3N/4koRyRFA4Lg0Zm11wuMqPZdoE4CbpvUro=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 574162,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:49:49.330Z",
+      "updatedAt": "2026-12-20T05:49:49.330Z",
+      "public": true
+    },
+    "0. khoahocgiahoi.com website bán khóa học uy tín, chất lượng, giá rẻ.txt": {
+      "name": "0. khoahocgiahoi.com website bán khóa học uy tín, chất lượng, giá rẻ.txt",
+      "kind": "text",
+      "mime": "text/plain",
+      "size": 365,
+      "id": "608eaee6171f527ab875e57efccdffa3",
+      "key": "TU5IQUVOQzEBqbovknkoUAH8mPtUgWnjYQAAACA40ThI2K0a1/f4t6g6gFDrbibewcdbjcqQn7mW598tOHlzLgcvnhHA+LiL4KQ/DRP6RnfIraCokbxDQZ8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 365,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:49:58.952Z",
+      "updatedAt": "2026-12-20T05:49:58.952Z",
+      "public": true
+    },
+    "ARRAY LIST.pdf": {
+      "name": "ARRAY LIST.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1127340,
+      "id": "e354130f21432b3cb0e7c06197e0525e",
+      "key": "TU5IQUVOQzEBu5OdkfrJ85n2tWNW9CKYrgAAACCmFQ0IhSVU0Urirbbd7ZZnvmNERZ0kAXLm4M8Dkqgbh0Da/lpTwffPn+sgEkx6iMM63SJY+m9D9kvQTTw=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1127340,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:50:13.613Z",
+      "updatedAt": "2026-12-20T05:50:13.613Z",
+      "public": true
+    },
+    "CÁC HỆ ĐẾM PHỔ BIẾN_NoCopy.pdf": {
+      "name": "CÁC HỆ ĐẾM PHỔ BIẾN_NoCopy.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 708861,
+      "id": "f9e2393671fc5ae1243c5bda4116c1ab",
+      "key": "TU5IQUVOQzEB7KyZQsjQMOz5AlSwtQq1GwAAACAxanoVZgtYoyzsv50/NQDozQvnHXJXxr326kUvJoa163y90v7jvmoUxCWaPRsK5xxhPkQQWQDi2xzMflY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 708861,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:50:24.741Z",
+      "updatedAt": "2026-12-20T05:50:24.741Z",
+      "public": true
+    },
+    "ĐA HÌNH - TRỰU TƯỢNG.pdf": {
+      "name": "ĐA HÌNH - TRỰU TƯỢNG.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 874186,
+      "id": "d41b1c048011be731a8dfeac35f0de00",
+      "key": "TU5IQUVOQzEBaxm1n5IIVrg9pFYmIU5n9gAAACBivrXqDOcw+nvqjjHtZ7gBJWp8bEWXo2A4m/fSGuaPX+tRi1KJ3Ekb3QdYX7DiEoIBzdgzb8ZYFwhKLf0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 874186,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:50:35.506Z",
+      "updatedAt": "2026-12-20T05:50:35.506Z",
+      "public": true
+    },
+    "ĐỆ QUY.pdf": {
+      "name": "ĐỆ QUY.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 717119,
+      "id": "4377e90a6d62f37370b97e03f6ac8480",
+      "key": "TU5IQUVOQzEB7WsBKiY5a4rA+wKNLAnHiwAAACDrA0oHnED4PWzZ2eCWqeirPLYsOBZS/bvo7B4NcBFUW4/7L2W4x6syW1IdJHS732iKbmhe/Ya+K2CaslY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 717119,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-20T05:50:46.966Z",
+      "updatedAt": "2026-12-20T05:50:46.966Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-20T06:07:20.293Z"
+}

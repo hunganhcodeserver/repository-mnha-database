@@ -1,0 +1,390 @@
+{
+  "timestamp": 1797585323728,
+  "lang": "sql",
+  "file": "lythuyet02.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09/ly-thuyet",
+  "source": "SELECT contactName, City\nFROM Customer\nORDER BY LENGTH(contactName) DESC",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "contactName | city\nBueno, Janaina Burdan, Neville | Madrid\nTuntisangaroon, Sittichai | Lyon\nWojciechowska, Agnieszka | Lander\nSunkammurali,  Krishna | San Francisco\nBassols, Pilar Colome | Tsawassen\nKolesnikova, Katerina | Barcelona\nSigurdarson, Hallur  | Caracas\nEgelund-Muller, Anja | Anchorage\nNagel, Jean-Philippe | Sao Paulo\nCavaglieri, Giorgio | Lisboa\nShabalin, Rostislav | Sevilla\nDupont-Roc, Patrice | Leipzig\nFlorczyk, Krzysztof | Rio de Janeiro\nGeschwandtner, Jens | México D.F.\nSan Juan, Patricia | Bräcke\nSchmöllerl, Martin | Torino\nCrăciun, Ovidiu V. | Cork\nSzymczak, Radosław | Portland\nSmith Jr., Ronaldo | Seattle\nHigginbotham, Tom | Luleå\nRaghav, Amritansh | Marseille\nRichardson, Shawn | Sao Paulo\nDe Oliveira, Jose | Versailles\nLouverdis, George | Frankfurt a.M.\nDressler, Marlies | Barquisimeto\nMarinova, Nadejda | Köln\nVeronesi, Giorgio | Cunewalde\nWatters, Jason M. | Madrid\nLarsson, Katarina | Helsinki\nBansal, Dushyant | Strasbourg\nBenito, Almudena | México D.F.\nBoseman, Randall | London\nCheng, Yao-Qiang | Campinas\nSteiner, Dominik | Vancouver\nTollevsen, Bjørn | Paris\nGinters, Kaspars | Stavern\nOsorio, Cristian | Portland\nRusso, Giuseppe | Sao Paulo\nKrishnan, Venky | Eugene\nTaylor, Maurice | Montréal\nGaffney, Lawrie | Buenos Aires\nGonzalez, Nuria | Kobenhavn\nVeninga, Tjeerd | Kirkland\nFonteneau, Karl | Århus\nLudwig, Michael | Oulu\nAllen, Michael | Berlin\nArndt, Torsten | London\nPoland, Carole | Mannheim\nJelitto, Jacek | Bern\nCarlson, Jason | München\nDeshpande, Anu | Walla Walla\nDuerr, Bernard | Bergamo\nFakhouri, Fadi | México D.F.\nMoore, Michael | Albuquerque\nNavarro, Tomás | Boise\nWelcker, Brian | London\nGulbis, Katrin | Charleroi\nSyamala, Manoj | Stuttgart\nHassall, Mark | México D.F.\nPeoples, John | México D.F.\nIlyina, Julia | Madrid\nJones, TiAnna | Aachen\nRizaldy, Arif | Nantes\nKhanna, Karan | Lille\nLangohr, Kris | San Cristóbal\nSmith, Denise | Elgin\nVoss, Florian | Reggio Emilia\nMyrcha, Jacek | Genève\nO’Brien, Dave | Paris\nMcLin, Nkenge | Reims\nJaffe, David | London\nBirkby, Dana | London\nLupu, Cornel | I. de Margarita\nMace, Donald | Bruxelles\nMeston, Tosh | Salzburg\nUppal, Sunil | Lisboa\nMisiec, Anna | Sao Paulo\nGarden, Euan | Rio de Janeiro\nYoung, Robin | Butte\nWickham, Jim | Münster\nSong, Lolan | Brandenburg\nLitton, Tim | Toulouse\nMallit, Ken | London\nTiano, Mike | Buenos Aires\nConn, Steve | Warszawa\nKane, John | Graz\nKoch, Paul | Nantes\nCohen, Shy | Rio de Janeiro\nLee, Frank | Cowes\nRay, Mike | Buenos Aires\nLi, Yan | Resende\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-18T09:15:23.728Z",
+  "tables": [
+    {
+      "columns": [
+        "contactName",
+        "city"
+      ],
+      "values": [
+        [
+          "Bueno, Janaina Burdan, Neville",
+          "Madrid"
+        ],
+        [
+          "Tuntisangaroon, Sittichai",
+          "Lyon"
+        ],
+        [
+          "Wojciechowska, Agnieszka",
+          "Lander"
+        ],
+        [
+          "Sunkammurali,  Krishna",
+          "San Francisco"
+        ],
+        [
+          "Bassols, Pilar Colome",
+          "Tsawassen"
+        ],
+        [
+          "Kolesnikova, Katerina",
+          "Barcelona"
+        ],
+        [
+          "Sigurdarson, Hallur ",
+          "Caracas"
+        ],
+        [
+          "Egelund-Muller, Anja",
+          "Anchorage"
+        ],
+        [
+          "Nagel, Jean-Philippe",
+          "Sao Paulo"
+        ],
+        [
+          "Cavaglieri, Giorgio",
+          "Lisboa"
+        ],
+        [
+          "Shabalin, Rostislav",
+          "Sevilla"
+        ],
+        [
+          "Dupont-Roc, Patrice",
+          "Leipzig"
+        ],
+        [
+          "Florczyk, Krzysztof",
+          "Rio de Janeiro"
+        ],
+        [
+          "Geschwandtner, Jens",
+          "México D.F."
+        ],
+        [
+          "San Juan, Patricia",
+          "Bräcke"
+        ],
+        [
+          "Schmöllerl, Martin",
+          "Torino"
+        ],
+        [
+          "Crăciun, Ovidiu V.",
+          "Cork"
+        ],
+        [
+          "Szymczak, Radosław",
+          "Portland"
+        ],
+        [
+          "Smith Jr., Ronaldo",
+          "Seattle"
+        ],
+        [
+          "Higginbotham, Tom",
+          "Luleå"
+        ],
+        [
+          "Raghav, Amritansh",
+          "Marseille"
+        ],
+        [
+          "Richardson, Shawn",
+          "Sao Paulo"
+        ],
+        [
+          "De Oliveira, Jose",
+          "Versailles"
+        ],
+        [
+          "Louverdis, George",
+          "Frankfurt a.M."
+        ],
+        [
+          "Dressler, Marlies",
+          "Barquisimeto"
+        ],
+        [
+          "Marinova, Nadejda",
+          "Köln"
+        ],
+        [
+          "Veronesi, Giorgio",
+          "Cunewalde"
+        ],
+        [
+          "Watters, Jason M.",
+          "Madrid"
+        ],
+        [
+          "Larsson, Katarina",
+          "Helsinki"
+        ],
+        [
+          "Bansal, Dushyant",
+          "Strasbourg"
+        ],
+        [
+          "Benito, Almudena",
+          "México D.F."
+        ],
+        [
+          "Boseman, Randall",
+          "London"
+        ],
+        [
+          "Cheng, Yao-Qiang",
+          "Campinas"
+        ],
+        [
+          "Steiner, Dominik",
+          "Vancouver"
+        ],
+        [
+          "Tollevsen, Bjørn",
+          "Paris"
+        ],
+        [
+          "Ginters, Kaspars",
+          "Stavern"
+        ],
+        [
+          "Osorio, Cristian",
+          "Portland"
+        ],
+        [
+          "Russo, Giuseppe",
+          "Sao Paulo"
+        ],
+        [
+          "Krishnan, Venky",
+          "Eugene"
+        ],
+        [
+          "Taylor, Maurice",
+          "Montréal"
+        ],
+        [
+          "Gaffney, Lawrie",
+          "Buenos Aires"
+        ],
+        [
+          "Gonzalez, Nuria",
+          "Kobenhavn"
+        ],
+        [
+          "Veninga, Tjeerd",
+          "Kirkland"
+        ],
+        [
+          "Fonteneau, Karl",
+          "Århus"
+        ],
+        [
+          "Ludwig, Michael",
+          "Oulu"
+        ],
+        [
+          "Allen, Michael",
+          "Berlin"
+        ],
+        [
+          "Arndt, Torsten",
+          "London"
+        ],
+        [
+          "Poland, Carole",
+          "Mannheim"
+        ],
+        [
+          "Jelitto, Jacek",
+          "Bern"
+        ],
+        [
+          "Carlson, Jason",
+          "München"
+        ],
+        [
+          "Deshpande, Anu",
+          "Walla Walla"
+        ],
+        [
+          "Duerr, Bernard",
+          "Bergamo"
+        ],
+        [
+          "Fakhouri, Fadi",
+          "México D.F."
+        ],
+        [
+          "Moore, Michael",
+          "Albuquerque"
+        ],
+        [
+          "Navarro, Tomás",
+          "Boise"
+        ],
+        [
+          "Welcker, Brian",
+          "London"
+        ],
+        [
+          "Gulbis, Katrin",
+          "Charleroi"
+        ],
+        [
+          "Syamala, Manoj",
+          "Stuttgart"
+        ],
+        [
+          "Hassall, Mark",
+          "México D.F."
+        ],
+        [
+          "Peoples, John",
+          "México D.F."
+        ],
+        [
+          "Ilyina, Julia",
+          "Madrid"
+        ],
+        [
+          "Jones, TiAnna",
+          "Aachen"
+        ],
+        [
+          "Rizaldy, Arif",
+          "Nantes"
+        ],
+        [
+          "Khanna, Karan",
+          "Lille"
+        ],
+        [
+          "Langohr, Kris",
+          "San Cristóbal"
+        ],
+        [
+          "Smith, Denise",
+          "Elgin"
+        ],
+        [
+          "Voss, Florian",
+          "Reggio Emilia"
+        ],
+        [
+          "Myrcha, Jacek",
+          "Genève"
+        ],
+        [
+          "O’Brien, Dave",
+          "Paris"
+        ],
+        [
+          "McLin, Nkenge",
+          "Reims"
+        ],
+        [
+          "Jaffe, David",
+          "London"
+        ],
+        [
+          "Birkby, Dana",
+          "London"
+        ],
+        [
+          "Lupu, Cornel",
+          "I. de Margarita"
+        ],
+        [
+          "Mace, Donald",
+          "Bruxelles"
+        ],
+        [
+          "Meston, Tosh",
+          "Salzburg"
+        ],
+        [
+          "Uppal, Sunil",
+          "Lisboa"
+        ],
+        [
+          "Misiec, Anna",
+          "Sao Paulo"
+        ],
+        [
+          "Garden, Euan",
+          "Rio de Janeiro"
+        ],
+        [
+          "Young, Robin",
+          "Butte"
+        ],
+        [
+          "Wickham, Jim",
+          "Münster"
+        ],
+        [
+          "Song, Lolan",
+          "Brandenburg"
+        ],
+        [
+          "Litton, Tim",
+          "Toulouse"
+        ],
+        [
+          "Mallit, Ken",
+          "London"
+        ],
+        [
+          "Tiano, Mike",
+          "Buenos Aires"
+        ],
+        [
+          "Conn, Steve",
+          "Warszawa"
+        ],
+        [
+          "Kane, John",
+          "Graz"
+        ],
+        [
+          "Koch, Paul",
+          "Nantes"
+        ],
+        [
+          "Cohen, Shy",
+          "Rio de Janeiro"
+        ],
+        [
+          "Lee, Frank",
+          "Cowes"
+        ],
+        [
+          "Ray, Mike",
+          "Buenos Aires"
+        ],
+        [
+          "Li, Yan",
+          "Resende"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 8.8
+}

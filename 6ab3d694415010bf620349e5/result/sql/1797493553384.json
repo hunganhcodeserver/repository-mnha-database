@@ -1,0 +1,52 @@
+{
+  "timestamp": 1797493553384,
+  "lang": "sql",
+  "file": "3053.CLASSIFYING_TRIANGLES_BY_LENGTHS(VER_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select A, B, C,\n    case\n        when A + B <= C or A + C <= B or B + C <= A or A <= 0 or B <= 0 or C <= 0 then 'Not A Triangle'\n        when A = B and B = C and C = A then 'Equilateral'\n        when A = B or B = C or C = A then 'Isosceles'\n        else 'Scalene'\n    end as triangle_type\nfrom Triangles",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "A | B | C | triangle_type\n20 | 20 | 23 | Isosceles\n20 | 20 | 20 | Equilateral\n20 | 21 | 22 | Scalene\n13 | 14 | 30 | Not A Triangle\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T07:45:53.384Z",
+  "tables": [
+    {
+      "columns": [
+        "A",
+        "B",
+        "C",
+        "triangle_type"
+      ],
+      "values": [
+        [
+          20,
+          20,
+          23,
+          "Isosceles"
+        ],
+        [
+          20,
+          20,
+          20,
+          "Equilateral"
+        ],
+        [
+          20,
+          21,
+          22,
+          "Scalene"
+        ],
+        [
+          13,
+          14,
+          30,
+          "Not A Triangle"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 15.1
+}

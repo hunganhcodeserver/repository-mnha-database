@@ -1,0 +1,482 @@
+{
+  "timestamp": 1797780894626,
+  "lang": "sql",
+  "file": "test_bai_2_tao_email_cho_cong_ty.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select custId, companyName, CONCAT(REPLACE(LOWER(companyName), ' ', '_'), '@sql.com') as companyEmail\nfrom Customer",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | companyName | companyEmail\n1 | Customer NRZBB | customer_nrzbb@sql.com\n2 | Customer MLTDN | customer_mltdn@sql.com\n3 | Customer KBUDE | customer_kbude@sql.com\n4 | Customer HFBZG | customer_hfbzg@sql.com\n5 | Customer HGVLZ | customer_hgvlz@sql.com\n6 | Customer XHXJV | customer_xhxjv@sql.com\n7 | Customer QXVLA | customer_qxvla@sql.com\n8 | Customer QUHWH | customer_quhwh@sql.com\n9 | Customer RTXGC | customer_rtxgc@sql.com\n10 | Customer EEALV | customer_eealv@sql.com\n11 | Customer UBHAU | customer_ubhau@sql.com\n12 | Customer PSNMQ | customer_psnmq@sql.com\n13 | Customer VMLOG | customer_vmlog@sql.com\n14 | Customer WNMAF | customer_wnmaf@sql.com\n15 | Customer JUWXK | customer_juwxk@sql.com\n16 | Customer GYBBY | customer_gybby@sql.com\n17 | Customer FEVNN | customer_fevnn@sql.com\n18 | Customer BSVAR | customer_bsvar@sql.com\n19 | Customer RFNQC | customer_rfnqc@sql.com\n20 | Customer THHDP | customer_thhdp@sql.com\n21 | Customer KIdPX | customer_kidpx@sql.com\n22 | Customer DTDMN | customer_dtdmn@sql.com\n23 | Customer WVFAF | customer_wvfaf@sql.com\n24 | Customer CYZTN | customer_cyztn@sql.com\n25 | Customer AZJED | customer_azjed@sql.com\n26 | Customer USDBG | customer_usdbg@sql.com\n27 | Customer WMFEA | customer_wmfea@sql.com\n28 | Customer XYUFB | customer_xyufb@sql.com\n29 | Customer MDLWA | customer_mdlwa@sql.com\n30 | Customer KSLQF | customer_kslqf@sql.com\n31 | Customer YJCBX | customer_yjcbx@sql.com\n32 | Customer YSIQX | customer_ysiqx@sql.com\n33 | Customer FVXPQ | customer_fvxpq@sql.com\n34 | Customer IBVRG | customer_ibvrg@sql.com\n35 | Customer UMTLM | customer_umtlm@sql.com\n36 | Customer LVJSO | customer_lvjso@sql.com\n37 | Customer FRXZL | customer_frxzl@sql.com\n38 | Customer LJUCA | customer_ljuca@sql.com\n39 | Customer GLLAG | customer_gllag@sql.com\n40 | Customer EFFTC | customer_efftc@sql.com\n41 | Customer XIIWM | customer_xiiwm@sql.com\n42 | Customer IAIJK | customer_iaijk@sql.com\n43 | Customer UISOJ | customer_uisoj@sql.com\n44 | Customer OXFRU | customer_oxfru@sql.com\n45 | Customer QXPPT | customer_qxppt@sql.com\n46 | Customer XPNIK | customer_xpnik@sql.com\n47 | Customer PSQUZ | customer_psquz@sql.com\n48 | Customer DVFMB | customer_dvfmb@sql.com\n49 | Customer CQRAA | customer_cqraa@sql.com\n50 | Customer JYPSC | customer_jypsc@sql.com\n51 | Customer PVDZC | customer_pvdzc@sql.com\n52 | Customer PZNLA | customer_pznla@sql.com\n53 | Customer GCJSG | customer_gcjsg@sql.com\n54 | Customer TDKEG | customer_tdkeg@sql.com\n55 | Customer KZQZT | customer_kzqzt@sql.com\n56 | Customer QNIVZ | customer_qnivz@sql.com\n57 | Customer WVAXS | customer_wvaxs@sql.com\n58 | Customer AHXHT | customer_ahxht@sql.com\n59 | Customer LOLJO | customer_loljo@sql.com\n60 | Customer QZURI | customer_qzuri@sql.com\n61 | Customer WULWD | customer_wulwd@sql.com\n62 | Customer WFIZJ | customer_wfizj@sql.com\n63 | Customer IRRVL | customer_irrvl@sql.com\n64 | Customer LWGMD | customer_lwgmd@sql.com\n65 | Customer NYUHS | customer_nyuhs@sql.com\n66 | Customer LHANT | customer_lhant@sql.com\n67 | Customer QVEPD | customer_qvepd@sql.com\n68 | Customer CCKOT | customer_cckot@sql.com\n69 | Customer SIUIH | customer_siuih@sql.com\n70 | Customer TMXGN | customer_tmxgn@sql.com\n71 | Customer LCOUJ | customer_lcouj@sql.com\n72 | Customer AHPOP | customer_ahpop@sql.com\n73 | Customer JMIKW | customer_jmikw@sql.com\n74 | Customer YSHXL | customer_yshxl@sql.com\n75 | Customer XOJYP | customer_xojyp@sql.com\n76 | Customer SFOGW | customer_sfogw@sql.com\n77 | Customer LCYBZ | customer_lcybz@sql.com\n78 | Customer NLTYP | customer_nltyp@sql.com\n79 | Customer FAPSM | customer_fapsm@sql.com\n80 | Customer VONTK | customer_vontk@sql.com\n81 | Customer YQQWW | customer_yqqww@sql.com\n82 | Customer EYHKM | customer_eyhkm@sql.com\n83 | Customer ZRNDE | customer_zrnde@sql.com\n84 | Customer NRCSK | customer_nrcsk@sql.com\n85 | Customer ENQZT | customer_enqzt@sql.com\n86 | Customer SNXOJ | customer_snxoj@sql.com\n87 | Customer ZHYOS | customer_zhyos@sql.com\n88 | Customer SRQVM | customer_srqvm@sql.com\n89 | Customer YBQTI | customer_ybqti@sql.com\n90 | Customer XBBVR | customer_xbbvr@sql.com\n91 | Customer CCFIZ | customer_ccfiz@sql.com\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-20T15:34:54.626Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "companyName",
+        "companyEmail"
+      ],
+      "values": [
+        [
+          1,
+          "Customer NRZBB",
+          "customer_nrzbb@sql.com"
+        ],
+        [
+          2,
+          "Customer MLTDN",
+          "customer_mltdn@sql.com"
+        ],
+        [
+          3,
+          "Customer KBUDE",
+          "customer_kbude@sql.com"
+        ],
+        [
+          4,
+          "Customer HFBZG",
+          "customer_hfbzg@sql.com"
+        ],
+        [
+          5,
+          "Customer HGVLZ",
+          "customer_hgvlz@sql.com"
+        ],
+        [
+          6,
+          "Customer XHXJV",
+          "customer_xhxjv@sql.com"
+        ],
+        [
+          7,
+          "Customer QXVLA",
+          "customer_qxvla@sql.com"
+        ],
+        [
+          8,
+          "Customer QUHWH",
+          "customer_quhwh@sql.com"
+        ],
+        [
+          9,
+          "Customer RTXGC",
+          "customer_rtxgc@sql.com"
+        ],
+        [
+          10,
+          "Customer EEALV",
+          "customer_eealv@sql.com"
+        ],
+        [
+          11,
+          "Customer UBHAU",
+          "customer_ubhau@sql.com"
+        ],
+        [
+          12,
+          "Customer PSNMQ",
+          "customer_psnmq@sql.com"
+        ],
+        [
+          13,
+          "Customer VMLOG",
+          "customer_vmlog@sql.com"
+        ],
+        [
+          14,
+          "Customer WNMAF",
+          "customer_wnmaf@sql.com"
+        ],
+        [
+          15,
+          "Customer JUWXK",
+          "customer_juwxk@sql.com"
+        ],
+        [
+          16,
+          "Customer GYBBY",
+          "customer_gybby@sql.com"
+        ],
+        [
+          17,
+          "Customer FEVNN",
+          "customer_fevnn@sql.com"
+        ],
+        [
+          18,
+          "Customer BSVAR",
+          "customer_bsvar@sql.com"
+        ],
+        [
+          19,
+          "Customer RFNQC",
+          "customer_rfnqc@sql.com"
+        ],
+        [
+          20,
+          "Customer THHDP",
+          "customer_thhdp@sql.com"
+        ],
+        [
+          21,
+          "Customer KIdPX",
+          "customer_kidpx@sql.com"
+        ],
+        [
+          22,
+          "Customer DTDMN",
+          "customer_dtdmn@sql.com"
+        ],
+        [
+          23,
+          "Customer WVFAF",
+          "customer_wvfaf@sql.com"
+        ],
+        [
+          24,
+          "Customer CYZTN",
+          "customer_cyztn@sql.com"
+        ],
+        [
+          25,
+          "Customer AZJED",
+          "customer_azjed@sql.com"
+        ],
+        [
+          26,
+          "Customer USDBG",
+          "customer_usdbg@sql.com"
+        ],
+        [
+          27,
+          "Customer WMFEA",
+          "customer_wmfea@sql.com"
+        ],
+        [
+          28,
+          "Customer XYUFB",
+          "customer_xyufb@sql.com"
+        ],
+        [
+          29,
+          "Customer MDLWA",
+          "customer_mdlwa@sql.com"
+        ],
+        [
+          30,
+          "Customer KSLQF",
+          "customer_kslqf@sql.com"
+        ],
+        [
+          31,
+          "Customer YJCBX",
+          "customer_yjcbx@sql.com"
+        ],
+        [
+          32,
+          "Customer YSIQX",
+          "customer_ysiqx@sql.com"
+        ],
+        [
+          33,
+          "Customer FVXPQ",
+          "customer_fvxpq@sql.com"
+        ],
+        [
+          34,
+          "Customer IBVRG",
+          "customer_ibvrg@sql.com"
+        ],
+        [
+          35,
+          "Customer UMTLM",
+          "customer_umtlm@sql.com"
+        ],
+        [
+          36,
+          "Customer LVJSO",
+          "customer_lvjso@sql.com"
+        ],
+        [
+          37,
+          "Customer FRXZL",
+          "customer_frxzl@sql.com"
+        ],
+        [
+          38,
+          "Customer LJUCA",
+          "customer_ljuca@sql.com"
+        ],
+        [
+          39,
+          "Customer GLLAG",
+          "customer_gllag@sql.com"
+        ],
+        [
+          40,
+          "Customer EFFTC",
+          "customer_efftc@sql.com"
+        ],
+        [
+          41,
+          "Customer XIIWM",
+          "customer_xiiwm@sql.com"
+        ],
+        [
+          42,
+          "Customer IAIJK",
+          "customer_iaijk@sql.com"
+        ],
+        [
+          43,
+          "Customer UISOJ",
+          "customer_uisoj@sql.com"
+        ],
+        [
+          44,
+          "Customer OXFRU",
+          "customer_oxfru@sql.com"
+        ],
+        [
+          45,
+          "Customer QXPPT",
+          "customer_qxppt@sql.com"
+        ],
+        [
+          46,
+          "Customer XPNIK",
+          "customer_xpnik@sql.com"
+        ],
+        [
+          47,
+          "Customer PSQUZ",
+          "customer_psquz@sql.com"
+        ],
+        [
+          48,
+          "Customer DVFMB",
+          "customer_dvfmb@sql.com"
+        ],
+        [
+          49,
+          "Customer CQRAA",
+          "customer_cqraa@sql.com"
+        ],
+        [
+          50,
+          "Customer JYPSC",
+          "customer_jypsc@sql.com"
+        ],
+        [
+          51,
+          "Customer PVDZC",
+          "customer_pvdzc@sql.com"
+        ],
+        [
+          52,
+          "Customer PZNLA",
+          "customer_pznla@sql.com"
+        ],
+        [
+          53,
+          "Customer GCJSG",
+          "customer_gcjsg@sql.com"
+        ],
+        [
+          54,
+          "Customer TDKEG",
+          "customer_tdkeg@sql.com"
+        ],
+        [
+          55,
+          "Customer KZQZT",
+          "customer_kzqzt@sql.com"
+        ],
+        [
+          56,
+          "Customer QNIVZ",
+          "customer_qnivz@sql.com"
+        ],
+        [
+          57,
+          "Customer WVAXS",
+          "customer_wvaxs@sql.com"
+        ],
+        [
+          58,
+          "Customer AHXHT",
+          "customer_ahxht@sql.com"
+        ],
+        [
+          59,
+          "Customer LOLJO",
+          "customer_loljo@sql.com"
+        ],
+        [
+          60,
+          "Customer QZURI",
+          "customer_qzuri@sql.com"
+        ],
+        [
+          61,
+          "Customer WULWD",
+          "customer_wulwd@sql.com"
+        ],
+        [
+          62,
+          "Customer WFIZJ",
+          "customer_wfizj@sql.com"
+        ],
+        [
+          63,
+          "Customer IRRVL",
+          "customer_irrvl@sql.com"
+        ],
+        [
+          64,
+          "Customer LWGMD",
+          "customer_lwgmd@sql.com"
+        ],
+        [
+          65,
+          "Customer NYUHS",
+          "customer_nyuhs@sql.com"
+        ],
+        [
+          66,
+          "Customer LHANT",
+          "customer_lhant@sql.com"
+        ],
+        [
+          67,
+          "Customer QVEPD",
+          "customer_qvepd@sql.com"
+        ],
+        [
+          68,
+          "Customer CCKOT",
+          "customer_cckot@sql.com"
+        ],
+        [
+          69,
+          "Customer SIUIH",
+          "customer_siuih@sql.com"
+        ],
+        [
+          70,
+          "Customer TMXGN",
+          "customer_tmxgn@sql.com"
+        ],
+        [
+          71,
+          "Customer LCOUJ",
+          "customer_lcouj@sql.com"
+        ],
+        [
+          72,
+          "Customer AHPOP",
+          "customer_ahpop@sql.com"
+        ],
+        [
+          73,
+          "Customer JMIKW",
+          "customer_jmikw@sql.com"
+        ],
+        [
+          74,
+          "Customer YSHXL",
+          "customer_yshxl@sql.com"
+        ],
+        [
+          75,
+          "Customer XOJYP",
+          "customer_xojyp@sql.com"
+        ],
+        [
+          76,
+          "Customer SFOGW",
+          "customer_sfogw@sql.com"
+        ],
+        [
+          77,
+          "Customer LCYBZ",
+          "customer_lcybz@sql.com"
+        ],
+        [
+          78,
+          "Customer NLTYP",
+          "customer_nltyp@sql.com"
+        ],
+        [
+          79,
+          "Customer FAPSM",
+          "customer_fapsm@sql.com"
+        ],
+        [
+          80,
+          "Customer VONTK",
+          "customer_vontk@sql.com"
+        ],
+        [
+          81,
+          "Customer YQQWW",
+          "customer_yqqww@sql.com"
+        ],
+        [
+          82,
+          "Customer EYHKM",
+          "customer_eyhkm@sql.com"
+        ],
+        [
+          83,
+          "Customer ZRNDE",
+          "customer_zrnde@sql.com"
+        ],
+        [
+          84,
+          "Customer NRCSK",
+          "customer_nrcsk@sql.com"
+        ],
+        [
+          85,
+          "Customer ENQZT",
+          "customer_enqzt@sql.com"
+        ],
+        [
+          86,
+          "Customer SNXOJ",
+          "customer_snxoj@sql.com"
+        ],
+        [
+          87,
+          "Customer ZHYOS",
+          "customer_zhyos@sql.com"
+        ],
+        [
+          88,
+          "Customer SRQVM",
+          "customer_srqvm@sql.com"
+        ],
+        [
+          89,
+          "Customer YBQTI",
+          "customer_ybqti@sql.com"
+        ],
+        [
+          90,
+          "Customer XBBVR",
+          "customer_xbbvr@sql.com"
+        ],
+        [
+          91,
+          "Customer CCFIZ",
+          "customer_ccfiz@sql.com"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 3.6
+}

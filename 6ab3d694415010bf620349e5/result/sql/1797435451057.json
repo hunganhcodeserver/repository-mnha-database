@@ -1,0 +1,37 @@
+{
+  "timestamp": 1797435451057,
+  "lang": "sql",
+  "file": "test123-1.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07/ly-thuyet",
+  "source": "CREATE TABLE Persons(\n    Name varchar(255),\n    Age int,\n    City varchar(255) DEFAULT 'Sandnes'\n);\n\ninsert into Persons (Name)\nvalues('Nam'), ('Quang');\n\nselect * from Persons;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "Name | Age | City\nNam | NULL | Sandnes\nQuang | NULL | Sandnes\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T15:37:31.057Z",
+  "tables": [
+    {
+      "columns": [
+        "Name",
+        "Age",
+        "City"
+      ],
+      "values": [
+        [
+          "Nam",
+          null,
+          "Sandnes"
+        ],
+        [
+          "Quang",
+          null,
+          "Sandnes"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 24.7
+}

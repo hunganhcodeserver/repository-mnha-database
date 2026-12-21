@@ -1,0 +1,23 @@
+{
+  "files": {
+    "02.07.2026.pdf": {
+      "name": "02.07.2026.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 402702,
+      "id": "f5feabd10565dc887b10d6a84eed94f9",
+      "key": "TU5IQUVOQzEBt4cVPZhi3LXC2tTL+dV6qAAAACAmlh2ycSASSsfK8378hl0GqazvmtRkh6oHk2t0eo2VzUoHY2gZcHRVhcOkLRXvH1SgJBu48CKAMlMvOdU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 402702,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:09:21.444Z",
+      "updatedAt": "2026-12-07T04:09:21.444Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-07T04:09:21.520Z"
+}

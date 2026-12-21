@@ -1,0 +1,30 @@
+{
+  "timestamp": 1796392286701,
+  "lang": "cpp",
+  "file": "cau1.cpp",
+  "dir": "lap_trinh_huong_doi_tuong_1_1_26_n04/luyen-tap-on-thi-kthp/2025_23",
+  "source": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Dathuc {\nprivate:\n    int bac;\n    double hs[100];\n\npublic:\n    Dathuc() {\n        bac = 0;\n        hs[0] = 0;\n    }\n\n    ~Dathuc() {}\n\n    friend istream& operator>>(istream& is, Dathuc& dt) {\n        do {\n            cout << \"Nhap bac (0-99): \";\n            is >> dt.bac;\n        } while (is && (dt.bac < 0 || dt.bac > 99));\n\n        for (int i = 0; is && i <= dt.bac; i++) {\n            cout << \"He so bac \" << i << \": \";\n            is >> dt.hs[i];\n        }\n        return is;\n    }\n\n    friend ostream& operator<<(ostream& os, const Dathuc& dt) {\n        for (int i = 0; i <= dt.bac; i++) {\n            os << dt.hs[i] << \"x^\" << i;\n            if (i < dt.bac) os << \" + \";\n        }\n        return os;\n    }\n\n    friend Dathuc operator-(const Dathuc& P, const Dathuc& Q) {\n        Dathuc R;\n        if (P.bac != Q.bac) {\n            R.bac = -1;\n            return R;\n        }\n        R.bac = P.bac;\n        for (int i = 0; i <= R.bac; i++) {\n            R.hs[i] = P.hs[i] - Q.hs[i];\n        }\n        return R;\n    }\n\n    bool loi() const {\n        return bac == -1;\n    }\n};\n\nint main() {\n    Dathuc P, Q;\n\n    cout << \"=========NHAP=========\\n\";\n\n    cout << \"Nhap da thuc P:\\n\";\n    cin >> P;\n    cout << \"Nhap da thuc Q:\\n\";\n    cin >> Q;\n\n    Dathuc R = P - Q;\n\n    cout << \"\\n=========XUAT=========\\n\";\n    cout << \"P = \" << P << endl;\n    cout << \"Q = \" << Q << endl;\n    if (R.loi()) {\n        cout << \"Loi: khong tinh R do P va Q khac bac.\\n\";\n    } else {\n        cout << \"R = \" << R << endl;\n    }\n\n    return 0;\n}",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "=========NHAP=========\nNhap da thuc P:\nNhap bac (0-99): 3\nHe so bac 0: 4.5\nHe so bac 1: 6.5\nHe so bac 2: 4.5\nHe so bac 3: 3.7\nNhap da thuc Q:\nNhap bac (0-99): 3\nHe so bac 0: 4.7\nHe so bac 1: 4.6\nHe so bac 2: 7.4\nHe so bac 3: 5.6\n\n=========XUAT=========\nP = 4.5x^0 + 6.5x^1 + 4.5x^2 + 3.7x^3\nQ = 4.7x^0 + 4.6x^1 + 7.4x^2 + 5.6x^3\nR = -0.2x^0 + 1.9x^1 + -2.9x^2 + -1.9x^3\n",
+  "inputs": [
+    "3",
+    "4.5",
+    "6.5",
+    "4.5",
+    "3.7",
+    "3",
+    "4.7",
+    "4.6",
+    "7.4",
+    "5.6"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-04T13:51:26.701Z",
+  "durationMs": 32242,
+  "runMs": 54,
+  "waitMs": 32188,
+  "steps": 748
+}

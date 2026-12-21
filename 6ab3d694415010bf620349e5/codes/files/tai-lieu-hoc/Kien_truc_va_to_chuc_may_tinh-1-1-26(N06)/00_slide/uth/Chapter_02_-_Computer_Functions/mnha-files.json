@@ -1,0 +1,95 @@
+{
+  "files": {
+    "CH03-COA10e.pptx": {
+      "name": "CH03-COA10e.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 10812256,
+      "id": "91241b04075f29d00503a2769872e892",
+      "key": "TU5IQUVOQzEB0z8o7bzpXNzdb57fg3+O/wAAACAoPzls0/yXD1UPaLlmU+dJscTEqYZ+OY3FyGdyfuJmLKUMyj1N84IAVdZnaBHdts+FVVVtTk9vuFtwCjY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 2,
+          "size": 3472224,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T05:54:09.786Z",
+      "updatedAt": "2026-12-04T05:54:09.786Z",
+      "public": true
+    },
+    "CH08-COA10e.pptx": {
+      "name": "CH08-COA10e.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 11756628,
+      "id": "c0206abd00ffd26e3cfab6b88cc75879",
+      "key": "TU5IQUVOQzEBiZmYPrUoYzgcvPWc6dKybQAAACDTQaW9ZCS02Xiq81o6RMNkBDtunj5DnVJZV6AJudBTCpRJEza4OpCjQo8cChn/4R15uJgebMkIIoaKaWg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 2,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 3,
+          "size": 746580,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T05:54:35.151Z",
+      "updatedAt": "2026-12-04T05:54:35.151Z",
+      "public": true
+    },
+    "CH10-COA10e.pptx": {
+      "name": "CH10-COA10e.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 9372350,
+      "id": "319ef7853064e44b68a3ea83447bf52a",
+      "key": "TU5IQUVOQzEB93rUp2eVmP/agZ7Pujni2wAAACDUGwKw6lQiG1k14pEou885GYtneyHBUZik2NnjIwPgYMBUGM59JMvO17w7D05f4VD7JV7Txu4BcQS9PKo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-1"
+        },
+        {
+          "i": 2,
+          "size": 2032318,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-04T05:54:54.502Z",
+      "updatedAt": "2026-12-04T05:54:54.502Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-04T05:57:42.161Z"
+}

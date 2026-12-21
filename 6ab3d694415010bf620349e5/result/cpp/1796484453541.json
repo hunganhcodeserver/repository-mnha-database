@@ -1,0 +1,21 @@
+{
+  "timestamp": 1796484453541,
+  "lang": "cpp",
+  "file": "bai-1.cpp",
+  "dir": "Cau_truc_du_lieu_va_giai_thuat_1_1_26_N06/luyen-tap-on-thi-kthp/00_de-cuong/vi-du",
+  "source": "#include <bits/stdc++.h>\nusing namespace std;\n\nvoid lap1(int n) {\n    int dem = 0;\n\n    for (int i = 0; i < n; i++) {\n        for (int j = 1; j < n; j += 2) {\n            dem++;\n        }\n    }\n\n    cout << \"Tong so lan lap: \" << dem << endl;\n}\n\nint main() {\n    int n;\n    cout << \"Nhap n: \";\n    cin >> n;\n\n    lap1(n);\n\n    return 0;\n}",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "Nhap n: 5\nTong so lan lap: 10\n",
+  "inputs": [
+    "5"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-05T15:27:33.541Z",
+  "durationMs": 1663,
+  "runMs": 22,
+  "waitMs": 1641,
+  "steps": 183
+}

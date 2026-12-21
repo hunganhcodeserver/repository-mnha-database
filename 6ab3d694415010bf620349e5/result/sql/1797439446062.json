@@ -1,0 +1,97 @@
+{
+  "timestamp": 1797439446062,
+  "lang": "sql",
+  "file": "northwind_bai_17.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-08",
+  "source": "select *\nfrom Customer\nwhere contactName like '_r%'",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | companyName | contactName | contactTitle | address | city | region | postalCode | country | phone | mobile | email | fax\n4 | Customer HFBZG | Arndt, Torsten | Sales Representative | 7890 Hanover Sq. | London | NULL | 10046 | UK | (171) 456-7890 | NULL | NULL | (171) 456-7891\n32 | Customer YSIQX | Krishnan, Venky | Marketing Manager | 6789 Baker Blvd. | Eugene | OR | 10070 | USA | (503) 555-0122 | NULL | NULL | NULL\n37 | Customer FRXZL | Crăciun, Ovidiu V. | Sales Associate | 9012 Johnstown Road | Cork | Co. Cork | 10051 | Ireland | 8901 234 | NULL | NULL | 5678 9012\n46 | Customer XPNIK | Dressler, Marlies | Accounting Manager | Carrera 7890 con Ave. Bolívar #65-98 Llano Largo | Barquisimeto | Lara | 10093 | Venezuela | (9) 789-0123 | NULL | NULL | (9) 456-7890\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T16:44:06.062Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "companyName",
+        "contactName",
+        "contactTitle",
+        "address",
+        "city",
+        "region",
+        "postalCode",
+        "country",
+        "phone",
+        "mobile",
+        "email",
+        "fax"
+      ],
+      "values": [
+        [
+          4,
+          "Customer HFBZG",
+          "Arndt, Torsten",
+          "Sales Representative",
+          "7890 Hanover Sq.",
+          "London",
+          null,
+          "10046",
+          "UK",
+          "(171) 456-7890",
+          null,
+          null,
+          "(171) 456-7891"
+        ],
+        [
+          32,
+          "Customer YSIQX",
+          "Krishnan, Venky",
+          "Marketing Manager",
+          "6789 Baker Blvd.",
+          "Eugene",
+          "OR",
+          "10070",
+          "USA",
+          "(503) 555-0122",
+          null,
+          null,
+          null
+        ],
+        [
+          37,
+          "Customer FRXZL",
+          "Crăciun, Ovidiu V.",
+          "Sales Associate",
+          "9012 Johnstown Road",
+          "Cork",
+          "Co. Cork",
+          "10051",
+          "Ireland",
+          "8901 234",
+          null,
+          null,
+          "5678 9012"
+        ],
+        [
+          46,
+          "Customer XPNIK",
+          "Dressler, Marlies",
+          "Accounting Manager",
+          "Carrera 7890 con Ave. Bolívar #65-98 Llano Largo",
+          "Barquisimeto",
+          "Lara",
+          "10093",
+          "Venezuela",
+          "(9) 789-0123",
+          null,
+          null,
+          "(9) 456-7890"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 5.5
+}

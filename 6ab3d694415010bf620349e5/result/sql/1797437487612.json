@@ -1,0 +1,579 @@
+{
+  "timestamp": 1797437487612,
+  "lang": "sql",
+  "file": "00_db_lythuyet01.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07/ly-thuyet",
+  "source": "\n-- =================================\n-- 1. XOA CAC BANG CU NEU CO\n-- =================================\n\nDROP TABLE IF EXISTS registrations;\nDROP TABLE IF EXISTS subjects;\nDROP TABLE IF EXISTS students;\n\n-- =================================\n-- 2. TAO BANG STUDENTS\n-- =================================\n\nCREATE TABLE students (\n    id INTEGER PRIMARY KEY AUTOINCREMENT,\n    name VARCHAR(255)\n);\n\n-- =================================\n-- 3. TAO BANG SUBJECTS\n-- =================================\n\nCREATE TABLE subjects (\n    id INTEGER PRIMARY KEY AUTOINCREMENT,\n    name VARCHAR(255),\n    credit INTEGER DEFAULT 3\n);\n\n-- =================================\n-- 4. TAO BANG REGISTRATIONS\n-- =================================\n\nCREATE TABLE registrations (\n    reg_id INTEGER PRIMARY KEY AUTOINCREMENT,\n    student_id INTEGER,\n    subject_id INTEGER,\n    FOREIGN KEY (student_id) REFERENCES students(id),\n    FOREIGN KEY (subject_id) REFERENCES subjects(id)\n);\n\n\n-- ==========================================\n-- 1. THEM 30 SINH VIEN\n-- ==========================================\n\nINSERT INTO students (name) VALUES\n('Nguyen Van An'),\n('Tran Thi Binh'),\n('Le Van Cuong'),\n('Pham Thi Dung'),\n('Hoang Van Duc'),\n('Vu Thi Giang'),\n('Dang Van Hieu'),\n('Bui Thi Hoa'),\n('Do Van Hung'),\n('Ngo Thi Huong'),\n('Duong Van Kien'),\n('Ly Thi Lan'),\n('Mai Van Long'),\n('Trinh Thi Mai'),\n('Phan Van Nam'),\n('Cao Thi Nga'),\n('Ta Van Phong'),\n('Dinh Thi Quynh'),\n('Ho Van Son'),\n('Nguyen Thi Trang'),\n('Tran Van Tuan'),\n('Le Thi Uyen'),\n('Pham Van Vinh'),\n('Hoang Thi Xuan'),\n('Vu Van Yen'),\n('Dang Thi Yen'),\n('Bui Van Khanh'),\n('Do Thi Linh'),\n('Ngo Van Minh'),\n('Duong Thi Ngoc');\n\n-- ==========================================\n-- 2. THEM 15 MON HOC\n-- ==========================================\n\nINSERT INTO subjects (name, credit) VALUES\n('Co so du lieu', 3),\n('Lap trinh Java', 4),\n('Cau truc du lieu', 3),\n('Lap trinh Python', 3),\n('Toan roi rac', 3),\n('Tri tue nhan tao', 4),\n('Mang may tinh', 3),\n('He dieu hanh', 3),\n('Lap trinh Web', 4),\n('Phan tich thiet ke he thong', 3),\n('An toan thong tin', 3),\n('Cong nghe phan mem', 3),\n('Thiet ke giao dien', 2),\n('Kien truc may tinh', 3),\n('Nhap mon lap trinh', 4);\n\n-- ==========================================\n-- 3. THEM 60 LUOT DANG KY\n-- ==========================================\n\nINSERT INTO registrations (student_id, subject_id) VALUES\n(1, 1), (1, 2), (1, 3),\n(2, 1), (2, 4),\n(3, 2), (3, 5), (3, 6),\n(4, 3), (4, 7),\n(5, 1), (5, 8),\n(6, 4), (6, 9),\n(7, 2), (7, 10),\n(8, 5), (8, 11),\n(9, 3), (9, 12),\n(10, 6), (10, 13),\n(11, 7), (11, 14),\n(12, 8), (12, 15),\n(13, 1), (13, 9),\n(14, 2), (14, 10),\n(15, 3), (15, 11),\n(16, 4), (16, 12),\n(17, 5), (17, 13),\n(18, 6), (18, 14),\n(19, 7), (19, 15),\n(20, 8), (20, 1),\n(21, 9), (21, 2),\n(22, 10), (22, 3),\n(23, 11), (23, 4),\n(24, 12), (24, 5),\n(25, 13), (25, 6),\n(26, 14), (26, 7),\n(27, 15), (27, 8),\n(28, 1), (28, 9),\n(29, 2), (29, 10),\n(30, 3), (30, 11);\n\n-- ==========================================\n-- 4. KIEM TRA DU LIEU\n-- ==========================================\n\nSELECT * FROM students;\nSELECT * FROM subjects;\nSELECT * FROM registrations;\n\n-- ==========================================\n-- 5. KIEM TRA SO LUONG BAN GHI\n-- ==========================================\n\nSELECT COUNT(*) AS total_students FROM students;\nSELECT COUNT(*) AS total_subjects FROM subjects;\nSELECT COUNT(*) AS total_registrations FROM registrations;\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "id | name\n1 | Nguyen Van An\n2 | Tran Thi Binh\n3 | Le Van Cuong\n4 | Pham Thi Dung\n5 | Hoang Van Duc\n6 | Vu Thi Giang\n7 | Dang Van Hieu\n8 | Bui Thi Hoa\n9 | Do Van Hung\n10 | Ngo Thi Huong\n11 | Duong Van Kien\n12 | Ly Thi Lan\n13 | Mai Van Long\n14 | Trinh Thi Mai\n15 | Phan Van Nam\n16 | Cao Thi Nga\n17 | Ta Van Phong\n18 | Dinh Thi Quynh\n19 | Ho Van Son\n20 | Nguyen Thi Trang\n21 | Tran Van Tuan\n22 | Le Thi Uyen\n23 | Pham Van Vinh\n24 | Hoang Thi Xuan\n25 | Vu Van Yen\n26 | Dang Thi Yen\n27 | Bui Van Khanh\n28 | Do Thi Linh\n29 | Ngo Van Minh\n30 | Duong Thi Ngoc\nid | name | credit\n1 | Co so du lieu | 3\n2 | Lap trinh Java | 4\n3 | Cau truc du lieu | 3\n4 | Lap trinh Python | 3\n5 | Toan roi rac | 3\n6 | Tri tue nhan tao | 4\n7 | Mang may tinh | 3\n8 | He dieu hanh | 3\n9 | Lap trinh Web | 4\n10 | Phan tich thiet ke he thong | 3\n11 | An toan thong tin | 3\n12 | Cong nghe phan mem | 3\n13 | Thiet ke giao dien | 2\n14 | Kien truc may tinh | 3\n15 | Nhap mon lap trinh | 4\nreg_id | student_id | subject_id\n1 | 1 | 1\n2 | 1 | 2\n3 | 1 | 3\n4 | 2 | 1\n5 | 2 | 4\n6 | 3 | 2\n7 | 3 | 5\n8 | 3 | 6\n9 | 4 | 3\n10 | 4 | 7\n11 | 5 | 1\n12 | 5 | 8\n13 | 6 | 4\n14 | 6 | 9\n15 | 7 | 2\n16 | 7 | 10\n17 | 8 | 5\n18 | 8 | 11\n19 | 9 | 3\n20 | 9 | 12\n21 | 10 | 6\n22 | 10 | 13\n23 | 11 | 7\n24 | 11 | 14\n25 | 12 | 8\n26 | 12 | 15\n27 | 13 | 1\n28 | 13 | 9\n29 | 14 | 2\n30 | 14 | 10\n31 | 15 | 3\n32 | 15 | 11\n33 | 16 | 4\n34 | 16 | 12\n35 | 17 | 5\n36 | 17 | 13\n37 | 18 | 6\n38 | 18 | 14\n39 | 19 | 7\n40 | 19 | 15\n41 | 20 | 8\n42 | 20 | 1\n43 | 21 | 9\n44 | 21 | 2\n45 | 22 | 10\n46 | 22 | 3\n47 | 23 | 11\n48 | 23 | 4\n49 | 24 | 12\n50 | 24 | 5\n51 | 25 | 13\n52 | 25 | 6\n53 | 26 | 14\n54 | 26 | 7\n55 | 27 | 15\n56 | 27 | 8\n57 | 28 | 1\n58 | 28 | 9\n59 | 29 | 2\n60 | 29 | 10\n61 | 30 | 3\n62 | 30 | 11\ntotal_students\n30\ntotal_subjects\n15\ntotal_registrations\n62\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T16:11:27.612Z",
+  "tables": [
+    {
+      "columns": [
+        "id",
+        "name"
+      ],
+      "values": [
+        [
+          1,
+          "Nguyen Van An"
+        ],
+        [
+          2,
+          "Tran Thi Binh"
+        ],
+        [
+          3,
+          "Le Van Cuong"
+        ],
+        [
+          4,
+          "Pham Thi Dung"
+        ],
+        [
+          5,
+          "Hoang Van Duc"
+        ],
+        [
+          6,
+          "Vu Thi Giang"
+        ],
+        [
+          7,
+          "Dang Van Hieu"
+        ],
+        [
+          8,
+          "Bui Thi Hoa"
+        ],
+        [
+          9,
+          "Do Van Hung"
+        ],
+        [
+          10,
+          "Ngo Thi Huong"
+        ],
+        [
+          11,
+          "Duong Van Kien"
+        ],
+        [
+          12,
+          "Ly Thi Lan"
+        ],
+        [
+          13,
+          "Mai Van Long"
+        ],
+        [
+          14,
+          "Trinh Thi Mai"
+        ],
+        [
+          15,
+          "Phan Van Nam"
+        ],
+        [
+          16,
+          "Cao Thi Nga"
+        ],
+        [
+          17,
+          "Ta Van Phong"
+        ],
+        [
+          18,
+          "Dinh Thi Quynh"
+        ],
+        [
+          19,
+          "Ho Van Son"
+        ],
+        [
+          20,
+          "Nguyen Thi Trang"
+        ],
+        [
+          21,
+          "Tran Van Tuan"
+        ],
+        [
+          22,
+          "Le Thi Uyen"
+        ],
+        [
+          23,
+          "Pham Van Vinh"
+        ],
+        [
+          24,
+          "Hoang Thi Xuan"
+        ],
+        [
+          25,
+          "Vu Van Yen"
+        ],
+        [
+          26,
+          "Dang Thi Yen"
+        ],
+        [
+          27,
+          "Bui Van Khanh"
+        ],
+        [
+          28,
+          "Do Thi Linh"
+        ],
+        [
+          29,
+          "Ngo Van Minh"
+        ],
+        [
+          30,
+          "Duong Thi Ngoc"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "id",
+        "name",
+        "credit"
+      ],
+      "values": [
+        [
+          1,
+          "Co so du lieu",
+          3
+        ],
+        [
+          2,
+          "Lap trinh Java",
+          4
+        ],
+        [
+          3,
+          "Cau truc du lieu",
+          3
+        ],
+        [
+          4,
+          "Lap trinh Python",
+          3
+        ],
+        [
+          5,
+          "Toan roi rac",
+          3
+        ],
+        [
+          6,
+          "Tri tue nhan tao",
+          4
+        ],
+        [
+          7,
+          "Mang may tinh",
+          3
+        ],
+        [
+          8,
+          "He dieu hanh",
+          3
+        ],
+        [
+          9,
+          "Lap trinh Web",
+          4
+        ],
+        [
+          10,
+          "Phan tich thiet ke he thong",
+          3
+        ],
+        [
+          11,
+          "An toan thong tin",
+          3
+        ],
+        [
+          12,
+          "Cong nghe phan mem",
+          3
+        ],
+        [
+          13,
+          "Thiet ke giao dien",
+          2
+        ],
+        [
+          14,
+          "Kien truc may tinh",
+          3
+        ],
+        [
+          15,
+          "Nhap mon lap trinh",
+          4
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "reg_id",
+        "student_id",
+        "subject_id"
+      ],
+      "values": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          5,
+          2,
+          4
+        ],
+        [
+          6,
+          3,
+          2
+        ],
+        [
+          7,
+          3,
+          5
+        ],
+        [
+          8,
+          3,
+          6
+        ],
+        [
+          9,
+          4,
+          3
+        ],
+        [
+          10,
+          4,
+          7
+        ],
+        [
+          11,
+          5,
+          1
+        ],
+        [
+          12,
+          5,
+          8
+        ],
+        [
+          13,
+          6,
+          4
+        ],
+        [
+          14,
+          6,
+          9
+        ],
+        [
+          15,
+          7,
+          2
+        ],
+        [
+          16,
+          7,
+          10
+        ],
+        [
+          17,
+          8,
+          5
+        ],
+        [
+          18,
+          8,
+          11
+        ],
+        [
+          19,
+          9,
+          3
+        ],
+        [
+          20,
+          9,
+          12
+        ],
+        [
+          21,
+          10,
+          6
+        ],
+        [
+          22,
+          10,
+          13
+        ],
+        [
+          23,
+          11,
+          7
+        ],
+        [
+          24,
+          11,
+          14
+        ],
+        [
+          25,
+          12,
+          8
+        ],
+        [
+          26,
+          12,
+          15
+        ],
+        [
+          27,
+          13,
+          1
+        ],
+        [
+          28,
+          13,
+          9
+        ],
+        [
+          29,
+          14,
+          2
+        ],
+        [
+          30,
+          14,
+          10
+        ],
+        [
+          31,
+          15,
+          3
+        ],
+        [
+          32,
+          15,
+          11
+        ],
+        [
+          33,
+          16,
+          4
+        ],
+        [
+          34,
+          16,
+          12
+        ],
+        [
+          35,
+          17,
+          5
+        ],
+        [
+          36,
+          17,
+          13
+        ],
+        [
+          37,
+          18,
+          6
+        ],
+        [
+          38,
+          18,
+          14
+        ],
+        [
+          39,
+          19,
+          7
+        ],
+        [
+          40,
+          19,
+          15
+        ],
+        [
+          41,
+          20,
+          8
+        ],
+        [
+          42,
+          20,
+          1
+        ],
+        [
+          43,
+          21,
+          9
+        ],
+        [
+          44,
+          21,
+          2
+        ],
+        [
+          45,
+          22,
+          10
+        ],
+        [
+          46,
+          22,
+          3
+        ],
+        [
+          47,
+          23,
+          11
+        ],
+        [
+          48,
+          23,
+          4
+        ],
+        [
+          49,
+          24,
+          12
+        ],
+        [
+          50,
+          24,
+          5
+        ],
+        [
+          51,
+          25,
+          13
+        ],
+        [
+          52,
+          25,
+          6
+        ],
+        [
+          53,
+          26,
+          14
+        ],
+        [
+          54,
+          26,
+          7
+        ],
+        [
+          55,
+          27,
+          15
+        ],
+        [
+          56,
+          27,
+          8
+        ],
+        [
+          57,
+          28,
+          1
+        ],
+        [
+          58,
+          28,
+          9
+        ],
+        [
+          59,
+          29,
+          2
+        ],
+        [
+          60,
+          29,
+          10
+        ],
+        [
+          61,
+          30,
+          3
+        ],
+        [
+          62,
+          30,
+          11
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "total_students"
+      ],
+      "values": [
+        [
+          30
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "total_subjects"
+      ],
+      "values": [
+        [
+          15
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "total_registrations"
+      ],
+      "values": [
+        [
+          62
+        ]
+      ]
+    }
+  ],
+  "durationMs": 21.6
+}

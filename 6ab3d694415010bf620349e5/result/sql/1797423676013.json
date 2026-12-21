@@ -1,0 +1,137 @@
+{
+  "timestamp": 1797423676013,
+  "lang": "sql",
+  "file": "northwind_bai_30_khach_hang_phap_duc.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "select CustID as ClientID, companyName as BusinessName, Country from Customer\nwhere Country IN ('France', 'Germany');",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "ClientID | BusinessName | country\n1 | Customer NRZBB | Germany\n6 | Customer XHXJV | Germany\n7 | Customer QXVLA | France\n9 | Customer RTXGC | France\n17 | Customer FEVNN | Germany\n18 | Customer BSVAR | France\n23 | Customer WVFAF | France\n25 | Customer AZJED | Germany\n26 | Customer USDBG | France\n39 | Customer GLLAG | Germany\n40 | Customer EFFTC | France\n41 | Customer XIIWM | France\n44 | Customer OXFRU | Germany\n52 | Customer PZNLA | Germany\n56 | Customer QNIVZ | Germany\n57 | Customer WVAXS | France\n63 | Customer IRRVL | Germany\n74 | Customer YSHXL | France\n79 | Customer FAPSM | Germany\n84 | Customer NRCSK | France\n85 | Customer ENQZT | France\n86 | Customer SNXOJ | Germany\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T12:21:16.013Z",
+  "tables": [
+    {
+      "columns": [
+        "ClientID",
+        "BusinessName",
+        "country"
+      ],
+      "values": [
+        [
+          1,
+          "Customer NRZBB",
+          "Germany"
+        ],
+        [
+          6,
+          "Customer XHXJV",
+          "Germany"
+        ],
+        [
+          7,
+          "Customer QXVLA",
+          "France"
+        ],
+        [
+          9,
+          "Customer RTXGC",
+          "France"
+        ],
+        [
+          17,
+          "Customer FEVNN",
+          "Germany"
+        ],
+        [
+          18,
+          "Customer BSVAR",
+          "France"
+        ],
+        [
+          23,
+          "Customer WVFAF",
+          "France"
+        ],
+        [
+          25,
+          "Customer AZJED",
+          "Germany"
+        ],
+        [
+          26,
+          "Customer USDBG",
+          "France"
+        ],
+        [
+          39,
+          "Customer GLLAG",
+          "Germany"
+        ],
+        [
+          40,
+          "Customer EFFTC",
+          "France"
+        ],
+        [
+          41,
+          "Customer XIIWM",
+          "France"
+        ],
+        [
+          44,
+          "Customer OXFRU",
+          "Germany"
+        ],
+        [
+          52,
+          "Customer PZNLA",
+          "Germany"
+        ],
+        [
+          56,
+          "Customer QNIVZ",
+          "Germany"
+        ],
+        [
+          57,
+          "Customer WVAXS",
+          "France"
+        ],
+        [
+          63,
+          "Customer IRRVL",
+          "Germany"
+        ],
+        [
+          74,
+          "Customer YSHXL",
+          "France"
+        ],
+        [
+          79,
+          "Customer FAPSM",
+          "Germany"
+        ],
+        [
+          84,
+          "Customer NRCSK",
+          "France"
+        ],
+        [
+          85,
+          "Customer ENQZT",
+          "France"
+        ],
+        [
+          86,
+          "Customer SNXOJ",
+          "Germany"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 6
+}

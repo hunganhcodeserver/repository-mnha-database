@@ -1,0 +1,92 @@
+{
+  "timestamp": 1797781977899,
+  "lang": "sql",
+  "file": "test_bai_6_employee_title.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select employeeId, firstName, lastName, titleOfCourtesy,\n    case\n        when titleOfCourtesy = 'Mr.' then 'Male'\n        when titleOfCourtesy in ('Ms.','Mrs.') then 'Female'\n        else 'Unknown'\n    end as gender\nfrom Employee\norder by firstName ASC, lastName DESC, employeeId\n\n-- ASC: tăng dần\n-- DESC: giảm dần\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "employeeId | firstname | lastname | titleOfCourtesy | gender\n2 | Don | Funk | Dr. | Unknown\n3 | Judy | Lew | Ms. | Female\n8 | Maria | Cameron | Ms. | Female\n6 | Paul | Suurs | Mr. | Male\n7 | Russell | King | Mr. | Male\n1 | Sara | Davis | Ms. | Female\n5 | Sven | Buck | Mr. | Male\n4 | Yael | Peled | Mrs. | Female\n9 | Zoya | Dolgopyatova | Ms. | Female\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-20T15:52:57.899Z",
+  "tables": [
+    {
+      "columns": [
+        "employeeId",
+        "firstname",
+        "lastname",
+        "titleOfCourtesy",
+        "gender"
+      ],
+      "values": [
+        [
+          2,
+          "Don",
+          "Funk",
+          "Dr.",
+          "Unknown"
+        ],
+        [
+          3,
+          "Judy",
+          "Lew",
+          "Ms.",
+          "Female"
+        ],
+        [
+          8,
+          "Maria",
+          "Cameron",
+          "Ms.",
+          "Female"
+        ],
+        [
+          6,
+          "Paul",
+          "Suurs",
+          "Mr.",
+          "Male"
+        ],
+        [
+          7,
+          "Russell",
+          "King",
+          "Mr.",
+          "Male"
+        ],
+        [
+          1,
+          "Sara",
+          "Davis",
+          "Ms.",
+          "Female"
+        ],
+        [
+          5,
+          "Sven",
+          "Buck",
+          "Mr.",
+          "Male"
+        ],
+        [
+          4,
+          "Yael",
+          "Peled",
+          "Mrs.",
+          "Female"
+        ],
+        [
+          9,
+          "Zoya",
+          "Dolgopyatova",
+          "Ms.",
+          "Female"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 11.5
+}

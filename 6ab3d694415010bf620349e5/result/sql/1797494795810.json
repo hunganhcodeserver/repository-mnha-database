@@ -1,0 +1,66 @@
+{
+  "timestamp": 1797494795810,
+  "lang": "sql",
+  "file": "northwind_bai_14.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select *\nfrom Employee\nwhere DAY(birthDate) = 2",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "employeeId | lastname | firstname | title | titleOfCourtesy | birthDate | hireDate | address | city | region | postalCode | country | phone | extension | mobile | email | photo | notes | mgrId | photoPath\n6 | Suurs | Paul | Sales Representative | Mr. | 1973-07-02 00:00:00 | 2003-10-17 00:00:00 | 3456 Coventry House, Miner Rd. | London | NULL | 10005 | UK | (71) 345-6789 | NULL | NULL | NULL | NULL | NULL | 5 | NULL\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T08:06:35.810Z",
+  "tables": [
+    {
+      "columns": [
+        "employeeId",
+        "lastname",
+        "firstname",
+        "title",
+        "titleOfCourtesy",
+        "birthDate",
+        "hireDate",
+        "address",
+        "city",
+        "region",
+        "postalCode",
+        "country",
+        "phone",
+        "extension",
+        "mobile",
+        "email",
+        "photo",
+        "notes",
+        "mgrId",
+        "photoPath"
+      ],
+      "values": [
+        [
+          6,
+          "Suurs",
+          "Paul",
+          "Sales Representative",
+          "Mr.",
+          "1973-07-02 00:00:00",
+          "2003-10-17 00:00:00",
+          "3456 Coventry House, Miner Rd.",
+          "London",
+          null,
+          "10005",
+          "UK",
+          "(71) 345-6789",
+          null,
+          null,
+          null,
+          null,
+          null,
+          5,
+          null
+        ]
+      ]
+    }
+  ],
+  "durationMs": 5.7
+}

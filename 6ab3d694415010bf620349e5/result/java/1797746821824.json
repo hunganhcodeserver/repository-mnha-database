@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797746821824,
+  "lang": "java",
+  "file": "test1.java",
+  "dir": "test",
+  "source": "// package meow;\n\n\n// Java → JavaScript: class, constructor, field, method, main\nclass Student {\n    private String name;\n    public Student(String name) { this.name = name; }\n    public String getName() { return this.name; }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Student s = new Student(\"Mai\");\n        System.out.println(\"Hello \" + s.getName());\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "test1.java:10: error: class Main is public, should be declared in a file named Main.java\npublic class Main {\n             ^\n1 error",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "test1.java:10: error: class Main is public, should be declared in a file named Main.java\npublic class Main {\n             ^\n1 error",
+  "files": {},
+  "finishedAt": "2026-12-20T06:07:01.824Z",
+  "durationMs": 0
+}

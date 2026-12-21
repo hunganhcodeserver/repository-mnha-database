@@ -1,0 +1,20 @@
+{
+  "timestamp": 1797750545857,
+  "lang": "java",
+  "file": "Bai_10_tam_giac_hop_le.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-02",
+  "source": "import java.util.Scanner;\n\n\npublic class Bai_10_tam_giac_hop_le {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int a = sc.nextInt(), b = sc.nextInt(), c = sc.nextInt();\n        if((a > 0) && (b > 0) && (c > 0) && (a + b > c) && (a + c > b) && (b + c > a)){\n            System.out.println(\"YES\");\n        }\n        else{\n            System.out.println(\"NO\");\n        }\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "10\n20\n30\nNO\n",
+  "inputs": [
+    "10",
+    "20",
+    "30"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-20T07:09:05.857Z",
+  "durationMs": 228.6
+}

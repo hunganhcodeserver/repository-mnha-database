@@ -1,0 +1,52 @@
+{
+  "timestamp": 1797425136981,
+  "lang": "sql",
+  "file": "00_db_san_pham_tai_che_va_it_beo.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "CREATE TABLE Products (\n    product_id INT PRIMARY KEY,\n    low_fats CHAR(1),\n    recyclable CHAR(1)\n);\n\nINSERT INTO Products (product_id, low_fats, recyclable)\nVALUES\n(0, 'Y', 'N'),\n(1, 'Y', 'Y'),\n(2, 'N', 'Y'),\n(3, 'Y', 'Y'),\n(4, 'N', 'N');\n\n-- Kiểm tra dữ liệu\nSELECT * FROM Products;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "product_id | low_fats | recyclable\n0 | Y | N\n1 | Y | Y\n2 | N | Y\n3 | Y | Y\n4 | N | N\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T12:45:36.981Z",
+  "tables": [
+    {
+      "columns": [
+        "product_id",
+        "low_fats",
+        "recyclable"
+      ],
+      "values": [
+        [
+          0,
+          "Y",
+          "N"
+        ],
+        [
+          1,
+          "Y",
+          "Y"
+        ],
+        [
+          2,
+          "N",
+          "Y"
+        ],
+        [
+          3,
+          "Y",
+          "Y"
+        ],
+        [
+          4,
+          "N",
+          "N"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 16.2
+}

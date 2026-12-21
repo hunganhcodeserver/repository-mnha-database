@@ -1,0 +1,21 @@
+{
+  "timestamp": 1797751449619,
+  "lang": "java",
+  "file": "Bai_14_Xep_loai_hoc_sinh.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-02",
+  "source": "import java.util.Scanner;\n\n\npublic class Bai_14_Xep_loai_hoc_sinh {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        double a = sc.nextDouble(), b = sc.nextDouble(), c = sc.nextDouble(), d = sc.nextDouble();\n        double trungBinh = (a + b + 2 * c + 3 * d) / 7;\n        if(trungBinh >= 8){\n            System.out.println(\"GIOI\");\n        }\n        else if(trungBinh >= 6.5){\n            System.out.println(\"KHA\");\n        }\n        else if(trungBinh >= 5){\n            System.out.println(\"TRUNG BINH\");\n        }\n        else if(trungBinh < 5){\n            System.out.println(\"YEU\");\n        }\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "6\n7\n8\n6\nKHA\n",
+  "inputs": [
+    "6",
+    "7",
+    "8",
+    "6"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-20T07:24:09.619Z",
+  "durationMs": 330.9
+}

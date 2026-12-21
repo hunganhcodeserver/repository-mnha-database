@@ -1,0 +1,16 @@
+{
+  "timestamp": 1795971847925,
+  "lang": "python",
+  "file": "test.py",
+  "dir": "test",
+  "source": "# Python → JavaScript: function, class, __init__, method, for/range\nclass Student:\n    def __init__(self, name):\n        self.name = name\n    def greet(self):\n        print(\"Hello\", self.name)\n\ndef total(values):\n    result = 0\n    for value in values:\n        result = result + value\n    return result\n\ns = Student(\"Mai\")\ns.greet()\nprint(\"Total =\", total([1, 2, 3]))\n",
+  "kind": "python-browser",
+  "status": "ok",
+  "console": "Hello Mai\nTotal = 6\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-11-29T17:04:07.925Z",
+  "durationMs": 39.5
+}

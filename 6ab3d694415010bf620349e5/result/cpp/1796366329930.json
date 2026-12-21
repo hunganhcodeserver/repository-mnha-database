@@ -1,0 +1,19 @@
+{
+  "timestamp": 1796366329930,
+  "lang": "cpp",
+  "file": "01_ham_tao_khong_doi.cpp",
+  "dir": "lap_trinh_huong_doi_tuong_1_1_26_n04/luyen-tap-on-thi-kthp/00_note",
+  "source": "\n#include <iostream>\nusing namespace std;\n\nclass SinhVien {\nprivate:\n    string ten;\n    int tuoi;\n\npublic:\n    // Ham tao khong doi so\n    SinhVien() {\n        ten = \"Chua co ten\";\n        tuoi = 0;\n        cout << \"Goi ham tao khong doi so!\\n\";\n    }\n\n    // Ham tao co doi so\n    SinhVien(string t, int tuoi) {\n        ten = t;\n        this->tuoi = tuoi;\n        cout << \"Goi ham tao co doi so!\\n\";\n    }\n\n    void hienThi() {\n        cout << \"Ten: \" << ten << \", Tuoi: \" << tuoi << endl;\n    }\n};\n\nint main() {\n    // Sinh vien co thong tin\n    SinhVien sv1(\"Nguyen Van An\", 20);\n\n    // Sinh vien khong co thong tin\n    SinhVien sv2;\n\n    cout << \"\\nThong tin sinh vien 1:\\n\";\n    sv1.hienThi();\n\n    cout << \"\\nThong tin sinh vien 2:\\n\";\n    sv2.hienThi();\n\n    return 0;\n}\n",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "Goi ham tao co doi so!\nGoi ham tao khong doi so!\n\nThong tin sinh vien 1:\nTen: Nguyen Van An, Tuoi: 20\n\nThong tin sinh vien 2:\nTen: Chua co ten, Tuoi: 0\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-04T06:38:49.930Z",
+  "durationMs": 11,
+  "runMs": 11,
+  "waitMs": 0,
+  "steps": 65
+}

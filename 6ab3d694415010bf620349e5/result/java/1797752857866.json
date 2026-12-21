@@ -1,0 +1,18 @@
+{
+  "timestamp": 1797752857866,
+  "lang": "java",
+  "file": "HocLapTrinh3.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-02/hoclaptrinhjava",
+  "source": "package hoclaptrinhjava;\n\n\nimport java.util.Scanner;\n\n\npublic class HocLapTrinh3 {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        switch(n){\n            case 1: {\n                System.out.println(\"HTML\");\n                break;\n            }\n            case 2: {\n                System.out.println(\"CSS\");\n                break;\n            }\n            case 3: {\n                System.out.println(\"Python\");\n                break;\n            }\n            default: {\n                System.out.println(\"C#\");\n            }\n        }\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "3\nPython\n",
+  "inputs": [
+    "3"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-20T07:47:37.865Z",
+  "durationMs": 150.4
+}

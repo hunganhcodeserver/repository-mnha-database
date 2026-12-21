@@ -1,0 +1,30 @@
+{
+  "timestamp": 1797583692017,
+  "lang": "sql",
+  "file": "northwind_khach_hang_chi_mua_nam_2006.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "-- select custId, companyName\n-- from Customer\n-- where custId in\n-- (select custId from SalesOrder\n-- except\n-- select custId from SalesOrder\n-- where YEAR(orderDate) != '2006')\n\n\n\n-- select C.custId, companyName\n-- from Customer as C,\n-- (\n-- select custId from SalesOrder\n-- except\n-- select custId from SalesOrder\n-- where YEAR(orderDate) != '2006'\n-- ) as TMP \n-- where C.custId = TMP.custId\n\n\n\n\n\n\nselect C.custId, companyName\nfrom Customer C, SalesOrder SO\nwhere C.custId = SO.custId\n\nEXCEPT\n\nselect C.custId, companyName\nfrom Customer C, SalesOrder SO\nwhere C.custId = SO.custId\nand YEAR(orderDate) != '2006'",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | companyName\n13 | Customer VMLOG\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-18T08:48:12.017Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "companyName"
+      ],
+      "values": [
+        [
+          13,
+          "Customer VMLOG"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 68.2
+}

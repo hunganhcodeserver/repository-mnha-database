@@ -1,0 +1,407 @@
+{
+  "timestamp": 1797422438730,
+  "lang": "sql",
+  "file": "00_db_bai35_dien_tich_vua.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "\n-- ==========================================\n-- 1. TAO DATABASE\n-- ==========================================\n\nCREATE DATABASE IF NOT EXISTS test123\nCHARACTER SET utf8mb4\nCOLLATE utf8mb4_unicode_ci;\n\nUSE test123;\n\n-- ==========================================\n-- 2. TAO BANG WORLD\n-- ==========================================\n\nDROP TABLE IF EXISTS world;\n\nCREATE TABLE world (\n    name VARCHAR(100) PRIMARY KEY,\n    continent VARCHAR(50),\n    area INT,\n    population BIGINT,\n    gdp BIGINT\n);\n\n-- ==========================================\n-- 3. THEM 50 QUOC GIA\n-- ==========================================\n\nINSERT INTO world (name, continent, area, population, gdp)\nVALUES\n('Vietnam', 'Asia', 331212, 100000000, 430000000),\n('Laos', 'Asia', 236800, 7500000, 15000000),\n('Cambodia', 'Asia', 181035, 17000000, 30000000),\n('Thailand', 'Asia', 513120, 71000000, 500000000),\n('Myanmar', 'Asia', 676578, 55000000, 65000000),\n('Malaysia', 'Asia', 330803, 34000000, 400000000),\n('Singapore', 'Asia', 734, 6000000, 500000000),\n('Indonesia', 'Asia', 1904569, 277000000, 1300000000),\n('Philippines', 'Asia', 300000, 115000000, 400000000),\n('Japan', 'Asia', 377975, 124000000, 4200000000),\n('China', 'Asia', 9596961, 1410000000, 17700000000),\n('India', 'Asia', 3287263, 1420000000, 3700000000),\n('South Korea', 'Asia', 100210, 52000000, 1700000000),\n('North Korea', 'Asia', 120538, 26000000, 28000000),\n('Mongolia', 'Asia', 1564116, 3400000, 17000000),\n\n('United Kingdom', 'Europe', 243610, 67000000, 3100000000),\n('France', 'Europe', 551695, 68000000, 3000000000),\n('Germany', 'Europe', 357022, 84000000, 4400000000),\n('Italy', 'Europe', 301340, 59000000, 2200000000),\n('Spain', 'Europe', 505990, 48000000, 1600000000),\n('Portugal', 'Europe', 92212, 10000000, 290000000),\n('Poland', 'Europe', 312696, 38000000, 800000000),\n('Romania', 'Europe', 238397, 19000000, 300000000),\n('Sweden', 'Europe', 450295, 10500000, 600000000),\n('Norway', 'Europe', 385207, 5500000, 580000000),\n('Finland', 'Europe', 338455, 5600000, 300000000),\n('Greece', 'Europe', 131957, 10400000, 240000000),\n('Ukraine', 'Europe', 603500, 37000000, 180000000),\n\n('Egypt', 'Africa', 1002450, 112000000, 400000000),\n('Nigeria', 'Africa', 923768, 223000000, 360000000),\n('South Africa', 'Africa', 1221037, 60000000, 380000000),\n('Kenya', 'Africa', 580367, 55000000, 110000000),\n('Gabon', 'Africa', 267668, 2300000, 20000000),\n('Burkina Faso', 'Africa', 274200, 22000000, 20000000),\n('Morocco', 'Africa', 446550, 37000000, 140000000),\n('Ghana', 'Africa', 238533, 34000000, 75000000),\n\n('United States', 'North America', 9833517, 335000000, 27000000000),\n('Canada', 'North America', 9984670, 40000000, 2100000000),\n('Mexico', 'North America', 1964375, 130000000, 1800000000),\n('Cuba', 'North America', 109884, 11000000, 100000000),\n('Panama', 'North America', 75417, 4500000, 83000000),\n\n('Brazil', 'South America', 8515767, 216000000, 2100000000),\n('Argentina', 'South America', 2780400, 46000000, 640000000),\n('Chile', 'South America', 756102, 19600000, 330000000),\n('Ecuador', 'South America', 276841, 18000000, 120000000),\n('Peru', 'South America', 1285216, 34000000, 270000000),\n('Colombia', 'South America', 1141748, 52000000, 360000000),\n\n('Australia', 'Oceania', 7692024, 26000000, 1700000000),\n('New Zealand', 'Oceania', 268021, 5100000, 250000000),\n('Fiji', 'Oceania', 18274, 930000, 5000000);\n\n-- ==========================================\n-- 4. KIEM TRA TOAN BO DU LIEU\n-- ==========================================\n\nSELECT * FROM world;\n\n-- ==========================================\n-- 5. CAU LENH SQL BAN DANG HOC\n-- ==========================================\n\nSELECT name, area\nFROM world\nWHERE area >= 250000\nAND area <= 300000;\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "name | continent | area | population | gdp\nVietnam | Asia | 331212 | 100000000 | 430000000\nLaos | Asia | 236800 | 7500000 | 15000000\nCambodia | Asia | 181035 | 17000000 | 30000000\nThailand | Asia | 513120 | 71000000 | 500000000\nMyanmar | Asia | 676578 | 55000000 | 65000000\nMalaysia | Asia | 330803 | 34000000 | 400000000\nSingapore | Asia | 734 | 6000000 | 500000000\nIndonesia | Asia | 1904569 | 277000000 | 1300000000\nPhilippines | Asia | 300000 | 115000000 | 400000000\nJapan | Asia | 377975 | 124000000 | 4200000000\nChina | Asia | 9596961 | 1410000000 | 17700000000\nIndia | Asia | 3287263 | 1420000000 | 3700000000\nSouth Korea | Asia | 100210 | 52000000 | 1700000000\nNorth Korea | Asia | 120538 | 26000000 | 28000000\nMongolia | Asia | 1564116 | 3400000 | 17000000\nUnited Kingdom | Europe | 243610 | 67000000 | 3100000000\nFrance | Europe | 551695 | 68000000 | 3000000000\nGermany | Europe | 357022 | 84000000 | 4400000000\nItaly | Europe | 301340 | 59000000 | 2200000000\nSpain | Europe | 505990 | 48000000 | 1600000000\nPortugal | Europe | 92212 | 10000000 | 290000000\nPoland | Europe | 312696 | 38000000 | 800000000\nRomania | Europe | 238397 | 19000000 | 300000000\nSweden | Europe | 450295 | 10500000 | 600000000\nNorway | Europe | 385207 | 5500000 | 580000000\nFinland | Europe | 338455 | 5600000 | 300000000\nGreece | Europe | 131957 | 10400000 | 240000000\nUkraine | Europe | 603500 | 37000000 | 180000000\nEgypt | Africa | 1002450 | 112000000 | 400000000\nNigeria | Africa | 923768 | 223000000 | 360000000\nSouth Africa | Africa | 1221037 | 60000000 | 380000000\nKenya | Africa | 580367 | 55000000 | 110000000\nGabon | Africa | 267668 | 2300000 | 20000000\nBurkina Faso | Africa | 274200 | 22000000 | 20000000\nMorocco | Africa | 446550 | 37000000 | 140000000\nGhana | Africa | 238533 | 34000000 | 75000000\nUnited States | North America | 9833517 | 335000000 | 27000000000\nCanada | North America | 9984670 | 40000000 | 2100000000\nMexico | North America | 1964375 | 130000000 | 1800000000\nCuba | North America | 109884 | 11000000 | 100000000\nPanama | North America | 75417 | 4500000 | 83000000\nBrazil | South America | 8515767 | 216000000 | 2100000000\nArgentina | South America | 2780400 | 46000000 | 640000000\nChile | South America | 756102 | 19600000 | 330000000\nEcuador | South America | 276841 | 18000000 | 120000000\nPeru | South America | 1285216 | 34000000 | 270000000\nColombia | South America | 1141748 | 52000000 | 360000000\nAustralia | Oceania | 7692024 | 26000000 | 1700000000\nNew Zealand | Oceania | 268021 | 5100000 | 250000000\nFiji | Oceania | 18274 | 930000 | 5000000\nname | area\nPhilippines | 300000\nGabon | 267668\nBurkina Faso | 274200\nEcuador | 276841\nNew Zealand | 268021\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T12:00:38.730Z",
+  "tables": [
+    {
+      "columns": [
+        "name",
+        "continent",
+        "area",
+        "population",
+        "gdp"
+      ],
+      "values": [
+        [
+          "Vietnam",
+          "Asia",
+          331212,
+          100000000,
+          430000000
+        ],
+        [
+          "Laos",
+          "Asia",
+          236800,
+          7500000,
+          15000000
+        ],
+        [
+          "Cambodia",
+          "Asia",
+          181035,
+          17000000,
+          30000000
+        ],
+        [
+          "Thailand",
+          "Asia",
+          513120,
+          71000000,
+          500000000
+        ],
+        [
+          "Myanmar",
+          "Asia",
+          676578,
+          55000000,
+          65000000
+        ],
+        [
+          "Malaysia",
+          "Asia",
+          330803,
+          34000000,
+          400000000
+        ],
+        [
+          "Singapore",
+          "Asia",
+          734,
+          6000000,
+          500000000
+        ],
+        [
+          "Indonesia",
+          "Asia",
+          1904569,
+          277000000,
+          1300000000
+        ],
+        [
+          "Philippines",
+          "Asia",
+          300000,
+          115000000,
+          400000000
+        ],
+        [
+          "Japan",
+          "Asia",
+          377975,
+          124000000,
+          4200000000
+        ],
+        [
+          "China",
+          "Asia",
+          9596961,
+          1410000000,
+          17700000000
+        ],
+        [
+          "India",
+          "Asia",
+          3287263,
+          1420000000,
+          3700000000
+        ],
+        [
+          "South Korea",
+          "Asia",
+          100210,
+          52000000,
+          1700000000
+        ],
+        [
+          "North Korea",
+          "Asia",
+          120538,
+          26000000,
+          28000000
+        ],
+        [
+          "Mongolia",
+          "Asia",
+          1564116,
+          3400000,
+          17000000
+        ],
+        [
+          "United Kingdom",
+          "Europe",
+          243610,
+          67000000,
+          3100000000
+        ],
+        [
+          "France",
+          "Europe",
+          551695,
+          68000000,
+          3000000000
+        ],
+        [
+          "Germany",
+          "Europe",
+          357022,
+          84000000,
+          4400000000
+        ],
+        [
+          "Italy",
+          "Europe",
+          301340,
+          59000000,
+          2200000000
+        ],
+        [
+          "Spain",
+          "Europe",
+          505990,
+          48000000,
+          1600000000
+        ],
+        [
+          "Portugal",
+          "Europe",
+          92212,
+          10000000,
+          290000000
+        ],
+        [
+          "Poland",
+          "Europe",
+          312696,
+          38000000,
+          800000000
+        ],
+        [
+          "Romania",
+          "Europe",
+          238397,
+          19000000,
+          300000000
+        ],
+        [
+          "Sweden",
+          "Europe",
+          450295,
+          10500000,
+          600000000
+        ],
+        [
+          "Norway",
+          "Europe",
+          385207,
+          5500000,
+          580000000
+        ],
+        [
+          "Finland",
+          "Europe",
+          338455,
+          5600000,
+          300000000
+        ],
+        [
+          "Greece",
+          "Europe",
+          131957,
+          10400000,
+          240000000
+        ],
+        [
+          "Ukraine",
+          "Europe",
+          603500,
+          37000000,
+          180000000
+        ],
+        [
+          "Egypt",
+          "Africa",
+          1002450,
+          112000000,
+          400000000
+        ],
+        [
+          "Nigeria",
+          "Africa",
+          923768,
+          223000000,
+          360000000
+        ],
+        [
+          "South Africa",
+          "Africa",
+          1221037,
+          60000000,
+          380000000
+        ],
+        [
+          "Kenya",
+          "Africa",
+          580367,
+          55000000,
+          110000000
+        ],
+        [
+          "Gabon",
+          "Africa",
+          267668,
+          2300000,
+          20000000
+        ],
+        [
+          "Burkina Faso",
+          "Africa",
+          274200,
+          22000000,
+          20000000
+        ],
+        [
+          "Morocco",
+          "Africa",
+          446550,
+          37000000,
+          140000000
+        ],
+        [
+          "Ghana",
+          "Africa",
+          238533,
+          34000000,
+          75000000
+        ],
+        [
+          "United States",
+          "North America",
+          9833517,
+          335000000,
+          27000000000
+        ],
+        [
+          "Canada",
+          "North America",
+          9984670,
+          40000000,
+          2100000000
+        ],
+        [
+          "Mexico",
+          "North America",
+          1964375,
+          130000000,
+          1800000000
+        ],
+        [
+          "Cuba",
+          "North America",
+          109884,
+          11000000,
+          100000000
+        ],
+        [
+          "Panama",
+          "North America",
+          75417,
+          4500000,
+          83000000
+        ],
+        [
+          "Brazil",
+          "South America",
+          8515767,
+          216000000,
+          2100000000
+        ],
+        [
+          "Argentina",
+          "South America",
+          2780400,
+          46000000,
+          640000000
+        ],
+        [
+          "Chile",
+          "South America",
+          756102,
+          19600000,
+          330000000
+        ],
+        [
+          "Ecuador",
+          "South America",
+          276841,
+          18000000,
+          120000000
+        ],
+        [
+          "Peru",
+          "South America",
+          1285216,
+          34000000,
+          270000000
+        ],
+        [
+          "Colombia",
+          "South America",
+          1141748,
+          52000000,
+          360000000
+        ],
+        [
+          "Australia",
+          "Oceania",
+          7692024,
+          26000000,
+          1700000000
+        ],
+        [
+          "New Zealand",
+          "Oceania",
+          268021,
+          5100000,
+          250000000
+        ],
+        [
+          "Fiji",
+          "Oceania",
+          18274,
+          930000,
+          5000000
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "name",
+        "area"
+      ],
+      "values": [
+        [
+          "Philippines",
+          300000
+        ],
+        [
+          "Gabon",
+          267668
+        ],
+        [
+          "Burkina Faso",
+          274200
+        ],
+        [
+          "Ecuador",
+          276841
+        ],
+        [
+          "New Zealand",
+          268021
+        ]
+      ]
+    }
+  ],
+  "durationMs": 19.1
+}

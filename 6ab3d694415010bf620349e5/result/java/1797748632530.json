@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797748632530,
+  "lang": "java",
+  "file": "HocLapTrinh.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-02/hoclaptrinhjava",
+  "source": "package hoclaptrinhjava;\n\nimport java.util.Scanner;\n\npublic class mian{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int n = 10;\n        n++;\n        System.out.println(n++);\n        System.out.println(n);\n        System.out.println(++n);\n        System.out.println(n);\n        // toán tử\n        int n1 = true ? 100 : 200;\n        System.out.println(n1);\n        int n2 = false ? 100 : 200;\n        System.out.println(n2);\n        // rẽ nhánh\n        int n3 = 10;\n        if(n3 > 0){\n            System.out.println(\"28tech\");\n            System.out.println(\"Spring\");\n        }\n        System.out.println(\"end\");\n    }\n}",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "HocLapTrinh.java:5: error: class mian is public, should be declared in a file named mian.java\npublic class mian{\n             ^\n1 error",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "HocLapTrinh.java:5: error: class mian is public, should be declared in a file named mian.java\npublic class mian{\n             ^\n1 error",
+  "files": {},
+  "finishedAt": "2026-12-20T06:37:12.530Z",
+  "durationMs": 0
+}

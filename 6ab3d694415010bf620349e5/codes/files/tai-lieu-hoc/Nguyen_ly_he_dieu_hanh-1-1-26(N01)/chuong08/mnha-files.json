@@ -1,0 +1,24 @@
+{
+  "files": {
+    "01-Tom-tat-He-thong-tap-tin.pdf": {
+      "name": "01-Tom-tat-He-thong-tap-tin.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 73462,
+      "id": "208482e1e932b101097f6d800d9e1c4f",
+      "key": "TU5IQUVOQzEBUxxftvhJfeeUWjypJ8bkdQAAACB1R1DsAZk2jKwnJ9OfXGY8fcCrqGN5oleWDfgA7SvKegdxPrSiI5fSr8YVJOY9WaOG1u01qyhhaB2qKuI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 73462,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-11-30T15:56:32.346Z",
+      "updatedAt": "2026-11-30T15:56:32.346Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-11-30T15:56:40.543Z"
+}

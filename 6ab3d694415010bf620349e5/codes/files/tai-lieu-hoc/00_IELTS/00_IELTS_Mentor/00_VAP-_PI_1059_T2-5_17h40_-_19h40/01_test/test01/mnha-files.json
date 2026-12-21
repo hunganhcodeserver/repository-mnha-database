@@ -1,0 +1,24 @@
+{
+  "files": {
+    "Tu_vung_tieng_Anh_IPA.pdf": {
+      "name": "Tu_vung_tieng_Anh_IPA.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 94367,
+      "id": "3653136fc3dc591a0d669116e364b8e5",
+      "key": "TU5IQUVOQzEByp/CiODNYtkxpta3g4mgZgAAACAjugrUwKs0isvJs+NAWQvAD9ZcUV6HW4klEj/Y6hWApTm/QYLvoRRfZK6eRh0X3W+l6n5+wftBuIhUosE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 94367,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-19T04:51:55.578Z",
+      "updatedAt": "2026-12-19T04:51:55.578Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-19T04:52:04.721Z"
+}

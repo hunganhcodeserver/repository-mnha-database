@@ -1,0 +1,167 @@
+{
+  "timestamp": 1797782514393,
+  "lang": "sql",
+  "file": "test_bai_8_khach_hang_sop.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select custId, contactTitle, city\nfrom Customer\nwhere contactTitle in ('Owner', 'Sales Manager')\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | contactTitle | city\n2 | Owner | México D.F.\n3 | Owner | México D.F.\n8 | Owner | Madrid\n9 | Owner | Marseille\n14 | Owner | Bern\n18 | Owner | Nantes\n20 | Sales Manager | Graz\n24 | Owner | Bräcke\n28 | Sales Manager | Lisboa\n30 | Sales Manager | Sevilla\n33 | Owner | Caracas\n41 | Sales Manager | Toulouse\n45 | Owner | San Francisco\n47 | Owner | I. de Margarita\n48 | Sales Manager | Portland\n56 | Owner | Köln\n57 | Owner | Paris\n59 | Sales Manager | Salzburg\n68 | Sales Manager | Genève\n70 | Owner | Stavern\n72 | Sales Manager | London\n73 | Owner | Kobenhavn\n75 | Sales Manager | Lander\n80 | Owner | México D.F.\n83 | Sales Manager | Århus\n88 | Sales Manager | Resende\n89 | Owner | Seattle\n91 | Owner | Warszawa\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-20T16:01:54.393Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "contactTitle",
+        "city"
+      ],
+      "values": [
+        [
+          2,
+          "Owner",
+          "México D.F."
+        ],
+        [
+          3,
+          "Owner",
+          "México D.F."
+        ],
+        [
+          8,
+          "Owner",
+          "Madrid"
+        ],
+        [
+          9,
+          "Owner",
+          "Marseille"
+        ],
+        [
+          14,
+          "Owner",
+          "Bern"
+        ],
+        [
+          18,
+          "Owner",
+          "Nantes"
+        ],
+        [
+          20,
+          "Sales Manager",
+          "Graz"
+        ],
+        [
+          24,
+          "Owner",
+          "Bräcke"
+        ],
+        [
+          28,
+          "Sales Manager",
+          "Lisboa"
+        ],
+        [
+          30,
+          "Sales Manager",
+          "Sevilla"
+        ],
+        [
+          33,
+          "Owner",
+          "Caracas"
+        ],
+        [
+          41,
+          "Sales Manager",
+          "Toulouse"
+        ],
+        [
+          45,
+          "Owner",
+          "San Francisco"
+        ],
+        [
+          47,
+          "Owner",
+          "I. de Margarita"
+        ],
+        [
+          48,
+          "Sales Manager",
+          "Portland"
+        ],
+        [
+          56,
+          "Owner",
+          "Köln"
+        ],
+        [
+          57,
+          "Owner",
+          "Paris"
+        ],
+        [
+          59,
+          "Sales Manager",
+          "Salzburg"
+        ],
+        [
+          68,
+          "Sales Manager",
+          "Genève"
+        ],
+        [
+          70,
+          "Owner",
+          "Stavern"
+        ],
+        [
+          72,
+          "Sales Manager",
+          "London"
+        ],
+        [
+          73,
+          "Owner",
+          "Kobenhavn"
+        ],
+        [
+          75,
+          "Sales Manager",
+          "Lander"
+        ],
+        [
+          80,
+          "Owner",
+          "México D.F."
+        ],
+        [
+          83,
+          "Sales Manager",
+          "Århus"
+        ],
+        [
+          88,
+          "Sales Manager",
+          "Resende"
+        ],
+        [
+          89,
+          "Owner",
+          "Seattle"
+        ],
+        [
+          91,
+          "Owner",
+          "Warszawa"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 2.6
+}

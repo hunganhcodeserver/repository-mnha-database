@@ -1,0 +1,52 @@
+{
+  "timestamp": 1797584385079,
+  "lang": "sql",
+  "file": "1795._REARRANGE_PRODUCTS_TABLE.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select product_id, 'store1' as store, store1 as price\nfrom Products\nwhere store1 is not null\nUNION\nselect product_id, 'store2' as store, store2 as price\nfrom Products\nwhere store2 is not null\nUNION\nselect product_id, 'store3' as store, store3 as price\nfrom Products\nwhere store3 is not null",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "product_id | store | price\n0 | store1 | 95\n1 | store1 | 70\n0 | store2 | 100\n0 | store3 | 105\n1 | store3 | 80\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-18T08:59:45.079Z",
+  "tables": [
+    {
+      "columns": [
+        "product_id",
+        "store",
+        "price"
+      ],
+      "values": [
+        [
+          0,
+          "store1",
+          95
+        ],
+        [
+          1,
+          "store1",
+          70
+        ],
+        [
+          0,
+          "store2",
+          100
+        ],
+        [
+          0,
+          "store3",
+          105
+        ],
+        [
+          1,
+          "store3",
+          80
+        ]
+      ]
+    }
+  ],
+  "durationMs": 23
+}

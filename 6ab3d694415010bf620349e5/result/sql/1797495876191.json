@@ -1,0 +1,482 @@
+{
+  "timestamp": 1797495876191,
+  "lang": "sql",
+  "file": "northwind_loc_firstname_lastname.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select ContactName,\n    TRIM(SUBSTRING_INDEX(ContactName, ', ', 1)) FirstName,\n    TRIM(SUBSTRING_INDEX(ContactName, ', ', -1)) LastName\nfrom Customer",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "contactName | FirstName | LastName\nAllen, Michael | Allen | Michael\nHassall, Mark | Hassall | Mark\nPeoples, John | Peoples | John\nArndt, Torsten | Arndt | Torsten\nHigginbotham, Tom | Higginbotham | Tom\nPoland, Carole | Poland | Carole\nBansal, Dushyant | Bansal | Dushyant\nIlyina, Julia | Ilyina | Julia\nRaghav, Amritansh | Raghav | Amritansh\nBassols, Pilar Colome | Bassols | Pilar Colome\nJaffe, David | Jaffe | David\nRay, Mike | Ray | Mike\nBenito, Almudena | Benito | Almudena\nJelitto, Jacek | Jelitto | Jacek\nRichardson, Shawn | Richardson | Shawn\nBirkby, Dana | Birkby | Dana\nJones, TiAnna | Jones | TiAnna\nRizaldy, Arif | Rizaldy | Arif\nBoseman, Randall | Boseman | Randall\nKane, John | Kane | John\nRusso, Giuseppe | Russo | Giuseppe\nBueno, Janaina Burdan, Neville | Bueno | Neville\nKhanna, Karan | Khanna | Karan\nSan Juan, Patricia | San Juan | Patricia\nCarlson, Jason | Carlson | Jason\nKoch, Paul | Koch | Paul\nSchmöllerl, Martin | Schmöllerl | Martin\nCavaglieri, Giorgio | Cavaglieri | Giorgio\nKolesnikova, Katerina | Kolesnikova | Katerina\nShabalin, Rostislav | Shabalin | Rostislav\nCheng, Yao-Qiang | Cheng | Yao-Qiang\nKrishnan, Venky | Krishnan | Venky\nSigurdarson, Hallur  | Sigurdarson | Hallur\nCohen, Shy | Cohen | Shy\nLangohr, Kris | Langohr | Kris\nSmith, Denise | Smith | Denise\nCrăciun, Ovidiu V. | Crăciun | Ovidiu V.\nLee, Frank | Lee | Frank\nSong, Lolan | Song | Lolan\nDe Oliveira, Jose | De Oliveira | Jose\nLitton, Tim | Litton | Tim\nSteiner, Dominik | Steiner | Dominik\nDeshpande, Anu | Deshpande | Anu\nLouverdis, George | Louverdis | George\nSunkammurali,  Krishna | Sunkammurali | Krishna\nDressler, Marlies | Dressler | Marlies\nLupu, Cornel | Lupu | Cornel\nSzymczak, Radosław | Szymczak | Radosław\nDuerr, Bernard | Duerr | Bernard\nMace, Donald | Mace | Donald\nTaylor, Maurice | Taylor | Maurice\nDupont-Roc, Patrice | Dupont-Roc | Patrice\nMallit, Ken | Mallit | Ken\nTiano, Mike | Tiano | Mike\nEgelund-Muller, Anja | Egelund-Muller | Anja\nMarinova, Nadejda | Marinova | Nadejda\nTollevsen, Bjørn | Tollevsen | Bjørn\nFakhouri, Fadi | Fakhouri | Fadi\nMeston, Tosh | Meston | Tosh\nUppal, Sunil | Uppal | Sunil\nFlorczyk, Krzysztof | Florczyk | Krzysztof\nMisiec, Anna | Misiec | Anna\nVeronesi, Giorgio | Veronesi | Giorgio\nGaffney, Lawrie | Gaffney | Lawrie\nMoore, Michael | Moore | Michael\nVoss, Florian | Voss | Florian\nGarden, Euan | Garden | Euan\nMyrcha, Jacek | Myrcha | Jacek\nWatters, Jason M. | Watters | Jason M.\nGinters, Kaspars | Ginters | Kaspars\nNavarro, Tomás | Navarro | Tomás\nWelcker, Brian | Welcker | Brian\nGonzalez, Nuria | Gonzalez | Nuria\nO’Brien, Dave | O’Brien | Dave\nWojciechowska, Agnieszka | Wojciechowska | Agnieszka\nGulbis, Katrin | Gulbis | Katrin\nOsorio, Cristian | Osorio | Cristian\nYoung, Robin | Young | Robin\nWickham, Jim | Wickham | Jim\nGeschwandtner, Jens | Geschwandtner | Jens\nNagel, Jean-Philippe | Nagel | Jean-Philippe\nVeninga, Tjeerd | Veninga | Tjeerd\nFonteneau, Karl | Fonteneau | Karl\nTuntisangaroon, Sittichai | Tuntisangaroon | Sittichai\nMcLin, Nkenge | McLin | Nkenge\nSyamala, Manoj | Syamala | Manoj\nLudwig, Michael | Ludwig | Michael\nLi, Yan | Li | Yan\nSmith Jr., Ronaldo | Smith Jr. | Ronaldo\nLarsson, Katarina | Larsson | Katarina\nConn, Steve | Conn | Steve\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T08:24:36.191Z",
+  "tables": [
+    {
+      "columns": [
+        "contactName",
+        "FirstName",
+        "LastName"
+      ],
+      "values": [
+        [
+          "Allen, Michael",
+          "Allen",
+          "Michael"
+        ],
+        [
+          "Hassall, Mark",
+          "Hassall",
+          "Mark"
+        ],
+        [
+          "Peoples, John",
+          "Peoples",
+          "John"
+        ],
+        [
+          "Arndt, Torsten",
+          "Arndt",
+          "Torsten"
+        ],
+        [
+          "Higginbotham, Tom",
+          "Higginbotham",
+          "Tom"
+        ],
+        [
+          "Poland, Carole",
+          "Poland",
+          "Carole"
+        ],
+        [
+          "Bansal, Dushyant",
+          "Bansal",
+          "Dushyant"
+        ],
+        [
+          "Ilyina, Julia",
+          "Ilyina",
+          "Julia"
+        ],
+        [
+          "Raghav, Amritansh",
+          "Raghav",
+          "Amritansh"
+        ],
+        [
+          "Bassols, Pilar Colome",
+          "Bassols",
+          "Pilar Colome"
+        ],
+        [
+          "Jaffe, David",
+          "Jaffe",
+          "David"
+        ],
+        [
+          "Ray, Mike",
+          "Ray",
+          "Mike"
+        ],
+        [
+          "Benito, Almudena",
+          "Benito",
+          "Almudena"
+        ],
+        [
+          "Jelitto, Jacek",
+          "Jelitto",
+          "Jacek"
+        ],
+        [
+          "Richardson, Shawn",
+          "Richardson",
+          "Shawn"
+        ],
+        [
+          "Birkby, Dana",
+          "Birkby",
+          "Dana"
+        ],
+        [
+          "Jones, TiAnna",
+          "Jones",
+          "TiAnna"
+        ],
+        [
+          "Rizaldy, Arif",
+          "Rizaldy",
+          "Arif"
+        ],
+        [
+          "Boseman, Randall",
+          "Boseman",
+          "Randall"
+        ],
+        [
+          "Kane, John",
+          "Kane",
+          "John"
+        ],
+        [
+          "Russo, Giuseppe",
+          "Russo",
+          "Giuseppe"
+        ],
+        [
+          "Bueno, Janaina Burdan, Neville",
+          "Bueno",
+          "Neville"
+        ],
+        [
+          "Khanna, Karan",
+          "Khanna",
+          "Karan"
+        ],
+        [
+          "San Juan, Patricia",
+          "San Juan",
+          "Patricia"
+        ],
+        [
+          "Carlson, Jason",
+          "Carlson",
+          "Jason"
+        ],
+        [
+          "Koch, Paul",
+          "Koch",
+          "Paul"
+        ],
+        [
+          "Schmöllerl, Martin",
+          "Schmöllerl",
+          "Martin"
+        ],
+        [
+          "Cavaglieri, Giorgio",
+          "Cavaglieri",
+          "Giorgio"
+        ],
+        [
+          "Kolesnikova, Katerina",
+          "Kolesnikova",
+          "Katerina"
+        ],
+        [
+          "Shabalin, Rostislav",
+          "Shabalin",
+          "Rostislav"
+        ],
+        [
+          "Cheng, Yao-Qiang",
+          "Cheng",
+          "Yao-Qiang"
+        ],
+        [
+          "Krishnan, Venky",
+          "Krishnan",
+          "Venky"
+        ],
+        [
+          "Sigurdarson, Hallur ",
+          "Sigurdarson",
+          "Hallur"
+        ],
+        [
+          "Cohen, Shy",
+          "Cohen",
+          "Shy"
+        ],
+        [
+          "Langohr, Kris",
+          "Langohr",
+          "Kris"
+        ],
+        [
+          "Smith, Denise",
+          "Smith",
+          "Denise"
+        ],
+        [
+          "Crăciun, Ovidiu V.",
+          "Crăciun",
+          "Ovidiu V."
+        ],
+        [
+          "Lee, Frank",
+          "Lee",
+          "Frank"
+        ],
+        [
+          "Song, Lolan",
+          "Song",
+          "Lolan"
+        ],
+        [
+          "De Oliveira, Jose",
+          "De Oliveira",
+          "Jose"
+        ],
+        [
+          "Litton, Tim",
+          "Litton",
+          "Tim"
+        ],
+        [
+          "Steiner, Dominik",
+          "Steiner",
+          "Dominik"
+        ],
+        [
+          "Deshpande, Anu",
+          "Deshpande",
+          "Anu"
+        ],
+        [
+          "Louverdis, George",
+          "Louverdis",
+          "George"
+        ],
+        [
+          "Sunkammurali,  Krishna",
+          "Sunkammurali",
+          "Krishna"
+        ],
+        [
+          "Dressler, Marlies",
+          "Dressler",
+          "Marlies"
+        ],
+        [
+          "Lupu, Cornel",
+          "Lupu",
+          "Cornel"
+        ],
+        [
+          "Szymczak, Radosław",
+          "Szymczak",
+          "Radosław"
+        ],
+        [
+          "Duerr, Bernard",
+          "Duerr",
+          "Bernard"
+        ],
+        [
+          "Mace, Donald",
+          "Mace",
+          "Donald"
+        ],
+        [
+          "Taylor, Maurice",
+          "Taylor",
+          "Maurice"
+        ],
+        [
+          "Dupont-Roc, Patrice",
+          "Dupont-Roc",
+          "Patrice"
+        ],
+        [
+          "Mallit, Ken",
+          "Mallit",
+          "Ken"
+        ],
+        [
+          "Tiano, Mike",
+          "Tiano",
+          "Mike"
+        ],
+        [
+          "Egelund-Muller, Anja",
+          "Egelund-Muller",
+          "Anja"
+        ],
+        [
+          "Marinova, Nadejda",
+          "Marinova",
+          "Nadejda"
+        ],
+        [
+          "Tollevsen, Bjørn",
+          "Tollevsen",
+          "Bjørn"
+        ],
+        [
+          "Fakhouri, Fadi",
+          "Fakhouri",
+          "Fadi"
+        ],
+        [
+          "Meston, Tosh",
+          "Meston",
+          "Tosh"
+        ],
+        [
+          "Uppal, Sunil",
+          "Uppal",
+          "Sunil"
+        ],
+        [
+          "Florczyk, Krzysztof",
+          "Florczyk",
+          "Krzysztof"
+        ],
+        [
+          "Misiec, Anna",
+          "Misiec",
+          "Anna"
+        ],
+        [
+          "Veronesi, Giorgio",
+          "Veronesi",
+          "Giorgio"
+        ],
+        [
+          "Gaffney, Lawrie",
+          "Gaffney",
+          "Lawrie"
+        ],
+        [
+          "Moore, Michael",
+          "Moore",
+          "Michael"
+        ],
+        [
+          "Voss, Florian",
+          "Voss",
+          "Florian"
+        ],
+        [
+          "Garden, Euan",
+          "Garden",
+          "Euan"
+        ],
+        [
+          "Myrcha, Jacek",
+          "Myrcha",
+          "Jacek"
+        ],
+        [
+          "Watters, Jason M.",
+          "Watters",
+          "Jason M."
+        ],
+        [
+          "Ginters, Kaspars",
+          "Ginters",
+          "Kaspars"
+        ],
+        [
+          "Navarro, Tomás",
+          "Navarro",
+          "Tomás"
+        ],
+        [
+          "Welcker, Brian",
+          "Welcker",
+          "Brian"
+        ],
+        [
+          "Gonzalez, Nuria",
+          "Gonzalez",
+          "Nuria"
+        ],
+        [
+          "O’Brien, Dave",
+          "O’Brien",
+          "Dave"
+        ],
+        [
+          "Wojciechowska, Agnieszka",
+          "Wojciechowska",
+          "Agnieszka"
+        ],
+        [
+          "Gulbis, Katrin",
+          "Gulbis",
+          "Katrin"
+        ],
+        [
+          "Osorio, Cristian",
+          "Osorio",
+          "Cristian"
+        ],
+        [
+          "Young, Robin",
+          "Young",
+          "Robin"
+        ],
+        [
+          "Wickham, Jim",
+          "Wickham",
+          "Jim"
+        ],
+        [
+          "Geschwandtner, Jens",
+          "Geschwandtner",
+          "Jens"
+        ],
+        [
+          "Nagel, Jean-Philippe",
+          "Nagel",
+          "Jean-Philippe"
+        ],
+        [
+          "Veninga, Tjeerd",
+          "Veninga",
+          "Tjeerd"
+        ],
+        [
+          "Fonteneau, Karl",
+          "Fonteneau",
+          "Karl"
+        ],
+        [
+          "Tuntisangaroon, Sittichai",
+          "Tuntisangaroon",
+          "Sittichai"
+        ],
+        [
+          "McLin, Nkenge",
+          "McLin",
+          "Nkenge"
+        ],
+        [
+          "Syamala, Manoj",
+          "Syamala",
+          "Manoj"
+        ],
+        [
+          "Ludwig, Michael",
+          "Ludwig",
+          "Michael"
+        ],
+        [
+          "Li, Yan",
+          "Li",
+          "Yan"
+        ],
+        [
+          "Smith Jr., Ronaldo",
+          "Smith Jr.",
+          "Ronaldo"
+        ],
+        [
+          "Larsson, Katarina",
+          "Larsson",
+          "Katarina"
+        ],
+        [
+          "Conn, Steve",
+          "Conn",
+          "Steve"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 7.2
+}
