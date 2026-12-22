@@ -1,0 +1,38 @@
+{
+  "timestamp": 1797931279477,
+  "lang": "sql",
+  "file": "2687._BIKES_LAST_TIME_USED.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select bike_number, max(end_time) as end_time\nfrom Bikes\ngroup by bike_number\norder by end_time desc",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "bike_number | end_time\nW00576 | 2012-03-28 02:50:00\nW00455 | 2012-03-26 17:40:00\nW00300 | 2012-03-25 10:50:00\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-22T09:21:19.477Z",
+  "tables": [
+    {
+      "columns": [
+        "bike_number",
+        "end_time"
+      ],
+      "values": [
+        [
+          "W00576",
+          "2012-03-28 02:50:00"
+        ],
+        [
+          "W00455",
+          "2012-03-26 17:40:00"
+        ],
+        [
+          "W00300",
+          "2012-03-25 10:50:00"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 17
+}
