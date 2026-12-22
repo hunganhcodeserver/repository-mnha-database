@@ -128,7 +128,8 @@
         }
       ],
       "createdAt": "2026-12-22T15:51:48.908Z",
-      "updatedAt": "2026-12-22T15:51:48.908Z"
+      "updatedAt": "2026-12-22T15:51:48.908Z",
+      "public": true
     },
     "Bai 1 - Dich tu vung.pdf": {
       "name": "Bai 1 - Dich tu vung.pdf",
@@ -145,9 +146,10 @@
         }
       ],
       "createdAt": "2026-12-22T15:51:58.382Z",
-      "updatedAt": "2026-12-22T15:51:58.382Z"
+      "updatedAt": "2026-12-22T15:51:58.382Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-22T15:51:58.493Z"
+  "updatedAt": "2026-12-22T15:52:20.925Z"
 }
