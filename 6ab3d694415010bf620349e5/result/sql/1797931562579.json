@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797931562579,
+  "lang": "sql",
+  "file": "00_db_1565._UNIQUE_ORDERS_AND_CUSTOMERS_PER_MONTH.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "CREATE TABLE IF NOT EXISTS Orders (\n    order_id INT PRIMARY KEY,\n    order_date DATE,\n    customer_id INT,\n    invoice INT\n);\n\nINSERT INTO Orders (order_id, order_date, customer_id, invoice) VALUES\n(1, '2020-09-15', 1, 30),\n(2, '2020-09-17', 2, 90),\n(3, '2020-10-06', 3, 20),\n(4, '2020-10-20', 3, 21),\n(5, '2020-11-10', 1, 10),\n(6, '2020-11-21', 2, 15),\n(7, '2020-12-01', 4, 55),\n(8, '2020-12-03', 4, 77),\n(9, '2021-01-07', 3, 31),\n(10, '2021-01-15', 2, 20);",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-22T09:26:02.578Z",
+  "durationMs": 10.5
+}
