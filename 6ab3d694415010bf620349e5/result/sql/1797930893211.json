@@ -1,0 +1,90 @@
+{
+  "timestamp": 1797930893211,
+  "lang": "sql",
+  "file": "1667.FIX_NAMES_IN_A_TABLE(VER_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select user_id,\n    case \n        when TRIM(name) = '' then 'Unknown'\n        else CONCAT(UPPER(LEFT(TRIM(name), 1)), LOWER(SUBSTRING(TRIM(name), 2)))\n    end as name\nfrom Users;\n\n\nselect user_id,\n    case \n        when TRIM(name) = '' then 'Unknown'\n        else CONCAT(UPPER(LEFT(TRIM(name), 1)), LOWER(SUBSTRING(TRIM(name), 2)))\n    end as name\nfrom Users2",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "user_id | name\n1 | Alice\n2 | Bob\nuser_id | name\n1 | Alice\n2 | A\n3 | Z\n4 | John doe\n5 | Alice-bob\n6 | Alice\n7 | Bob\n8 | álicé\n9 | Alice\n10 | Alice\n11 | Alice bob charlie\n12 | émmá\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-22T09:14:53.211Z",
+  "tables": [
+    {
+      "columns": [
+        "user_id",
+        "name"
+      ],
+      "values": [
+        [
+          1,
+          "Alice"
+        ],
+        [
+          2,
+          "Bob"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "user_id",
+        "name"
+      ],
+      "values": [
+        [
+          1,
+          "Alice"
+        ],
+        [
+          2,
+          "A"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "John doe"
+        ],
+        [
+          5,
+          "Alice-bob"
+        ],
+        [
+          6,
+          "Alice"
+        ],
+        [
+          7,
+          "Bob"
+        ],
+        [
+          8,
+          "álicé"
+        ],
+        [
+          9,
+          "Alice"
+        ],
+        [
+          10,
+          "Alice"
+        ],
+        [
+          11,
+          "Alice bob charlie"
+        ],
+        [
+          12,
+          "émmá"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 6.2
+}
