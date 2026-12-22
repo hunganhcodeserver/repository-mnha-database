@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797930790197,
+  "lang": "sql",
+  "file": "1667.FIX_NAMES_IN_A_TABLE(VER_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select user_id\n    case \n        when TRIM(name) = '' then 'Unknown'\n        else CONCAT(UPPER(LEFT(TRIM(name), 1)), LOWER(SUBSTRING(TRIM(name), 2)))\n    end as name\nfrom Users",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'case \n        when TRIM(name) = '' then 'Unknown'\n        else CONCAT(UPPER(LEFT' at line 2\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'case \n        when TRIM(name) = '' then 'Unknown'\n        else CONCAT(UPPER(LEFT' at line 2",
+  "files": {},
+  "finishedAt": "2026-12-22T09:13:10.197Z",
+  "durationMs": 6
+}
