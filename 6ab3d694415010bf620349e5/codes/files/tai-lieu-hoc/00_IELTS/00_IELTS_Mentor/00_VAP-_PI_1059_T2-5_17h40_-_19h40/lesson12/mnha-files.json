@@ -129,8 +129,25 @@
       ],
       "createdAt": "2026-12-22T15:51:48.908Z",
       "updatedAt": "2026-12-22T15:51:48.908Z"
+    },
+    "Bai 1 - Dich tu vung.pdf": {
+      "name": "Bai 1 - Dich tu vung.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 118329,
+      "id": "455c0cd9f98081d015f1a85000a42860",
+      "key": "TU5IQUVOQzEBcgcGz5rsGWHHzM+8jhNvTwAAACC7ydl4sW7THA1mzbv6sh2LXvaP8ZL+SK4hKvOGWpRqTultPV35MQM+06N2njQPrIF92UoHxRYFWhkQotw=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 118329,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-22T15:51:58.382Z",
+      "updatedAt": "2026-12-22T15:51:58.382Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-22T15:51:49.007Z"
+  "updatedAt": "2026-12-22T15:51:58.493Z"
 }
