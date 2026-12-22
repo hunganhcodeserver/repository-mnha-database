@@ -153,21 +153,21 @@
       "name": "Bai_3_Doc1_ban_sua.pdf",
       "kind": "pdf",
       "mime": "application/pdf",
-      "size": 330740,
-      "id": "826465e0ea186d4c3323f1b6198ed52f",
-      "key": "TU5IQUVOQzEBfjvpwf8P/UbuK8jrycPPwwAAACCrexNN8AQqMVu+a5E3AD7Dum0nBgCirHFUtKhoHI6uekftsuyb/Eph4JRN1KhT4HA7/jAsS3bwWCvMqAU=",
+      "size": 332448,
+      "id": "e52a40561731a48a6f1912fea0d36c73",
+      "key": "TU5IQUVOQzEBpJvizSKSka2PvRuV6rwnjwAAACBSE6+GJdbcj3Zf/34gC6QcL//yzNdbhz3AhEIks/C3DMCrN7tD4cHr8LqW8P/+pOXDwCXBwU37hJuDiFk=",
       "parts": [
         {
           "i": 0,
-          "size": 330740,
+          "size": 332448,
           "repo": "repository-mnha-database-3"
         }
       ],
+      "public": true,
       "createdAt": "2026-12-22T16:04:11.478Z",
-      "updatedAt": "2026-12-22T16:04:11.478Z",
-      "public": true
+      "updatedAt": "2026-12-22T16:26:53.768Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-22T16:04:20.120Z"
+  "updatedAt": "2026-12-22T16:26:53.877Z"
 }
