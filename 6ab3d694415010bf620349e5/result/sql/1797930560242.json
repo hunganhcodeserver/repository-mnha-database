@@ -1,0 +1,74 @@
+{
+  "timestamp": 1797930560242,
+  "lang": "sql",
+  "file": "00_db_1667.FIX_NAMES_IN_A_TABLE(VER_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "CREATE TABLE Users2 (\n    user_id INT PRIMARY KEY,\n    name VARCHAR(255)\n);\n\nINSERT INTO Users2 (user_id, name)\nVALUES\n    (1, 'Alice'),\n    (2, 'a'),\n    (3, 'Z'),\n    (4, 'john doe'),\n    (5, 'Alice-Bob'),\n    (6, 'ALICE'),\n    (7, 'bob'),\n    (8, 'áLicé'),\n    (9, 'alice'),\n    (10, ' Alice'),\n    (11, 'alice bob charlie'),\n    (12, 'émmá');\n\nSELECT * FROM Users2;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "user_id | name\n1 | Alice\n2 | a\n3 | Z\n4 | john doe\n5 | Alice-Bob\n6 | ALICE\n7 | bob\n8 | áLicé\n9 | alice\n10 |  Alice\n11 | alice bob charlie\n12 | émmá\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-22T09:09:20.242Z",
+  "tables": [
+    {
+      "columns": [
+        "user_id",
+        "name"
+      ],
+      "values": [
+        [
+          1,
+          "Alice"
+        ],
+        [
+          2,
+          "a"
+        ],
+        [
+          3,
+          "Z"
+        ],
+        [
+          4,
+          "john doe"
+        ],
+        [
+          5,
+          "Alice-Bob"
+        ],
+        [
+          6,
+          "ALICE"
+        ],
+        [
+          7,
+          "bob"
+        ],
+        [
+          8,
+          "áLicé"
+        ],
+        [
+          9,
+          "alice"
+        ],
+        [
+          10,
+          " Alice"
+        ],
+        [
+          11,
+          "alice bob charlie"
+        ],
+        [
+          12,
+          "émmá"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 17.7
+}
