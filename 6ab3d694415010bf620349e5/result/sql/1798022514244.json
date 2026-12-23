@@ -1,0 +1,46 @@
+{
+  "timestamp": 1798022514244,
+  "lang": "sql",
+  "file": "northwind_v2_bai_9_khach_hang_mua_nhieu.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select custId, count(*) as OrderCount\nfrom SalesOrder\ngroup by custId\norder by OrderCount desc, custId\nlimit 5;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | OrderCount\n71 | 31\n20 | 30\n63 | 28\n24 | 19\n37 | 19\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T10:41:54.244Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "OrderCount"
+      ],
+      "values": [
+        [
+          71,
+          31
+        ],
+        [
+          20,
+          30
+        ],
+        [
+          63,
+          28
+        ],
+        [
+          24,
+          19
+        ],
+        [
+          37,
+          19
+        ]
+      ]
+    }
+  ],
+  "durationMs": 8.9
+}
