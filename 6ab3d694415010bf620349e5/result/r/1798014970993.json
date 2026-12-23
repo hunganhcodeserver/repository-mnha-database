@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798014970993,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "gio_duoi <- c(155,160,165,170,175)",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> gio_duoi <- c(155,160,165,170,175)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:36:10.993Z",
+  "images": [],
+  "durationMs": 46.18,
+  "runMs": 46.18
+}
