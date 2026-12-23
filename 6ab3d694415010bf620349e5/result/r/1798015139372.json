@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015139372,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "par(mfrow=c(2,2))",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> par(mfrow=c(2,2))\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:38:59.372Z",
+  "images": [],
+  "durationMs": 61.46,
+  "runMs": 61.46
+}
