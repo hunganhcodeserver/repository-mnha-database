@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class HocLapTrinh {
+public class 00_lythuyet03 {
 
     public static int getNumber(){
         return 1000;
