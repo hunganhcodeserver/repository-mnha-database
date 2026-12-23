@@ -15,7 +15,7 @@ public class bai_8_ham_tra_ve_true_false_2 {
     
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        long x = nextLong();
+        long x = sc.nextLong();
         if(check(x))
             System.out.println("28tech");
         else
