@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798025454183,
+  "lang": "sql",
+  "file": "2504.CONCATENATE_THE_NAME_AND_THE_PROFESSION(VER_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "-- 1. Tạo bảng Person\nCREATE TABLE Person (\n    person_id INT PRIMARY KEY,\n    name VARCHAR(50) NOT NULL,\n    profession VARCHAR(50) NOT NULL\n);\n\n-- 2. Thêm dữ liệu vào bảng Person\nINSERT INTO Person (person_id, name, profession) VALUES\n(1, 'Alex', 'Singer'),\n(3, 'Alice', 'Actor'),\n(2, 'Bob', 'Player'),\n(4, 'Messi', 'Doctor'),\n(6, 'Tyson', 'Engineer'),\n(5, 'Meir', 'Lawyer');",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T11:30:54.183Z",
+  "durationMs": 19.9
+}
