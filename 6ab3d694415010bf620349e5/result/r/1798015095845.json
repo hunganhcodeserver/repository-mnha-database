@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015095845,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "hp_seq <- seq(min(mtcars$hp),max(mtcars$hp),length.out=100)",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> hp_seq <- seq(min(mtcars$hp),max(mtcars$hp),length.out=100)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:38:15.845Z",
+  "images": [],
+  "durationMs": 66.85,
+  "runMs": 66.85
+}
