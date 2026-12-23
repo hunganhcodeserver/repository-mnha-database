@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798034841421,
+  "lang": "java",
+  "file": "00_lythuyet01.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-04",
+  "source": "import java.util.Scanner;\n\npublic class 00_lythuyet01{\n    public static void xinChao(){\n        System.out.println(\"Xin chao 28tech\");\n        System.out.println(\"Ham void\");\n        System.out.println(\"28tech.com.vn\");\n    }\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        xinChao();\n    }\n}",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "Xin chao 28tech\nHam void\n28tech.com.vn\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T14:07:21.421Z",
+  "durationMs": 80
+}
