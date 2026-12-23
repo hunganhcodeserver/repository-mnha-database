@@ -19,7 +19,9 @@
 -- select * from post_actions;
 
 
-select customerId, count(IF(action = 'like', 1, NULL)) as like_count
+select customerId, 
+    count(IF(action = 'like', 1, NULL)) as like_count
+    count(IF(action = 'like', NULL, 1)) as like_count
 from post_actions
 group by customerId
 
