@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798014973624,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "nhan_lop <- paste0('[',gio_duoi,',',gio_tren,')')",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> nhan_lop <- paste0('[',gio_duoi,',',gio_tren,')')\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:36:13.624Z",
+  "images": [],
+  "durationMs": 29.93,
+  "runMs": 29.93
+}
