@@ -13,7 +13,7 @@ public class 00_lythuyet03 {
     //     System.out.println(m);
     // }
 
-    public static int getNumber(){
+    public static int getNumber(int n){
         return 1000 + n;
     }
 
