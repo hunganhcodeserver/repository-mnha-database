@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015098887,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "ktc <- predict(mo_hinh1,nd,interval='confidence')",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> ktc <- predict(mo_hinh1,nd,interval='confidence')\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:38:18.887Z",
+  "images": [],
+  "durationMs": 65.22,
+  "runMs": 65.22
+}
