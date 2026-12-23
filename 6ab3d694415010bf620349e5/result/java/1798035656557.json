@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798035656557,
+  "lang": "java",
+  "file": "00_lythuyet02.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-04",
+  "source": "import java.util.Scanner;\n\npublic class 00_lythuyet02{\n    public static void xinChao(int n, float m, char c){\n        System.out.println(n + \" \" + m + \" \" + c);\n    }\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        xinChao(100, 3.5F, '@');\n    }\n}",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "100 3.5 @\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T14:20:56.557Z",
+  "durationMs": 50.6
+}
