@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015051027,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "sau <- pmin(pmax(truoc+round(rnorm(n,5,6)),40),100)",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> sau <- pmin(pmax(truoc+round(rnorm(n,5,6)),40),100)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:37:31.027Z",
+  "images": [],
+  "durationMs": 55.27,
+  "runMs": 55.27
+}
