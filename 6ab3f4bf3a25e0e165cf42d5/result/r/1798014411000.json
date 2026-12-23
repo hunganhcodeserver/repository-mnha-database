@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798014411000,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4.r",
+  "dir": "",
+  "source": "barplot(tan_so2, names.arg=nhan_lop, main=\"Phan phoi tan so chieu cao\", xlab=\"Lop chieu cao\", ylab=\"Tan so\", col=\"steelblue\")",
+  "kind": "r-browser",
+  "status": "error",
+  "console": "> barplot(tan_so2, names.arg=nhan_lop, main=\"Phan phoi tan so chieu cao\", xlab=\"Lop chieu cao\", ylab=\"Tan so\", col=\"steelblue\")\nError: object 'tan_so2' not found\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Error: object 'tan_so2' not found",
+  "files": {},
+  "finishedAt": "2026-12-23T08:26:50.999Z",
+  "images": [],
+  "durationMs": 237.72,
+  "runMs": 237.72
+}
