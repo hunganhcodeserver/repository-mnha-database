@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798014951379,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "Tuoi <- c(22,25,21,28,23,26,24,30,22,25,27,21,29,23,26)",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> Tuoi <- c(22,25,21,28,23,26,24,30,22,25,27,21,29,23,26)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:35:51.379Z",
+  "images": [],
+  "durationMs": 328.5,
+  "runMs": 328.5
+}
