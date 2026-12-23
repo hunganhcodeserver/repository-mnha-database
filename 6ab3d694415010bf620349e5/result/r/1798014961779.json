@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798014961779,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "ChieuCao <- c(165,172,158,180,168,175,170,182,163,174,177,160,185,167,173)",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> ChieuCao <- c(165,172,158,180,168,175,170,182,163,174,177,160,185,167,173)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:36:01.778Z",
+  "images": [],
+  "durationMs": 327.82,
+  "runMs": 327.82
+}
