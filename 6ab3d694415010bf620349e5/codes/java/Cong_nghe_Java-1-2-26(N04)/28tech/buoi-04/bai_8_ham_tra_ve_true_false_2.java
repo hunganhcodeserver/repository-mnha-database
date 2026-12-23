@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Main {
+public class bai_8_ham_tra_ve_true_false_2 {
     public static boolean check(long n){
         if(n == 0) return false;
         int c = 0, l = 0;
