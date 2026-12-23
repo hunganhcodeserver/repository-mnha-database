@@ -1,0 +1,110 @@
+{
+  "timestamp": 1798001424750,
+  "lang": "sql",
+  "file": "northwind_v2_bai_15.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select country, avg(freight) as AvgFreight\nfrom SalesOrder as O, Customer as C\nwhere O.custId = C.custId\ngroup by country",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "country | AvgFreight\nFrance | 55.03688311688313\nGermany | 92.48590163934426\nBrazil | 58.797469879518076\nBelgium | 67.37578947368422\nSwitzerland | 76.02944444444444\nVenezuela | 59.460434782608694\nAustria | 184.78750000000002\nMexico | 40.09928571428571\nUSA | 112.87942622950818\nSweden | 87.50270270270272\nFinland | 41.404090909090904\nItaly | 30.87285714285715\nSpain | 37.47347826086957\nUK | 52.75482142857145\nIreland | 145.01263157894738\nPortugal | 49.50230769230769\nCanada | 73.26966666666667\nDenmark | 77.56611111111111\nPoland | 25.10571428571428\nNorway | 45.916666666666664\nArgentina | 37.411249999999995\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T04:50:24.749Z",
+  "tables": [
+    {
+      "columns": [
+        "country",
+        "AvgFreight"
+      ],
+      "values": [
+        [
+          "France",
+          55.03688311688313
+        ],
+        [
+          "Germany",
+          92.48590163934426
+        ],
+        [
+          "Brazil",
+          58.797469879518076
+        ],
+        [
+          "Belgium",
+          67.37578947368422
+        ],
+        [
+          "Switzerland",
+          76.02944444444444
+        ],
+        [
+          "Venezuela",
+          59.460434782608694
+        ],
+        [
+          "Austria",
+          184.78750000000002
+        ],
+        [
+          "Mexico",
+          40.09928571428571
+        ],
+        [
+          "USA",
+          112.87942622950818
+        ],
+        [
+          "Sweden",
+          87.50270270270272
+        ],
+        [
+          "Finland",
+          41.404090909090904
+        ],
+        [
+          "Italy",
+          30.87285714285715
+        ],
+        [
+          "Spain",
+          37.47347826086957
+        ],
+        [
+          "UK",
+          52.75482142857145
+        ],
+        [
+          "Ireland",
+          145.01263157894738
+        ],
+        [
+          "Portugal",
+          49.50230769230769
+        ],
+        [
+          "Canada",
+          73.26966666666667
+        ],
+        [
+          "Denmark",
+          77.56611111111111
+        ],
+        [
+          "Poland",
+          25.10571428571428
+        ],
+        [
+          "Norway",
+          45.916666666666664
+        ],
+        [
+          "Argentina",
+          37.411249999999995
+        ]
+      ]
+    }
+  ],
+  "durationMs": 40.4
+}
