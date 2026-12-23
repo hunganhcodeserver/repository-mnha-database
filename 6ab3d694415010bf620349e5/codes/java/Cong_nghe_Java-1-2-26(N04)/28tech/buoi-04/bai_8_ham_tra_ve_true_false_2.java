@@ -9,10 +9,11 @@ public class bai_8_ham_tra_ve_true_false_2 {
                 ++c;
             else
                 ++l;
+            n /= 10;
         }
         return c == l;
     }
-    
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         long x = sc.nextLong();
