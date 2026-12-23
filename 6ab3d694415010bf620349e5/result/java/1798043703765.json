@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798043703765,
+  "lang": "java",
+  "file": "bai_7_ham_tra_ve_true_false.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-04",
+  "source": "// 51:05\n\nimport java.util.Scanner;\n\npublic class bai_7_ham_tra_ve_true_false {\n    \n    public static boolean check(long n){\n        int tong = 0;\n        while(n != 0){\n            tong += n % 10;\n            n /= 10;\n        }\n        return tong % 10 == 8;\n    }\n    \n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        long x = sc.nextLong();\n        if(check(x))\n            System.out.println(\"28tech\");\n        else\n            System.out.println(\"29tech\");\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "18\n29tech\n",
+  "inputs": [
+    "18"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T16:35:03.765Z",
+  "durationMs": 94.8
+}
