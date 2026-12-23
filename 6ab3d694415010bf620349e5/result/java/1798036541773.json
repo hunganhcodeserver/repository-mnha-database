@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798036541773,
+  "lang": "java",
+  "file": "00_lythuyet03.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-04",
+  "source": "import java.util.Scanner;\n\npublic class HocLapTrinh {\n\n    public static int getNumber(){\n        return 1000;\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        System.out.println(getNumber());\n        int m = getNumber();\n        System.out.println(m);\n    }\n}",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "00_lythuyet03.java:3: error: class HocLapTrinh is public, should be declared in a file named HocLapTrinh.java\npublic class HocLapTrinh {\n             ^\n1 error",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "00_lythuyet03.java:3: error: class HocLapTrinh is public, should be declared in a file named HocLapTrinh.java\npublic class HocLapTrinh {\n             ^\n1 error",
+  "files": {},
+  "finishedAt": "2026-12-23T14:35:41.773Z",
+  "durationMs": 0
+}
