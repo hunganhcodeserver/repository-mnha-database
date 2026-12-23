@@ -24,6 +24,12 @@ public class 00_lythuyet03 {
         }
         return res;
     }
+    public static boolean check(int n){
+        if(n % 2 == 0)
+            return true;
+        else
+            return false;
+    }
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -31,5 +37,7 @@ public class 00_lythuyet03 {
         int m = getNumber(200);
         System.out.println(m);
         System.out.println(giaiThua(12));
+        System.out.println(check(100));
+        System.out.println(check(101));
     }
 }
