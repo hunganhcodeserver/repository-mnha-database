@@ -15,7 +15,10 @@ public class Main {
     
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        long n = nextLong();
-        
+        long x = nextLong();
+        if(check(x))
+            System.out.println("28tech");
+        else
+            System.out.println("29tech");
     }
 }
