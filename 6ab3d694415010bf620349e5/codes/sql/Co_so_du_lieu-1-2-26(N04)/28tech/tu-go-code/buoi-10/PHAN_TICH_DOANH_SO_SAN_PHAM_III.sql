@@ -1,4 +1,4 @@
-select product_id, year, quantity, pricr
+select product_id, year, quantity, price
 from Sales
 where(product_id, year) IN (
     select S.product_id, min(year) as first_year
