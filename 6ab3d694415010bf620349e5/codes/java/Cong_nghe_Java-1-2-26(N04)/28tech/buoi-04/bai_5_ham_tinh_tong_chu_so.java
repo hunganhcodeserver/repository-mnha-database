@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 
-public class Main {
+public class bai_5_ham_tinh_tong_chu_so {
     public static int sum_digit(long n){
         int tong = 0;
         while(n != 0){
