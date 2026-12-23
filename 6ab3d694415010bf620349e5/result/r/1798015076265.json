@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015076265,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "du_lieu <- mtcars[,c('mpg','hp','wt','disp','drat')]",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> du_lieu <- mtcars[,c('mpg','hp','wt','disp','drat')]\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:37:56.265Z",
+  "images": [],
+  "durationMs": 57.13,
+  "runMs": 57.13
+}
