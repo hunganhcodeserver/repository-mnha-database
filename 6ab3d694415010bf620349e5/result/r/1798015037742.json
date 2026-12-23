@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015037742,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "set.seed(2024)",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> set.seed(2024)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:37:17.742Z",
+  "images": [],
+  "durationMs": 61.76,
+  "runMs": 61.76
+}
