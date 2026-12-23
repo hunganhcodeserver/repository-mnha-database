@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015061649,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "d <- sv$DiemSau-sv$DiemTruoc",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> d <- sv$DiemSau-sv$DiemTruoc\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:37:41.649Z",
+  "images": [],
+  "durationMs": 66.2,
+  "runMs": 66.2
+}
