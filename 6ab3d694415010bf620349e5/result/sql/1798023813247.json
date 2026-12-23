@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798023813247,
+  "lang": "sql",
+  "file": "PHAN_TICH_DOANH_SO_SAN_PHAM_III.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select product_id, year, quantity, price\nfrom Sales\nwhere(product_id, year) IN (\n    select S.product_id, min(year) as first_year\n    from Sales as S, Product as P\n    where S.product_id = P.product_id\n    group by P.product_id\n)",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1241 (21000) at line 1: Operand should contain 1 column(s)\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1241 (21000) at line 1: Operand should contain 1 column(s)",
+  "files": {},
+  "finishedAt": "2026-12-23T11:03:33.247Z",
+  "durationMs": 1.4
+}
