@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798032957182,
+  "lang": "java",
+  "file": "00_lythuyet01.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-04",
+  "source": "import java.util.Scanner;\n\npublic class 00_lythuyet01{\n    public statis void xinChao(){\n        System.out.println(\"Xin chao 28tech\");\n        System.out.println(\"Ham void\");\n        System.out.println(\"28tech.com.vn\");\n    }\n    public statis void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        xinChao();\n    }\n}",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "00_lythuyet01.java:3: error: cần tên định danh (gặp '0')\npublic class 00_lythuyet01{\n^\n1 error",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "00_lythuyet01.java:3: error: cần tên định danh (gặp '0')\npublic class 00_lythuyet01{\n^\n1 error",
+  "files": {},
+  "finishedAt": "2026-12-23T13:35:57.182Z",
+  "durationMs": 0
+}
