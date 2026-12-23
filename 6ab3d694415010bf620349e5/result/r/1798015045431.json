@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015045431,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "nhomB <- pmin(pmax(round(rnorm(30,66,12)),40),100)",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> nhomB <- pmin(pmax(round(rnorm(30,66,12)),40),100)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:37:25.430Z",
+  "images": [],
+  "durationMs": 60.96,
+  "runMs": 60.96
+}
