@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015122436,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "phan_du <- residuals(mo_hinh1)",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> phan_du <- residuals(mo_hinh1)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:38:42.436Z",
+  "images": [],
+  "durationMs": 64.74,
+  "runMs": 64.74
+}
