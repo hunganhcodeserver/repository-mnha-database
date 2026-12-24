@@ -9,6 +9,17 @@ public class SanPham {
     private String tenSanPham;
     private double giaBan;
     
+    public SanPham(){
+        System.out.println("Ham tao duoc goi!");
+        maSanPham = "SP000";
+        tenSanPham = "";
+        giaBan = 0;
+    }
+    
+    public SanPham(String maSanPham, String tenSanPham, double giaBan){
+        this.maSanPham = maSanPham;
+    }
+    
     public void displayInfor(){
         System.out.println(maSanPham + " " + tenSanPham + " " + giaBan);
     }
@@ -23,13 +34,6 @@ public class SanPham {
     
     public string getTenSanPham(){
         return tenSanPham;
-    }
-    
-    public SanPham(){
-        System.out.println("Ham tao duoc goi!");
-        maSanPham = "SP000";
-        tenSanPham = "";
-        giaBan = 0;
     }
     
     public static void main(String[] args) {
