@@ -18,6 +18,12 @@ public class SanPham {
     
     public SanPham(String maSanPham, String tenSanPham, double giaBan){
         this.maSanPham = maSanPham;
+        this.tenSanPham = tenSanPham;
+        this.giaBan = giaBan;
+    }
+    
+    public void setGiaBan(double giaBan){
+        this.giaBan = giaBan;
     }
     
     public void displayInfor(){
@@ -43,5 +49,8 @@ public class SanPham {
         s.maSanPham = "TV01";
         s.giaBan = 5000000;
         s.displayInfor();
+        //
+        SanPham t = new SanPham("SP001", "Quan Jean", 500000);
+        t.displayInfor();
     }
 }
