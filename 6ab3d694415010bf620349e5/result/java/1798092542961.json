@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798092542961,
+  "lang": "java",
+  "file": "SanPham.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-13/lythuyet01",
+  "source": "//16:23\n\npackage lythuyet01;\n//Thay đổi: setter\n//Truy xuất: getter\n\npublic class SanPham {\n    private String maSanPham;\n    private String tenSanPham;\n    private double giaBan;\n    \n    public SanPham(){\n        System.out.println(\"Ham tao duoc goi!\");\n        maSanPham = \"SP000\";\n        tenSanPham = \"\";\n        giaBan = 0;\n    }\n    \n    public SanPham(String maSanPham, String tenSanPham, double giaBan){\n        this.maSanPham = maSanPham;\n        this.tenSanPham = tenSanPham;\n        this.giaBan = giaBan;\n    }\n    \n    public void setGiaBan(double giaBan){\n        this.giaBan = giaBan;\n    }\n    \n    public void displayInfor(){\n        System.out.println(maSanPham + \" \" + tenSanPham + \" \" + giaBan);\n    }\n    \n    public void setMaSanPham(String maMoi){\n        maSanPham = maMoi;\n    }\n    \n    public double getGiaBan(){\n        return giaBan;\n    }\n    \n    public string getTenSanPham(){\n        return tenSanPham;\n    }\n    \n    public static void main(String[] args) {\n        SanPham s = new SanPham();\n        s.displayInfor();\n        s.tenSanPham = \"TV\";\n        s.maSanPham = \"TV01\";\n        s.giaBan = 5000000;\n        s.displayInfor();\n        //\n        SanPham t = new SanPham(\"SP001\", \"Quan Jean\", 500000);\n        t.displayInfor();\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "Ham tao duoc goi!\nSP000  0.0\nTV01 TV 5000000.0\nSP001 Quan Jean 500000.0\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-24T06:09:02.961Z",
+  "durationMs": 44.6
+}
