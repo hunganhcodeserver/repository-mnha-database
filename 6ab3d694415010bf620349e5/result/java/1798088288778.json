@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798088288778,
+  "lang": "java",
+  "file": "SanPham.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-13/lythuyet01",
+  "source": "package lythuyet01;\n\npublic class SanPham {\n    private String maSanPham;\n    private String tenSanPham;\n    private double giaBan;\n    \n    public void displayInfor(){\n        System.out.println(maSanPham + \" \" + tenSanPham + \" \" + giaBan);\n    }\n    \n    public static void main(String[] args) {\n        SanPham s = new SanPham();\n        s.tenSanPham = \"TV\";\n        s.maSanPham = \"TV01\";\n        s.giaBan = 5000000;\n        s.displayInfor();\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "TV01 TV 5000000.0\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-24T04:58:08.778Z",
+  "durationMs": 41.1
+}
