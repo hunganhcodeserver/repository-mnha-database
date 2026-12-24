@@ -29,7 +29,7 @@ public class SinhVien{
     
     public void chuanHoaNgaySinh(){
         String[] a = ngaySinh.split("/");
-        ngaySinh = String.format("%02d/%02d/%04d", Integer.parseInt(a[0]), Integer.parseInt(a[1]), Integer.parseInt(a[2]))
+        ngaySinh = String.format("%02d/%02d/%04d", Integer.parseInt(a[0]), Integer.parseInt(a[1]), Integer.parseInt(a[2]));
     }
     
     public void printInformation(){
