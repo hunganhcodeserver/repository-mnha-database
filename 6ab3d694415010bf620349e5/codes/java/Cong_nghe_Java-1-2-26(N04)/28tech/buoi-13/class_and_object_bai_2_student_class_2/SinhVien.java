@@ -47,6 +47,6 @@ public class SinhVien{
         s.chuanHoaNgaySinh();
         s.chuanHoaTen();
         s.printInformation();
-        System.out.println(s)
+        System.out.println(s);
     }
 }
