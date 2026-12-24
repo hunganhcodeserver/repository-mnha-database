@@ -1,6 +1,8 @@
 //16:23
 
 package lythuyet01;
+//Thay đổi: setter
+//Truy xuất: getter
 
 public class SanPham {
     private String maSanPham;
