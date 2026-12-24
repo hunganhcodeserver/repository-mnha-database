@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798093186609,
+  "lang": "java",
+  "file": "class_and_object_bai_1_student_class.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-13",
+  "source": "import java.util.Scanner;\n\npublic class class_and_object_bai_1_student_class {\n    private String ma, ten, ngaySinh, lop;\n    private double gpa;\n    \n    public SinhVien(String ma, String ten, String ngaySinh, String lop, double gpa){\n        this.ma = ma;\n        this.ten = ten;\n        this.ngaySinh = ngaySinh;\n        this.lop = lop;\n        this.gpa = gpa;\n    }\n    \n    public void printInformation(){\n        System.out.println(ma + \" \" + ten + \" \" + ngaySinh + \" \" + lop + \" \" + String.format(\"%.2f\", gpa));\n    }\n    \n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in):\n        SinhVien s = new SinhVien(sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextDouble());\n        s.printInformation();\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "class_and_object_bai_1_student_class.java:7: error: cần tên định danh (gặp '(')\n    public SinhVien(String ma, String ten, String ngaySinh, String lop, double gpa){\n    ^\n1 error",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "class_and_object_bai_1_student_class.java:7: error: cần tên định danh (gặp '(')\n    public SinhVien(String ma, String ten, String ngaySinh, String lop, double gpa){\n    ^\n1 error",
+  "files": {},
+  "finishedAt": "2026-12-24T06:19:46.609Z",
+  "durationMs": 0
+}
