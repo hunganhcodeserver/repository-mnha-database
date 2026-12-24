@@ -1,3 +1,5 @@
+
+
 package lythuyet01;
 
 public class SanPham {
@@ -11,6 +13,14 @@ public class SanPham {
     
     public void setMaSanPham(String maMoi){
         maSanPham = maMoi;
+    }
+    
+    public double getGiaBan(){
+        return giaBan;
+    }
+    
+    public string getTenSanPham(){
+        return tenSanPham;
     }
     
     public static void main(String[] args) {
