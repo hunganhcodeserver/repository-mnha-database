@@ -36,11 +36,17 @@ public class SinhVien{
         System.out.println(ma + " " + ten + " " + ngaySinh + " " + lop + " " + String.format("%.2f", gpa));
     }
     
+    @Override
+    public String toString(){
+        return ma + " " + ten + " " + ngaySinh + " " + lop + " " + String.format("%.2f", gpa);
+    }
+    
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         SinhVien s = new SinhVien(sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextDouble());
         s.chuanHoaNgaySinh();
         s.chuanHoaTen();
         s.printInformation();
+        System.out.println(s)
     }
 }
