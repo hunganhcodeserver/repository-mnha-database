@@ -9,6 +9,10 @@ public class SanPham {
         System.out.println(maSanPham + " " + tenSanPham + " " + giaBan);
     }
     
+    public void setMaSanPham(String maMoi){
+        maSanPham = maMoi;
+    }
+    
     public static void main(String[] args) {
         SanPham s = new SanPham();
         s.tenSanPham = "TV";
