@@ -40,6 +40,10 @@ public class SinhVien{
         return ma;
     }
     
+    public String getLop(){
+        return lop;
+    }
+    
     public void printInformation(){
         System.out.println(ma + " " + ten + " " + ngaySinh + " " + lop + " " + String.format("%.2f", gpa));
     }
@@ -70,7 +74,8 @@ public class SinhVien{
             }
         });
         for(SinhVien x : list){
-            System.out.println(x);
+            if(x.getLop().equals("CNTT1"))
+                System.out.println(x);
         }
     }
 }
