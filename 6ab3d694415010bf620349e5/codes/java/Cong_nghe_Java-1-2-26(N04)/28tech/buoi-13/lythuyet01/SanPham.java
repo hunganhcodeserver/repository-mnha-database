@@ -25,6 +25,13 @@ public class SanPham {
         return tenSanPham;
     }
     
+    public SanPham(){
+        System.out.println("Ham tao duoc goi!");
+        maSanPham = "SP000";
+        tenSanPham = "";
+        giaBan = 0;
+    }
+    
     public static void main(String[] args) {
         SanPham s = new SanPham();
         s.tenSanPham = "TV";
