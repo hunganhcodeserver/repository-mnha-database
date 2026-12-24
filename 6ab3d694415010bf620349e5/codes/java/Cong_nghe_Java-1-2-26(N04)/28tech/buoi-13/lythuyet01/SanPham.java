@@ -34,6 +34,7 @@ public class SanPham {
     
     public static void main(String[] args) {
         SanPham s = new SanPham();
+        s.displayInfor();
         s.tenSanPham = "TV";
         s.maSanPham = "TV01";
         s.giaBan = 5000000;
