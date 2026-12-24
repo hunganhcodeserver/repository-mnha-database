@@ -14,6 +14,14 @@ public class SinhVien{
         this.gpa = gpa;
     }
     
+    public void chuanHoaTen(){
+        
+    }
+    
+    public void chuanHoaNgaySinh(){
+        
+    }
+    
     public void printInformation(){
         System.out.println(ma + " " + ten + " " + ngaySinh + " " + lop + " " + String.format("%.2f", gpa));
     }
@@ -21,6 +29,8 @@ public class SinhVien{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         SinhVien s = new SinhVien(sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextDouble());
+        s.chuanHoaNgaySinh();
+        s.chuanHoaTen();
         s.printInformation();
     }
 }
