@@ -1,170 +1,149 @@
--- /*Hướng dẫn dựng CSDL từ file
--- Bước 1: Chạy dòng đầu tạo CSDL: CREATE DATABASE...
--- Bước 2: chạy dòng hai: USE...
--- Bước 3: Xóa 2 dòng đầu vừa chạy, ấn Execute để chạy toàn file*/
+-- =============================================
+-- CSDL QUAN LY SINH VIEN
+-- =============================================
 
-Create database QlSinhVien
-USE QlSinhVien
-GO
-GO
-/****** Object:  Table [dbo].[DMKhoa]    Script Date: 28/04/2026 10:47:45 SA ******/
-SET ANSI_NULLS ON
-GO
-SET QUOTED_IDENTIFIER ON
-GO
-CREATE TABLE [dbo].[DMKhoa](
-	[MaKhoa] [char](2) NOT NULL,
-	[TenKhoa] [nvarchar](30) NOT NULL,
-PRIMARY KEY CLUSTERED 
-(
-	[MaKhoa] ASC
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
-) ON [PRIMARY]
-GO
-/****** Object:  Table [dbo].[DMMonHoc]    Script Date: 28/04/2026 10:47:45 SA ******/
-SET ANSI_NULLS ON
-GO
-SET QUOTED_IDENTIFIER ON
-GO
-CREATE TABLE [dbo].[DMMonHoc](
-	[MaMH] [char](2) NOT NULL,
-	[TenMH] [nvarchar](25) NOT NULL,
-	[SoTiet] [tinyint] NULL,
-	[GhiChu] [nchar](50) NULL,
- CONSTRAINT [DMMH_MaMH_pk] PRIMARY KEY CLUSTERED 
-(
-	[MaMH] ASC
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
-) ON [PRIMARY]
-GO
-/****** Object:  Table [dbo].[DSSinhVien]    Script Date: 28/04/2026 10:47:45 SA ******/
-SET ANSI_NULLS ON
-GO
-SET QUOTED_IDENTIFIER ON
-GO
-CREATE TABLE [dbo].[DSSinhVien](
-	[MaSV] [char](3) NOT NULL,
-	[HoSV] [nvarchar](15) NOT NULL,
-	[TenSV] [nvarchar](7) NOT NULL,
-	[Phai] [nchar](7) NULL,
-	[NgaySinh] [datetime] NOT NULL,
-	[NoiSinh] [nvarchar](20) NULL,
-	[MaKhoa] [char](2) NULL,
-	[HocBong] [float] NULL,
-PRIMARY KEY CLUSTERED 
-(
-	[MaSV] ASC
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
-) ON [PRIMARY]
-GO
-/****** Object:  Table [dbo].[KetQua]    Script Date: 28/04/2026 10:47:45 SA ******/
-SET ANSI_NULLS ON
-GO
-SET QUOTED_IDENTIFIER ON
-GO
-CREATE TABLE [dbo].[KetQua](
-	[MaSV] [char](3) NOT NULL,
-	[MaMH] [char](2) NOT NULL,
-	[LanThi] [tinyint] NOT NULL,
-	[Diem] [decimal](4, 2) NULL,
- CONSTRAINT [KetQua_MaSV_MaMH_LanThi_pk] PRIMARY KEY CLUSTERED 
-(
-	[MaSV] ASC,
-	[MaMH] ASC,
-	[LanThi] ASC
-)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
-) ON [PRIMARY]
-GO
-INSERT [dbo].[DMKhoa] ([MaKhoa], [TenKhoa]) VALUES (N'AV', N'Anh Văn')
-GO
-INSERT [dbo].[DMKhoa] ([MaKhoa], [TenKhoa]) VALUES (N'TH', N'Tin Học')
-GO
-INSERT [dbo].[DMKhoa] ([MaKhoa], [TenKhoa]) VALUES (N'TR', N'Triết')
-GO
-INSERT [dbo].[DMKhoa] ([MaKhoa], [TenKhoa]) VALUES (N'VL', N'Vật Lý')
-GO
-INSERT [dbo].[DMMonHoc] ([MaMH], [TenMH], [SoTiet], [GhiChu]) VALUES (N'01', N'Cơ Sở Dữ Liệu', 45, NULL)
-GO
-INSERT [dbo].[DMMonHoc] ([MaMH], [TenMH], [SoTiet], [GhiChu]) VALUES (N'02', N'Trí Tuệ Nhân Tạo', 45, NULL)
-GO
-INSERT [dbo].[DMMonHoc] ([MaMH], [TenMH], [SoTiet], [GhiChu]) VALUES (N'03', N'Truyền Tin', 45, NULL)
-GO
-INSERT [dbo].[DMMonHoc] ([MaMH], [TenMH], [SoTiet], [GhiChu]) VALUES (N'04', N'Đồ Họa', 60, NULL)
-GO
-INSERT [dbo].[DMMonHoc] ([MaMH], [TenMH], [SoTiet], [GhiChu]) VALUES (N'05', N'Văn Phạm', 60, NULL)
-GO
-INSERT [dbo].[DSSinhVien] ([MaSV], [HoSV], [TenSV], [Phai], [NgaySinh], [NoiSinh], [MaKhoa], [HocBong]) VALUES (N'A01', N'Nguyễn Thị', N'Hải', N'Nữ     ', CAST(N'2006-02-23T00:00:00.000' AS DateTime), N'Hà Nội', N'TH', 130000)
-GO
-INSERT [dbo].[DSSinhVien] ([MaSV], [HoSV], [TenSV], [Phai], [NgaySinh], [NoiSinh], [MaKhoa], [HocBong]) VALUES (N'A02', N'Trần Văn', N'Chính', N'Nam    ', CAST(N'2005-12-24T00:00:00.000' AS DateTime), N'Bình Định', N'VL', 150000)
-GO
-INSERT [dbo].[DSSinhVien] ([MaSV], [HoSV], [TenSV], [Phai], [NgaySinh], [NoiSinh], [MaKhoa], [HocBong]) VALUES (N'A03', N'Lê Thu Bạch', N'Yến', N'Nữ     ', CAST(N'2006-02-21T00:00:00.000' AS DateTime), N'TP Hồ Chí Minh', N'TH', 200000)
-GO
-INSERT [dbo].[DSSinhVien] ([MaSV], [HoSV], [TenSV], [Phai], [NgaySinh], [NoiSinh], [MaKhoa], [HocBong]) VALUES (N'A04', N'Trần Anh', N'Tuấn', N'Nam    ', CAST(N'2007-12-20T00:00:00.000' AS DateTime), N'Hà Nội', N'AV', 80000)
-GO
-INSERT [dbo].[DSSinhVien] ([MaSV], [HoSV], [TenSV], [Phai], [NgaySinh], [NoiSinh], [MaKhoa], [HocBong]) VALUES (N'A05', N'Hoàng Khánh', N'Ngọc', N'Nữ     ', CAST(N'2005-11-10T00:00:00.000' AS DateTime), N'Hà Nội', N'TH', 300000)
-GO
-INSERT [dbo].[DSSinhVien] ([MaSV], [HoSV], [TenSV], [Phai], [NgaySinh], [NoiSinh], [MaKhoa], [HocBong]) VALUES (N'B01', N'Trần Thanh', N'Mai', N'Nữ     ', CAST(N'2008-08-12T00:00:00.000' AS DateTime), N'Hải Phòng', N'TR', 0)
-GO
-INSERT [dbo].[DSSinhVien] ([MaSV], [HoSV], [TenSV], [Phai], [NgaySinh], [NoiSinh], [MaKhoa], [HocBong]) VALUES (N'B02', N'Trần Thị Thu', N'Thủy', N'Nữ     ', CAST(N'2008-01-02T00:00:00.000' AS DateTime), N'TP Hồ Chí Minh', N'AV', 0)
-GO
-INSERT [dbo].[DSSinhVien] ([MaSV], [HoSV], [TenSV], [Phai], [NgaySinh], [NoiSinh], [MaKhoa], [HocBong]) VALUES (N'B03', N'Trần Thị', N'Hiền', N'Nữ     ', CAST(N'2001-01-01T00:00:00.000' AS DateTime), N'Hà Nội', N'AV', NULL)
-GO
-INSERT [dbo].[DSSinhVien] ([MaSV], [HoSV], [TenSV], [Phai], [NgaySinh], [NoiSinh], [MaKhoa], [HocBong]) VALUES (N'B04', N'Lê Văn', N'Hùng', N'Nam    ', CAST(N'2005-02-01T00:00:00.000' AS DateTime), N'Hà Nội', N'AV', NULL)
-GO
-INSERT [dbo].[DSSinhVien] ([MaSV], [HoSV], [TenSV], [Phai], [NgaySinh], [NoiSinh], [MaKhoa], [HocBong]) VALUES (N'B05', N'Lê Quang', N'Hưng', N'Nam    ', CAST(N'2002-01-01T00:00:00.000' AS DateTime), N'TP Hồ Chí Minh', N'VL', NULL)
-GO
-INSERT [dbo].[DSSinhVien] ([MaSV], [HoSV], [TenSV], [Phai], [NgaySinh], [NoiSinh], [MaKhoa], [HocBong]) VALUES (N'B06', N'Nguyễn Mai', N'Hương', N'Nữ     ', CAST(N'2007-01-01T00:00:00.000' AS DateTime), N'Hưng Yên', N'TH', NULL)
-GO
-INSERT [dbo].[DSSinhVien] ([MaSV], [HoSV], [TenSV], [Phai], [NgaySinh], [NoiSinh], [MaKhoa], [HocBong]) VALUES (N'B07', N'Hoàng Thanh', N'Hằng', N'Nữ     ', CAST(N'2004-02-02T00:00:00.000' AS DateTime), N'Thái Nguyên', N'TH', NULL)
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'A01', N'01', 1, CAST(3.00 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'A01', N'01', 2, CAST(6.00 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'A01', N'02', 2, CAST(6.00 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'A01', N'03', 1, CAST(5.00 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'A02', N'01', 1, CAST(4.50 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'A02', N'01', 2, CAST(7.00 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'A02', N'03', 1, CAST(10.00 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'A02', N'05', 1, CAST(9.00 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'A03', N'01', 1, CAST(2.00 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'A03', N'01', 2, CAST(5.00 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'A03', N'03', 1, CAST(2.50 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'A03', N'03', 2, CAST(4.00 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'A04', N'05', 2, CAST(10.00 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'B01', N'01', 1, CAST(7.00 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'B01', N'03', 1, CAST(2.50 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'B01', N'03', 2, CAST(5.00 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'B02', N'02', 1, CAST(6.00 AS Decimal(4, 2)))
-GO
-INSERT [dbo].[KetQua] ([MaSV], [MaMH], [LanThi], [Diem]) VALUES (N'B02', N'04', 1, CAST(10.00 AS Decimal(4, 2)))
-GO
-ALTER TABLE [dbo].[DSSinhVien]  WITH CHECK ADD  CONSTRAINT [DMKhoa_MaKhoa_fk] FOREIGN KEY([MaKhoa])
-REFERENCES [dbo].[DMKhoa] ([MaKhoa])
-GO
-ALTER TABLE [dbo].[DSSinhVien] CHECK CONSTRAINT [DMKhoa_MaKhoa_fk]
-GO
-ALTER TABLE [dbo].[KetQua]  WITH CHECK ADD  CONSTRAINT [DMMH_MaMH_fk] FOREIGN KEY([MaMH])
-REFERENCES [dbo].[DMMonHoc] ([MaMH])
-GO
-ALTER TABLE [dbo].[KetQua] CHECK CONSTRAINT [DMMH_MaMH_fk]
-GO
-ALTER TABLE [dbo].[KetQua]  WITH CHECK ADD  CONSTRAINT [KetQua_MaSV_fk] FOREIGN KEY([MaSV])
-REFERENCES [dbo].[DSSinhVien] ([MaSV])
-GO
-ALTER TABLE [dbo].[KetQua] CHECK CONSTRAINT [KetQua_MaSV_fk]
-GO
+create database if not exists QlSinhVien
+character set utf8mb4
+collate utf8mb4_unicode_ci;
+
+use QlSinhVien;
+
+-- =============================================
+-- 1. TAO BANG DMKHOA
+-- =============================================
+
+create table DMKhoa (
+    MaKhoa char(2) primary key,
+    TenKhoa varchar(30) not null
+);
+
+-- =============================================
+-- 2. TAO BANG DMMONHOC
+-- =============================================
+
+create table DMMonHoc (
+    MaMH char(2) primary key,
+    TenMH varchar(25) not null,
+    SoTiet tinyint unsigned,
+    GhiChu varchar(50)
+);
+
+-- =============================================
+-- 3. TAO BANG DSSINHVIEN
+-- =============================================
+
+create table DSSinhVien (
+    MaSV char(3) primary key,
+    HoSV varchar(15) not null,
+    TenSV varchar(7) not null,
+    Phai varchar(7),
+    NgaySinh datetime not null,
+    NoiSinh varchar(20),
+    MaKhoa char(2),
+    HocBong float,
+
+    constraint DMKhoa_MaKhoa_fk
+    foreign key (MaKhoa)
+    references DMKhoa(MaKhoa)
+);
+
+-- =============================================
+-- 4. TAO BANG KETQUA
+-- =============================================
+
+create table KetQua (
+    MaSV char(3) not null,
+    MaMH char(2) not null,
+    LanThi tinyint unsigned not null,
+    Diem decimal(4,2),
+
+    constraint KetQua_MaSV_MaMH_LanThi_pk
+    primary key (MaSV, MaMH, LanThi),
+
+    constraint DMMH_MaMH_fk
+    foreign key (MaMH)
+    references DMMonHoc(MaMH),
+
+    constraint KetQua_MaSV_fk
+    foreign key (MaSV)
+    references DSSinhVien(MaSV)
+);
+
+-- =============================================
+-- 5. THEM DU LIEU DMKHOA
+-- =============================================
+
+insert into DMKhoa (MaKhoa, TenKhoa) values
+('AV', 'Anh Văn'),
+('TH', 'Tin Học'),
+('TR', 'Triết'),
+('VL', 'Vật Lý');
+
+-- =============================================
+-- 6. THEM DU LIEU DMMONHOC
+-- =============================================
+
+insert into DMMonHoc (MaMH, TenMH, SoTiet, GhiChu) values
+('01', 'Cơ Sở Dữ Liệu', 45, null),
+('02', 'Trí Tuệ Nhân Tạo', 45, null),
+('03', 'Truyền Tin', 45, null),
+('04', 'Đồ Họa', 60, null),
+('05', 'Văn Phạm', 60, null);
+
+-- =============================================
+-- 7. THEM DU LIEU DSSINHVIEN
+-- =============================================
+
+insert into DSSinhVien
+(MaSV, HoSV, TenSV, Phai, NgaySinh, NoiSinh, MaKhoa, HocBong)
+values
+('A01', 'Nguyễn Thị', 'Hải', 'Nữ', '2006-02-23', 'Hà Nội', 'TH', 130000),
+('A02', 'Trần Văn', 'Chính', 'Nam', '2005-12-24', 'Bình Định', 'VL', 150000),
+('A03', 'Lê Thu Bạch', 'Yến', 'Nữ', '2006-02-21', 'TP Hồ Chí Minh', 'TH', 200000),
+('A04', 'Trần Anh', 'Tuấn', 'Nam', '2007-12-20', 'Hà Nội', 'AV', 80000),
+('A05', 'Hoàng Khánh', 'Ngọc', 'Nữ', '2005-11-10', 'Hà Nội', 'TH', 300000),
+('B01', 'Trần Thanh', 'Mai', 'Nữ', '2008-08-12', 'Hải Phòng', 'TR', 0),
+('B02', 'Trần Thị Thu', 'Thủy', 'Nữ', '2008-01-02', 'TP Hồ Chí Minh', 'AV', 0),
+('B03', 'Trần Thị', 'Hiền', 'Nữ', '2001-01-01', 'Hà Nội', 'AV', null),
+('B04', 'Lê Văn', 'Hùng', 'Nam', '2005-02-01', 'Hà Nội', 'AV', null),
+('B05', 'Lê Quang', 'Hưng', 'Nam', '2002-01-01', 'TP Hồ Chí Minh', 'VL', null),
+('B06', 'Nguyễn Mai', 'Hương', 'Nữ', '2007-01-01', 'Hưng Yên', 'TH', null),
+('B07', 'Hoàng Thanh', 'Hằng', 'Nữ', '2004-02-02', 'Thái Nguyên', 'TH', null);
+
+-- =============================================
+-- 8. THEM DU LIEU KETQUA
+-- =============================================
+
+insert into KetQua (MaSV, MaMH, LanThi, Diem) values
+('A01', '01', 1, 3.00),
+('A01', '01', 2, 6.00),
+('A01', '02', 2, 6.00),
+('A01', '03', 1, 5.00),
+
+('A02', '01', 1, 4.50),
+('A02', '01', 2, 7.00),
+('A02', '03', 1, 10.00),
+('A02', '05', 1, 9.00),
+
+('A03', '01', 1, 2.00),
+('A03', '01', 2, 5.00),
+('A03', '03', 1, 2.50),
+('A03', '03', 2, 4.00),
+
+('A04', '05', 2, 10.00),
+
+('B01', '01', 1, 7.00),
+('B01', '03', 1, 2.50),
+('B01', '03', 2, 5.00),
+
+('B02', '02', 1, 6.00),
+('B02', '04', 1, 10.00);
+
+-- =============================================
+-- 9. KIEM TRA DU LIEU
+-- =============================================
+
+select * from DMKhoa;
+select * from DMMonHoc;
+select * from DSSinhVien;
+select * from KetQua;
