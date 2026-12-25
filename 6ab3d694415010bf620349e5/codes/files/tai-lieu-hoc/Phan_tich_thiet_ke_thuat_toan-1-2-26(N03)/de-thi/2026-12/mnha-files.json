@@ -50,6 +50,23 @@
       ],
       "createdAt": "2026-12-25T09:23:10.633Z",
       "updatedAt": "2026-12-25T09:23:10.633Z"
+    },
+    "De_thi_ket_thuc_hoc_phan_PTTKTT_De_so_2604.pdf": {
+      "name": "De_thi_ket_thuc_hoc_phan_PTTKTT_De_so_2604.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 110973,
+      "id": "352d5d3c8d77cf94096fae1f5bb33ac4",
+      "key": "TU5IQUVOQzEBk5iqagRX4Wg8Q9Yli1QULQAAACCtxM5ZgPeVam2w8GT7RsB23S5U1dbKIve/akuoDa6j7Fjn+aL60wc+CW64y/hB2bjDALDuvp3pSop7jG8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 110973,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-25T09:23:20.020Z",
+      "updatedAt": "2026-12-25T09:23:20.020Z"
     }
   },
   "v": 1,
@@ -58,5 +75,5 @@
     "h": "a614583d204f58d822d966af766a9039e8143970090bcbe18284c30d7910ff5d",
     "v": "7e4ed702724b"
   },
-  "updatedAt": "2026-12-25T09:23:10.729Z"
+  "updatedAt": "2026-12-25T09:23:20.113Z"
 }
