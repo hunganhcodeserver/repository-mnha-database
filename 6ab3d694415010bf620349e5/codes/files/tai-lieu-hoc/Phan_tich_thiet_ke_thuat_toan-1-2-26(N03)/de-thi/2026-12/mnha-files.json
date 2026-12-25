@@ -33,6 +33,23 @@
       ],
       "createdAt": "2026-12-25T09:23:01.892Z",
       "updatedAt": "2026-12-25T09:23:01.892Z"
+    },
+    "De_thi_cuoi_ky_PTTKTT_Ma_de_01.pdf": {
+      "name": "De_thi_cuoi_ky_PTTKTT_Ma_de_01.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 69359,
+      "id": "02196a209e0797d9c0db08cfc03f6977",
+      "key": "TU5IQUVOQzEB7EaLTGocisXcIhn5RaPqQQAAACCf/tNEqlkGDkvLUqybdHotdc8qE6a88xP4CLT9aEqC+jGHn1KZlPuIDlMnxPVW6Ux5CMkHy6QA/etWNw0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 69359,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-25T09:23:10.633Z",
+      "updatedAt": "2026-12-25T09:23:10.633Z"
     }
   },
   "v": 1,
@@ -41,5 +58,5 @@
     "h": "a614583d204f58d822d966af766a9039e8143970090bcbe18284c30d7910ff5d",
     "v": "7e4ed702724b"
   },
-  "updatedAt": "2026-12-25T09:23:01.992Z"
+  "updatedAt": "2026-12-25T09:23:10.729Z"
 }
