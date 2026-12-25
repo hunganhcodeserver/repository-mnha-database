@@ -1,0 +1,23 @@
+{
+  "files": {
+    "LinkTaiLieuChoSV_CSDL_CNTT.xlsx": {
+      "name": "LinkTaiLieuChoSV_CSDL_CNTT.xlsx",
+      "kind": "excel",
+      "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size": 12165,
+      "id": "30b4a16a4ad51453827bfc6ea179706f",
+      "key": "TU5IQUVOQzEBYpmRMKM5Xj8pab9436f9xQAAACAjqgBmaUbwt8KKCl3DetozaiRBi+2gcH10D7jxj6huMmeEjzJ5xigB/yzoFgAVnMRF9FXohVHClTqyJOM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 12165,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-25T13:11:55.949Z",
+      "updatedAt": "2026-12-25T13:11:55.949Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-25T13:11:56.024Z"
+}
