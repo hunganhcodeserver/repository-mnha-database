@@ -1,10 +1,28 @@
 {
-  "files": {},
+  "files": {
+    "De_cuong_SQL.pdf": {
+      "name": "De_cuong_SQL.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 161606,
+      "id": "74402561a1fddb32a97ad8786f44cfc5",
+      "key": "TU5IQUVOQzEBPLzFzpdWxjUJI3vNExJCEQAAACDQVf4M8mey7ucG0wZBHp675owoWzp+aSuS4awKJfOfXFWTG2qbn59CzEavQ38seNC9PYHKnpm5J5ViZjQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 161606,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-25T09:36:18.604Z",
+      "updatedAt": "2026-12-25T09:36:18.604Z"
+    }
+  },
   "v": 1,
   "pass": {
     "s": "e6a8edcacd23ff14f6a94eda8eefbade",
     "h": "88504f88e71a3084ea6954b27b1a7a8d09d4a956c24dbd6bc54444a221cd2970",
     "v": "152c288238a0"
   },
-  "updatedAt": "2026-12-25T09:36:03.640Z"
+  "updatedAt": "2026-12-25T09:36:18.681Z"
 }
