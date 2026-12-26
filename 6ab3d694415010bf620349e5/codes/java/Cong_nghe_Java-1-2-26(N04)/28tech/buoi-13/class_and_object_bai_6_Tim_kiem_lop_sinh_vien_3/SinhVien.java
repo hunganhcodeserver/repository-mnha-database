@@ -1,4 +1,4 @@
-package class_and_object_bai_5_Tim_kiem_lop_sinh_vien_2;
+package class_and_object_bai_6_Tim_kiem_lop_sinh_vien_3;
 
 import java.util.Scanner;
 
@@ -48,6 +48,12 @@ public class SinhVien{
         System.out.println(ma + " " + ten + " " + ngaySinh + " " + lop + " " + String.format("%.2f", gpa));
     }
     
+    public boolean checkDoB(String s){
+        //20/08/1999 => 1999 08 20
+        //30/07/2002 => 2002 07 30
+        
+    }
+    
     @Override
     public String toString(){
         return ma + " " + ten + " " + ngaySinh + " " + lop + " " + String.format("%.2f", gpa);
@@ -75,6 +81,10 @@ public class SinhVien{
         });
         for(SinhVien x : list){
             if(x.getLop().equals("CNTT1"))
+                System.out.println(x);
+        }
+        for(SinhVien x : list){
+            if(x.checkDoB("30/07/2002"))
                 System.out.println(x);
         }
     }
