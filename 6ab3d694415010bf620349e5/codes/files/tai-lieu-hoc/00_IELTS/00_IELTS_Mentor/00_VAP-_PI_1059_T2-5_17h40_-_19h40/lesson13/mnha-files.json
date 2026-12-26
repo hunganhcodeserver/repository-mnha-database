@@ -1,0 +1,23 @@
+{
+  "files": {
+    "Tu_vung_Food_Restaurant.pdf": {
+      "name": "Tu_vung_Food_Restaurant.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 272624,
+      "id": "6baf68b8a8e69712ae77f1be52dc0998",
+      "key": "TU5IQUVOQzEBfaBk9bvPILDvLEhVU21spgAAACDcRZLII/ObDzunBni27BZHEHT70QC5LUWNZrMxKlp+Hn5UL3q5OENgheSClHghRbn++Pix5YaQD3uv7Ag=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 272624,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-26T12:26:25.893Z",
+      "updatedAt": "2026-12-26T12:26:25.893Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-26T12:26:25.969Z"
+}
