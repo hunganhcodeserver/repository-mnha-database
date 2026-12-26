@@ -1,0 +1,23 @@
+{
+  "files": {
+    "Chuong 8 Toi uu hoa cau hoi.pdf": {
+      "name": "Chuong 8 Toi uu hoa cau hoi.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 455642,
+      "id": "31b499deec7c3ab1602dedc3ab3f90db",
+      "key": "TU5IQUVOQzEBy8xa9lcwoSCmdKuRsvw4AwAAACDE8jxl3vzn97DgJ0nvda81l1FK8PZSFUBsUBBmBH91G5PntPiCaFdJoS2osxDsAdI55hNhm0pRoSmkGD0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 455642,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-26T12:33:21.435Z",
+      "updatedAt": "2026-12-26T12:33:21.435Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-26T12:33:21.531Z"
+}
