@@ -67,8 +67,25 @@
       ],
       "createdAt": "2026-12-26T12:33:53.638Z",
       "updatedAt": "2026-12-26T12:33:53.638Z"
+    },
+    "Chuong 3_ Mo hinh quan he n.pdf": {
+      "name": "Chuong 3_ Mo hinh quan he n.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 723531,
+      "id": "4b4625917d93f60e2ef578d7c52bd88b",
+      "key": "TU5IQUVOQzEB3GO+usxt2FkTniPz2IKS1gAAACDGkmdosVxftu9q2V83Bt2sihLMVA+vH6WcqAzc96csQqeUwkw5UCHma03OT/l3A0uJNcWluPxfnZZSkOw=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 723531,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-26T12:34:04.039Z",
+      "updatedAt": "2026-12-26T12:34:04.039Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-26T12:33:53.742Z"
+  "updatedAt": "2026-12-26T12:34:04.126Z"
 }
