@@ -1,4 +1,8 @@
 {
+  "quote": "[",
+  "relNames": {
+    "r:DMKhoa:DSSinhVien:MaKhoa": "tester1"
+  },
   "tables": [
     {
       "id": "t_my4g2cxx_0",
@@ -248,8 +252,5 @@
       "group": "g_my4g2cxz_q",
       "actions": ""
     }
-  ],
-  "quote": "[",
-  "ignored": 51,
-  "missing": []
+  ]
 }
