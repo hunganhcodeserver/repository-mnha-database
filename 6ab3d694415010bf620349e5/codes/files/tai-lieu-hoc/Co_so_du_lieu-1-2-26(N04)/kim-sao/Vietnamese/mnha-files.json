@@ -33,8 +33,25 @@
       ],
       "createdAt": "2026-12-26T12:33:33.018Z",
       "updatedAt": "2026-12-26T12:33:33.018Z"
+    },
+    "Chuong 5 NN SQL.pdf": {
+      "name": "Chuong 5 NN SQL.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1310677,
+      "id": "7b3fcafbd00411d093df266042d17439",
+      "key": "TU5IQUVOQzEBuCZFRTvZcjR2FbP9Iyrn+gAAACD5ltpMRasF1vOiC/0m2ZCKqHcBtfK83Zxbyd32J7Fhe/Kwhbs3vax8Mt+Udzu06NvF0idF80Yzq455BR0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1310677,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-26T12:33:43.469Z",
+      "updatedAt": "2026-12-26T12:33:43.469Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-26T12:33:33.129Z"
+  "updatedAt": "2026-12-26T12:33:43.565Z"
 }
