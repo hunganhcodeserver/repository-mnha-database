@@ -16,8 +16,25 @@
       ],
       "createdAt": "2026-12-26T12:33:21.435Z",
       "updatedAt": "2026-12-26T12:33:21.435Z"
+    },
+    "Chuong 6_ChuanHoaDuLieu_Sv.pdf": {
+      "name": "Chuong 6_ChuanHoaDuLieu_Sv.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1582287,
+      "id": "d07ab0749421f3efe1599fdabcb50693",
+      "key": "TU5IQUVOQzEBVbdOJ/MpIMsUu8lYPcqKbAAAACCllHKrrUw7R0G0uWvjg5JwX6Ipb9LDfKQlrlAjudVGLmPlEP68WMxXL6LUqh5Ab9/SYiWXRtKfgD7lF1o=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1582287,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-26T12:33:33.018Z",
+      "updatedAt": "2026-12-26T12:33:33.018Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-26T12:33:21.531Z"
+  "updatedAt": "2026-12-26T12:33:33.129Z"
 }
