@@ -1,12 +1,81 @@
-// Java → JavaScript: class, constructor, field, method, main
-class Student {
-    private String name;
-    public Student(String name) { this.name = name; }
-    public String getName() { return this.name; }
-}
-public class Main {
+package class_and_object_bai_5_Tim_kiem_lop_sinh_vien_1;
+
+import java.util.Scanner;
+
+public class SinhVien{
+    private String ma, ten, ngaySinh, lop;
+    private double gpa;
+    
+    public SinhVien(String ma, String ten, String ngaySinh, String lop, double gpa){
+        this.ma = ma;
+        this.ten = ten;
+        this.ngaySinh = ngaySinh;
+        this.lop = lop;
+        this.gpa = gpa;
+    }
+    
+    public void chuanHoaTen(){
+        String[] a = ten.toLowerCase().trim().split("\\s+");
+        String res = "";
+        for(String x : a){
+            res += Character.toUpperCase(x.charAt(0));
+            for(int i = 1; i < x.length(); i++){
+                res += x.charAt(i);
+            }
+            res += " ";
+        }
+        ten = res.trim();
+    }
+    
+    public void chuanHoaNgaySinh(){
+        String[] a = ngaySinh.split("/");
+        ngaySinh = String.format("%02d/%02d/%04d", Integer.parseInt(a[0]), Integer.parseInt(a[1]), Integer.parseInt(a[2]));
+    }
+    
+    public double getGpa(){
+        return gpa;
+    }
+    
+    public String getMa(){
+        return ma;
+    }
+    
+    public String getLop(){
+        return lop;
+    }
+    
+    public void printInformation(){
+        System.out.println(ma + " " + ten + " " + ngaySinh + " " + lop + " " + String.format("%.2f", gpa));
+    }
+    
+    @Override
+    public String toString(){
+        return ma + " " + ten + " " + ngaySinh + " " + lop + " " + String.format("%.2f", gpa);
+    }
+    
     public static void main(String[] args) {
-        Student s = new Student("Mai");
-        System.out.println("Hello " + s.getName());
+        Scanner sc = new Scanner(System.in);
+        int n = Integer.parseInt(sc.nextLine());
+        ArrayList<SinhVien> list = new ArrayList<>();
+        for(int i = 0; i < n; i++){
+            SinhVien s = new SinhVien(sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(), Double.parseDouble(sc.nextLine()));
+            s.chuanHoaNgaySinh();
+            s.chuanHoaTen();
+            list.add(s);
+        }
+        Collections.sort(list, new Comparator<SinhVien>(){
+            public int compare(SinhVien x, SinhVien y){
+                if(x.getGpa() != y.getGpa()){
+                    return Double.compare(y.getGpa(), x.getGpa());
+                }
+                else {
+                    return x.getMa().compareTo(y.getMa());
+                }
+            }
+        });
+        for(SinhVien x : list){
+            if(x.getLop().equals("CNTT1"))
+                System.out.println(x);
+        }
     }
 }
