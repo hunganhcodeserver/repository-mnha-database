@@ -50,8 +50,25 @@
       ],
       "createdAt": "2026-12-26T12:33:43.469Z",
       "updatedAt": "2026-12-26T12:33:43.469Z"
+    },
+    "Chuong 4_Dai so quan he.pdf": {
+      "name": "Chuong 4_Dai so quan he.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 676790,
+      "id": "ba73343d2a95ac2a1df9136fe1c0bc87",
+      "key": "TU5IQUVOQzEBPdEbwUNbKCj4CQtd91EK9QAAACADVp0dSoQTs2u2YtoWEkzLymbRUCTGUONtnYSyBr5F8P+l2m9Vp36xiOia9knMme8fuTYzmO2VdwWMoJg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 676790,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-26T12:33:53.638Z",
+      "updatedAt": "2026-12-26T12:33:53.638Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-26T12:33:43.565Z"
+  "updatedAt": "2026-12-26T12:33:53.742Z"
 }
