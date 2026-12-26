@@ -101,8 +101,25 @@
       ],
       "createdAt": "2026-12-26T12:34:14.615Z",
       "updatedAt": "2026-12-26T12:34:14.615Z"
+    },
+    "Chuong 1_Mot so khai niem co ban ve CSDL.pdf": {
+      "name": "Chuong 1_Mot so khai niem co ban ve CSDL.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 385337,
+      "id": "e45630300622b4250aac1238ff2ee471",
+      "key": "TU5IQUVOQzEBKSpEjYlUXbSzaoyc6P6XTAAAACApktajL0ccjGdEMeFswK2CI8xLfd80Au070nE2zMZSwwB5aO3erhAF0xQXH+suKjDmhLIDn/DedL9B9sQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 385337,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-26T12:34:24.625Z",
+      "updatedAt": "2026-12-26T12:34:24.625Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-26T12:34:14.723Z"
+  "updatedAt": "2026-12-26T12:34:24.708Z"
 }
