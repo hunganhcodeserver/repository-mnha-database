@@ -1,4 +1,4 @@
-package class_and_object_bai_5_Tim_kiem_lop_sinh_vien_1;
+package class_and_object_bai_5_Tim_kiem_lop_sinh_vien_2;
 
 import java.util.Scanner;
 
