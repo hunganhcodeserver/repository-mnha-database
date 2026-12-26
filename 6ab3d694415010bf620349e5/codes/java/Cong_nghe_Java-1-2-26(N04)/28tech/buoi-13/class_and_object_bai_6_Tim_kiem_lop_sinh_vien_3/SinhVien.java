@@ -53,6 +53,9 @@ public class SinhVien{
         //30/07/2002 => 2002 07 30
         String[] a = s.split("/");
         String[] b = ngaySinh.split("/");
+        String tmp1 = a[2] + " " + a[1] + a[0];
+        String tmp2 = b[2] + " " + b[1] + b[0];
+        return tmp1.compareTo(tmp2) > 0;
     }
     
     @Override
