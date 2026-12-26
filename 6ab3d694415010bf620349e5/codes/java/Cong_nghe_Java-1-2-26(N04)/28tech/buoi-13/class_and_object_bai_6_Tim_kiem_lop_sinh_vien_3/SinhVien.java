@@ -51,7 +51,8 @@ public class SinhVien{
     public boolean checkDoB(String s){
         //20/08/1999 => 1999 08 20
         //30/07/2002 => 2002 07 30
-        
+        String[] a = s.split("/");
+        String[] b = ngaySinh.split("/");
     }
     
     @Override
