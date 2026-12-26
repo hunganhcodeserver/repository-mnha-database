@@ -1,0 +1,255 @@
+{
+  "tables": [
+    {
+      "id": "t_my4g2cxx_0",
+      "name": "DMKhoa",
+      "x": 60,
+      "y": 60,
+      "columns": [
+        {
+          "id": "c_my4g2cxy_1",
+          "name": "MaKhoa",
+          "type": "char(2)",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": true,
+          "extra": ""
+        },
+        {
+          "id": "c_my4g2cxy_2",
+          "name": "TenKhoa",
+          "type": "nvarchar(30)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": true,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my4g2cxy_3",
+      "name": "DMMonHoc",
+      "x": 60,
+      "y": 198,
+      "columns": [
+        {
+          "id": "c_my4g2cxy_4",
+          "name": "MaMH",
+          "type": "char(2)",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": true,
+          "extra": ""
+        },
+        {
+          "id": "c_my4g2cxy_5",
+          "name": "TenMH",
+          "type": "nvarchar(25)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": true,
+          "extra": ""
+        },
+        {
+          "id": "c_my4g2cxy_6",
+          "name": "SoTiet",
+          "type": "tinyint",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my4g2cxy_7",
+          "name": "GhiChu",
+          "type": "nchar(50)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my4g2cxy_8",
+      "name": "DSSinhVien",
+      "x": 420,
+      "y": 60,
+      "columns": [
+        {
+          "id": "c_my4g2cxy_9",
+          "name": "MaSV",
+          "type": "char(3)",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": true,
+          "extra": ""
+        },
+        {
+          "id": "c_my4g2cxy_a",
+          "name": "HoSV",
+          "type": "nvarchar(15)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": true,
+          "extra": ""
+        },
+        {
+          "id": "c_my4g2cxy_b",
+          "name": "TenSV",
+          "type": "nvarchar(7)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": true,
+          "extra": ""
+        },
+        {
+          "id": "c_my4g2cxy_c",
+          "name": "Phai",
+          "type": "nchar(7)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my4g2cxy_d",
+          "name": "NgaySinh",
+          "type": "datetime",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": true,
+          "extra": ""
+        },
+        {
+          "id": "c_my4g2cxy_e",
+          "name": "NoiSinh",
+          "type": "nvarchar(20)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my4g2cxy_f",
+          "name": "MaKhoa",
+          "type": "char(2)",
+          "pk": false,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my4g2cxy_g",
+          "name": "HocBong",
+          "type": "float",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my4g2cxy_h",
+      "name": "KetQua",
+      "x": 780,
+      "y": 60,
+      "columns": [
+        {
+          "id": "c_my4g2cxy_i",
+          "name": "MaSV",
+          "type": "char(3)",
+          "pk": true,
+          "fk": true,
+          "uq": false,
+          "nn": true,
+          "extra": ""
+        },
+        {
+          "id": "c_my4g2cxy_j",
+          "name": "MaMH",
+          "type": "char(2)",
+          "pk": true,
+          "fk": true,
+          "uq": false,
+          "nn": true,
+          "extra": ""
+        },
+        {
+          "id": "c_my4g2cxy_k",
+          "name": "LanThi",
+          "type": "tinyint",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": true,
+          "extra": ""
+        },
+        {
+          "id": "c_my4g2cxy_l",
+          "name": "Diem",
+          "type": "decimal(4, 2)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "r_my4g2cxz_n",
+      "fromTable": "t_my4g2cxx_0",
+      "fromCol": "MaKhoa",
+      "toTable": "t_my4g2cxy_8",
+      "toCol": "MaKhoa",
+      "type": "1:N",
+      "group": "g_my4g2cxz_m",
+      "actions": ""
+    },
+    {
+      "id": "r_my4g2cxz_p",
+      "fromTable": "t_my4g2cxy_3",
+      "fromCol": "MaMH",
+      "toTable": "t_my4g2cxy_h",
+      "toCol": "MaMH",
+      "type": "1:N",
+      "group": "g_my4g2cxz_o",
+      "actions": ""
+    },
+    {
+      "id": "r_my4g2cxz_r",
+      "fromTable": "t_my4g2cxy_8",
+      "fromCol": "MaSV",
+      "toTable": "t_my4g2cxy_h",
+      "toCol": "MaSV",
+      "type": "1:N",
+      "group": "g_my4g2cxz_q",
+      "actions": ""
+    }
+  ],
+  "quote": "[",
+  "ignored": 51,
+  "missing": []
+}
