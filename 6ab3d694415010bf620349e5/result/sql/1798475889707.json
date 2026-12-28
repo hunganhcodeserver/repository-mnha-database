@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798475889707,
+  "lang": "sql",
+  "file": "leetcode_603.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "-- 603. Consecutive Available Seats\n\ncreate database if not exists leetcode_603;\n\nuse leetcode_603;\n\ncreate table if not exists Cinema (\n    seat_id int primary key auto_increment,\n    free bool\n);\n\ntruncate table Cinema;\n\ninsert into Cinema (seat_id, free) values\n(1, 1),\n(2, 0),\n(3, 1),\n(4, 1),\n(5, 1);",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-28T16:38:09.707Z",
+  "durationMs": 12.8
+}
