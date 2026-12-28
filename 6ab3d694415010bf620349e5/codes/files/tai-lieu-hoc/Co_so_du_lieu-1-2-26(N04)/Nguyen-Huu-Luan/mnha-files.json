@@ -33,8 +33,25 @@
       ],
       "createdAt": "2026-12-28T06:48:10.575Z",
       "updatedAt": "2026-12-28T06:48:10.575Z"
+    },
+    "Chuong 5_ Rang buoc toan ven.pdf": {
+      "name": "Chuong 5_ Rang buoc toan ven.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 274522,
+      "id": "8e751fa021aea6ba4dbc977d142a8bda",
+      "key": "TU5IQUVOQzEBMBSBfw5R5pOrugI1yQxf/AAAACDGID0Few6R/7D0B9+3BJhmMTvxFCwgp8SvWaxGocdwIMdY9bNRkb6FjrAbX76P+sY12tOeiXmGFEmATKI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 274522,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-28T06:48:30.909Z",
+      "updatedAt": "2026-12-28T06:48:30.909Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-28T06:48:10.695Z"
+  "updatedAt": "2026-12-28T06:48:31.025Z"
 }
