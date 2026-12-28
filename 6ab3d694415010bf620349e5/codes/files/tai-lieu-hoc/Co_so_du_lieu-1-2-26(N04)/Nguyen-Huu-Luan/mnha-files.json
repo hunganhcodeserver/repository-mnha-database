@@ -16,8 +16,25 @@
       ],
       "createdAt": "2026-12-28T06:47:59.601Z",
       "updatedAt": "2026-12-28T06:47:59.601Z"
+    },
+    "Yeu cau BTL_CNTT.pdf": {
+      "name": "Yeu cau BTL_CNTT.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 159677,
+      "id": "942ce664eefb2a93f8f7a63d504655fb",
+      "key": "TU5IQUVOQzEBiJDx9ugQDLClCM6Wln6PQAAAACC9sBlrW0dgSq3iQ0uLJgGB7d23tt/0tsq/Ngci/GmRfUWGWlgFidO9cBILZuSpFhd4ThVMvMtgZwDCFGQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 159677,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-28T06:48:10.575Z",
+      "updatedAt": "2026-12-28T06:48:10.575Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-28T06:47:59.696Z"
+  "updatedAt": "2026-12-28T06:48:10.695Z"
 }
