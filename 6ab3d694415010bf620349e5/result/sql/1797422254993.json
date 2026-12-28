@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797422254993,
+  "lang": "sql",
+  "file": "bai35_dien_tich_vua.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "select name, area\nfrom world\nwhere area >= 250000 \nand area <= 300000",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: Câu lệnh 1: no such table: world\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 1: no such table: world",
+  "files": {},
+  "finishedAt": "2026-12-16T11:57:34.993Z",
+  "durationMs": 3.9
+}

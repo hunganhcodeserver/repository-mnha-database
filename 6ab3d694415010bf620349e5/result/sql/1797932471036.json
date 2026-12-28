@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797932471036,
+  "lang": "sql",
+  "file": "trung_lap_email_v2.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select Email\nfrom person\ngroup email\nhaving count(*) >= 2",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'email\nhaving count(*) >= 2' at line 3\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'email\nhaving count(*) >= 2' at line 3",
+  "files": {},
+  "finishedAt": "2026-12-22T09:41:11.036Z",
+  "durationMs": 13.8
+}

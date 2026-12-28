@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797582410210,
+  "lang": "sql",
+  "file": "northwind_khach_hang_chi_mua_nam_2006.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select custId, companyName\nwhere custId in\n(select custId from SalesOrder\nexcept\nselect custId from SalesOrder\nwhere YEAR(orderDate) != '2006')",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 6\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 6",
+  "files": {},
+  "finishedAt": "2026-12-18T08:26:50.210Z",
+  "durationMs": 5.2
+}

@@ -1,0 +1,46 @@
+{
+  "timestamp": 1798356486655,
+  "lang": "sql",
+  "file": "04_THAY_THE_MA_NHAN_VIEN_BANG_MA_NHAN_DANG_DUY_NHAT.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "-- select EU.unique_id, E.name\n-- from Employees as E\n-- left join EmployeeUNI as EU\n-- on EU.id = U.id;\n\nselect EU.unique_id, E.name\nfrom EmployeeUNI as EU\nright join Employees as E\non EU.id = E.id;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "unique_id | name\n1 | Jonathan\n2 | Meir\n3 | Winston\nNULL | Alice\nNULL | Bob\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-27T07:28:06.655Z",
+  "tables": [
+    {
+      "columns": [
+        "unique_id",
+        "name"
+      ],
+      "values": [
+        [
+          1,
+          "Jonathan"
+        ],
+        [
+          2,
+          "Meir"
+        ],
+        [
+          3,
+          "Winston"
+        ],
+        [
+          null,
+          "Alice"
+        ],
+        [
+          null,
+          "Bob"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 8.3
+}

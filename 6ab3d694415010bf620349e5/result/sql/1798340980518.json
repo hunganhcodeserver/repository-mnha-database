@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798340980518,
+  "lang": "sql",
+  "file": "00_lythuyet01_inner-join.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "select employees.name, employees.salary, departments.department_name\nfrom employees\ninner join departments\non employees.department_id = department_id;",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1146 (42S02) at line 1: Table 'mnha.employees' doesn't exist\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1146 (42S02) at line 1: Table 'mnha.employees' doesn't exist",
+  "files": {},
+  "finishedAt": "2026-12-27T03:09:40.518Z",
+  "durationMs": 6.5
+}

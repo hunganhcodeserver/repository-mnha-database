@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797498611417,
+  "lang": "sql",
+  "file": "1873.CALCULATE_SPECIAL_BONUS(VER_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "-- -- 1. Xóa bảng cũ nếu đã tồn tại\n-- DROP TABLE IF EXISTS Employees;\n\n-- -- 2. Tạo bảng Employees\n-- CREATE TABLE Employees (\n--     employee_id INT PRIMARY KEY,\n--     name VARCHAR(100),\n--     salary INT\n-- );\n\n-- -- 3. Thêm dữ liệu\n-- INSERT INTO Employees (employee_id, name, salary)\n-- VALUES\n-- (2, 'Meir', 3000),\n-- (3, 'Michael', 3800),\n-- (7, 'Addilyn', 7400),\n-- (8, 'Juan', 6100),\n-- (9, 'Kannon', 7700);\n\n-- -- 4. Kiểm tra dữ liệu\n-- SELECT *\n-- FROM Employees;\n\nselect employee_id,\n    case\n        when employee_id % 2 = 1 and name not like 'M%' then salary\n        else\n    end as bonus\nfrom Employees;\n",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: Câu lệnh 1: near \"end\": syntax error\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 1: near \"end\": syntax error",
+  "files": {},
+  "finishedAt": "2026-12-17T09:10:11.417Z",
+  "durationMs": 0.8
+}

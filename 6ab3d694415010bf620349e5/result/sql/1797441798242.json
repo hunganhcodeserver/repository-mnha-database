@@ -1,0 +1,28 @@
+{
+  "timestamp": 1797441798242,
+  "lang": "sql",
+  "file": "route_stops_bai_1.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-08",
+  "source": "SELECT count(distinct stop) as stops_count\nFROM route;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "stops_count\n60\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T17:23:18.241Z",
+  "tables": [
+    {
+      "columns": [
+        "stops_count"
+      ],
+      "values": [
+        [
+          60
+        ]
+      ]
+    }
+  ],
+  "durationMs": 5.7
+}

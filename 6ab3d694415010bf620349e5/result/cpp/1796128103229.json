@@ -1,0 +1,19 @@
+{
+  "timestamp": 1796128103229,
+  "lang": "cpp",
+  "file": "bai2.cpp",
+  "dir": "Cau_truc_du_lieu_va_giai_thuat_1_1_26_N06/chua-de/Bunh_Nguyen_ctdl-18",
+  "source": "// Khái niệm: Cây (Tree) là một cấu trúc dữ liệu phi tuyến tính dùng để \n// mô phỏng mối quan hệ phân cấp (cha - con) giữa các phần tử.\n\n#include<bits/stdc++.h>\n\nusing namespace std;\n\ntemplate <class T>\n\nclass Node1{\n  public:\n      T elem;\n      vector<Node1<T>*> child;\n      int dem = 0;\n      int k = 0;\n      int h = 0;\n      \n      Node1(T x){\n          elem = x;\n      }\n      \n      void count(Node1<T>* H, T x){\n          if(H == nullptr){\n              return;\n          }\n          if(H->elem == x){\n              dem++;\n          }\n          for(Node1<T>*p : H->child){\n              count(p, x);\n          }\n      }\n      \n      void high(Node1<T>* H){\n          if(H == nullptr){\n              return ;\n          }\n          if(k > h){\n              h = k;\n          }\n          for(Node1<T>*p : H->child){\n              k++;\n              high(p);\n              k--;\n          }\n      }\n};\n\ntemplate <class T>\n\nclass Node2{\n    public:\n        T elem;\n        vector<Node2<T>*> child;\n        \n        Node2(T x){\n            elem = x;\n        }\n        \n        int count(Node2<T>* H, T x){\n            if(H == nullptr){\n                return 0;\n            }\n            int dem = 0;\n            if(H->elem == x){\n                dem++;\n            }\n            for(Node2<T> *p : H->child){\n                dem += count(p, x);\n            }\n            return dem;\n        }\n        \n        int high(Node2<T>* H){\n            if(H == nullptr){\n                return -1;\n            }\n            int h = -1;\n            for(Node2<T>*p : H->child){\n                int k = high(p);\n                if(k > h){\n                    h = k;\n                }\n            }\n            return h+1;\n        }\n};\n\n\n\nint main(){\n    /*        1\n            / | \\\n           2  5  3\n          / \\     \\\n         5   4     6\n                    \\\n                     5       */\n\n    // Cách 1: Node1\n    Node1<int>* a = new Node1<int>(1);\n    Node1<int>* b = new Node1<int>(2);\n    Node1<int>* c = new Node1<int>(5);\n    Node1<int>* d = new Node1<int>(3);\n    Node1<int>* e = new Node1<int>(5);\n    Node1<int>* f = new Node1<int>(4);\n    Node1<int>* g = new Node1<int>(6);\n    Node1<int>* i = new Node1<int>(5);\n\n    a->child = {b, c, d};\n    b->child = {e, f};\n    d->child = {g};\n    g->child = {i};\n\n    a->count(a, 5);\n    a->high(a);\n    cout << \"Node1:\" << endl;\n    cout << \"So nut co gia tri 5: \" << a->dem << endl;\n    cout << \"Do cao cua cay: \" << a->h << endl;\n\n    // Cách 2: Node2\n    Node2<int>* A = new Node2<int>(1);\n    Node2<int>* B = new Node2<int>(2);\n    Node2<int>* C = new Node2<int>(5);\n    Node2<int>* D = new Node2<int>(3);\n    Node2<int>* E = new Node2<int>(5);\n    Node2<int>* F = new Node2<int>(4);\n    Node2<int>* G = new Node2<int>(6);\n    Node2<int>* I = new Node2<int>(5);\n\n    A->child = {B, C, D};\n    B->child = {E, F};\n    D->child = {G};\n    G->child = {I};\n\n    cout << \"Node2:\" << endl;\n    cout << \"So nut co gia tri 5: \" << A->count(A, 5) << endl;\n    cout << \"Do cao cua cay: \" << A->high(A) << endl;\n\n    return 0;\n}",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "Node1:\nSo nut co gia tri 5: 3\nDo cao cua cay: 3\nNode2:\nSo nut co gia tri 5: 3\nDo cao cua cay: 3\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-01T12:28:23.229Z",
+  "durationMs": 25,
+  "runMs": 25,
+  "waitMs": 0,
+  "steps": 867
+}

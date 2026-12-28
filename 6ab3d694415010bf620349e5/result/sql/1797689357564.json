@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797689357564,
+  "lang": "sql",
+  "file": "lythuyet05.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09/ly-thuyet",
+  "source": "-- SELECT city, count(*) FROM northwind.employee\n-- GROUP BY city\n\n\nSELECT firstName, city, count(*) FROM northwind.employee\nGROUP BY city",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1055 (42000) at line 5: Expression #1 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'mnha.employee.firstname' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1055 (42000) at line 5: Expression #1 of SELECT list is not in GROUP BY clause and contains nonaggregated column 'mnha.employee.firstname' which is not functionally dependent on columns in GROUP BY clause; this is incompatible with sql_mode=only_full_group_by",
+  "files": {},
+  "finishedAt": "2026-12-19T14:09:17.564Z",
+  "durationMs": 0.8
+}

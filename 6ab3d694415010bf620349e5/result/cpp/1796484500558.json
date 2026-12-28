@@ -1,0 +1,21 @@
+{
+  "timestamp": 1796484500558,
+  "lang": "cpp",
+  "file": "bai-1.cpp",
+  "dir": "Cau_truc_du_lieu_va_giai_thuat_1_1_26_N06/luyen-tap-on-thi-kthp/00_de-cuong/vi-du",
+  "source": "#include <bits/stdc++.h>\nusing namespace std;\n\nvoid lap1(int n) {\n    int dem = 0;\n\n    for (int i = 0; i < n; i++) {\n        cout << \"\\nLan i = \" << i + 1 << \": i = \" << i << endl;\n\n        for (int j = 1; j < n; j += 2) {\n            cout << \"i = \" << i << \", j = \" << j << endl;\n            dem++;\n        }\n    }\n\n    cout << \"\\nTong so lan lap: \" << dem << endl;\n}\n\nint main() {\n    int n;\n    cout << \"Nhap n: \";\n    cin >> n;\n    lap1(n);\n    return 0;\n}",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "Nhap n: 5\n\nLan i = 1: i = 0\ni = 0, j = 1\ni = 0, j = 3\n\nLan i = 2: i = 1\ni = 1, j = 1\ni = 1, j = 3\n\nLan i = 3: i = 2\ni = 2, j = 1\ni = 2, j = 3\n\nLan i = 4: i = 3\ni = 3, j = 1\ni = 3, j = 3\n\nLan i = 5: i = 4\ni = 4, j = 1\ni = 4, j = 3\n\nTong so lan lap: 10\n",
+  "inputs": [
+    "5"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-05T15:28:20.558Z",
+  "durationMs": 1577,
+  "runMs": 12,
+  "waitMs": 1565,
+  "steps": 348
+}

@@ -1,0 +1,24 @@
+{
+  "files": {
+    "Bai TH1.pdf": {
+      "name": "Bai TH1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 77378,
+      "id": "59710a7f0ae3edeac9386c91c63404bb",
+      "key": "TU5IQUVOQzEBnt7bSVRlZ56HJ5kElio5NAAAACBTYCXdtn3dJ3UyQnYw68CF3suo1ByC3c0qr2614fSMgahD/MY9ivKGLDC+N1uuLfXwze7rYRQbrcF3IVE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 77378,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:13:17.638Z",
+      "updatedAt": "2026-12-27T20:13:17.638Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-27T20:13:24.393Z"
+}

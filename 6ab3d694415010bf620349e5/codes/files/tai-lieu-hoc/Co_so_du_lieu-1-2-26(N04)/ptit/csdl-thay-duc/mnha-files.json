@@ -1,0 +1,240 @@
+{
+  "files": {
+    "Bai-TH2.pdf": {
+      "name": "Bai-TH2.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 22139,
+      "id": "696920404370a21891ee3870263ac881",
+      "key": "TU5IQUVOQzEBJgJiv6N/q6hl66LjD7X55AAAACCKssCbMNYK3/5z8Bjcrz6GrFNcwELIIEgN/L0q6TbSpIzgBuY3F1RTo3AmiGtatRYhqf25hJUUIWvp49Y=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 22139,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:59:50.563Z",
+      "updatedAt": "2026-12-27T19:59:50.563Z",
+      "public": true
+    },
+    "CSDL.docx": {
+      "name": "CSDL.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 237880,
+      "id": "97847cf82ea9f7a741e087bc7a12df56",
+      "key": "TU5IQUVOQzEB4rQ0q0CNByLSqNY7pWewWAAAACDCo672eIQmpzrf1L3Q/cMY7o0JAXC6sTVw0fPdbu+0kfvnHvLGJLxX3ia9i0P3UMGx0F1od20EVeDPqTA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 237880,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:00:01.268Z",
+      "updatedAt": "2026-12-27T20:00:01.268Z",
+      "public": true
+    },
+    "CSDL.pdf": {
+      "name": "CSDL.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 562554,
+      "id": "66226b0d90d9794b9a1bc59c1a746402",
+      "key": "TU5IQUVOQzEBjl6Rw/X4RmaY0KoD7c1UzAAAACBLSvaUFmVDDvq0Z9EqbOC3czHRG0WdtwC3Z096vPpLEFVuA+46fJ9sSckrcrfYVeoJzZOAUiQuSBNqb8k=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 562554,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:00:12.018Z",
+      "updatedAt": "2026-12-27T20:00:12.018Z",
+      "public": true
+    },
+    "DB Constraints.pdf": {
+      "name": "DB Constraints.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 177337,
+      "id": "b6b26c7eb736aa2b74ab943fd86302a9",
+      "key": "TU5IQUVOQzEBorWNer1YWQXo39XTQVBESwAAACAa+I0wsB2KJSN9AawdFhP8qanavhBjcMgE5P6UjCfYxn+BPQ22WlhuJQWE7iqESfzk3yHzhCuSyUpJxOY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 177337,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:00:22.158Z",
+      "updatedAt": "2026-12-27T20:00:22.158Z",
+      "public": true
+    },
+    "DB Design.pdf": {
+      "name": "DB Design.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 136668,
+      "id": "706235a56b7396e094e99f775518303a",
+      "key": "TU5IQUVOQzEBKetu+p0lB/I2BCsf1KblCgAAACACwiWgxovUcxQoEaDECrPuwoegkmEIDgWrNhiD/6SUamen5XqPGj9Pq2eqEmIotPJMouV6hWkkJc9cUZw=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 136668,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:00:32.062Z",
+      "updatedAt": "2026-12-27T20:00:32.062Z",
+      "public": true
+    },
+    "lec04-sql-aggregates.pdf": {
+      "name": "lec04-sql-aggregates.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 322870,
+      "id": "4e973ce4bcbe0ed99d41f3e88f18b5a4",
+      "key": "TU5IQUVOQzEB4uBVSge7xhsO2YGlbj/9GQAAACB8sXlcOHRfcknvG3z6woz3mAr4+Rw9YPuFLAtvES7J+SBM1HJLzXrklLWguDXJmC1FHm1JAlrVtOUl1wA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 322870,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:00:42.452Z",
+      "updatedAt": "2026-12-27T20:00:42.452Z",
+      "public": true
+    },
+    "lec05-sql-grouping.pdf": {
+      "name": "lec05-sql-grouping.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 408879,
+      "id": "d2f234030414c8f640de610d857327db",
+      "key": "TU5IQUVOQzEBW182DAS2+FPHd3EElArLNQAAACCy7O2Ns1ZuUrS5FnDTrj1tMp6AXb+QK+7GNb/wQ0asrfi5VD1wGGJFXIhHfpLy2BhH9kKJRvWzoGTCZ8Y=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 408879,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:00:53.317Z",
+      "updatedAt": "2026-12-27T20:00:53.317Z",
+      "public": true
+    },
+    "lec06-relational-algebra.pptx": {
+      "name": "lec06-relational-algebra.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 550578,
+      "id": "616d6fb4812fc80789c1f6937d272900",
+      "key": "TU5IQUVOQzEBgiQ6/DVeccfAGw2x2ax2BgAAACBGFh4gnp3yMN748QQJd/+VxwHDgI1IWt8wfsDr7lPB7pwsFudjVKZce9XAaCd/83PugqSYen5HK66v2xo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 550578,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:01:03.716Z",
+      "updatedAt": "2026-12-27T20:01:03.716Z",
+      "public": true
+    },
+    "lec07-conceptual-design.pptx": {
+      "name": "lec07-conceptual-design.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 2018473,
+      "id": "f6b660617865a354d043d2213c0b4ddd",
+      "key": "TU5IQUVOQzEBg9JIEJwCHgoFpopmy1P0xgAAACB5+eqrCjmEY1l2+CrEJahFXBLJgZIdnocCbI8aUH2rXZ7A61cK5GGexWwIhGEjXanWAOpdkdVquY9lhjI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2018473,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:01:14.671Z",
+      "updatedAt": "2026-12-27T20:01:14.671Z",
+      "public": true
+    },
+    "lec08-design-theory.pptx": {
+      "name": "lec08-design-theory.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 559240,
+      "id": "da5cd09236d1a8d5b6322433132a05b9",
+      "key": "TU5IQUVOQzEB8na2SVUBzOZi3dtLVPlxmgAAACDXncRUM3EBhzWGPFzIp+OVnPSUeRT3L1/aSj4+R8lpQRPhSWsllf54/5e9jhs3GKFn29ni/yH1CelF08U=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 559240,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:01:24.888Z",
+      "updatedAt": "2026-12-27T20:01:24.888Z",
+      "public": true
+    },
+    "lec09-no-sql.pptx": {
+      "name": "lec09-no-sql.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 988135,
+      "id": "e8941963e0ee71242c2157c2db08a9b0",
+      "key": "TU5IQUVOQzEBKZxaRWD3lm0R3E4DUXi/MgAAACBsbrf6/RntyPwvMa/tWPLjwP8M5YXrKyKynRB43OWPMNY0Jj6mmvG4zWKMG2HL1ZHeySdMsNd6YGmI6ao=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 988135,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:01:35.142Z",
+      "updatedAt": "2026-12-27T20:01:35.142Z",
+      "public": true
+    },
+    "Relation Algebra Exercise (1).docx": {
+      "name": "Relation Algebra Exercise (1).docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 144922,
+      "id": "706e02bcc375658756548b910c4294ca",
+      "key": "TU5IQUVOQzEB7Q8bm2j+dZBUJWm0YHxe+QAAACDdtMQ0Z0hxceh2BJGZe0f0fztpJKZ1JxWbpLUxAefOVMbGTk+duf6zphjVegp3HnQRay7TGRDFa2FA9bA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 144922,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:01:44.317Z",
+      "updatedAt": "2026-12-27T20:01:44.317Z",
+      "public": true
+    },
+    "Relation Algebra Exercise.docx": {
+      "name": "Relation Algebra Exercise.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 144922,
+      "id": "5ed104bc209129922b3c741261a213ff",
+      "key": "TU5IQUVOQzEBwWR2+yNgLteRJ5WjLHjQNgAAACDoN0wHktC0Fs2wJWxMTTlfMG9IZWy6Hm2fPJjbNg2MpPq/WPNFK+oQ1BE85LEe3EiK5a5CiEmLoGVg1o8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 144922,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:01:54.689Z",
+      "updatedAt": "2026-12-27T20:01:54.689Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-27T20:02:04.033Z"
+}

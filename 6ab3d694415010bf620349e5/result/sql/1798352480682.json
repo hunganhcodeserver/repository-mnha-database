@@ -1,0 +1,64 @@
+{
+  "timestamp": 1798352480682,
+  "lang": "sql",
+  "file": "02_right-join.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "SELECT *\nFROM salesperson s\nRIGHT JOIN orders o \nON s.sales_id = o.sales_id \nAND o.region = 'North';",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "sales_id | name | order_id | sales_id | region\n1 | Alice | 101 | 1 | North\n2 | Bob | 103 | 2 | North\nNULL | NULL | 102 | 1 | South\nNULL | NULL | 104 | 2 | East\nNULL | NULL | 105 | 3 | South\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-27T06:21:20.682Z",
+  "tables": [
+    {
+      "columns": [
+        "sales_id",
+        "name",
+        "order_id",
+        "sales_id",
+        "region"
+      ],
+      "values": [
+        [
+          1,
+          "Alice",
+          101,
+          1,
+          "North"
+        ],
+        [
+          2,
+          "Bob",
+          103,
+          2,
+          "North"
+        ],
+        [
+          null,
+          null,
+          102,
+          1,
+          "South"
+        ],
+        [
+          null,
+          null,
+          104,
+          2,
+          "East"
+        ],
+        [
+          null,
+          null,
+          105,
+          3,
+          "South"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 7.7
+}

@@ -1,0 +1,28 @@
+{
+  "timestamp": 1797932489463,
+  "lang": "sql",
+  "file": "trung_lap_email_v2.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select Email\nfrom person\ngroup by email\nhaving count(*) >= 2",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "email\na@b.com\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-22T09:41:29.463Z",
+  "tables": [
+    {
+      "columns": [
+        "email"
+      ],
+      "values": [
+        [
+          "a@b.com"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 11.6
+}

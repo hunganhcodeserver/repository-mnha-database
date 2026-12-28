@@ -1,0 +1,24 @@
+{
+  "files": {
+    "2026.12.18_1112-06.pdf": {
+      "name": "2026.12.18_1112-06.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 225876,
+      "id": "ec575b7641047cf2f09784b70d76d4ea",
+      "key": "TU5IQUVOQzEBWboJT/sFaAxHc5uMKuf7uQAAACBVDdgItejt/MF/+ExcarwaNy2i8O0Tir/pgioR7b5S4rBnLbCx0g+v2C0/tnshVOkfGeP0/515jKi06YM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 225876,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-18T07:00:23.175Z",
+      "updatedAt": "2026-12-18T07:00:23.175Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-18T08:04:01.831Z"
+}

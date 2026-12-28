@@ -1,0 +1,334 @@
+{
+  "timestamp": 1798191792179,
+  "lang": "sql",
+  "file": "QLSinhVien.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/NguyenKimSao",
+  "source": "-- =============================================\n-- CSDL QUAN LY SINH VIEN\n-- =============================================\n\ncreate database if not exists QlSinhVien\ncharacter set utf8mb4\ncollate utf8mb4_unicode_ci;\n\nuse QlSinhVien;\n\n-- =============================================\n-- 1. TAO BANG DMKHOA\n-- =============================================\n\ncreate table DMKhoa (\n    MaKhoa char(2) primary key,\n    TenKhoa varchar(30) not null\n);\n\n-- =============================================\n-- 2. TAO BANG DMMONHOC\n-- =============================================\n\ncreate table DMMonHoc (\n    MaMH char(2) primary key,\n    TenMH varchar(25) not null,\n    SoTiet tinyint unsigned,\n    GhiChu varchar(50)\n);\n\n-- =============================================\n-- 3. TAO BANG DSSINHVIEN\n-- =============================================\n\ncreate table DSSinhVien (\n    MaSV char(3) primary key,\n    HoSV varchar(15) not null,\n    TenSV varchar(7) not null,\n    Phai varchar(7),\n    NgaySinh datetime not null,\n    NoiSinh varchar(20),\n    MaKhoa char(2),\n    HocBong float,\n\n    constraint DMKhoa_MaKhoa_fk\n    foreign key (MaKhoa)\n    references DMKhoa(MaKhoa)\n);\n\n-- =============================================\n-- 4. TAO BANG KETQUA\n-- =============================================\n\ncreate table KetQua (\n    MaSV char(3) not null,\n    MaMH char(2) not null,\n    LanThi tinyint unsigned not null,\n    Diem decimal(4,2),\n\n    constraint KetQua_MaSV_MaMH_LanThi_pk\n    primary key (MaSV, MaMH, LanThi),\n\n    constraint DMMH_MaMH_fk\n    foreign key (MaMH)\n    references DMMonHoc(MaMH),\n\n    constraint KetQua_MaSV_fk\n    foreign key (MaSV)\n    references DSSinhVien(MaSV)\n);\n\n-- =============================================\n-- 5. THEM DU LIEU DMKHOA\n-- =============================================\n\ninsert into DMKhoa (MaKhoa, TenKhoa) values\n('AV', 'Anh Văn'),\n('TH', 'Tin Học'),\n('TR', 'Triết'),\n('VL', 'Vật Lý');\n\n-- =============================================\n-- 6. THEM DU LIEU DMMONHOC\n-- =============================================\n\ninsert into DMMonHoc (MaMH, TenMH, SoTiet, GhiChu) values\n('01', 'Cơ Sở Dữ Liệu', 45, null),\n('02', 'Trí Tuệ Nhân Tạo', 45, null),\n('03', 'Truyền Tin', 45, null),\n('04', 'Đồ Họa', 60, null),\n('05', 'Văn Phạm', 60, null);\n\n-- =============================================\n-- 7. THEM DU LIEU DSSINHVIEN\n-- =============================================\n\ninsert into DSSinhVien\n(MaSV, HoSV, TenSV, Phai, NgaySinh, NoiSinh, MaKhoa, HocBong)\nvalues\n('A01', 'Nguyễn Thị', 'Hải', 'Nữ', '2006-02-23', 'Hà Nội', 'TH', 130000),\n('A02', 'Trần Văn', 'Chính', 'Nam', '2005-12-24', 'Bình Định', 'VL', 150000),\n('A03', 'Lê Thu Bạch', 'Yến', 'Nữ', '2006-02-21', 'TP Hồ Chí Minh', 'TH', 200000),\n('A04', 'Trần Anh', 'Tuấn', 'Nam', '2007-12-20', 'Hà Nội', 'AV', 80000),\n('A05', 'Hoàng Khánh', 'Ngọc', 'Nữ', '2005-11-10', 'Hà Nội', 'TH', 300000),\n('B01', 'Trần Thanh', 'Mai', 'Nữ', '2008-08-12', 'Hải Phòng', 'TR', 0),\n('B02', 'Trần Thị Thu', 'Thủy', 'Nữ', '2008-01-02', 'TP Hồ Chí Minh', 'AV', 0),\n('B03', 'Trần Thị', 'Hiền', 'Nữ', '2001-01-01', 'Hà Nội', 'AV', null),\n('B04', 'Lê Văn', 'Hùng', 'Nam', '2005-02-01', 'Hà Nội', 'AV', null),\n('B05', 'Lê Quang', 'Hưng', 'Nam', '2002-01-01', 'TP Hồ Chí Minh', 'VL', null),\n('B06', 'Nguyễn Mai', 'Hương', 'Nữ', '2007-01-01', 'Hưng Yên', 'TH', null),\n('B07', 'Hoàng Thanh', 'Hằng', 'Nữ', '2004-02-02', 'Thái Nguyên', 'TH', null);\n\n-- =============================================\n-- 8. THEM DU LIEU KETQUA\n-- =============================================\n\ninsert into KetQua (MaSV, MaMH, LanThi, Diem) values\n('A01', '01', 1, 3.00),\n('A01', '01', 2, 6.00),\n('A01', '02', 2, 6.00),\n('A01', '03', 1, 5.00),\n\n('A02', '01', 1, 4.50),\n('A02', '01', 2, 7.00),\n('A02', '03', 1, 10.00),\n('A02', '05', 1, 9.00),\n\n('A03', '01', 1, 2.00),\n('A03', '01', 2, 5.00),\n('A03', '03', 1, 2.50),\n('A03', '03', 2, 4.00),\n\n('A04', '05', 2, 10.00),\n\n('B01', '01', 1, 7.00),\n('B01', '03', 1, 2.50),\n('B01', '03', 2, 5.00),\n\n('B02', '02', 1, 6.00),\n('B02', '04', 1, 10.00);\n\n-- =============================================\n-- 9. KIEM TRA DU LIEU\n-- =============================================\n\nselect * from DMKhoa;\nselect * from DMMonHoc;\nselect * from DSSinhVien;\nselect * from KetQua;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "MaKhoa | TenKhoa\nAV | Anh Văn\nTH | Tin Học\nTR | Triết\nVL | Vật Lý\nMaMH | TenMH | SoTiet | GhiChu\n01 | Cơ Sở Dữ Liệu | 45 | NULL\n02 | Trí Tuệ Nhân Tạo | 45 | NULL\n03 | Truyền Tin | 45 | NULL\n04 | Đồ Họa | 60 | NULL\n05 | Văn Phạm | 60 | NULL\nMaSV | HoSV | TenSV | Phai | NgaySinh | NoiSinh | MaKhoa | HocBong\nA01 | Nguyễn Thị | Hải | Nữ | 2006-02-23 | Hà Nội | TH | 130000\nA02 | Trần Văn | Chính | Nam | 2005-12-24 | Bình Định | VL | 150000\nA03 | Lê Thu Bạch | Yến | Nữ | 2006-02-21 | TP Hồ Chí Minh | TH | 200000\nA04 | Trần Anh | Tuấn | Nam | 2007-12-20 | Hà Nội | AV | 80000\nA05 | Hoàng Khánh | Ngọc | Nữ | 2005-11-10 | Hà Nội | TH | 300000\nB01 | Trần Thanh | Mai | Nữ | 2008-08-12 | Hải Phòng | TR | 0\nB02 | Trần Thị Thu | Thủy | Nữ | 2008-01-02 | TP Hồ Chí Minh | AV | 0\nB03 | Trần Thị | Hiền | Nữ | 2001-01-01 | Hà Nội | AV | NULL\nB04 | Lê Văn | Hùng | Nam | 2005-02-01 | Hà Nội | AV | NULL\nB05 | Lê Quang | Hưng | Nam | 2002-01-01 | TP Hồ Chí Minh | VL | NULL\nB06 | Nguyễn Mai | Hương | Nữ | 2007-01-01 | Hưng Yên | TH | NULL\nB07 | Hoàng Thanh | Hằng | Nữ | 2004-02-02 | Thái Nguyên | TH | NULL\nMaSV | MaMH | LanThi | Diem\nA01 | 01 | 1 | 3\nA01 | 01 | 2 | 6\nA01 | 02 | 2 | 6\nA01 | 03 | 1 | 5\nA02 | 01 | 1 | 4.5\nA02 | 01 | 2 | 7\nA02 | 03 | 1 | 10\nA02 | 05 | 1 | 9\nA03 | 01 | 1 | 2\nA03 | 01 | 2 | 5\nA03 | 03 | 1 | 2.5\nA03 | 03 | 2 | 4\nA04 | 05 | 2 | 10\nB01 | 01 | 1 | 7\nB01 | 03 | 1 | 2.5\nB01 | 03 | 2 | 5\nB02 | 02 | 1 | 6\nB02 | 04 | 1 | 10\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-25T09:43:12.179Z",
+  "tables": [
+    {
+      "columns": [
+        "MaKhoa",
+        "TenKhoa"
+      ],
+      "values": [
+        [
+          "AV",
+          "Anh Văn"
+        ],
+        [
+          "TH",
+          "Tin Học"
+        ],
+        [
+          "TR",
+          "Triết"
+        ],
+        [
+          "VL",
+          "Vật Lý"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "MaMH",
+        "TenMH",
+        "SoTiet",
+        "GhiChu"
+      ],
+      "values": [
+        [
+          "01",
+          "Cơ Sở Dữ Liệu",
+          45,
+          null
+        ],
+        [
+          "02",
+          "Trí Tuệ Nhân Tạo",
+          45,
+          null
+        ],
+        [
+          "03",
+          "Truyền Tin",
+          45,
+          null
+        ],
+        [
+          "04",
+          "Đồ Họa",
+          60,
+          null
+        ],
+        [
+          "05",
+          "Văn Phạm",
+          60,
+          null
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "MaSV",
+        "HoSV",
+        "TenSV",
+        "Phai",
+        "NgaySinh",
+        "NoiSinh",
+        "MaKhoa",
+        "HocBong"
+      ],
+      "values": [
+        [
+          "A01",
+          "Nguyễn Thị",
+          "Hải",
+          "Nữ",
+          "2006-02-23",
+          "Hà Nội",
+          "TH",
+          130000
+        ],
+        [
+          "A02",
+          "Trần Văn",
+          "Chính",
+          "Nam",
+          "2005-12-24",
+          "Bình Định",
+          "VL",
+          150000
+        ],
+        [
+          "A03",
+          "Lê Thu Bạch",
+          "Yến",
+          "Nữ",
+          "2006-02-21",
+          "TP Hồ Chí Minh",
+          "TH",
+          200000
+        ],
+        [
+          "A04",
+          "Trần Anh",
+          "Tuấn",
+          "Nam",
+          "2007-12-20",
+          "Hà Nội",
+          "AV",
+          80000
+        ],
+        [
+          "A05",
+          "Hoàng Khánh",
+          "Ngọc",
+          "Nữ",
+          "2005-11-10",
+          "Hà Nội",
+          "TH",
+          300000
+        ],
+        [
+          "B01",
+          "Trần Thanh",
+          "Mai",
+          "Nữ",
+          "2008-08-12",
+          "Hải Phòng",
+          "TR",
+          0
+        ],
+        [
+          "B02",
+          "Trần Thị Thu",
+          "Thủy",
+          "Nữ",
+          "2008-01-02",
+          "TP Hồ Chí Minh",
+          "AV",
+          0
+        ],
+        [
+          "B03",
+          "Trần Thị",
+          "Hiền",
+          "Nữ",
+          "2001-01-01",
+          "Hà Nội",
+          "AV",
+          null
+        ],
+        [
+          "B04",
+          "Lê Văn",
+          "Hùng",
+          "Nam",
+          "2005-02-01",
+          "Hà Nội",
+          "AV",
+          null
+        ],
+        [
+          "B05",
+          "Lê Quang",
+          "Hưng",
+          "Nam",
+          "2002-01-01",
+          "TP Hồ Chí Minh",
+          "VL",
+          null
+        ],
+        [
+          "B06",
+          "Nguyễn Mai",
+          "Hương",
+          "Nữ",
+          "2007-01-01",
+          "Hưng Yên",
+          "TH",
+          null
+        ],
+        [
+          "B07",
+          "Hoàng Thanh",
+          "Hằng",
+          "Nữ",
+          "2004-02-02",
+          "Thái Nguyên",
+          "TH",
+          null
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "MaSV",
+        "MaMH",
+        "LanThi",
+        "Diem"
+      ],
+      "values": [
+        [
+          "A01",
+          "01",
+          1,
+          3
+        ],
+        [
+          "A01",
+          "01",
+          2,
+          6
+        ],
+        [
+          "A01",
+          "02",
+          2,
+          6
+        ],
+        [
+          "A01",
+          "03",
+          1,
+          5
+        ],
+        [
+          "A02",
+          "01",
+          1,
+          4.5
+        ],
+        [
+          "A02",
+          "01",
+          2,
+          7
+        ],
+        [
+          "A02",
+          "03",
+          1,
+          10
+        ],
+        [
+          "A02",
+          "05",
+          1,
+          9
+        ],
+        [
+          "A03",
+          "01",
+          1,
+          2
+        ],
+        [
+          "A03",
+          "01",
+          2,
+          5
+        ],
+        [
+          "A03",
+          "03",
+          1,
+          2.5
+        ],
+        [
+          "A03",
+          "03",
+          2,
+          4
+        ],
+        [
+          "A04",
+          "05",
+          2,
+          10
+        ],
+        [
+          "B01",
+          "01",
+          1,
+          7
+        ],
+        [
+          "B01",
+          "03",
+          1,
+          2.5
+        ],
+        [
+          "B01",
+          "03",
+          2,
+          5
+        ],
+        [
+          "B02",
+          "02",
+          1,
+          6
+        ],
+        [
+          "B02",
+          "04",
+          1,
+          10
+        ]
+      ]
+    }
+  ],
+  "durationMs": 34.8
+}

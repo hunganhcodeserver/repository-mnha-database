@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798014966595,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "Nganh <- c('KT','CNTT','KT','CNTT','KH','KT','CNTT','KH','KH','CNTT','KT','KH','CNTT','KT','CNTT')",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> Nganh <- c('KT','CNTT','KT','CNTT','KH','KT','CNTT','KH','KH','CNTT','KT','KH','CNTT','KT','CNTT')\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:36:06.595Z",
+  "images": [],
+  "durationMs": 19.82,
+  "runMs": 19.82
+}

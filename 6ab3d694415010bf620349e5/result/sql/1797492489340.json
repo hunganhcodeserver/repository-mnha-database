@@ -1,0 +1,34 @@
+{
+  "timestamp": 1797492489340,
+  "lang": "sql",
+  "file": "00_db_invalid_tweets.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "-- 1. Tạo bảng Tweets\nCREATE TABLE Tweets (\n    tweet_id INT PRIMARY KEY,\n    content VARCHAR(255)\n);\n\n-- 2. Thêm dữ liệu\nINSERT INTO Tweets (tweet_id, content)\nVALUES\n(1, 'Let us Code'),\n(2, 'More than fifteen chars are here!');\n\n-- 3. Kiểm tra dữ liệu\nSELECT *\nFROM Tweets;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "tweet_id | content\n1 | Let us Code\n2 | More than fifteen chars are here!\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T07:28:09.340Z",
+  "tables": [
+    {
+      "columns": [
+        "tweet_id",
+        "content"
+      ],
+      "values": [
+        [
+          1,
+          "Let us Code"
+        ],
+        [
+          2,
+          "More than fifteen chars are here!"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 14.5
+}

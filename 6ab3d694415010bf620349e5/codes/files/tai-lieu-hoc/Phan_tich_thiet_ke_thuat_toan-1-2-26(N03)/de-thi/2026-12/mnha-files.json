@@ -1,0 +1,83 @@
+{
+  "files": {
+    "00_password.txt": {
+      "name": "00_password.txt",
+      "kind": "text",
+      "mime": "text/plain",
+      "size": 16,
+      "id": "9159fbfa6cb9a3e8880620a473b2ad6c",
+      "key": "TU5IQUVOQzEBgf4kAjzYtR2pDd6d89YfjwAAACBISz3Qo2DXZ4ir62q+ZcU8hyFpIOHf471eCc2hNLFdaGFOdDm8GGtOZ59yQTC7jPMF8majV+bYcx07+Bc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 16,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-25T09:22:51.957Z",
+      "updatedAt": "2026-12-25T09:22:51.957Z",
+      "public": true
+    },
+    "De_thi_cuoi_ky_PTTKTT_Ma_de_05.pdf": {
+      "name": "De_thi_cuoi_ky_PTTKTT_Ma_de_05.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 69756,
+      "id": "9539fc78d59f1189a0f00e5e9a6068d1",
+      "key": "TU5IQUVOQzEBOtEATJkXBAMCdUklhwAFPgAAACAutpeVLNGXEF9Kq/6l2DKz2uE4jlNe6Nv1l+F8LjzGVdoxPJKGcdbsqbaLqVo6b6/QT4kO+KyHBQxKVPk=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 69756,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-25T09:23:01.892Z",
+      "updatedAt": "2026-12-25T09:23:01.892Z",
+      "public": true
+    },
+    "De_thi_cuoi_ky_PTTKTT_Ma_de_01.pdf": {
+      "name": "De_thi_cuoi_ky_PTTKTT_Ma_de_01.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 69359,
+      "id": "02196a209e0797d9c0db08cfc03f6977",
+      "key": "TU5IQUVOQzEB7EaLTGocisXcIhn5RaPqQQAAACCf/tNEqlkGDkvLUqybdHotdc8qE6a88xP4CLT9aEqC+jGHn1KZlPuIDlMnxPVW6Ux5CMkHy6QA/etWNw0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 69359,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-25T09:23:10.633Z",
+      "updatedAt": "2026-12-25T09:23:10.633Z",
+      "public": true
+    },
+    "De_thi_ket_thuc_hoc_phan_PTTKTT_De_so_2604.pdf": {
+      "name": "De_thi_ket_thuc_hoc_phan_PTTKTT_De_so_2604.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 110973,
+      "id": "352d5d3c8d77cf94096fae1f5bb33ac4",
+      "key": "TU5IQUVOQzEBk5iqagRX4Wg8Q9Yli1QULQAAACCtxM5ZgPeVam2w8GT7RsB23S5U1dbKIve/akuoDa6j7Fjn+aL60wc+CW64y/hB2bjDALDuvp3pSop7jG8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 110973,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-25T09:23:20.020Z",
+      "updatedAt": "2026-12-25T09:23:20.020Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "pass": {
+    "s": "16f150f580e11150ee005dfea15d1ffc",
+    "h": "a614583d204f58d822d966af766a9039e8143970090bcbe18284c30d7910ff5d",
+    "v": "7e4ed702724b"
+  },
+  "updatedAt": "2026-12-25T09:23:28.016Z"
+}

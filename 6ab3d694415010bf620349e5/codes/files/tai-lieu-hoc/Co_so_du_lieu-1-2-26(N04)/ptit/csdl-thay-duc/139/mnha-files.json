@@ -1,0 +1,78 @@
+{
+  "files": {
+    "Laptop.csv": {
+      "name": "Laptop.csv",
+      "kind": "text",
+      "mime": "text/csv",
+      "size": 281,
+      "id": "ed93f11ddadd80a2e9f34e1b7185fa8a",
+      "key": "TU5IQUVOQzEBNXfvavCMa/Aopdjg0dJ6OwAAACBUtVoR2x789YbEYadNCRRKo165uMiEm9+DHeflRgzqvl2Y7p+Xj3ybCH9e+8vDKDkNnfqIcFrTtIM8TaQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 281,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:07:43.023Z",
+      "updatedAt": "2026-12-27T20:07:43.023Z",
+      "public": true
+    },
+    "PC.csv": {
+      "name": "PC.csv",
+      "kind": "text",
+      "mime": "text/csv",
+      "size": 299,
+      "id": "c263438e7cb74edaaf337c92e332cc17",
+      "key": "TU5IQUVOQzEBNbAfdRe6Co0net4gO3xjFgAAACAKoYqrGOOKrDlMlEkMIz6n9rICsjMWn0PNqZZ2+yE1qno6/luw1ebDyHXXqYHBNi51vWM9MDfJnI5Duuo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 299,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:07:52.221Z",
+      "updatedAt": "2026-12-27T20:07:52.221Z",
+      "public": true
+    },
+    "Printer.csv": {
+      "name": "Printer.csv",
+      "kind": "text",
+      "mime": "text/csv",
+      "size": 145,
+      "id": "480885eb8d937089653de5220bc12705",
+      "key": "TU5IQUVOQzEBcDG0Os8ykRfGaDbzLEEiugAAACBPUS6F03pCn7aBd53/E+PDLSVsaQIghLHcvRvWWxLefCRAyHkZlezyIbHF1DNsr8Kzf6biJbdgrEa5EO4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 145,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:08:01.439Z",
+      "updatedAt": "2026-12-27T20:08:01.439Z",
+      "public": true
+    },
+    "Product.csv": {
+      "name": "Product.csv",
+      "kind": "text",
+      "mime": "text/csv",
+      "size": 405,
+      "id": "be5d5016f605212a0080cef6e0d627a9",
+      "key": "TU5IQUVOQzEBvDpGmo5JETirN7CxCdLZDwAAACA7OIUB2u3HnbtpUgtK7lpCOU6B8b6XrM6cdZevyIZs0VbVatmnU0lv1GigH9uVGU1k4FFHWz89PtH3x5A=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 405,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:08:10.609Z",
+      "updatedAt": "2026-12-27T20:08:10.609Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-27T20:08:25.840Z"
+}

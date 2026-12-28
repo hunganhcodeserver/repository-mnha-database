@@ -1,0 +1,52 @@
+{
+  "timestamp": 1797689414959,
+  "lang": "sql",
+  "file": "lythuyet05.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09/ly-thuyet",
+  "source": "SELECT country, city, count(*) FROM northwind.employee\nGROUP BY country, city\n\n\n-- SELECT firstName, city, count(*) FROM northwind.employee\n-- GROUP BY city",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "country | city | count ( * )\nUSA | Seattle | 2\nUSA | Tacoma | 1\nUSA | Kirkland | 1\nUSA | Redmond | 1\nUK | London | 4\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-19T14:10:14.959Z",
+  "tables": [
+    {
+      "columns": [
+        "country",
+        "city",
+        "count ( * )"
+      ],
+      "values": [
+        [
+          "USA",
+          "Seattle",
+          2
+        ],
+        [
+          "USA",
+          "Tacoma",
+          1
+        ],
+        [
+          "USA",
+          "Kirkland",
+          1
+        ],
+        [
+          "USA",
+          "Redmond",
+          1
+        ],
+        [
+          "UK",
+          "London",
+          4
+        ]
+      ]
+    }
+  ],
+  "durationMs": 0.8
+}

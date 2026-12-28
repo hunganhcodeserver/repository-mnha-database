@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797746226144,
+  "lang": "java",
+  "file": "test1.java",
+  "dir": "test",
+  "source": "// package meow;\n\n\n// Java → JavaScript: class, constructor, field, method, main\nclass Student {\n    private String name;\n    public Student(String name) { this.name = name; }\n    public String getName() { return this.name; }\n}\npublic class test1 {\n    public static void main(String[] args) {\n        Student s = new Student(\"Mai\");\n        System.out.println(\"Hello \" + s.getName());\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "Hello Mai\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-20T05:57:06.144Z",
+  "durationMs": 46
+}

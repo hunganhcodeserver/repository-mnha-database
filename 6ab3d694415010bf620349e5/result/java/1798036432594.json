@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798036432594,
+  "lang": "java",
+  "file": "bai_2_tham_so.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-04",
+  "source": "import java.util.Scanner;\n\npublic class bai_2_tham_so {\n\n    public static void display(long x, long y, long z) {\n        //code here\n        System.out.println(y + \" \" + x + \" \" + z);\n        System.out.println(x + y + z);\n        System.out.println(\"KET THUC!\");\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        long a = sc.nextLong(), b = sc.nextLong(), c = sc.nextLong();\n        display(a, b, c);\n    }\n}",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "351 407 545\n407 351 545\n1303\nKET THUC!\n",
+  "inputs": [
+    "351 407 545"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T14:33:52.594Z",
+  "durationMs": 202.8
+}

@@ -1,0 +1,62 @@
+{
+  "timestamp": 1797825851642,
+  "lang": "sql",
+  "file": "00_db_596._CLASSES_MORE_THAN_5_STUDENTS.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "CREATE TABLE Courses (\n    student VARCHAR(50) NOT NULL,\n    class VARCHAR(100) NOT NULL,\n    PRIMARY KEY (student, class)\n);\n\nINSERT INTO Courses (student, class)\nVALUES\n('A', 'Math'),\n('B', 'English'),\n('C', 'Math'),\n('D', 'Biology'),\n('E', 'Math'),\n('F', 'Computer'),\n('G', 'Math'),\n('H', 'Math'),\n('I', 'Math');\n\n-- Kiểm tra dữ liệu\nSELECT * FROM Courses;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "student | class\nA | Math\nB | English\nC | Math\nD | Biology\nE | Math\nF | Computer\nG | Math\nH | Math\nI | Math\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-21T04:04:11.642Z",
+  "tables": [
+    {
+      "columns": [
+        "student",
+        "class"
+      ],
+      "values": [
+        [
+          "A",
+          "Math"
+        ],
+        [
+          "B",
+          "English"
+        ],
+        [
+          "C",
+          "Math"
+        ],
+        [
+          "D",
+          "Biology"
+        ],
+        [
+          "E",
+          "Math"
+        ],
+        [
+          "F",
+          "Computer"
+        ],
+        [
+          "G",
+          "Math"
+        ],
+        [
+          "H",
+          "Math"
+        ],
+        [
+          "I",
+          "Math"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 24.2
+}

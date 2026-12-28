@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798352679606,
+  "lang": "sql",
+  "file": "02_right-join.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "-- FULL OUTER JOIN\nSELECT *\nFROM salesperson s\nLEFT JOIN orders o \nON s.sales_id = o.sales_id \nAND o.region = 'North'\nONION\nSELECT *\nFROM salesperson s\nRIGHT JOIN orders o \nON s.sales_id = o.sales_id \nAND o.region = 'North';\n\n\n\nSELECT *\nFROM salesperson s\nLEFT JOIN orders o \nON s.sales_id = o.sales_id \nAND o.region = 'North';\n\n\n\nSELECT *\nFROM salesperson s\nRIGHT JOIN orders o \nON s.sales_id = o.sales_id \nAND o.region = 'North';\n\n\nselect employees.name, employees.salary, departments.department_name\nfrom employees\nright join departments\non employees.department_id = department_id;",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1064 (42000) at line 2: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'ONION\nSELECT *\nFROM salesperson s\nRIGHT JOIN orders o \nON s.sales_id = o.sales_i' at line 6\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1064 (42000) at line 2: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'ONION\nSELECT *\nFROM salesperson s\nRIGHT JOIN orders o \nON s.sales_id = o.sales_i' at line 6",
+  "files": {},
+  "finishedAt": "2026-12-27T06:24:39.606Z",
+  "durationMs": 4.2
+}

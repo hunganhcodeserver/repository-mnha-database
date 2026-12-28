@@ -1,0 +1,238 @@
+{
+  "timestamp": 1797440813627,
+  "lang": "sql",
+  "file": "northwind_v2_bai_13.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-08",
+  "source": "select custId, companyName, contactName, city\nfrom Customer\nwhere country IN ('Germany', 'USA', 'France')",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | companyName | contactName | city\n1 | Customer NRZBB | Allen, Michael | Berlin\n6 | Customer XHXJV | Poland, Carole | Mannheim\n7 | Customer QXVLA | Bansal, Dushyant | Strasbourg\n9 | Customer RTXGC | Raghav, Amritansh | Marseille\n17 | Customer FEVNN | Jones, TiAnna | Aachen\n18 | Customer BSVAR | Rizaldy, Arif | Nantes\n23 | Customer WVFAF | Khanna, Karan | Lille\n25 | Customer AZJED | Carlson, Jason | München\n26 | Customer USDBG | Koch, Paul | Nantes\n32 | Customer YSIQX | Krishnan, Venky | Eugene\n36 | Customer LVJSO | Smith, Denise | Elgin\n39 | Customer GLLAG | Song, Lolan | Brandenburg\n40 | Customer EFFTC | De Oliveira, Jose | Versailles\n41 | Customer XIIWM | Litton, Tim | Toulouse\n43 | Customer UISOJ | Deshpande, Anu | Walla Walla\n44 | Customer OXFRU | Louverdis, George | Frankfurt a.M.\n45 | Customer QXPPT | Sunkammurali,  Krishna | San Francisco\n48 | Customer DVFMB | Szymczak, Radosław | Portland\n52 | Customer PZNLA | Dupont-Roc, Patrice | Leipzig\n55 | Customer KZQZT | Egelund-Muller, Anja | Anchorage\n56 | Customer QNIVZ | Marinova, Nadejda | Köln\n57 | Customer WVAXS | Tollevsen, Bjørn | Paris\n63 | Customer IRRVL | Veronesi, Giorgio | Cunewalde\n65 | Customer NYUHS | Moore, Michael | Albuquerque\n71 | Customer LCOUJ | Navarro, Tomás | Boise\n74 | Customer YSHXL | O’Brien, Dave | Paris\n75 | Customer XOJYP | Wojciechowska, Agnieszka | Lander\n77 | Customer LCYBZ | Osorio, Cristian | Portland\n78 | Customer NLTYP | Young, Robin | Butte\n79 | Customer FAPSM | Wickham, Jim | Münster\n82 | Customer EYHKM | Veninga, Tjeerd | Kirkland\n84 | Customer NRCSK | Tuntisangaroon, Sittichai | Lyon\n85 | Customer ENQZT | McLin, Nkenge | Reims\n86 | Customer SNXOJ | Syamala, Manoj | Stuttgart\n89 | Customer YBQTI | Smith Jr., Ronaldo | Seattle\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T17:06:53.627Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "companyName",
+        "contactName",
+        "city"
+      ],
+      "values": [
+        [
+          1,
+          "Customer NRZBB",
+          "Allen, Michael",
+          "Berlin"
+        ],
+        [
+          6,
+          "Customer XHXJV",
+          "Poland, Carole",
+          "Mannheim"
+        ],
+        [
+          7,
+          "Customer QXVLA",
+          "Bansal, Dushyant",
+          "Strasbourg"
+        ],
+        [
+          9,
+          "Customer RTXGC",
+          "Raghav, Amritansh",
+          "Marseille"
+        ],
+        [
+          17,
+          "Customer FEVNN",
+          "Jones, TiAnna",
+          "Aachen"
+        ],
+        [
+          18,
+          "Customer BSVAR",
+          "Rizaldy, Arif",
+          "Nantes"
+        ],
+        [
+          23,
+          "Customer WVFAF",
+          "Khanna, Karan",
+          "Lille"
+        ],
+        [
+          25,
+          "Customer AZJED",
+          "Carlson, Jason",
+          "München"
+        ],
+        [
+          26,
+          "Customer USDBG",
+          "Koch, Paul",
+          "Nantes"
+        ],
+        [
+          32,
+          "Customer YSIQX",
+          "Krishnan, Venky",
+          "Eugene"
+        ],
+        [
+          36,
+          "Customer LVJSO",
+          "Smith, Denise",
+          "Elgin"
+        ],
+        [
+          39,
+          "Customer GLLAG",
+          "Song, Lolan",
+          "Brandenburg"
+        ],
+        [
+          40,
+          "Customer EFFTC",
+          "De Oliveira, Jose",
+          "Versailles"
+        ],
+        [
+          41,
+          "Customer XIIWM",
+          "Litton, Tim",
+          "Toulouse"
+        ],
+        [
+          43,
+          "Customer UISOJ",
+          "Deshpande, Anu",
+          "Walla Walla"
+        ],
+        [
+          44,
+          "Customer OXFRU",
+          "Louverdis, George",
+          "Frankfurt a.M."
+        ],
+        [
+          45,
+          "Customer QXPPT",
+          "Sunkammurali,  Krishna",
+          "San Francisco"
+        ],
+        [
+          48,
+          "Customer DVFMB",
+          "Szymczak, Radosław",
+          "Portland"
+        ],
+        [
+          52,
+          "Customer PZNLA",
+          "Dupont-Roc, Patrice",
+          "Leipzig"
+        ],
+        [
+          55,
+          "Customer KZQZT",
+          "Egelund-Muller, Anja",
+          "Anchorage"
+        ],
+        [
+          56,
+          "Customer QNIVZ",
+          "Marinova, Nadejda",
+          "Köln"
+        ],
+        [
+          57,
+          "Customer WVAXS",
+          "Tollevsen, Bjørn",
+          "Paris"
+        ],
+        [
+          63,
+          "Customer IRRVL",
+          "Veronesi, Giorgio",
+          "Cunewalde"
+        ],
+        [
+          65,
+          "Customer NYUHS",
+          "Moore, Michael",
+          "Albuquerque"
+        ],
+        [
+          71,
+          "Customer LCOUJ",
+          "Navarro, Tomás",
+          "Boise"
+        ],
+        [
+          74,
+          "Customer YSHXL",
+          "O’Brien, Dave",
+          "Paris"
+        ],
+        [
+          75,
+          "Customer XOJYP",
+          "Wojciechowska, Agnieszka",
+          "Lander"
+        ],
+        [
+          77,
+          "Customer LCYBZ",
+          "Osorio, Cristian",
+          "Portland"
+        ],
+        [
+          78,
+          "Customer NLTYP",
+          "Young, Robin",
+          "Butte"
+        ],
+        [
+          79,
+          "Customer FAPSM",
+          "Wickham, Jim",
+          "Münster"
+        ],
+        [
+          82,
+          "Customer EYHKM",
+          "Veninga, Tjeerd",
+          "Kirkland"
+        ],
+        [
+          84,
+          "Customer NRCSK",
+          "Tuntisangaroon, Sittichai",
+          "Lyon"
+        ],
+        [
+          85,
+          "Customer ENQZT",
+          "McLin, Nkenge",
+          "Reims"
+        ],
+        [
+          86,
+          "Customer SNXOJ",
+          "Syamala, Manoj",
+          "Stuttgart"
+        ],
+        [
+          89,
+          "Customer YBQTI",
+          "Smith Jr., Ronaldo",
+          "Seattle"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 6.5
+}

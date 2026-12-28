@@ -1,0 +1,46 @@
+{
+  "timestamp": 1797585549883,
+  "lang": "sql",
+  "file": "lythuyet03.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09/ly-thuyet",
+  "source": "select orderId, freight from salesorder\norder by freight desc\nlimit 5 offset 5",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "orderId | freight\n11017 | 754.26\n10816 | 719.78\n10479 | 708.95\n10983 | 657.54\n11032 | 606.19\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-18T09:19:09.883Z",
+  "tables": [
+    {
+      "columns": [
+        "orderId",
+        "freight"
+      ],
+      "values": [
+        [
+          11017,
+          754.26
+        ],
+        [
+          10816,
+          719.78
+        ],
+        [
+          10479,
+          708.95
+        ],
+        [
+          10983,
+          657.54
+        ],
+        [
+          11032,
+          606.19
+        ]
+      ]
+    }
+  ],
+  "durationMs": 3.1
+}

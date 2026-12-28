@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797749951860,
+  "lang": "java",
+  "file": "Bai_9_kiem_tra_nam_nhuan.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-02",
+  "source": "import java.util.Scanner;\n\npublic class Bai_9_kiem_tra_nam_nhuan {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        if((n % 400 == 0) || ((n % 4 == 0) && (n % 100 != 0))){\n            System.out.println(\"YES\");\n        }\n        else{\n            System.out.println(\"NO\");\n        }\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "YES\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-20T06:59:11.860Z",
+  "durationMs": 7803.7
+}

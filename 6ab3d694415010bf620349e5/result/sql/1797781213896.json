@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797781213896,
+  "lang": "sql",
+  "file": "test_bai_3_don_hang_giao_nhanh.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select orderId, shippedDate, requiredDate, DATEDIFF(requiredDate, shippedDate) as diff\nfrom SalesOrder\nwhere DATEDIFF(requiredDate, shippedDate) as diff >= 30",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'as diff >= 30' at line 3\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'as diff >= 30' at line 3",
+  "files": {},
+  "finishedAt": "2026-12-20T15:40:13.896Z",
+  "durationMs": 2.1
+}

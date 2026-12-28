@@ -1,0 +1,76 @@
+{
+  "timestamp": 1797423318847,
+  "lang": "sql",
+  "file": "northwind_bai_31_thong_ke_quy_1.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "select OrderID, CustID, OrderDate, EmployeeID as SalesRepID\nfrom SalesOrder\nwhere (EmployeeID = 5 OR EmployeeID = 7)\nAND OrderDate >= '2007-01-01' AND OrderDate <= '2007-03-31'",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "orderId | custId | orderDate | SalesRepID\n10406 | 62 | 2007-01-07 00:00:00 | 7\n10424 | 51 | 2007-01-23 00:00:00 | 7\n10428 | 66 | 2007-01-28 00:00:00 | 7\n10458 | 76 | 2007-02-26 00:00:00 | 7\n10463 | 76 | 2007-03-04 00:00:00 | 5\n10474 | 58 | 2007-03-13 00:00:00 | 5\n10477 | 60 | 2007-03-17 00:00:00 | 5\n10483 | 89 | 2007-03-24 00:00:00 | 7\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T12:15:18.847Z",
+  "tables": [
+    {
+      "columns": [
+        "orderId",
+        "custId",
+        "orderDate",
+        "SalesRepID"
+      ],
+      "values": [
+        [
+          10406,
+          62,
+          "2007-01-07 00:00:00",
+          7
+        ],
+        [
+          10424,
+          51,
+          "2007-01-23 00:00:00",
+          7
+        ],
+        [
+          10428,
+          66,
+          "2007-01-28 00:00:00",
+          7
+        ],
+        [
+          10458,
+          76,
+          "2007-02-26 00:00:00",
+          7
+        ],
+        [
+          10463,
+          76,
+          "2007-03-04 00:00:00",
+          5
+        ],
+        [
+          10474,
+          58,
+          "2007-03-13 00:00:00",
+          5
+        ],
+        [
+          10477,
+          60,
+          "2007-03-17 00:00:00",
+          5
+        ],
+        [
+          10483,
+          89,
+          "2007-03-24 00:00:00",
+          7
+        ]
+      ]
+    }
+  ],
+  "durationMs": 5.9
+}

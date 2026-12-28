@@ -1,0 +1,257 @@
+{
+  "timestamp": 1797741859239,
+  "lang": "sql",
+  "file": "test-group-concat.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09/ly-thuyet",
+  "source": "USE sqlzoo_route_stops;\n\nSELECT num, company,\n       GROUP_CONCAT(name ORDER BY pos SEPARATOR ' -> ') AS stops\nFROM route AS r\nJOIN stops AS s ON r.stop = s.id\nGROUP BY num, company;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "num | company | stops\n10 | LRT | Princes Street -> York Place -> Nicholson -> Newington -> Cameron Toll -> Little France\n11 | LRT | Cameron Toll -> Newington -> Nicholson -> York Place -> Princes Street -> Tollcross -> Bruntsfield -> Holy Corner\n12 | LRT | Craiglockhart -> Colinton -> Chesser -> Princes Street\n13 | LRT | Leith -> York Place -> Newington -> Kings Buildings\n14 | LRT | Princes Street -> York Place -> Restalrig -> Gilmerton -> Southhouse\n15 | LRT | Southhouse -> Gilmerton -> Restalrig -> York Place -> Princes Street -> Bruntsfield -> Craiglockhart\n16 | LRT | Baberton -> Clovenstone -> Westerhailes -> Chesser -> Princes Street -> York Place -> London Road -> Portobello\n17 | LRT | Portobello -> London Road -> York Place -> Princes Street -> Chesser -> Longstone -> Riccarton\n19 | LRT | Boswall -> Granton -> York Place -> Princes Street -> Bruntsfield -> Kings Buildings -> Bingham\n1A | LRT | Corstorphine -> The Gyle -> Princes Street -> York Place -> Restalrig -> Bingham\n2 | LRT | Ingliston -> Turnhouse -> The Gyle -> Corstorphine -> Davidsons Mains -> Silverknowes\n21 | LRT | Corstorphine -> The Gyle -> Princes Street -> York Place -> Restalrig -> Bingham\n22 | LRT | Craiglockhart -> Bruntsfield -> Lothian Road -> Princes Street -> York Place -> London Road -> Portobello\n23 | LRT | Riccarton -> The Gyle -> Corstorphine -> Cammo\n24 | LRT | Northfield -> Morningside -> Holy Corner -> Bruntsfield -> Tollcross -> Princes Street -> York Place -> Restalrig -> Duddingston\n25 | LRT | Cammo -> Corstorphine -> The Gyle -> Princes Street -> York Place -> Restalrig -> Mountcastle -> The Jewel\n26 | LRT | The Jewel -> London Road -> York Place -> Princes Street -> Bruntsfield -> Brixwold\n27 | LRT | Silverknowes -> Drylaw -> Granton -> York Place -> Princes Street -> Bruntsfield -> Newington -> Cameron Toll\n28 | LRT | Cameron Toll -> Newington -> Nicholson -> York Place -> Princes Street -> Drylaw -> Silverknowes\n29 | LRT | Silverknowes -> Drylaw -> Princes Street -> York Place -> Nicholson -> Newington -> Kings Buildings\n2A | LRT | Silverknowes -> Davidsons Mains -> Corstorphine -> The Gyle -> Turnhouse -> Ingliston\n30 | LRT | Leith -> Newhaven -> Granton -> York Place -> Princes Street -> Tollcross -> Bruntsfield -> Morningside -> Burdiehouse\n31 | LRT | Burdiehouse -> Morningside -> Bruntsfield -> Tollcross -> Princes Street -> York Place -> Granton -> Newhaven -> Leith\n32 | LRT | Muirhouse -> Granton -> York Place -> Princes Street -> Tollcross -> Bruntsfield -> Newington -> Cameron Toll -> Danderhall\n33 | LRT | Southhouse -> Newington -> Kings Buildings -> Fairmilehead\n34 | LRT | Gracemount -> Kings Buildings -> Newington -> Nicholson -> York Place -> Princes Street -> Dalry -> Haymarket\n35 | LRT | Longstone -> Chesser -> Princes Street -> York Place -> Nicholson -> Newington -> Cameron Toll -> Little France\n36 | LRT | Little France -> Cameron Toll -> Newington -> Nicholson -> York Place -> Princes Street -> Chesser -> Longstone\n37 | LRT | Ratho Station -> The Gyle -> Princes Street -> York Place -> Nicholson -> Newington -> Kings Buildings\n38 | LRT | Drylaw -> Princes Street -> Lothian Road -> Bruntsfield -> Holy Corner -> Firrhill -> Oxgangs\n3A | LRT | Leith -> Newhaven -> Granton -> York Place -> Princes Street -> Chesser -> Longstone -> Westerhailes -> Clovenstone\n4 | LRT | The Jewel -> Mountcastle -> Restalrig -> York Place -> Princes Street -> Tollcross -> Holy Corner -> Oxgangs -> Hillview -> Baberton\n41 | SMT | Hillend -> Fairmilehead -> Oxgangs -> Haymarket -> Princes Street -> Waverley\n42 | SMT | Baberton -> Hillview -> Oxgangs -> Holy Corner -> Bruntsfield -> Lothian Road -> Princes Street -> Waverley\n43 | SMT | Newbridge -> Ingliston -> Turnhouse -> Gogarburn -> The Gyle -> Princes Street -> Waverley\n44 | SMT | Balerno -> Baberton -> Hillview -> Oxgangs -> Holy Corner -> Bruntsfield -> Lothian Road -> Princes Street -> Waverley\n45 | SMT | Waverley -> Princes Street -> Lothian Road -> Bruntsfield -> Holy Corner -> Oxgangs -> Hillview -> Baberton -> Balerno\nX43 | SMT | Newbridge -> Princes Street -> Waverley\nX44 | SMT | Balerno -> Princes Street -> Waverley\n4A | LRT | Baberton -> Hillview -> Oxgangs -> Holy Corner -> Tollcross -> Princes Street -> York Place -> Restalrig -> Mountcastle -> The Jewel\n5 | LRT | Muirhouse -> Boswall -> Granton -> York Place -> Princes Street -> Haymarket -> Colinton -> Craiglockhart -> Longstone\n51 | LRT | Princes Street -> Lothian Road -> Bruntsfield -> Holy Corner -> Morningside -> Northfield -> Kaimes -> Southhouse\n52 | LRT | The Jewel -> Mountcastle -> Restalrig -> York Place -> Princes Street -> Tollcross -> Bruntsfield -> Morningside -> Northfield -> Kaimes -> Southhouse\nC5 | LRT | Princes Street -> The Gyle -> Corstorphine -> Cammo -> Silverknowes -> Granton -> Newhaven -> Leith\nX15 | LRT | Hillend -> Fairmilehead -> Southhouse -> Newington -> Nicholson -> York Place -> Princes Street\nX5 | LRT | Craiglockhart -> Colinton -> Haymarket -> Princes Street -> York Place -> Granton -> Boswall -> Muirhouse\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-20T04:44:19.238Z",
+  "tables": [
+    {
+      "columns": [
+        "num",
+        "company",
+        "stops"
+      ],
+      "values": [
+        [
+          "10",
+          "LRT",
+          "Princes Street -> York Place -> Nicholson -> Newington -> Cameron Toll -> Little France"
+        ],
+        [
+          "11",
+          "LRT",
+          "Cameron Toll -> Newington -> Nicholson -> York Place -> Princes Street -> Tollcross -> Bruntsfield -> Holy Corner"
+        ],
+        [
+          "12",
+          "LRT",
+          "Craiglockhart -> Colinton -> Chesser -> Princes Street"
+        ],
+        [
+          "13",
+          "LRT",
+          "Leith -> York Place -> Newington -> Kings Buildings"
+        ],
+        [
+          "14",
+          "LRT",
+          "Princes Street -> York Place -> Restalrig -> Gilmerton -> Southhouse"
+        ],
+        [
+          "15",
+          "LRT",
+          "Southhouse -> Gilmerton -> Restalrig -> York Place -> Princes Street -> Bruntsfield -> Craiglockhart"
+        ],
+        [
+          "16",
+          "LRT",
+          "Baberton -> Clovenstone -> Westerhailes -> Chesser -> Princes Street -> York Place -> London Road -> Portobello"
+        ],
+        [
+          "17",
+          "LRT",
+          "Portobello -> London Road -> York Place -> Princes Street -> Chesser -> Longstone -> Riccarton"
+        ],
+        [
+          "19",
+          "LRT",
+          "Boswall -> Granton -> York Place -> Princes Street -> Bruntsfield -> Kings Buildings -> Bingham"
+        ],
+        [
+          "1A",
+          "LRT",
+          "Corstorphine -> The Gyle -> Princes Street -> York Place -> Restalrig -> Bingham"
+        ],
+        [
+          "2",
+          "LRT",
+          "Ingliston -> Turnhouse -> The Gyle -> Corstorphine -> Davidsons Mains -> Silverknowes"
+        ],
+        [
+          "21",
+          "LRT",
+          "Corstorphine -> The Gyle -> Princes Street -> York Place -> Restalrig -> Bingham"
+        ],
+        [
+          "22",
+          "LRT",
+          "Craiglockhart -> Bruntsfield -> Lothian Road -> Princes Street -> York Place -> London Road -> Portobello"
+        ],
+        [
+          "23",
+          "LRT",
+          "Riccarton -> The Gyle -> Corstorphine -> Cammo"
+        ],
+        [
+          "24",
+          "LRT",
+          "Northfield -> Morningside -> Holy Corner -> Bruntsfield -> Tollcross -> Princes Street -> York Place -> Restalrig -> Duddingston"
+        ],
+        [
+          "25",
+          "LRT",
+          "Cammo -> Corstorphine -> The Gyle -> Princes Street -> York Place -> Restalrig -> Mountcastle -> The Jewel"
+        ],
+        [
+          "26",
+          "LRT",
+          "The Jewel -> London Road -> York Place -> Princes Street -> Bruntsfield -> Brixwold"
+        ],
+        [
+          "27",
+          "LRT",
+          "Silverknowes -> Drylaw -> Granton -> York Place -> Princes Street -> Bruntsfield -> Newington -> Cameron Toll"
+        ],
+        [
+          "28",
+          "LRT",
+          "Cameron Toll -> Newington -> Nicholson -> York Place -> Princes Street -> Drylaw -> Silverknowes"
+        ],
+        [
+          "29",
+          "LRT",
+          "Silverknowes -> Drylaw -> Princes Street -> York Place -> Nicholson -> Newington -> Kings Buildings"
+        ],
+        [
+          "2A",
+          "LRT",
+          "Silverknowes -> Davidsons Mains -> Corstorphine -> The Gyle -> Turnhouse -> Ingliston"
+        ],
+        [
+          "30",
+          "LRT",
+          "Leith -> Newhaven -> Granton -> York Place -> Princes Street -> Tollcross -> Bruntsfield -> Morningside -> Burdiehouse"
+        ],
+        [
+          "31",
+          "LRT",
+          "Burdiehouse -> Morningside -> Bruntsfield -> Tollcross -> Princes Street -> York Place -> Granton -> Newhaven -> Leith"
+        ],
+        [
+          "32",
+          "LRT",
+          "Muirhouse -> Granton -> York Place -> Princes Street -> Tollcross -> Bruntsfield -> Newington -> Cameron Toll -> Danderhall"
+        ],
+        [
+          "33",
+          "LRT",
+          "Southhouse -> Newington -> Kings Buildings -> Fairmilehead"
+        ],
+        [
+          "34",
+          "LRT",
+          "Gracemount -> Kings Buildings -> Newington -> Nicholson -> York Place -> Princes Street -> Dalry -> Haymarket"
+        ],
+        [
+          "35",
+          "LRT",
+          "Longstone -> Chesser -> Princes Street -> York Place -> Nicholson -> Newington -> Cameron Toll -> Little France"
+        ],
+        [
+          "36",
+          "LRT",
+          "Little France -> Cameron Toll -> Newington -> Nicholson -> York Place -> Princes Street -> Chesser -> Longstone"
+        ],
+        [
+          "37",
+          "LRT",
+          "Ratho Station -> The Gyle -> Princes Street -> York Place -> Nicholson -> Newington -> Kings Buildings"
+        ],
+        [
+          "38",
+          "LRT",
+          "Drylaw -> Princes Street -> Lothian Road -> Bruntsfield -> Holy Corner -> Firrhill -> Oxgangs"
+        ],
+        [
+          "3A",
+          "LRT",
+          "Leith -> Newhaven -> Granton -> York Place -> Princes Street -> Chesser -> Longstone -> Westerhailes -> Clovenstone"
+        ],
+        [
+          "4",
+          "LRT",
+          "The Jewel -> Mountcastle -> Restalrig -> York Place -> Princes Street -> Tollcross -> Holy Corner -> Oxgangs -> Hillview -> Baberton"
+        ],
+        [
+          "41",
+          "SMT",
+          "Hillend -> Fairmilehead -> Oxgangs -> Haymarket -> Princes Street -> Waverley"
+        ],
+        [
+          "42",
+          "SMT",
+          "Baberton -> Hillview -> Oxgangs -> Holy Corner -> Bruntsfield -> Lothian Road -> Princes Street -> Waverley"
+        ],
+        [
+          "43",
+          "SMT",
+          "Newbridge -> Ingliston -> Turnhouse -> Gogarburn -> The Gyle -> Princes Street -> Waverley"
+        ],
+        [
+          "44",
+          "SMT",
+          "Balerno -> Baberton -> Hillview -> Oxgangs -> Holy Corner -> Bruntsfield -> Lothian Road -> Princes Street -> Waverley"
+        ],
+        [
+          "45",
+          "SMT",
+          "Waverley -> Princes Street -> Lothian Road -> Bruntsfield -> Holy Corner -> Oxgangs -> Hillview -> Baberton -> Balerno"
+        ],
+        [
+          "X43",
+          "SMT",
+          "Newbridge -> Princes Street -> Waverley"
+        ],
+        [
+          "X44",
+          "SMT",
+          "Balerno -> Princes Street -> Waverley"
+        ],
+        [
+          "4A",
+          "LRT",
+          "Baberton -> Hillview -> Oxgangs -> Holy Corner -> Tollcross -> Princes Street -> York Place -> Restalrig -> Mountcastle -> The Jewel"
+        ],
+        [
+          "5",
+          "LRT",
+          "Muirhouse -> Boswall -> Granton -> York Place -> Princes Street -> Haymarket -> Colinton -> Craiglockhart -> Longstone"
+        ],
+        [
+          "51",
+          "LRT",
+          "Princes Street -> Lothian Road -> Bruntsfield -> Holy Corner -> Morningside -> Northfield -> Kaimes -> Southhouse"
+        ],
+        [
+          "52",
+          "LRT",
+          "The Jewel -> Mountcastle -> Restalrig -> York Place -> Princes Street -> Tollcross -> Bruntsfield -> Morningside -> Northfield -> Kaimes -> Southhouse"
+        ],
+        [
+          "C5",
+          "LRT",
+          "Princes Street -> The Gyle -> Corstorphine -> Cammo -> Silverknowes -> Granton -> Newhaven -> Leith"
+        ],
+        [
+          "X15",
+          "LRT",
+          "Hillend -> Fairmilehead -> Southhouse -> Newington -> Nicholson -> York Place -> Princes Street"
+        ],
+        [
+          "X5",
+          "LRT",
+          "Craiglockhart -> Colinton -> Haymarket -> Princes Street -> York Place -> Granton -> Boswall -> Muirhouse"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 20.5
+}

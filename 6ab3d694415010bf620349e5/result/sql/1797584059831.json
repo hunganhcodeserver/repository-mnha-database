@@ -1,0 +1,40 @@
+{
+  "timestamp": 1797584059831,
+  "lang": "sql",
+  "file": "00_db_1795._REARRANGE_PRODUCTS_TABLE.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "-- Tạo bảng Products\nCREATE TABLE Products (\n    product_id INT PRIMARY KEY,\n    store1 INT,\n    store2 INT,\n    store3 INT\n);\n\n-- Thêm dữ liệu\nINSERT INTO Products (product_id, store1, store2, store3)\nVALUES\n(0, 95, 100, 105),\n(1, 70, NULL, 80);\n\n-- Kiểm tra dữ liệu\nSELECT * FROM Products;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "product_id | store1 | store2 | store3\n0 | 95 | 100 | 105\n1 | 70 | NULL | 80\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-18T08:54:19.831Z",
+  "tables": [
+    {
+      "columns": [
+        "product_id",
+        "store1",
+        "store2",
+        "store3"
+      ],
+      "values": [
+        [
+          0,
+          95,
+          100,
+          105
+        ],
+        [
+          1,
+          70,
+          null,
+          80
+        ]
+      ]
+    }
+  ],
+  "durationMs": 5.8
+}

@@ -1,0 +1,43 @@
+{
+  "files": {
+    "01-Tom-tat-Chuong-3-Tien-trinh.pdf": {
+      "name": "01-Tom-tat-Chuong-3-Tien-trinh.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 58755,
+      "id": "ae5bf2a28d33ef5d1e9c5709073d3b18",
+      "key": "TU5IQUVOQzEBUre1bV47ZG+qgG5gEv4BwwAAACCieScTOc6DxzSzDf7NQQC0vmXcxqQc/Rqt3Q8nVk/uX84f3TGLnjt13diodFj4O60DUeZCP+ev9eSC+Fk=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 58755,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-11-29T02:31:33.470Z",
+      "updatedAt": "2026-11-29T02:31:33.470Z",
+      "public": true
+    },
+    "00-01-anh-cac-trang-thai-co-ban.png": {
+      "name": "00-01-anh-cac-trang-thai-co-ban.png",
+      "kind": "image",
+      "mime": "image/png",
+      "size": 162707,
+      "id": "54574327a9a2f22243b23043e6e51180",
+      "key": "TU5IQUVOQzEB2Xz+j08N2mXEl3Q5pjyAeQAAACBEivtHCd6DgyTPSm6gwAHuGG+mtwpAYAzK4ZEppos16E+YVusN1cRo36h4iycU398yAAa3L7DEC1LCVAE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 162707,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-11-29T02:36:59.249Z",
+      "updatedAt": "2026-11-29T02:36:59.249Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "shared": true,
+  "updatedAt": "2026-11-29T02:37:06.049Z"
+}

@@ -1,0 +1,28 @@
+{
+  "timestamp": 1797782160029,
+  "lang": "sql",
+  "file": "test_bai_7_cuoc_van_chuyen_lon_nhat.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select ROUND(max(freight), 2) as max_freight\nfrom SalesOrder\nwhere shipperId in (2, 3)\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "max_freight\n1007.64\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-20T15:56:00.029Z",
+  "tables": [
+    {
+      "columns": [
+        "max_freight"
+      ],
+      "values": [
+        [
+          1007.64
+        ]
+      ]
+    }
+  ],
+  "durationMs": 7.1
+}

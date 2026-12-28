@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798014967557,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "du_lieu <- data.frame(Tuoi,ChieuCao,CanNang,GioiTinh,Nganh)",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> du_lieu <- data.frame(Tuoi,ChieuCao,CanNang,GioiTinh,Nganh)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:36:07.557Z",
+  "images": [],
+  "durationMs": 21.71,
+  "runMs": 21.71
+}

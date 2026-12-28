@@ -1,0 +1,43 @@
+{
+  "timestamp": 1798347265718,
+  "lang": "sql",
+  "file": "01_lythuyet01_on.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "SELECT *\nFROM salesperson s\nLEFT JOIN orders o ON s.sales_id = o.sales_id\nWHERE o.region = 'North';",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "sales_id | name | order_id | sales_id | region\n1 | Alice | 101 | 1 | North\n2 | Bob | 103 | 2 | North\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-27T04:54:25.718Z",
+  "tables": [
+    {
+      "columns": [
+        "sales_id",
+        "name",
+        "order_id",
+        "sales_id",
+        "region"
+      ],
+      "values": [
+        [
+          1,
+          "Alice",
+          101,
+          1,
+          "North"
+        ],
+        [
+          2,
+          "Bob",
+          103,
+          2,
+          "North"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 16.6
+}

@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015055756,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "sv <- data.frame(NhomHD=c(rep('HuongDan',30),rep('TuHoc',30)),Diem=c(nhomA,nhomB),DiemTruoc=truoc,DiemSau=sau,TaiLieu=sample(c(0,1),n,TRUE,c(.45,.55)))",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> sv <- data.frame(NhomHD=c(rep('HuongDan',30),rep('TuHoc',30)),Diem=c(nhomA,nhomB),DiemTruoc=truoc,DiemSau=sau,TaiLieu=sample(c(0,1),n,TRUE,c(.45,.55)))\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:37:35.756Z",
+  "images": [],
+  "durationMs": 72.94,
+  "runMs": 72.94
+}

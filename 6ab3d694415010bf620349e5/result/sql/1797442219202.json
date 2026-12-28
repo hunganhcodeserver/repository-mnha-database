@@ -1,0 +1,92 @@
+{
+  "timestamp": 1797442219202,
+  "lang": "sql",
+  "file": "lythuyet01.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-08/ly-thuyet",
+  "source": "-- truoc nam 1950 -> lau nam\n-- 1951 -> 1970 -> trung binh\n-- 1970 -> moi\n\nselect employeeId, lastname, firstname, birthDate,\ncase\n    when YEAR(birthDate) <= 1950 then 'Lau nam'\n    when YEAR(birthDate) <= 1970 then 'Trung binh'\n    else 'Moi'\nend as exp\nfrom Employee",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "employeeId | lastname | firstname | birthDate | exp\n1 | Davis | Sara | 1958-12-08 00:00:00 | Trung binh\n2 | Funk | Don | 1962-02-19 00:00:00 | Trung binh\n3 | Lew | Judy | 1973-08-30 00:00:00 | Moi\n4 | Peled | Yael | 1947-09-19 00:00:00 | Lau nam\n5 | Buck | Sven | 1965-03-04 00:00:00 | Trung binh\n6 | Suurs | Paul | 1973-07-02 00:00:00 | Moi\n7 | King | Russell | 1970-05-29 00:00:00 | Trung binh\n8 | Cameron | Maria | 1968-01-09 00:00:00 | Trung binh\n9 | Dolgopyatova | Zoya | 1976-01-27 00:00:00 | Moi\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T17:30:19.202Z",
+  "tables": [
+    {
+      "columns": [
+        "employeeId",
+        "lastname",
+        "firstname",
+        "birthDate",
+        "exp"
+      ],
+      "values": [
+        [
+          1,
+          "Davis",
+          "Sara",
+          "1958-12-08 00:00:00",
+          "Trung binh"
+        ],
+        [
+          2,
+          "Funk",
+          "Don",
+          "1962-02-19 00:00:00",
+          "Trung binh"
+        ],
+        [
+          3,
+          "Lew",
+          "Judy",
+          "1973-08-30 00:00:00",
+          "Moi"
+        ],
+        [
+          4,
+          "Peled",
+          "Yael",
+          "1947-09-19 00:00:00",
+          "Lau nam"
+        ],
+        [
+          5,
+          "Buck",
+          "Sven",
+          "1965-03-04 00:00:00",
+          "Trung binh"
+        ],
+        [
+          6,
+          "Suurs",
+          "Paul",
+          "1973-07-02 00:00:00",
+          "Moi"
+        ],
+        [
+          7,
+          "King",
+          "Russell",
+          "1970-05-29 00:00:00",
+          "Trung binh"
+        ],
+        [
+          8,
+          "Cameron",
+          "Maria",
+          "1968-01-09 00:00:00",
+          "Trung binh"
+        ],
+        [
+          9,
+          "Dolgopyatova",
+          "Zoya",
+          "1976-01-27 00:00:00",
+          "Moi"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 1.2
+}

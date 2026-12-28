@@ -1,0 +1,43 @@
+{
+  "files": {
+    "btgsu.pdf": {
+      "name": "btgsu.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 48033,
+      "id": "c6740b4d4e68337fd2aa801fea95e826",
+      "key": "TU5IQUVOQzEB+kiqCQZ9Tr/SXtRe886UyAAAACBw/huKu1gXdU2rUzB1u4RISNb3o+g2wQOavF3T2S9MhBwkY579onYcjxygzQudo1TbBO+ggbTWLFyfhC4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 48033,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T13:55:15.253Z",
+      "updatedAt": "2026-12-03T13:55:15.253Z",
+      "public": true
+    },
+    "btgsu.docx": {
+      "name": "btgsu.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 22565,
+      "id": "a02ce60fc2f32b7e2f7a56ad969819e2",
+      "key": "TU5IQUVOQzEBFRz4eBjeOn0UztzNbKZOegAAACBPawVE8O5T1YcStpH0iD7FXmUcYHbxUcAJesRCk1b8i81GBTno42WDaqCF4LmmtbmsdAnvBhsUL4nhJYg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 22565,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-12-03T13:55:26.526Z",
+      "updatedAt": "2026-12-03T13:55:26.526Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "shared": true,
+  "updatedAt": "2026-12-03T13:55:57.196Z"
+}

@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797499888982,
+  "lang": "sql",
+  "file": "northwind_khach_hang_tho_o_test1.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select custId, contactName\nfrom Customer as C\nwhere NOT EXIST(\n    select 1 SalesOrder as SO where SO.custId = C.custId\n)",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: Câu lệnh 1: near \"select\": syntax error\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 1: near \"select\": syntax error",
+  "files": {},
+  "finishedAt": "2026-12-17T09:31:28.981Z",
+  "durationMs": 9.4
+}

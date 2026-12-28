@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798340754924,
+  "lang": "sql",
+  "file": "00_lythuyet_db.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "CREATE TABLE departments (\n   id INT PRIMARY KEY AUTO_INCREMENT,\n   department_name VARCHAR(100) NOT NULL\n);\nCREATE TABLE employees (\n   id INT PRIMARY KEY AUTO_INCREMENT,\n   name VARCHAR(100) NOT NULL,\n   salary DECIMAL(10,2) NOT NULL,\n   department_id INT,\n   FOREIGN KEY (department_id) REFERENCES departments(id)\n);\nINSERT INTO departments (department_name) VALUES\n('Nhân sự'),\n('Công nghệ thông tin'),\n('Tài chính'),\n('Marketing');\nINSERT INTO employees (name, salary, department_id) VALUES\n('Nguyễn Văn An', 12000000, 1),  -- Nhân sự\n('Trần Thị Bình', 15000000, 2),  -- Công nghệ thông tin\n('Lê Quốc Cường', 13000000, 2),  -- Công nghệ thông tin\n('Phạm Hồng Đăng', 11000000, 3), -- Tài chính\n('Hoàng Văn Nam', 14000000, NULL); -- Không có phòng ban",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-27T03:05:54.924Z",
+  "durationMs": 24.8
+}

@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798014969357,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "du_lieu$GioiTinh <- factor(du_lieu$GioiTinh,levels=c('Nam','Nu'))",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> du_lieu$GioiTinh <- factor(du_lieu$GioiTinh,levels=c('Nam','Nu'))\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:36:09.357Z",
+  "images": [],
+  "durationMs": 21.13,
+  "runMs": 21.13
+}

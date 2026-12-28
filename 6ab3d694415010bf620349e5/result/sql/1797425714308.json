@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797425714308,
+  "lang": "sql",
+  "file": "1821.Find_Customers_With_Positive_Revenue_this_Year(ver_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "select customer_id\nfrom year = 2021 and revenue > 0",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: Câu lệnh 1: near \"=\": syntax error\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 1: near \"=\": syntax error",
+  "files": {},
+  "finishedAt": "2026-12-16T12:55:14.308Z",
+  "durationMs": 3.1
+}

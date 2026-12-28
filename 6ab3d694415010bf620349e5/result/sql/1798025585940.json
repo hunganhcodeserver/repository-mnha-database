@@ -1,0 +1,50 @@
+{
+  "timestamp": 1798025585940,
+  "lang": "sql",
+  "file": "2504.CONCATENATE_THE_NAME_AND_THE_PROFESSION(VER_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select person_id, CONCAT(name, '(', LEFT(profession, 1), ')') as name\nfrom Person\norder by person_id desc",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "person_id | name\n6 | Tyson(E)\n5 | Meir(L)\n4 | Messi(D)\n3 | Alice(A)\n2 | Bob(P)\n1 | Alex(S)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T11:33:05.940Z",
+  "tables": [
+    {
+      "columns": [
+        "person_id",
+        "name"
+      ],
+      "values": [
+        [
+          6,
+          "Tyson(E)"
+        ],
+        [
+          5,
+          "Meir(L)"
+        ],
+        [
+          4,
+          "Messi(D)"
+        ],
+        [
+          3,
+          "Alice(A)"
+        ],
+        [
+          2,
+          "Bob(P)"
+        ],
+        [
+          1,
+          "Alex(S)"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 4.8
+}

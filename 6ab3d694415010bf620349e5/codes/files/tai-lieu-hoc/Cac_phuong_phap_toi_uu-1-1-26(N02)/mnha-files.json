@@ -1,0 +1,79 @@
+{
+  "files": {
+    "Cuoi_ki_Cac_pp_toi_uu.pdf": {
+      "name": "Cuoi_ki_Cac_pp_toi_uu.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 67983,
+      "id": "36bf94bf19334ac06a7784571bc4941f",
+      "key": "TU5IQUVOQzEB28Qy2aadtxx05JdlRFlt9AAAACAluKSQ826Trm6ukVx7UGvFz2kehbcRtxPvtxEqQ7nGnsxSAeYW1jQfrPKjX4huUybo773OvjZhdMLiqWo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 67983,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-10T06:31:51.697Z",
+      "updatedAt": "2026-12-10T06:31:51.697Z",
+      "public": true
+    },
+    "De_cuong_Cac_phuong_phap_toi_uu.pdf": {
+      "name": "De_cuong_Cac_phuong_phap_toi_uu.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1965599,
+      "id": "5cfb3183ebf3cfe503ddcec35ad13682",
+      "key": "TU5IQUVOQzEBJZMPFlDnS0vpbBBkQHcJuAAAACB9zHdXJxDqcMhut5r+mAyAUvE2uzkYVRv/e//VNJFWKmKaH23qUxqX5/5pQ58tV/hhkVw+6BPYlxHEIJ0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1965599,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-12T14:09:04.886Z",
+      "updatedAt": "2026-12-12T14:13:44.613Z",
+      "public": true
+    },
+    "0_HuongDan_Cau7_Don_hinh.docx": {
+      "name": "0_HuongDan_Cau7_Don_hinh.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 32170,
+      "id": "c579fb44d1ad6f48feb743d68910e8a3",
+      "key": "TU5IQUVOQzEBykUa/Ct/tlASAMCdmNg0RgAAACAkW1OF43+b23PoWh7LWxoMs+cvf4/epICjt7z7kkE74NhgnSxpCwDX87CJLc4sWolbrHWsUPx/66K2NVY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 32170,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "public": true,
+      "createdAt": "2026-12-13T07:47:44.881Z",
+      "updatedAt": "2026-12-13T09:44:05.512Z"
+    },
+    "0_HuongDan_Cau8_The_vi.docx": {
+      "name": "0_HuongDan_Cau8_The_vi.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 47149,
+      "id": "acd27d4484f295abe5f5f00cc0440931",
+      "key": "TU5IQUVOQzEBlA0MhUfFmMa83y9qYW19cwAAACCMf8y6aWsNG12uijuozNWSjGONaNyB/02CO3Kc9InErSo+RT/jtGrUePI8sXn1saUP6jwxPKOJfqngtKY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 47149,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-13T11:42:11.916Z",
+      "updatedAt": "2026-12-13T11:42:11.916Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-13T11:42:20.991Z",
+  "shared": true
+}

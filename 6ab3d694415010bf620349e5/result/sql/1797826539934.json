@@ -1,0 +1,31 @@
+{
+  "timestamp": 1797826539934,
+  "lang": "sql",
+  "file": "ARTICLE_VIEWS_I.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select distinct author_id as id\nfrom Views\nwhere author_id = viewer_id\norder by id",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "id\n4\n7\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-21T04:15:39.934Z",
+  "tables": [
+    {
+      "columns": [
+        "id"
+      ],
+      "values": [
+        [
+          4
+        ],
+        [
+          7
+        ]
+      ]
+    }
+  ],
+  "durationMs": 3
+}

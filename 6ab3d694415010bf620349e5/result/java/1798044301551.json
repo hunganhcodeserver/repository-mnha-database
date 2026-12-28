@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798044301551,
+  "lang": "java",
+  "file": "bai_8_ham_tra_ve_true_false_2.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-04",
+  "source": "import java.util.Scanner;\n\npublic class Main {\n    public static boolean check(long n){\n        if(n == 0) return false;\n        int c = 0, l = 0;\n        while(n != 0){\n            if(n % 2 == 0)\n                ++c;\n            else\n                ++l;\n        }\n        return c == l;\n    }\n    \n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        long x = nextLong();\n        if(check(x))\n            System.out.println(\"28tech\");\n        else\n            System.out.println(\"29tech\");\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "bai_8_ham_tra_ve_true_false_2.java:3: error: class Main is public, should be declared in a file named Main.java\npublic class Main {\n             ^\nbai_8_ham_tra_ve_true_false_2.java:18: error: không tìm thấy phương thức \"nextLong\"\n        long x = nextLong();\n        ^\n2 errors",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "bai_8_ham_tra_ve_true_false_2.java:3: error: class Main is public, should be declared in a file named Main.java\npublic class Main {\n             ^\nbai_8_ham_tra_ve_true_false_2.java:18: error: không tìm thấy phương thức \"nextLong\"\n        long x = nextLong();\n        ^\n2 errors",
+  "files": {},
+  "finishedAt": "2026-12-23T16:45:01.551Z",
+  "durationMs": 0
+}

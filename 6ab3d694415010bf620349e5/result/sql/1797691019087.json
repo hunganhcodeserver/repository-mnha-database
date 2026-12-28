@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797691019087,
+  "lang": "sql",
+  "file": "test-group-concat.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09/ly-thuyet",
+  "source": "USE sqlzoo_route_stops;\n\nSELECT num, company,\n       GROUP_CONCAT(name ORDER BY pos SEPARATOR ' -> ') AS stops\nFROM route AS r\nJOIN stops AS s ON r.stop = s.id\nGROUP BY num, company;",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1064 (42000) at line 3: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'ORDER BY pos SEPARATOR ' -> ') AS stops\nFROM route AS r\nJOIN stops AS s ON r.sto' at line 2\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1064 (42000) at line 3: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'ORDER BY pos SEPARATOR ' -> ') AS stops\nFROM route AS r\nJOIN stops AS s ON r.sto' at line 2",
+  "files": {},
+  "finishedAt": "2026-12-19T14:36:59.087Z",
+  "durationMs": 5.8
+}

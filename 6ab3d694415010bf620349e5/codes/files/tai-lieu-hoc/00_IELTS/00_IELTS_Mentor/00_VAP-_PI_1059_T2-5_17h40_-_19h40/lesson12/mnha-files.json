@@ -1,0 +1,191 @@
+{
+  "files": {
+    "[Ver 4-Pre] Lesson 12.pptx": {
+      "name": "[Ver 4-Pre] Lesson 12.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 70648282,
+      "id": "45cb4c04c25ebf270024989a99d970e8",
+      "key": "TU5IQUVOQzEBVDUK6BVHj7RB8eXMvk0v1AAAACC1Azhl5XQXw2gCv+7UQ9QW/VclM4TRA0D6PxZcGJMU84uuxuxqIlPbW6Su1GhfjcYFFCtYkhkSaGCep0Y=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 2,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 3,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 4,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 5,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 6,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 7,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 8,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 9,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 10,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 11,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 12,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 13,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 14,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 15,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 16,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 17,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 18,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 19,
+          "size": 917978,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-22T15:48:27.817Z",
+      "updatedAt": "2026-12-22T15:48:27.817Z",
+      "public": true
+    },
+    "Bai 2 - Dich tu vung.pdf": {
+      "name": "Bai 2 - Dich tu vung.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 150656,
+      "id": "8cc9806b899614513367f8bf0135af46",
+      "key": "TU5IQUVOQzEBA1C+KzBf8tm8yNeXgYszjwAAACBl+bb0Sp8by8jsqvwGGzM0i4iC3OItzXyeeSRlnTv4t1rsNPcVh2h4UDvU52Cq/SHIoAfy2/pjyzgzXo8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 150656,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-22T15:51:48.908Z",
+      "updatedAt": "2026-12-22T15:51:48.908Z",
+      "public": true
+    },
+    "Bai 1 - Dich tu vung.pdf": {
+      "name": "Bai 1 - Dich tu vung.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 118329,
+      "id": "455c0cd9f98081d015f1a85000a42860",
+      "key": "TU5IQUVOQzEBcgcGz5rsGWHHzM+8jhNvTwAAACC7ydl4sW7THA1mzbv6sh2LXvaP8ZL+SK4hKvOGWpRqTultPV35MQM+06N2njQPrIF92UoHxRYFWhkQotw=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 118329,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-22T15:51:58.382Z",
+      "updatedAt": "2026-12-22T15:51:58.382Z",
+      "public": true
+    },
+    "Bai_3_Doc1_ban_sua.pdf": {
+      "name": "Bai_3_Doc1_ban_sua.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 332448,
+      "id": "e52a40561731a48a6f1912fea0d36c73",
+      "key": "TU5IQUVOQzEBpJvizSKSka2PvRuV6rwnjwAAACBSE6+GJdbcj3Zf/34gC6QcL//yzNdbhz3AhEIks/C3DMCrN7tD4cHr8LqW8P/+pOXDwCXBwU37hJuDiFk=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 332448,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "public": true,
+      "createdAt": "2026-12-22T16:04:11.478Z",
+      "updatedAt": "2026-12-22T16:26:53.768Z"
+    },
+    "Bai_5_used_to_tom_tat.pdf": {
+      "name": "Bai_5_used_to_tom_tat.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 50846,
+      "id": "2b29c2a73cc39b0a8874918abb80d84d",
+      "key": "TU5IQUVOQzEBeNfn8LEmhuH/y5kjbBSj/wAAACAGyzAXtIZVqma3Z9rk4RGCj2rXz/TdTjHmgJoErNMiuAnTusEF3vHRw+FwNnh2vocEg9UbOcdD5Z6fMWY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 50846,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-22T16:33:29.768Z",
+      "updatedAt": "2026-12-22T16:33:29.768Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-22T16:34:20.397Z"
+}

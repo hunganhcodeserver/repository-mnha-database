@@ -1,0 +1,65 @@
+{
+  "files": {
+    "Đề cương KT và TCMT_18KrmuUoxqgmnkB3FRUtQ6C3pyLz_culC.pdf": {
+      "name": "Đề cương KT và TCMT_18KrmuUoxqgmnkB3FRUtQ6C3pyLz_culC.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1698829,
+      "id": "40b903e0c53cd7d5d83821d34cfa4510",
+      "key": "TU5IQUVOQzEBoGUr/worht5w48Ct+rMmGQAAACBQe6oVI/be9gxsI+RFVNQqymRcW4ocTX1CtjV+ZBTjmBiAvVPyMfyltw4tsDCzJsPG2dITcIgCHOo7wJc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1698829,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T05:59:57.052Z",
+      "updatedAt": "2026-12-05T05:59:57.052Z",
+      "public": true
+    },
+    "pass_20261205.pdf": {
+      "name": "pass_20261205.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 61103,
+      "id": "9b896d183e74d6848d7027273f0e08ad",
+      "key": "TU5IQUVOQzEB+GseW5sURGcKonxwmW1s4AAAACBfgzY8ATzZCdhI5rd5tzvqn4E3UnX2umwidyirdGU+A4CF81Gcb7sLEi2y03ICS1UXaT2T+1sI+5XfN9k=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 61103,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T05:59:44.053Z",
+      "updatedAt": "2026-12-05T06:00:45.810Z",
+      "public": true
+    },
+    "pass_20261205_new.pdf": {
+      "name": "pass_20261205_new.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 67233,
+      "id": "5399b537c16abb8ac5cae9b93c877afa",
+      "key": "TU5IQUVOQzEBou38eLTLe8C6/JIMRaL4AAAAACC6ms+ZX+rESz512we+2y2R3In7NQ44bgXtX9k7oVxJTUqbF3ANv6/K3f4rWMKDYnjKc6Y9mAi9ChKcgSY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 67233,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-06T03:16:07.396Z",
+      "updatedAt": "2026-12-06T03:16:07.396Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "pass": {
+    "s": "1dc6ac81f229647055417411a423c2a7",
+    "h": "b75d5ee32edb1bd35c12e79f480f23831a15b92e4e59188480c4fd3fc1961b13",
+    "v": "b5cf9194ca71"
+  },
+  "updatedAt": "2026-12-06T03:16:19.912Z"
+}

@@ -1,0 +1,24 @@
+{
+  "timestamp": 1797426443574,
+  "lang": "sql",
+  "file": "1821.Find_Customers_With_Positive_Revenue_this_Year(ver_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "select customer_id\nfrom Customers\nwhere year = 2021 and revenue > 0",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "customer_id\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T13:07:23.574Z",
+  "tables": [
+    {
+      "columns": [
+        "customer_id"
+      ],
+      "values": []
+    }
+  ],
+  "durationMs": 3.7
+}

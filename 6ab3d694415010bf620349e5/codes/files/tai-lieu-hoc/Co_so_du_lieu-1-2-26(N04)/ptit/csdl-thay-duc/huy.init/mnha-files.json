@@ -1,0 +1,96 @@
+{
+  "files": {
+    "Buổi 5 Joins, INNER JOIN, LEFT JOIN, RIGHT JOIN , CROSS JOIN , Self Join,UNION Operator.pdf": {
+      "name": "Buổi 5 Joins, INNER JOIN, LEFT JOIN, RIGHT JOIN , CROSS JOIN , Self Join,UNION Operator.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 271012,
+      "id": "db4ae87b4f7baad0a15d2f90f0c96271",
+      "key": "TU5IQUVOQzEBOvoINl8urcp4ilV/nT6rsQAAACBlTuUtz/igOE6Lm+ZB9QnSeazV+kMUOem1TczUxtUKawpxQbDiu8uzxvYo0FdqksuL10T7zcyOkx8JcQo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 271012,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:11:13.580Z",
+      "updatedAt": "2026-12-27T20:11:13.580Z",
+      "public": true
+    },
+    "Buổi 1 tạo mới, xóa, sửa database , table.pdf": {
+      "name": "Buổi 1 tạo mới, xóa, sửa database , table.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 144222,
+      "id": "d6065a850393296648e565f2f35ef798",
+      "key": "TU5IQUVOQzEBeEmJWkoa/0Aq9wUlR+rEagAAACDAa+HmvpXmxxPs7CxY66FT9ptRFxuGjYgahh9zgCR4ahRfdqPRfO82LpURRUgV28IUSC+n49GsmPjmclc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 144222,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:11:29.811Z",
+      "updatedAt": "2026-12-27T20:11:29.811Z",
+      "public": true
+    },
+    "Buổi 2 Các ràng buộc SQL.pdf": {
+      "name": "Buổi 2 Các ràng buộc SQL.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 348490,
+      "id": "e7dccde952bcb739893866874d748ee8",
+      "key": "TU5IQUVOQzEB1MI12cWTbyXctwlojAmvqwAAACBVYhM0VAmapVnAkIpHYUSNcoeftlWiLVfqnlEcD7hqAdconUzrTAkBAMjmaX9lTSQkozdIy7pQ0iXMaTk=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 348490,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:11:49.673Z",
+      "updatedAt": "2026-12-27T20:11:49.673Z",
+      "public": true
+    },
+    "Buổi 3 SELECT ,WHERE ,AND, OR and NOT  ,ORDER BY ,INSERT INTO , NULL Values ,UPDATE,DELETE ,LIMIT-đã chuyển đổi.pdf": {
+      "name": "Buổi 3 SELECT ,WHERE ,AND, OR and NOT  ,ORDER BY ,INSERT INTO , NULL Values ,UPDATE,DELETE ,LIMIT-đã chuyển đổi.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 361659,
+      "id": "db8ab667339a2828f814b9eb88fd0d8d",
+      "key": "TU5IQUVOQzEBg5dczW9j/7obQfnvHiWl6wAAACAGMWPU9B0cxCGZQmuhysnICHO7zKs7lJQHVDene8MdLOY3nTVrP0TFbpd7rDFp1/iA7xgFZ4LFB+BWzu0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 361659,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:12:10.537Z",
+      "updatedAt": "2026-12-27T20:12:10.537Z",
+      "public": true
+    },
+    "Buổi 4 MIN , MAX ,COUNT, AVG, SUM,LIKE, Wildcards , IN, BETWEEN, Aliase.pdf": {
+      "name": "Buổi 4 MIN , MAX ,COUNT, AVG, SUM,LIKE, Wildcards , IN, BETWEEN, Aliase.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 331595,
+      "id": "89bb0a1d984f5af8eb572bb3b09d3ce5",
+      "key": "TU5IQUVOQzEBl8x3WaHDuRRbhBqZscoW4QAAACCuNS70KSuN23fIWfIX4xTmWQsjkXVVuZ6QTqwyHmF6JRsdMyID3fg+smoDeGRlqJTPjcp1igZVMpor3Is=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 331595,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:12:30.255Z",
+      "updatedAt": "2026-12-27T20:12:30.255Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-27T20:13:14.497Z"
+}

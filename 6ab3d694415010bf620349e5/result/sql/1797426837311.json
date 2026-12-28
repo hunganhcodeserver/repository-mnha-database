@@ -1,0 +1,28 @@
+{
+  "timestamp": 1797426837311,
+  "lang": "sql",
+  "file": "route_stops_bai_2.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "select id\nfrom stops\nwhere name = 'Craiglockhart'\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "id\n4\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T13:13:57.311Z",
+  "tables": [
+    {
+      "columns": [
+        "id"
+      ],
+      "values": [
+        [
+          4
+        ]
+      ]
+    }
+  ],
+  "durationMs": 4.9
+}

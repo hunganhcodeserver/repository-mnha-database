@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797584410660,
+  "lang": "sql",
+  "file": "1795._REARRANGE_PRODUCTS_TABLE.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select product_id, 'store1' as store, store1 as price\nfrom Products\nwhere store1 is not null\nUNION\nselect product_id, 'store2' as store, store2 as price\nfrom Products\nwhere store2 is not null\nUNION\nselect product_id, 'store3' as store, store3 as price\nfrom Products\nwhere store3 is not null",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1054 (42S22) at line 1: Unknown column 'store1' in 'field list'\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1054 (42S22) at line 1: Unknown column 'store1' in 'field list'",
+  "files": {},
+  "finishedAt": "2026-12-18T09:00:10.660Z",
+  "durationMs": 6.8
+}

@@ -1,0 +1,1 @@
+SELECT * FROM databasename.carriers;

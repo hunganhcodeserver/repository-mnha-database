@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797422636272,
+  "lang": "sql",
+  "file": "00_db_bai34_dan_so_nuoc_Phap.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "\n-- ==========================================\n-- 1. THEM DU LIEU DAN SO NHIEU QUOC GIA\n-- ==========================================\n\nUPDATE world SET population = 68000000 WHERE name = 'France';\nUPDATE world SET population = 84000000 WHERE name = 'Germany';\nUPDATE world SET population = 59000000 WHERE name = 'Italy';\nUPDATE world SET population = 48000000 WHERE name = 'Spain';\nUPDATE world SET population = 67000000 WHERE name = 'United Kingdom';\nUPDATE world SET population = 38000000 WHERE name = 'Poland';\nUPDATE world SET population = 19000000 WHERE name = 'Romania';\nUPDATE world SET population = 10500000 WHERE name = 'Sweden';\nUPDATE world SET population = 5500000 WHERE name = 'Norway';\n\nUPDATE world SET population = 1410000000 WHERE name = 'China';\nUPDATE world SET population = 1420000000 WHERE name = 'India';\nUPDATE world SET population = 124000000 WHERE name = 'Japan';\nUPDATE world SET population = 52000000 WHERE name = 'South Korea';\nUPDATE world SET population = 100000000 WHERE name = 'Vietnam';\nUPDATE world SET population = 277000000 WHERE name = 'Indonesia';\nUPDATE world SET population = 115000000 WHERE name = 'Philippines';\nUPDATE world SET population = 71000000 WHERE name = 'Thailand';\n\nUPDATE world SET population = 335000000 WHERE name = 'United States';\nUPDATE world SET population = 40000000 WHERE name = 'Canada';\nUPDATE world SET population = 130000000 WHERE name = 'Mexico';\nUPDATE world SET population = 216000000 WHERE name = 'Brazil';\nUPDATE world SET population = 46000000 WHERE name = 'Argentina';\nUPDATE world SET population = 19600000 WHERE name = 'Chile';\n\nUPDATE world SET population = 112000000 WHERE name = 'Egypt';\nUPDATE world SET population = 223000000 WHERE name = 'Nigeria';\nUPDATE world SET population = 60000000 WHERE name = 'South Africa';\nUPDATE world SET population = 55000000 WHERE name = 'Kenya';\nUPDATE world SET population = 37000000 WHERE name = 'Morocco';\n\nUPDATE world SET population = 26000000 WHERE name = 'Australia';\nUPDATE world SET population = 5100000 WHERE name = 'New Zealand';\n\n-- ==========================================\n-- 2. TRUY VAN DAN SO PHAP\n-- ==========================================\n\nSELECT population\nFROM world\nWHERE name = 'France';\n\n-- ==========================================\n-- 3. TRUY VAN DAN SO NHIEU QUOC GIA\n-- ==========================================\n\nSELECT name, population\nFROM world\nORDER BY population DESC;\n",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: Câu lệnh 1: no such table: world\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 1: no such table: world",
+  "files": {},
+  "finishedAt": "2026-12-16T12:03:56.272Z",
+  "durationMs": 10.1
+}

@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798013694114,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4.r",
+  "dir": "test",
+  "source": "CanNang <- c(55,68,50,80,62,72,65,85,52,70,75,53,90,60,71)",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> CanNang <- c(55,68,50,80,62,72,65,85,52,70,75,53,90,60,71)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:14:54.114Z",
+  "images": [],
+  "durationMs": 1891.71,
+  "runMs": 1891.71
+}

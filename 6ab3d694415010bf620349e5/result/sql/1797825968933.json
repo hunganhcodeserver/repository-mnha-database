@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797825968933,
+  "lang": "sql",
+  "file": "596._CLASSES_MORE_THAN_5_STUDENTS.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select class\nfrom Courses\ngroup by class\nwhere count(*) >= 5",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'where count(*) >= 5' at line 4\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'where count(*) >= 5' at line 4",
+  "files": {},
+  "finishedAt": "2026-12-21T04:06:08.933Z",
+  "durationMs": 9.1
+}

@@ -1,0 +1,47 @@
+{
+  "timestamp": 1797931905978,
+  "lang": "sql",
+  "file": "1565._UNIQUE_ORDERS_AND_CUSTOMERS_PER_MONTH.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select LEFT(order_date, 7) as month,\n    count(order_id) as order_count,\n    count(distinct customer_id) as customer_count\nfrom Orders\nwhere invoice > 20\ngroup by month",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "month | order_count | customer_count\n2020-09 | 2 | 2\n2020-10 | 1 | 1\n2020-12 | 2 | 1\n2021-01 | 1 | 1\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-22T09:31:45.978Z",
+  "tables": [
+    {
+      "columns": [
+        "month",
+        "order_count",
+        "customer_count"
+      ],
+      "values": [
+        [
+          "2020-09",
+          2,
+          2
+        ],
+        [
+          "2020-10",
+          1,
+          1
+        ],
+        [
+          "2020-12",
+          2,
+          1
+        ],
+        [
+          "2021-01",
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "durationMs": 24.9
+}

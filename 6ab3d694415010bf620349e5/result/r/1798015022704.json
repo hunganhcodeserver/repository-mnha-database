@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015022704,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "gio_tu_hoc <- pmax(round(rnorm(n,3.2,1.1),1),0)",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> gio_tu_hoc <- pmax(round(rnorm(n,3.2,1.1),1),0)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:37:02.704Z",
+  "images": [],
+  "durationMs": 65.38,
+  "runMs": 65.38
+}

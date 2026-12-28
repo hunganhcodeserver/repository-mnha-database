@@ -1,0 +1,228 @@
+{
+  "files": {
+    "OOP_TongHop.pdf": {
+      "name": "OOP_TongHop.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 213326,
+      "id": "9e4f7f456f8cd733f4748c32543c4b22",
+      "key": "TU5IQUVOQzEBlh0HyuUhzvMM0YN4iU4dcQAAACCTBn+xM0j+VDLuqnMQOBlKnN3/WrvDVWdA0W+4lYuipfbDLeJC23sHuN2Ams6yZINYBj81BvdulCUQte8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 213326,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T06:29:54.682Z",
+      "updatedAt": "2026-12-04T06:29:54.682Z",
+      "public": true
+    },
+    "OOP_2015.pdf": {
+      "name": "OOP_2015.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 513522,
+      "id": "e332f27ae6f823da8230dc7b35d06e38",
+      "key": "TU5IQUVOQzEBVaC6+QJjekPE+dZsqdhqngAAACAnRU5Yz16kGa8kaYAtvm15SnNqJ38+XR5mf34RUMd9lWil5xL5RTcfmkdFmQbqGBpVtIrOZdAqWTWztCs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 513522,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T06:30:05.838Z",
+      "updatedAt": "2026-12-04T06:30:05.838Z",
+      "public": true
+    },
+    "bt_hướng đối tương.pdf": {
+      "name": "bt_hướng đối tương.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 276665,
+      "id": "52453cca9053f33fd9552a0bfc4f6267",
+      "key": "TU5IQUVOQzEBtujRashIrkaOEvrRmhxorQAAACCqJcsR6Ym0PgNTS2jFAgSq5Bk878XwyhC05lDRIwnRbYR2N2zQBH0rEtgCPlH9QnsU8lUBy7RZcMSzJk8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 276665,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T06:30:15.825Z",
+      "updatedAt": "2026-12-04T06:30:15.825Z",
+      "public": true
+    },
+    "Đề thi thử OOP.pdf": {
+      "name": "Đề thi thử OOP.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 354851,
+      "id": "7cf0c2d63f02290b91f61cf5071c91dd",
+      "key": "TU5IQUVOQzEBsU3gPdfAQDDRD9rJyc5yjAAAACCa7G8t3aC+nmlwldF9oMnZsL5gMbDsYTJ1gbLSuvInGvgnT9B7w4GusT1I7EvWhI8wT4kKdGm0ho+7KR8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 354851,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T06:30:26.707Z",
+      "updatedAt": "2026-12-04T06:30:26.707Z",
+      "public": true
+    },
+    "Lan_2.jpg": {
+      "name": "Lan_2.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 49226,
+      "id": "40253c56080fd214797abe8223814273",
+      "key": "TU5IQUVOQzEBW86masZw+t6Ns0YnZvKUFQAAACA+at5mCJQCl9Hrv//fNKC5cA70fE7szzt8EfVN4gKaktVnX1kwNvA/mfk94eiFAGM4ep4Tc6F9mxSHrmA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 49226,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T06:30:36.170Z",
+      "updatedAt": "2026-12-04T06:30:36.170Z",
+      "public": true
+    },
+    "ontao-3.jpg": {
+      "name": "ontao-3.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 78749,
+      "id": "347f69bb6ba42a9d206702aa0c075860",
+      "key": "TU5IQUVOQzEB9BZiiAIJtSvay626gO2U7QAAACDtOXHN3vQK+9lctVhQmAepqztCUaNLafmvJq6o1hFf1Ic5oGLIfa/9WYZL2herK8HfTNGvh/z9oZoGLLY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 78749,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T06:30:46.306Z",
+      "updatedAt": "2026-12-04T06:30:46.306Z",
+      "public": true
+    },
+    "ontap-1.jpg": {
+      "name": "ontap-1.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 110915,
+      "id": "dd501b8119eb8bdb6848a546fe33b78e",
+      "key": "TU5IQUVOQzEB+kyPJjfTlMPNJFeGk7MHgAAAACCNgm53ggy7m6XUrdFb/K+4qpIt5YrUCkSFWFbkGjEF8zeb4pzLwZr6XgCpmzduMAnSsXkaLYCGuyOjHEg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 110915,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T06:30:58.014Z",
+      "updatedAt": "2026-12-04T06:30:58.014Z",
+      "public": true
+    },
+    "ontap-2.jpg": {
+      "name": "ontap-2.jpg",
+      "kind": "image",
+      "mime": "image/jpeg",
+      "size": 110915,
+      "id": "35ecb058fffea397c7c9290ff036a463",
+      "key": "TU5IQUVOQzEBCLAtd7TLtLu/p1bkO5yHvAAAACA3X/m8DiGEca+8OndWvhO50uprLJrn0iidr74xwSG+JFDaP7yKKh72r44fre3+VfFTaEtmiP52E6YLt18=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 110915,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T06:31:07.484Z",
+      "updatedAt": "2026-12-04T06:31:07.484Z",
+      "public": true
+    },
+    "OOP_2015.docx": {
+      "name": "OOP_2015.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 47100,
+      "id": "ff0c4a65caab53192b55126354997b0a",
+      "key": "TU5IQUVOQzEBOz1jXstagcmdMh50EhowTgAAACC0+xLzhLFl95rv5q2OaNCkfNJvsT6KNawzQ0rtV+e5LKjqmLaAk22KITgeCbWb4PsRVdy6z1GVsT+YUr8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 47100,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T06:31:17.510Z",
+      "updatedAt": "2026-12-04T06:31:17.510Z",
+      "public": true
+    },
+    "OOP_TongHop.docx": {
+      "name": "OOP_TongHop.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 25412,
+      "id": "b599c8c1f39a0e11444396923dcbf880",
+      "key": "TU5IQUVOQzEBD0KNM5n5P9Kp3pFRSJW/jAAAACBHd0qfSTdsZ7CPQ+Qq1bNyAplnpVZXvgKsTq5BW9ckGlNgMZRd0JY426E29iPwTde0pn3FtriIG2vvDc4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 25412,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T06:31:27.413Z",
+      "updatedAt": "2026-12-04T06:31:27.413Z",
+      "public": true
+    },
+    "2026_Bai_tap_on_thi.pdf": {
+      "name": "2026_Bai_tap_on_thi.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 150697,
+      "id": "3da475c924ea279c9ac5324e6f555825",
+      "key": "TU5IQUVOQzEBZmvU89G0tI1W9FSrPy1bhwAAACC3tBDz4ose8uxqNUP341ebDDcljb1xHnNt73TZavFny4pjsOK37IXnpNp0vIhq++Xooqhu4FgxiKa9Ddo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 150697,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T01:31:07.186Z",
+      "updatedAt": "2026-12-05T01:31:07.186Z",
+      "public": true
+    },
+    "2026_Bài tập ôn thi.docx": {
+      "name": "2026_Bài tập ôn thi.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 30043,
+      "id": "6f97969d09a51ca2e221bfd5d2b25bd2",
+      "key": "TU5IQUVOQzEBX+ihvsIXip0ysqoZURPERgAAACDojs6/GLlt3dInPojPGYemvI2dp6lXTvHg0Os6MWh4fh4X3oDUpYUpOuQbSANCssi5QsFvfgDBLk2Ro98=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 30043,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T01:31:15.619Z",
+      "updatedAt": "2026-12-05T01:31:15.619Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-06T09:00:24.746Z",
+  "pass": {
+    "s": "b1f1568bb7b38b22202c3fe10df1450a",
+    "h": "9fed874f0276fa4e444ac5615160f8d94a9b69024fecd529d33334b38886ba84",
+    "v": "926c50f6ff93"
+  },
+  "shared": true
+}

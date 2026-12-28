@@ -1,0 +1,50 @@
+{
+  "timestamp": 1797440684555,
+  "lang": "sql",
+  "file": "northwind_v2_bai_12.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-08",
+  "source": "select employeeID, lastname, firstname, title, birthDate\nfrom Employee\n-- where birthDate >= '1950-01-01' and birthDate <= '1965-12-31'\nwhere birthDate >= '1950-01-01' and birthDate < '1966-01-01'\n-- where birthDate between '1950-01-01' and '1965-12-31'",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "employeeId | lastname | firstname | title | birthDate\n1 | Davis | Sara | CEO | 1958-12-08 00:00:00\n2 | Funk | Don | Vice President, Sales | 1962-02-19 00:00:00\n5 | Buck | Sven | Sales Manager | 1965-03-04 00:00:00\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T17:04:44.554Z",
+  "tables": [
+    {
+      "columns": [
+        "employeeId",
+        "lastname",
+        "firstname",
+        "title",
+        "birthDate"
+      ],
+      "values": [
+        [
+          1,
+          "Davis",
+          "Sara",
+          "CEO",
+          "1958-12-08 00:00:00"
+        ],
+        [
+          2,
+          "Funk",
+          "Don",
+          "Vice President, Sales",
+          "1962-02-19 00:00:00"
+        ],
+        [
+          5,
+          "Buck",
+          "Sven",
+          "Sales Manager",
+          "1965-03-04 00:00:00"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 0.8
+}

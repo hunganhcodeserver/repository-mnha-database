@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798355740604,
+  "lang": "sql",
+  "file": "03_577._EMPLOYEE_BONUS.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "select E.name, B.bonus\nfrom Employee as E\nleft join bonus as B\non E.empId = B.empId\nwhere B.bonus < 1000 or B.bonus is null\noder by E.empId",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'oder by E.empId' at line 6\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'oder by E.empId' at line 6",
+  "files": {},
+  "finishedAt": "2026-12-27T07:15:40.604Z",
+  "durationMs": 17
+}

@@ -1,0 +1,53 @@
+{
+  "timestamp": 1796202414922,
+  "lang": "emu8086",
+  "file": "test1.asm",
+  "dir": "test",
+  "source": ".MODEL Small \n.STACK 100h\n.DATA\nmsg DB 'Hello$'\n.CODE\nmain PROC\nMOV AX,@DATA ; Khởi động thanh ghi DS\nMOV DS,AX\nLEA DX,msg     ; chuyển địa chỉ vào DX\nMOV AH,09h         ; In thông điệp ra màn hình\nINT 21h\nmov AH,01h            ; dừng màn hình, đợi ký tự \nint 21h                      ; nhập\n \nmain ENDP\nEND main",
+  "kind": "emu8086",
+  "status": "ok",
+  "assemble": {
+    "ok": true,
+    "errors": []
+  },
+  "console": "Hello\r",
+  "screen": [
+    "Hello"
+  ],
+  "inputs": [
+    ""
+  ],
+  "regs": {
+    "AX": "010D",
+    "BX": "0000",
+    "CX": "0000",
+    "DX": "0000",
+    "SI": "0000",
+    "DI": "0000",
+    "BP": "0000",
+    "SP": "00FE",
+    "CS": "0711",
+    "DS": "0710",
+    "ES": "0700",
+    "SS": "0714",
+    "IP": "0007"
+  },
+  "flags": {
+    "CF": 0,
+    "PF": 0,
+    "AF": 0,
+    "ZF": 0,
+    "SF": 0,
+    "TF": 0,
+    "IF": 1,
+    "DF": 0,
+    "OF": 0
+  },
+  "steps": 7,
+  "exitCode": null,
+  "error": null,
+  "startedAt": "2026-12-02T09:06:45.185Z",
+  "finishedAt": "2026-12-02T09:06:54.922Z",
+  "durationMs": 8976,
+  "runIn": "browser"
+}

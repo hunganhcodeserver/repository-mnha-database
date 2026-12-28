@@ -1,0 +1,24 @@
+{
+  "files": {
+    "01-Tom-tat-Quan-ly-bo-nho.pdf": {
+      "name": "01-Tom-tat-Quan-ly-bo-nho.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 67905,
+      "id": "6570cc6bb574e145b592d61d5c9c426b",
+      "key": "TU5IQUVOQzEBh9il9/Rf9E9Z+pnN5AVeuwAAACBVmT/HzpzXewSqid0IONyY6go9XGh+Hig123VYYMoWnuBx1ZPPCN01v+X2UDHgTUkZkZzekYJeLY11N/c=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 67905,
+          "repo": "repository-mnha-database-1"
+        }
+      ],
+      "createdAt": "2026-11-29T06:31:06.725Z",
+      "updatedAt": "2026-11-29T06:31:06.725Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-11-29T06:32:19.702Z"
+}

@@ -1,0 +1,23 @@
+{
+  "files": {
+    "2026.12.16.docx": {
+      "name": "2026.12.16.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 11740,
+      "id": "b06460192ff32056e439b0df72553423",
+      "key": "TU5IQUVOQzEBQZy/NN7XAm+SeO1bB/GVpQAAACDqV1veTPgKvN9hbykJow2cef0rix0HtxVjoRfA6mrewultOPNcyO/kjHL6jJvWk2QDprRWHevBQRRJOhQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 11740,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T07:01:36.637Z",
+      "updatedAt": "2026-12-16T07:01:36.637Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-16T07:01:36.763Z"
+}

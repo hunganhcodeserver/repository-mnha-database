@@ -1,0 +1,42 @@
+{
+  "timestamp": 1798026093926,
+  "lang": "sql",
+  "file": "lythuyet01.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10/lythuyet",
+  "source": "-- create database if not exists post_actions_db;\n-- use post_actions_db;\n\n-- create table post_actions (\n--     post_id varchar(10) not null,\n--     customerId varchar(10) not null,\n--     action enum('like', 'dislike') not null\n-- );\n\n-- insert into post_actions (post_id, customerId, action) values\n-- ('N001', 'KH001', 'like'),\n-- ('N002', 'KH001', 'like'),\n-- ('N003', 'KH001', 'dislike'),\n-- ('N004', 'KH002', 'like'),\n-- ('N005', 'KH002', 'dislike'),\n-- ('N006', 'KH003', 'dislike'),\n-- ('N007', 'KH003', 'dislike');\n\n-- select * from post_actions;\n\n\nselect customerId, \n    count(IF(action = 'like', 1, NULL)) as like_count,\n    count(IF(action = 'like', NULL, 1)) as dislike_count\nfrom post_actions\ngroup by customerId\n\n\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "customerId | like_count | dislike_count\nKH001 | 2 | 1\nKH002 | 1 | 1\nKH003 | 0 | 2\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T11:41:33.926Z",
+  "tables": [
+    {
+      "columns": [
+        "customerId",
+        "like_count",
+        "dislike_count"
+      ],
+      "values": [
+        [
+          "KH001",
+          2,
+          1
+        ],
+        [
+          "KH002",
+          1,
+          1
+        ],
+        [
+          "KH003",
+          0,
+          2
+        ]
+      ]
+    }
+  ],
+  "durationMs": 4.8
+}

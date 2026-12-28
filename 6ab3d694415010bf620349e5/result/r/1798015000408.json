@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015000408,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "bang_cheo <- table(du_lieu$Nganh,du_lieu$GioiTinh)",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> bang_cheo <- table(du_lieu$Nganh,du_lieu$GioiTinh)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:36:40.408Z",
+  "images": [],
+  "durationMs": 52.83,
+  "runMs": 52.83
+}

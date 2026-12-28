@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797423309575,
+  "lang": "sql",
+  "file": "northwind_bai_31_thong_ke_quy_1.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "select OrderID, CustID, OrderDate, EmployeeID as SalesRepID\nfrom SalesOrder\nwhere (EmployeeID = 5 OR EmployeeID = 7)\nAND OrderDate >= '2007-01-01' AND OrderDate <= '2007-03-31",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: Câu lệnh 1: unrecognized token: \"'\"\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 1: unrecognized token: \"'\"",
+  "files": {},
+  "finishedAt": "2026-12-16T12:15:09.575Z",
+  "durationMs": 4
+}

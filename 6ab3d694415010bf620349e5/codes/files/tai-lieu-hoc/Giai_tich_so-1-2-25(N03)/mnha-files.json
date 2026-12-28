@@ -1,0 +1,24 @@
+{
+  "files": {
+    "Bài Toán Giải Gần Độ Phương Trình.pdf": {
+      "name": "Bài Toán Giải Gần Độ Phương Trình.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 501997,
+      "id": "e9ae02f76955e062ea6adadffa5331e1",
+      "key": "TU5IQUVOQzEBi3UCsZaqS13kAvUu4cKWsQAAACD88mvlilB64yHm1DoSsLAHzv1gKKCBnmAE+pOENWc219Wpa5AX+wMm8D0BIBAhlf1omIWymzwtnWkLwQ8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 501997,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:15:42.802Z",
+      "updatedAt": "2026-12-07T04:15:42.802Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-07T04:15:51.029Z"
+}

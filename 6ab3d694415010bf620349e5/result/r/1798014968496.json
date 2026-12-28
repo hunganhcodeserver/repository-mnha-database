@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798014968496,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "du_lieu$BMI <- du_lieu$CanNang/(du_lieu$ChieuCao/100)^2",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> du_lieu$BMI <- du_lieu$CanNang/(du_lieu$ChieuCao/100)^2\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:36:08.496Z",
+  "images": [],
+  "durationMs": 23.43,
+  "runMs": 23.43
+}

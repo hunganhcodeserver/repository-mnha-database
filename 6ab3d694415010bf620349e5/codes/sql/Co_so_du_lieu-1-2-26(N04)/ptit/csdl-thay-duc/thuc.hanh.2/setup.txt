@@ -1,0 +1,12 @@
+CREATE TABLE `thuchanh2`.`customer` (
+  `cid` INT NOT NULL,
+  `name` VARCHAR(45) NULL,
+  `age` INT NULL,
+  `address` VARCHAR(45) NULL,
+  `fid` INT NULL,
+  `seat_number` INT NULL,
+  PRIMARY KEY (`cid`));
+INSERT INTO `thuchanh2`.`customer` (`cid`, `name`, `age`, `address`, `fid`, `seat_number`) VALUES ('1', 'Pham Trong Bien', '20', 'Ninh Binh', '1', '1');
+INSERT INTO `thuchanh2`.`customer` (`cid`, `name`, `age`, `address`, `fid`, `seat_number`) VALUES ('2', 'Pham Van A', '19', 'Ha Noi', '2', '2');
+INSERT INTO `thuchanh2`.`customer` (`cid`, `name`, `age`, `address`, `fid`, `seat_number`) VALUES ('3', 'Nguyen Van B', '18', 'Bac Ninh', '1', '2');
+INSERT INTO `thuchanh2`.`customer` (`cid`, `name`, `age`, `address`, `fid`, `seat_number`) VALUES ('4', 'Pham Trong C', '20', 'Ninh Binh', '2', '1');

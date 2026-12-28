@@ -1,0 +1,19 @@
+{
+  "timestamp": 1797751925908,
+  "lang": "java",
+  "file": "Bai_12_so_ngay_cua_thang.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-02",
+  "source": "import java.util.Scanner;\n\n\npublic class Bai_12_so_ngay_cua_thang {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int t = sc.nextInt(), n = sc.nextInt();\n        if(t >= 1 && t <= 12 && n > 0){\n            if(t == 1 || t == 3 || t == 5 || t == 7 || t == 8 || t == 10 || t == 12){\n                System.out.println(\"31\");\n            }\n            else if(t == 4 || t == 6 || t == 9 || t == 11){\n                System.out.println(\"30\");\n            }\n            else{\n                if((n % 400 == 0) || ((n % 4 == 0) && (n % 100 != 0))){\n                    System.out.println(\"29\");\n                }\n                else{\n                    System.out.println(\"28\");\n                }\n            }\n        }\n        else{\n            System.out.println(\"INVALID\");\n        }\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "8\n2027\n31\n",
+  "inputs": [
+    "8",
+    "2027"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-20T07:32:05.908Z",
+  "durationMs": 146.5
+}

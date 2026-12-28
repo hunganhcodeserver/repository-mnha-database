@@ -1,0 +1,23 @@
+{
+  "files": {
+    "Bao_cao_NCKH_DG-RDD.docx": {
+      "name": "Bao_cao_NCKH_DG-RDD.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 137217,
+      "id": "8667329fd38f29a36cb76f1230a4cb13",
+      "key": "TU5IQUVOQzEB5DVxnQzV9IolLu/JcEFRgwAAACBld5jIB+i7Piu3xnXPPQ0++ThMYG8wbLtW2Lvxbv1K1z3aity5e0e0xn1WFnw/zqS2ACWoAtPoEu+3s1E=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 137217,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:46:03.776Z",
+      "updatedAt": "2026-12-16T08:46:03.776Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-16T08:46:03.854Z"
+}

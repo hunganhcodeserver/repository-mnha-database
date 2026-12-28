@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798038817441,
+  "lang": "java",
+  "file": "bai_5_ham_tinh_tong_chu_so.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-04",
+  "source": "import java.util.Scanner;\n\n\npublic class Main {\n    public static int sum_digit(long n){\n        int tong = 0;\n        while(n != 0){\n            tong += n % 10;\n            n /= 10;\n        }\n        return tong;\n    }\n    \n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        long a = sc.nextLong();\n        System.out.println(sum_digit(a));\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "bai_5_ham_tinh_tong_chu_so.java:4: error: class Main is public, should be declared in a file named Main.java\npublic class Main {\n             ^\n1 error",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "bai_5_ham_tinh_tong_chu_so.java:4: error: class Main is public, should be declared in a file named Main.java\npublic class Main {\n             ^\n1 error",
+  "files": {},
+  "finishedAt": "2026-12-23T15:13:37.440Z",
+  "durationMs": 0
+}

@@ -1,0 +1,66 @@
+{
+  "timestamp": 1797439907615,
+  "lang": "sql",
+  "file": "northwind_v2_bai_5.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-08",
+  "source": "select *\nfrom Employee\nwhere lastname regexp '^[AB]'",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "employeeId | lastname | firstname | title | titleOfCourtesy | birthDate | hireDate | address | city | region | postalCode | country | phone | extension | mobile | email | photo | notes | mgrId | photoPath\n5 | Buck | Sven | Sales Manager | Mr. | 1965-03-04 00:00:00 | 2003-10-17 00:00:00 | 8901 Garrett Hill | London | NULL | 10004 | UK | (71) 234-5678 | NULL | NULL | NULL | NULL | NULL | 2 | NULL\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T16:51:47.614Z",
+  "tables": [
+    {
+      "columns": [
+        "employeeId",
+        "lastname",
+        "firstname",
+        "title",
+        "titleOfCourtesy",
+        "birthDate",
+        "hireDate",
+        "address",
+        "city",
+        "region",
+        "postalCode",
+        "country",
+        "phone",
+        "extension",
+        "mobile",
+        "email",
+        "photo",
+        "notes",
+        "mgrId",
+        "photoPath"
+      ],
+      "values": [
+        [
+          5,
+          "Buck",
+          "Sven",
+          "Sales Manager",
+          "Mr.",
+          "1965-03-04 00:00:00",
+          "2003-10-17 00:00:00",
+          "8901 Garrett Hill",
+          "London",
+          null,
+          "10004",
+          "UK",
+          "(71) 234-5678",
+          null,
+          null,
+          null,
+          null,
+          null,
+          2,
+          null
+        ]
+      ]
+    }
+  ],
+  "durationMs": 5.4
+}

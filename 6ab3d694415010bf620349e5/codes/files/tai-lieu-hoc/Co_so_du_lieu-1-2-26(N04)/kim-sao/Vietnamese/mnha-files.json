@@ -1,0 +1,132 @@
+{
+  "files": {
+    "Chuong 8 Toi uu hoa cau hoi.pdf": {
+      "name": "Chuong 8 Toi uu hoa cau hoi.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 455642,
+      "id": "31b499deec7c3ab1602dedc3ab3f90db",
+      "key": "TU5IQUVOQzEBy8xa9lcwoSCmdKuRsvw4AwAAACDE8jxl3vzn97DgJ0nvda81l1FK8PZSFUBsUBBmBH91G5PntPiCaFdJoS2osxDsAdI55hNhm0pRoSmkGD0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 455642,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-26T12:33:21.435Z",
+      "updatedAt": "2026-12-26T12:33:21.435Z",
+      "public": true
+    },
+    "Chuong 6_ChuanHoaDuLieu_Sv.pdf": {
+      "name": "Chuong 6_ChuanHoaDuLieu_Sv.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1582287,
+      "id": "d07ab0749421f3efe1599fdabcb50693",
+      "key": "TU5IQUVOQzEBVbdOJ/MpIMsUu8lYPcqKbAAAACCllHKrrUw7R0G0uWvjg5JwX6Ipb9LDfKQlrlAjudVGLmPlEP68WMxXL6LUqh5Ab9/SYiWXRtKfgD7lF1o=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1582287,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-26T12:33:33.018Z",
+      "updatedAt": "2026-12-26T12:33:33.018Z",
+      "public": true
+    },
+    "Chuong 5 NN SQL.pdf": {
+      "name": "Chuong 5 NN SQL.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1310677,
+      "id": "7b3fcafbd00411d093df266042d17439",
+      "key": "TU5IQUVOQzEBuCZFRTvZcjR2FbP9Iyrn+gAAACD5ltpMRasF1vOiC/0m2ZCKqHcBtfK83Zxbyd32J7Fhe/Kwhbs3vax8Mt+Udzu06NvF0idF80Yzq455BR0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1310677,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-26T12:33:43.469Z",
+      "updatedAt": "2026-12-26T12:33:43.469Z",
+      "public": true
+    },
+    "Chuong 4_Dai so quan he.pdf": {
+      "name": "Chuong 4_Dai so quan he.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 676790,
+      "id": "ba73343d2a95ac2a1df9136fe1c0bc87",
+      "key": "TU5IQUVOQzEBPdEbwUNbKCj4CQtd91EK9QAAACADVp0dSoQTs2u2YtoWEkzLymbRUCTGUONtnYSyBr5F8P+l2m9Vp36xiOia9knMme8fuTYzmO2VdwWMoJg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 676790,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-26T12:33:53.638Z",
+      "updatedAt": "2026-12-26T12:33:53.638Z",
+      "public": true
+    },
+    "Chuong 3_ Mo hinh quan he n.pdf": {
+      "name": "Chuong 3_ Mo hinh quan he n.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 723531,
+      "id": "4b4625917d93f60e2ef578d7c52bd88b",
+      "key": "TU5IQUVOQzEB3GO+usxt2FkTniPz2IKS1gAAACDGkmdosVxftu9q2V83Bt2sihLMVA+vH6WcqAzc96csQqeUwkw5UCHma03OT/l3A0uJNcWluPxfnZZSkOw=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 723531,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-26T12:34:04.039Z",
+      "updatedAt": "2026-12-26T12:34:04.039Z",
+      "public": true
+    },
+    "Chuong 2_ Mo hinh ER.pdf": {
+      "name": "Chuong 2_ Mo hinh ER.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 427143,
+      "id": "e63d6516e5a6af0680b6dd9ab72782ea",
+      "key": "TU5IQUVOQzEBoLylwrpXJrR7fgVMEEVDKwAAACACtqly9yYuJWyxJH+Dt7NiGWe5Y1/iRNSh2eVGmFv2ZYyP4dyFwKVfIHgjt8M3aw3slMrQgXCOppL902I=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 427143,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-26T12:34:14.615Z",
+      "updatedAt": "2026-12-26T12:34:14.615Z",
+      "public": true
+    },
+    "Chuong 1_Mot so khai niem co ban ve CSDL.pdf": {
+      "name": "Chuong 1_Mot so khai niem co ban ve CSDL.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 385337,
+      "id": "e45630300622b4250aac1238ff2ee471",
+      "key": "TU5IQUVOQzEBKSpEjYlUXbSzaoyc6P6XTAAAACApktajL0ccjGdEMeFswK2CI8xLfd80Au070nE2zMZSwwB5aO3erhAF0xQXH+suKjDmhLIDn/DedL9B9sQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 385337,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-26T12:34:24.625Z",
+      "updatedAt": "2026-12-26T12:34:24.625Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-26T12:35:04.525Z"
+}

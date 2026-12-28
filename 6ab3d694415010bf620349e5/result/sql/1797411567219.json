@@ -1,0 +1,38 @@
+{
+  "timestamp": 1797411567219,
+  "lang": "sql",
+  "file": "truy-van-01.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-05",
+  "source": "-- 1. Tạo bảng Linh kiện (p)\nCREATE TABLE p (\n    \"p#\" VARCHAR(10) PRIMARY KEY,\n    pname VARCHAR(50),\n    color VARCHAR(20),\n    weight INT,\n    city VARCHAR(50)\n);\n\n-- 2. Tạo bảng Vận chuyển (spj)\nCREATE TABLE spj (\n    \"s#\" VARCHAR(10),\n    \"p#\" VARCHAR(10),\n    \"j#\" VARCHAR(10),\n    qty INT,\n    PRIMARY KEY (\"s#\", \"p#\", \"j#\"),\n    FOREIGN KEY (\"p#\") REFERENCES p(\"p#\")\n);\n\n-- 3. Thêm dữ liệu mẫu vào bảng p\nINSERT INTO p (\"p#\", pname, color, weight, city) VALUES\n('P1', 'Nut', 'Red', 12, 'London'),\n('P2', 'Bolt', 'Green', 17, 'Paris'),\n('P3', 'Screw', 'Blue', 17, 'Oslo');\n\n-- 4. Thêm dữ liệu mẫu vào bảng spj\nINSERT INTO spj (\"s#\", \"p#\", \"j#\", qty) VALUES\n('S1', 'P1', 'J1', 200),\n('S1', 'P2', 'J1', 400),\n('S1', 'P3', 'J2', 300),\n('S2', 'P1', 'J1', 100),\n('S2', 'P2', 'J2', 200),\n('S3', 'P2', 'J1', 150),\n('S3', 'P3', 'J3', 250);\n\n-- 5. Chạy truy vấn (Cách 1: GROUP BY)\nSELECT \"s#\"\nFROM spj\nGROUP BY \"s#\"\nHAVING COUNT(DISTINCT \"p#\") = (SELECT COUNT(DISTINCT \"p#\") FROM p);\n\n-- Hoặc chạy truy vấn (Cách 2: NOT EXISTS)\nSELECT DISTINCT x.\"s#\"\nFROM spj x\nWHERE NOT EXISTS (\n    SELECT 1\n    FROM p\n    WHERE NOT EXISTS (\n        SELECT 1\n        FROM spj y\n        WHERE y.\"s#\" = x.\"s#\"\n          AND y.\"p#\" = p.\"p#\"\n    )\n);",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "s#\nS1\n\ns#\nS1\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T08:59:27.218Z",
+  "tables": [
+    {
+      "columns": [
+        "s#"
+      ],
+      "values": [
+        [
+          "S1"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "s#"
+      ],
+      "values": [
+        [
+          "S1"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 7.6
+}

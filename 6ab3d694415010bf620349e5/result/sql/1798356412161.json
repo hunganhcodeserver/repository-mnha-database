@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798356412161,
+  "lang": "sql",
+  "file": "04_THAY_THE_MA_NHAN_VIEN_BANG_MA_NHAN_DANG_DUY_NHAT.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "-- select EU.unique_id, E.name\n-- from Employees as E\n-- left join EmployeeUNI as EU\n-- on EU.id = U.id;\n\nselect EU.unique_id, E.name\nfrom EmployeeUNI as EU\nright join Employees as E\non EU.id = U.id;",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1054 (42S22) at line 6: Unknown column 'EU.id' in 'on clause'\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1054 (42S22) at line 6: Unknown column 'EU.id' in 'on clause'",
+  "files": {},
+  "finishedAt": "2026-12-27T07:26:52.161Z",
+  "durationMs": 19.4
+}

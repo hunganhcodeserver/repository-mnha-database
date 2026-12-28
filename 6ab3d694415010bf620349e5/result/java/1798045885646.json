@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798045885646,
+  "lang": "java",
+  "file": "bai_9_ket_hop_gia_tri_cua_nhieu_ham.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-04",
+  "source": "import java.util.Scanner;\n\npublic class bai_9_ket_hop_gia_tri_cua_nhieu_ham {\n    public static boolean chua6(int n){\n        while(n != 0){\n            if(n % 10 == 6)\n                return true;\n            n /= 10;\n        }\n        return false;\n    }\n    \n    public static boolean tongChan(int n){\n        int tong = 0;\n        while (n != 0){\n            tong += n % 10;\n            n /= 10;\n        }\n        return tong % 2 == 0;\n    }\n    \n    public static boolean chanLe(int n){\n        int c = 0, l = 0;\n        while(n != 0){\n            if((n % 10) % 2 == 0) ++c;\n            else ++l;\n            n /= 10;\n        }\n        return l > c; \n    }\n    \n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int a = sc.nextInt(), b = sc.nextInt();\n        for(int i = a; i <= b; i++){\n            if(chua6(i) && tongChan(i) && chanLe(i)){\n                System.out.print(i + \" \");\n            }\n        }\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "10 200\n116 136 156 161 163 165 167 169 176 196 ",
+  "inputs": [
+    "10 200"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T17:11:25.646Z",
+  "durationMs": 103.6
+}

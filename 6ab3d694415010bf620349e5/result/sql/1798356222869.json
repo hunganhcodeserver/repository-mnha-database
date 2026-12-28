@@ -1,0 +1,46 @@
+{
+  "timestamp": 1798356222869,
+  "lang": "sql",
+  "file": "04_DB_THAY_THE_MA_NHAN_VIEN_BANG_MA_NHAN_DANG_DUY_NHAT.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "create table if not exists Employees (\n    id int,\n    name varchar(20)\n);\n\ncreate table if not exists EmployeeUNI (\n    id int,\n    unique_id int\n);\n\ntruncate table Employees;\ntruncate table EmployeeUNI;\n\ninsert into Employees (id, name) values\n(1, 'Alice'),\n(7, 'Bob'),\n(11, 'Meir'),\n(90, 'Winston'),\n(3, 'Jonathan');\n\ninsert into EmployeeUNI (id, unique_id) values\n(3, 1),\n(11, 2),\n(90, 3);\n\n-- Cau truy van\nselect U.unique_id, E.name\nfrom Employees as E\nleft join EmployeeUNI as U\non E.id = U.id;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "unique_id | name\nNULL | Alice\nNULL | Bob\n2 | Meir\n3 | Winston\n1 | Jonathan\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-27T07:23:42.869Z",
+  "tables": [
+    {
+      "columns": [
+        "unique_id",
+        "name"
+      ],
+      "values": [
+        [
+          null,
+          "Alice"
+        ],
+        [
+          null,
+          "Bob"
+        ],
+        [
+          2,
+          "Meir"
+        ],
+        [
+          3,
+          "Winston"
+        ],
+        [
+          1,
+          "Jonathan"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 16.2
+}

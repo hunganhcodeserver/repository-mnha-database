@@ -1,0 +1,29 @@
+{
+  "timestamp": 1796570966662,
+  "lang": "cpp",
+  "file": "Cau1.cpp",
+  "dir": "lap_trinh_huong_doi_tuong_1_1_26_n04/luyen-tap-on-thi-kthp/2026_Bai_tap_on_thi/De_4",
+  "source": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Diem{\n    private: //dat ten bien (dung o class khong dung ngoai class duoc)\n        double x;\n        double y;\n    public:\n        Diem(){\n            x = 0.0;\n            y = 0.0;\n        }\n        /*nhap binh thuong (khong toan tu) (nhap xuat y chang deu goi void don gian thoi)*/\n        // void nhap(){\n        //     cout << \"Nhap x: \";\n        //     cin >> x;\n        //     cout << \"Nhap y: \";\n        //     cin >> y;\n        // }\n        /*nhap toan tu (khi nhap o int main chi can cin >> d[i]; thay vi d[i].nhap;)*/\n        friend istream& operator >> (istream& is, Diem& d){\n            cout << \"Nhap x: \";\n            is >> d.x;\n            cout << \"Nhap y: \";\n            is >> d.y;\n            return is;\n        }\n        /*xuat toan tu*/\n        friend ostream& operator << (ostream& os, const Diem& d){\n            os << \"(\" << d.x << \",\" << d.y << \")\\n\";\n            return os;\n        }\n        // tinh khoang cach\n        double getKC(){\n            return sqrt(x*x+y*y);\n        }\n};\n\nint main() {\n    int n;\n    do{\n        cout << \"Nhap n (1<=n<=100): \";\n        cin >> n;\n    } while(n < 1 || n > 100);\n    Diem d[100];\n    cout << \"\\n=================NHAP DU LIEU=================\\n\";\n    for(int i = 0; i < n; i++){\n        cout << \"Diem thu \" << i+1 << \":\\n\";\n        /*toan tu*/\n        cin >> d[i];\n        /*phuong thuc binh thuong*/\n        // d[i].nhap();\n    }\n    cout << endl;\n    \n    cout << \"\\n=================XUAT DU LIEU=================\\n\";\n    for(int i = 0; i < n; i++){\n        cout << \"Diem thu \" << i+1 << \":\\n\";\n        /*toan tu*/\n        cout << d[i];\n        /*phuong thuc binh thuong*/\n        // d[i].xuat();\n    }\n    cout << endl;\n    \n    cout << \"\\n=================XUAT DU LIEU KHOANG CACH DEN GOC TOA DO=================\\n\";\n    double tongKC = 0;\n    for(int i = 0; i < n; i++){\n        cout << \"Diem thu \" << i+1 << \" = \" << d[i].getKC();\n        // cout << d[i].getKC(); neu class public dung int, double, ...\n        // d[i].xuat; neu class public dung void \n        tongKC += d[i].getKC();\n    }\n    cout << \"Tong khoang cach = \" << tongKC << endl;\n    cout << endl;\n    \n    /*xet 1 diem*/\n    int minKC = 0; //int minKC = -1; neu xac dinh nhat dinh\n    //vi xet tat ca nen khong dung bool con neu xep hay \n    //tim max min kieu xac dinh thi phai them bool check = false\n    //bool check = false;\n    for(int i = 1; i < n; i++){\n        if(d[minKC].getKC()> d[i].getKC()){\n            minKC = i;\n            // bool = true;\n        }\n    }\n    // if(!check){\n    //     cout << \"Khong co diem xac dinh de tim min!\";\n    // }\n    /*xet nhieu diem (xet tu a[0] den a[n])*/\n    // sort(a, a+n, [](Diem a, Diem b){\n    //     return a.getKC() < b.getKC(); //xep tang dan (truoc < sau)\n    //     // return a.getKC() > b.getKC(); //xep giam dan (truoc > sau)\n    // });\n    cout << \"\\n=================DIEM GAN TOA DO NHAT=================\\n\";\n    cout << d[minKC];\n    \n    return 0;\n}\n",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "Nhap n (1<=n<=100): 4\n\n=================NHAP DU LIEU=================\nDiem thu 1:\nNhap x: 3\nNhap y: 4\nDiem thu 2:\nNhap x: 6\nNhap y: 8\nDiem thu 3:\nNhap x: 1\nNhap y: 1\nDiem thu 4:\nNhap x: 2\nNhap y: 2\n\n\n=================XUAT DU LIEU=================\nDiem thu 1:\n(3,4)\nDiem thu 2:\n(6,8)\nDiem thu 3:\n(1,1)\nDiem thu 4:\n(2,2)\n\n\n=================XUAT DU LIEU KHOANG CACH DEN GOC TOA DO=================\nDiem thu 1 = 5Diem thu 2 = 10Diem thu 3 = 1.41421Diem thu 4 = 2.82843Tong khoang cach = 19.2426\n\n\n=================DIEM GAN TOA DO NHAT=================\n(1,1)\n",
+  "inputs": [
+    "4",
+    "3",
+    "4",
+    "6",
+    "8",
+    "1",
+    "1",
+    "2",
+    "2"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-06T15:29:26.662Z",
+  "durationMs": 15528,
+  "runMs": 54,
+  "waitMs": 15474,
+  "steps": 1282
+}

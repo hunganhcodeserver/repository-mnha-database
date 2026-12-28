@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797422042140,
+  "lang": "sql",
+  "file": "northwind_bai_3.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "select * from customer\nwhere city != \"Berlin\"",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: Câu lệnh 1: no such table: customer\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 1: no such table: customer",
+  "files": {},
+  "finishedAt": "2026-12-16T11:54:02.140Z",
+  "durationMs": 4.5
+}

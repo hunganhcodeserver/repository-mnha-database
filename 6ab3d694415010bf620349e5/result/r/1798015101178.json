@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015101178,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "db <- predict(mo_hinh1,nd,interval='prediction')",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> db <- predict(mo_hinh1,nd,interval='prediction')\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:38:21.178Z",
+  "images": [],
+  "durationMs": 52.02,
+  "runMs": 52.02
+}

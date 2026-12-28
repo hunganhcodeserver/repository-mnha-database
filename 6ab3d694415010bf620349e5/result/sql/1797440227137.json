@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797440227137,
+  "lang": "sql",
+  "file": "northwind_bai_22.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-08",
+  "source": "select * \nfrom Customer as C, SalesOrder as 50\nwhere C.custID = SO.cusrID\nand orderDate BETWEEN '2007-12-01' AND '2007-12-31'\nand C.country = 'USA'",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: Câu lệnh 1: near \"50\": syntax error\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 1: near \"50\": syntax error",
+  "files": {},
+  "finishedAt": "2026-12-16T16:57:07.137Z",
+  "durationMs": 3.1
+}

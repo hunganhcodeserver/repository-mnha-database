@@ -1,0 +1,22 @@
+{
+  "timestamp": 1798093380206,
+  "lang": "java",
+  "file": "SinhVien.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-13/class_and_object_bai_1_student_class",
+  "source": "package class_and_object_bai_1_student_class ;\n\nimport java.util.Scanner;\n\npublic class SinhVien{\n    private String ma, ten, ngaySinh, lop;\n    private double gpa;\n    \n    public SinhVien(String ma, String ten, String ngaySinh, String lop, double gpa){\n        this.ma = ma;\n        this.ten = ten;\n        this.ngaySinh = ngaySinh;\n        this.lop = lop;\n        this.gpa = gpa;\n    }\n    \n    public void printInformation(){\n        System.out.println(ma + \" \" + ten + \" \" + ngaySinh + \" \" + lop + \" \" + String.format(\"%.2f\", gpa));\n    }\n    \n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        SinhVien s = new SinhVien(sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextDouble());\n        s.printInformation();\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "2889122\nLe Thi Hong Nhung\n22/12/2002\nCNTT01\n2.8\n2889122 Le Thi Hong Nhung 22/12/2002 CNTT01 2.80\n",
+  "inputs": [
+    "2889122",
+    "Le Thi Hong Nhung",
+    "22/12/2002",
+    "CNTT01",
+    "2.8"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-24T06:23:00.206Z",
+  "durationMs": 273.1
+}

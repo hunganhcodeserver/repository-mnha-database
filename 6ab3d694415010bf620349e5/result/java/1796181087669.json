@@ -1,0 +1,16 @@
+{
+  "timestamp": 1796181087669,
+  "lang": "java",
+  "file": "test.java",
+  "dir": "test",
+  "source": "// Java → JavaScript: class, constructor, field, method, main\nclass Student {\n    private String name;\n    public Student(String name) { this.name = name; }\n    public String getName() { return this.name; }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Student s = new Student(\"Mai\");\n        System.out.println(\"Hello \" + s.getName());\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "Hello Mai\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-02T03:11:27.669Z",
+  "durationMs": 39.2
+}

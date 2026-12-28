@@ -1,0 +1,24 @@
+{
+  "timestamp": 1797492801456,
+  "lang": "sql",
+  "file": "invalid_tweets.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "SELECT tweet_id\nFROM Tweets\nWHERE CHAR_LENGTH(content) > 15;\n\n-- SELECT tweet_id, CHAR_LENGTH(content)\n-- FROM Tweets;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "tweet_id\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T07:33:21.456Z",
+  "tables": [
+    {
+      "columns": [
+        "tweet_id"
+      ],
+      "values": []
+    }
+  ],
+  "durationMs": 2.8
+}

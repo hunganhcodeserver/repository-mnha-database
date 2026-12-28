@@ -1,0 +1,31 @@
+{
+  "timestamp": 1797499192833,
+  "lang": "sql",
+  "file": "northwind_khach_hang_tho_o.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "-- select custId\n-- from Customer\n-- except\n-- select custID\n-- from SalesOrder\n\nselect custId\nfrom Customer\nwhere custId not in(\n    select custId from SalesOrder\n)",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId\n22\n57\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T09:19:52.833Z",
+  "tables": [
+    {
+      "columns": [
+        "custId"
+      ],
+      "values": [
+        [
+          22
+        ],
+        [
+          57
+        ]
+      ]
+    }
+  ],
+  "durationMs": 4.4
+}

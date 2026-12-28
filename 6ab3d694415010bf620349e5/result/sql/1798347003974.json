@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798347003974,
+  "lang": "sql",
+  "file": "01_lythuyet_db.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "CREATE TABLE salesperson (\n   sales_id INT PRIMARY KEY,\n   name VARCHAR(100)\n);\nCREATE TABLE orders (\n   order_id INT PRIMARY KEY,\n   sales_id INT,\n   region VARCHAR(50),\n   FOREIGN KEY (sales_id) REFERENCES salesperson(sales_id)\n);\n-- Dữ liệu cho bảng salesperson\nINSERT INTO salesperson (sales_id, name) VALUES\n(1, 'Alice'),\n(2, 'Bob'),\n(3, 'Charlie'),\n(4, 'Diana');\n-- Dữ liệu cho bảng orders\nINSERT INTO orders (order_id, sales_id, region) VALUES\n(101, 1, 'North'),\n(102, 1, 'South'),\n(103, 2, 'North'),\n(104, 2, 'East'),\n(105, 3, 'South');",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-27T04:50:03.974Z",
+  "durationMs": 35.9
+}

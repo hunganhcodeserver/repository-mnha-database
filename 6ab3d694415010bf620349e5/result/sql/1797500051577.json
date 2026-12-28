@@ -1,0 +1,34 @@
+{
+  "timestamp": 1797500051577,
+  "lang": "sql",
+  "file": "northwind_khach_hang_tho_o_test1.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "SELECT custId, contactName\nFROM Customer AS C\nWHERE NOT EXISTS (\n    SELECT 1\n    FROM SalesOrder AS SO\n    WHERE SO.custId = C.custId\n);",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | contactName\n22 | Bueno, Janaina Burdan, Neville\n57 | Tollevsen, Bjørn\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T09:34:11.577Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "contactName"
+      ],
+      "values": [
+        [
+          22,
+          "Bueno, Janaina Burdan, Neville"
+        ],
+        [
+          57,
+          "Tollevsen, Bjørn"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 44.4
+}

@@ -1,0 +1,78 @@
+{
+  "files": {
+    "carriers.csv": {
+      "name": "carriers.csv",
+      "kind": "text",
+      "mime": "text/csv",
+      "size": 41152,
+      "id": "1e031ce44f523128d195bf338a0b8553",
+      "key": "TU5IQUVOQzEBx9yZTwUZRVzWV517dt+DFgAAACAoSL89KM5fS4/YDAlC1FHs7pZvtzcVSy/bSiZrzMLt2nsqnDTbe9Yob3w3j46lcHPW6C/qwTxx7iVyWj8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 41152,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:18:05.040Z",
+      "updatedAt": "2026-12-27T20:18:05.040Z",
+      "public": true
+    },
+    "flights - small.csv": {
+      "name": "flights - small.csv",
+      "kind": "text",
+      "mime": "text/csv",
+      "size": 27744,
+      "id": "8215fd85102d2d7eacfa6292a2c0804d",
+      "key": "TU5IQUVOQzEBruDEEfodaXW8K5D3dCmZNgAAACBmA4LJ688JdMBYA9Voz0LGk19tRdlLAtDl4prbu1KQFQs7kBWtxg9zeO2kYSLfJ2LIIWNp1D0HMabs4RE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 27744,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:18:13.631Z",
+      "updatedAt": "2026-12-27T20:18:13.631Z",
+      "public": true
+    },
+    "months.csv": {
+      "name": "months.csv",
+      "kind": "text",
+      "mime": "text/csv",
+      "size": 136,
+      "id": "9a192b8db9a8473dfe676311f5d3ae4e",
+      "key": "TU5IQUVOQzEBIJ/bqPR8xfvEo4XuKt8ifwAAACCXMKz1X1rf/Xp/taqJbJ8GWwsLF+/KjvQ9d142dXQgYGvkYLPoV/HRwXJb4+Q12sP3DrNyivAezTKf1ZQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 136,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:18:21.980Z",
+      "updatedAt": "2026-12-27T20:18:21.980Z",
+      "public": true
+    },
+    "weekdays.csv": {
+      "name": "weekdays.csv",
+      "kind": "text",
+      "mime": "text/csv",
+      "size": 106,
+      "id": "c4186bf028b8bc837b7efec6b6cb02de",
+      "key": "TU5IQUVOQzEBTMkLi2/XNbxR8587AdtGMAAAACDIqMPuDlrNPqr5eznLGBLs/DXRI2ctLPYfOWbuxL3YyH26ZCGue0pnwlqrG8ELgondWOwryKkSH5lNVew=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 106,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T20:18:31.336Z",
+      "updatedAt": "2026-12-27T20:18:31.336Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-27T20:18:40.072Z"
+}

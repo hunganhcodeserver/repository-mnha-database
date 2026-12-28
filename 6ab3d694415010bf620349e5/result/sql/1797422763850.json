@@ -1,0 +1,28 @@
+{
+  "timestamp": 1797422763850,
+  "lang": "sql",
+  "file": "bai34_dan_so_nuoc_Phap.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "select population\nfrom world\nwhere name = \"France\";",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "population\n68000000\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T12:06:03.850Z",
+  "tables": [
+    {
+      "columns": [
+        "population"
+      ],
+      "values": [
+        [
+          68000000
+        ]
+      ]
+    }
+  ],
+  "durationMs": 4.9
+}

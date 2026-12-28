@@ -1,0 +1,47 @@
+{
+  "timestamp": 1797495387801,
+  "lang": "sql",
+  "file": "00_db_2985._CALCULATE_COMPRESSED_MEAN.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "-- 1. Xóa bảng cũ nếu đã tồn tại\nDROP TABLE IF EXISTS Orders;\n\n-- 2. Tạo bảng Orders\nCREATE TABLE Orders (\n    order_id INT PRIMARY KEY,\n    item_count INT,\n    order_occurrences INT\n);\n\n-- 3. Thêm dữ liệu\nINSERT INTO Orders (order_id, item_count, order_occurrences)\nVALUES\n(10, 1, 500),\n(11, 2, 1000),\n(12, 3, 800),\n(13, 4, 1000);\n\n-- 4. Kiểm tra dữ liệu\nSELECT *\nFROM Orders;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "order_id | item_count | order_occurrences\n10 | 1 | 500\n11 | 2 | 1000\n12 | 3 | 800\n13 | 4 | 1000\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T08:16:27.801Z",
+  "tables": [
+    {
+      "columns": [
+        "order_id",
+        "item_count",
+        "order_occurrences"
+      ],
+      "values": [
+        [
+          10,
+          1,
+          500
+        ],
+        [
+          11,
+          2,
+          1000
+        ],
+        [
+          12,
+          3,
+          800
+        ],
+        [
+          13,
+          4,
+          1000
+        ]
+      ]
+    }
+  ],
+  "durationMs": 20.8
+}

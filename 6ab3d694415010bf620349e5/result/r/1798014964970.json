@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798014964970,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "GioiTinh <- c('Nu','Nam','Nu','Nam','Nu','Nam','Nam','Nam','Nu','Nam','Nam','Nu','Nam','Nu','Nam')",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> GioiTinh <- c('Nu','Nam','Nu','Nam','Nu','Nam','Nam','Nam','Nu','Nam','Nam','Nu','Nam','Nu','Nam')\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:36:04.970Z",
+  "images": [],
+  "durationMs": 30.61,
+  "runMs": 30.61
+}

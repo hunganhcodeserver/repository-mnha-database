@@ -1,0 +1,38 @@
+{
+  "timestamp": 1798355776729,
+  "lang": "sql",
+  "file": "03_577._EMPLOYEE_BONUS.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "select E.name, B.bonus\nfrom Employee as E\nleft join bonus as B\non E.empId = B.empId\nwhere B.bonus < 1000 or B.bonus is null\norder by E.empId",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "name | bonus\nJohn | NULL\nDan | 500\nBrad | NULL\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-27T07:16:16.728Z",
+  "tables": [
+    {
+      "columns": [
+        "name",
+        "bonus"
+      ],
+      "values": [
+        [
+          "John",
+          null
+        ],
+        [
+          "Dan",
+          500
+        ],
+        [
+          "Brad",
+          null
+        ]
+      ]
+    }
+  ],
+  "durationMs": 13
+}

@@ -1,0 +1,48 @@
+{
+  "files": {
+    "Bài tập kế thừa.pdf": {
+      "name": "Bài tập kế thừa.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 436474,
+      "id": "52f0cbdce5630812f7ce5ba3bdbd092e",
+      "key": "TU5IQUVOQzEBxqOsa7zFnqKqtVaaxgDbWQAAACASo1lnJpQEJIDbxuiZaMNXA8/YshAtngssx397LmJf3P5LRFj9BfBOuVUY7n3wVXky8gzGhseH8iVlVo4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 436474,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T03:39:03.516Z",
+      "updatedAt": "2026-12-07T03:39:03.516Z",
+      "public": true
+    },
+    "BT Da hinh_luyen-tap-khong-thi.pdf": {
+      "name": "BT Da hinh_luyen-tap-khong-thi.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 178200,
+      "id": "b38f55e222e6239b56643fb703762466",
+      "key": "TU5IQUVOQzEBaiE1OSZioEqrrNYr+UH8jwAAACCGbS5QqkIyQZjtQ5FH+BXuK/DCFUp5bqQQljX1745zzmJgQ4l54kzHAAE7fB9ufIKNPWhqcOvgro4xQqY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 178200,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T03:40:13.412Z",
+      "updatedAt": "2026-12-07T03:40:13.412Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "pass": {
+    "s": "52e276d51b71bf1a723ce3e3328cbc1f",
+    "h": "76cefa88addd50795b07ad9d9e52aa1a9761d94422e0a580db8e833b839a872b",
+    "v": "cb14a6ebb43b"
+  },
+  "updatedAt": "2026-12-07T03:40:27.169Z",
+  "shared": true
+}

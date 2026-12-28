@@ -1,0 +1,79 @@
+{
+  "files": {
+    "bai-1-cau-1.pdf": {
+      "name": "bai-1-cau-1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 338784,
+      "id": "eaa5baa1e1749865cc18bc0666228386",
+      "key": "TU5IQUVOQzEBHVJ7Yn6S4gKEMQJ8k11V2gAAACC1GEVjIO0gk+5uo4DzRlROzkMhIA/DHfiSaKvFOjdivVtX0LWULDi7WJPISJ6wtpjDWc4yytBkwm3myHM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 338784,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T16:23:02.883Z",
+      "updatedAt": "2026-12-05T16:23:02.883Z",
+      "public": true
+    },
+    "bai-1-cau-2-cach1.pdf": {
+      "name": "bai-1-cau-2-cach1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 50695,
+      "id": "e6ab7330c87ede78712401e563191b4b",
+      "key": "TU5IQUVOQzEB/RKfoa8uCYmRHO5kXz6/rgAAACBv7WjPfG/QtoHJtPp+epqRtts7XqyaEMS7E2+/GLr0Q42UFvE334eVL8dEM2O31It+AC8CvQ0MO2FBd3s=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 50695,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T18:25:59.901Z",
+      "updatedAt": "2026-12-05T19:24:11.785Z",
+      "public": true
+    },
+    "bai-1-cau-3.pdf": {
+      "name": "bai-1-cau-3.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 244678,
+      "id": "8fa4851b6f9ed3d702b8d068aa83f419",
+      "key": "TU5IQUVOQzEBaIOGaF59vJjTpB7Qy7vQlgAAACACrt4QSZ0DVhAK3GDdbTto1Xw323OYJ+CseP7wCXR6RHGOd/eS/EddF0HFM5ORIpSq2EQjr1adK9k0lmQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 244678,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T19:37:10.246Z",
+      "updatedAt": "2026-12-05T19:42:44.386Z",
+      "public": true
+    },
+    "bai-1-cau-2-cach2.pdf": {
+      "name": "bai-1-cau-2-cach2.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 249034,
+      "id": "addbeb6412253bbb8a89e50b71fcabe4",
+      "key": "TU5IQUVOQzEBs3Tzz1Q3kG5GLjeQz3G6ewAAACBEOQxFFcx4CsIuUqQ8nYF+Vpaw5qe8k3cIFcGt1bxC7m8B1V8ZnIoDWHOpvsOi2B0AICmbp21lRa0Zz6E=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 249034,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T19:42:19.618Z",
+      "updatedAt": "2026-12-05T19:42:19.618Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-05T19:43:13.823Z",
+  "shared": true
+}

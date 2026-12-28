@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797932084442,
+  "lang": "sql",
+  "file": "00_db_trung_lap_email_v2.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "CREATE TABLE IF NOT EXISTS Person (\n    id INT PRIMARY KEY,\n    email VARCHAR(255)\n);\n\nINSERT INTO Person (id, email) VALUES\n(1, 'a@b.com'),\n(2, 'c@d.com'),\n(3, 'a@b.com');",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-22T09:34:44.442Z",
+  "durationMs": 21.5
+}

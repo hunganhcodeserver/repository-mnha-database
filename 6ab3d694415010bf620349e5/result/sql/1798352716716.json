@@ -1,0 +1,252 @@
+{
+  "timestamp": 1798352716716,
+  "lang": "sql",
+  "file": "02_right-join.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "-- FULL OUTER JOIN\nSELECT *\nFROM salesperson s\nLEFT JOIN orders o \nON s.sales_id = o.sales_id \nAND o.region = 'North'\nUNION\nSELECT *\nFROM salesperson s\nRIGHT JOIN orders o \nON s.sales_id = o.sales_id \nAND o.region = 'North';\n\n\n\nSELECT *\nFROM salesperson s\nLEFT JOIN orders o \nON s.sales_id = o.sales_id \nAND o.region = 'North';\n\n\n\nSELECT *\nFROM salesperson s\nRIGHT JOIN orders o \nON s.sales_id = o.sales_id \nAND o.region = 'North';\n\n\nselect employees.name, employees.salary, departments.department_name\nfrom employees\nright join departments\non employees.department_id = department_id;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "sales_id | name | order_id | sales_id | region\n1 | Alice | 101 | 1 | North\n2 | Bob | 103 | 2 | North\n3 | Charlie | NULL | NULL | NULL\n4 | Diana | NULL | NULL | NULL\nNULL | NULL | 102 | 1 | South\nNULL | NULL | 104 | 2 | East\nNULL | NULL | 105 | 3 | South\nsales_id | name | order_id | sales_id | region\n1 | Alice | 101 | 1 | North\n2 | Bob | 103 | 2 | North\n3 | Charlie | NULL | NULL | NULL\n4 | Diana | NULL | NULL | NULL\nsales_id | name | order_id | sales_id | region\n1 | Alice | 101 | 1 | North\n2 | Bob | 103 | 2 | North\nNULL | NULL | 102 | 1 | South\nNULL | NULL | 104 | 2 | East\nNULL | NULL | 105 | 3 | South\nname | salary | department_name\nNguyễn Văn An | 12000000 | Nhân sự\nNguyễn Văn An | 12000000 | Công nghệ thông tin\nNguyễn Văn An | 12000000 | Tài chính\nNguyễn Văn An | 12000000 | Marketing\nTrần Thị Bình | 15000000 | Nhân sự\nTrần Thị Bình | 15000000 | Công nghệ thông tin\nTrần Thị Bình | 15000000 | Tài chính\nTrần Thị Bình | 15000000 | Marketing\nLê Quốc Cường | 13000000 | Nhân sự\nLê Quốc Cường | 13000000 | Công nghệ thông tin\nLê Quốc Cường | 13000000 | Tài chính\nLê Quốc Cường | 13000000 | Marketing\nPhạm Hồng Đăng | 11000000 | Nhân sự\nPhạm Hồng Đăng | 11000000 | Công nghệ thông tin\nPhạm Hồng Đăng | 11000000 | Tài chính\nPhạm Hồng Đăng | 11000000 | Marketing\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-27T06:25:16.716Z",
+  "tables": [
+    {
+      "columns": [
+        "sales_id",
+        "name",
+        "order_id",
+        "sales_id",
+        "region"
+      ],
+      "values": [
+        [
+          1,
+          "Alice",
+          101,
+          1,
+          "North"
+        ],
+        [
+          2,
+          "Bob",
+          103,
+          2,
+          "North"
+        ],
+        [
+          3,
+          "Charlie",
+          null,
+          null,
+          null
+        ],
+        [
+          4,
+          "Diana",
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          102,
+          1,
+          "South"
+        ],
+        [
+          null,
+          null,
+          104,
+          2,
+          "East"
+        ],
+        [
+          null,
+          null,
+          105,
+          3,
+          "South"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "sales_id",
+        "name",
+        "order_id",
+        "sales_id",
+        "region"
+      ],
+      "values": [
+        [
+          1,
+          "Alice",
+          101,
+          1,
+          "North"
+        ],
+        [
+          2,
+          "Bob",
+          103,
+          2,
+          "North"
+        ],
+        [
+          3,
+          "Charlie",
+          null,
+          null,
+          null
+        ],
+        [
+          4,
+          "Diana",
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "sales_id",
+        "name",
+        "order_id",
+        "sales_id",
+        "region"
+      ],
+      "values": [
+        [
+          1,
+          "Alice",
+          101,
+          1,
+          "North"
+        ],
+        [
+          2,
+          "Bob",
+          103,
+          2,
+          "North"
+        ],
+        [
+          null,
+          null,
+          102,
+          1,
+          "South"
+        ],
+        [
+          null,
+          null,
+          104,
+          2,
+          "East"
+        ],
+        [
+          null,
+          null,
+          105,
+          3,
+          "South"
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "name",
+        "salary",
+        "department_name"
+      ],
+      "values": [
+        [
+          "Nguyễn Văn An",
+          12000000,
+          "Nhân sự"
+        ],
+        [
+          "Nguyễn Văn An",
+          12000000,
+          "Công nghệ thông tin"
+        ],
+        [
+          "Nguyễn Văn An",
+          12000000,
+          "Tài chính"
+        ],
+        [
+          "Nguyễn Văn An",
+          12000000,
+          "Marketing"
+        ],
+        [
+          "Trần Thị Bình",
+          15000000,
+          "Nhân sự"
+        ],
+        [
+          "Trần Thị Bình",
+          15000000,
+          "Công nghệ thông tin"
+        ],
+        [
+          "Trần Thị Bình",
+          15000000,
+          "Tài chính"
+        ],
+        [
+          "Trần Thị Bình",
+          15000000,
+          "Marketing"
+        ],
+        [
+          "Lê Quốc Cường",
+          13000000,
+          "Nhân sự"
+        ],
+        [
+          "Lê Quốc Cường",
+          13000000,
+          "Công nghệ thông tin"
+        ],
+        [
+          "Lê Quốc Cường",
+          13000000,
+          "Tài chính"
+        ],
+        [
+          "Lê Quốc Cường",
+          13000000,
+          "Marketing"
+        ],
+        [
+          "Phạm Hồng Đăng",
+          11000000,
+          "Nhân sự"
+        ],
+        [
+          "Phạm Hồng Đăng",
+          11000000,
+          "Công nghệ thông tin"
+        ],
+        [
+          "Phạm Hồng Đăng",
+          11000000,
+          "Tài chính"
+        ],
+        [
+          "Phạm Hồng Đăng",
+          11000000,
+          "Marketing"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 4.9
+}

@@ -1,0 +1,432 @@
+{
+  "files": {
+    "00_password.txt": {
+      "name": "00_password.txt",
+      "kind": "text",
+      "mime": "text/plain",
+      "size": 19,
+      "id": "f7274b9c1ab800b105c6215e352c121e",
+      "key": "TU5IQUVOQzEBKGFQx5bl7955ofgK64EpHAAAACDRRObkGvM7LxYVSSiSUIW9USw9CCy9eJsBCYlJD+YE1TM34ojp0hTitweiZyobCj7Mwng4C+TazcTtUS8=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 19,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:35:51.867Z",
+      "updatedAt": "2026-12-16T08:40:43.139Z",
+      "public": true
+    },
+    "Stored Procedure - Trigger - Transaction.pdf": {
+      "name": "Stored Procedure - Trigger - Transaction.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 438006,
+      "id": "bfb7c5f6cd616edc8d07ac7ef2736f07",
+      "key": "TU5IQUVOQzEBLY1oXhDUyC3tfExIUmHrrwAAACBH51zQ0H+gfngdzGFebKRIH26St9Xup9j48w/yN0pdUWHCD7iCf8+FwC+KmkcsqNewwd2oxIwdXuCaH90=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 438006,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:40:56.187Z",
+      "updatedAt": "2026-12-16T08:40:56.187Z",
+      "public": true
+    },
+    "0. khoahocgiahoi.com website bán khóa học uy tín, chất lượng, giá rẻ.txt": {
+      "name": "0. khoahocgiahoi.com website bán khóa học uy tín, chất lượng, giá rẻ.txt",
+      "kind": "text",
+      "mime": "text/plain",
+      "size": 365,
+      "id": "7872bf773cd1767d4d546787a4a5d586",
+      "key": "TU5IQUVOQzEBjNfjJ9mzVfL5WPrtRrEQVgAAACBITXYXnOnH8YGCifQQCXZwxFrKrdKvPdTdsYS/+S4AL7xnxr2hzFcU43ic3/ahki5KFPfLT4SRXNcZ4R4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 365,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:41:05.336Z",
+      "updatedAt": "2026-12-16T08:41:05.336Z",
+      "public": true
+    },
+    "NHÓM ZALO HỖ TRỢ KHÁCH HÀNG  - QUÉT MÃ QR VÀO NHÓM.png": {
+      "name": "NHÓM ZALO HỖ TRỢ KHÁCH HÀNG  - QUÉT MÃ QR VÀO NHÓM.png",
+      "kind": "image",
+      "mime": "image/png",
+      "size": 248882,
+      "id": "d78b5cf5b983e5bcaf53f17cda57e149",
+      "key": "TU5IQUVOQzEBxRqUkpL3MXTy7bAVFd/VsQAAACDZQ0GZCUY7gz+F+RaZh2u7Jhh0/lVWXbMjZWGnIlUrgi6dW8YaaCzjjQcuaJD1fGvnTkw0BDDq/SkDcAc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 248882,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:41:15.545Z",
+      "updatedAt": "2026-12-16T08:41:15.545Z",
+      "public": true
+    },
+    "Slide B1.pptx": {
+      "name": "Slide B1.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 5283147,
+      "id": "6e3b6cd1815ad38b83509f6cf680bdc0",
+      "key": "TU5IQUVOQzEB31ItmmY5DA4zNjv7fBfSpgAAACDSaiKGkz7P5R9Fmk+sAE8DhmtD1bk5IrhriyoZ+NV6W5hjuZfCtrMPP3MObMc1qqcucH35vY0fl/5irYY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 1,
+          "size": 1613131,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:41:28.950Z",
+      "updatedAt": "2026-12-16T08:41:28.950Z",
+      "public": true
+    },
+    "Slide B2.pptx": {
+      "name": "Slide B2.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 2911727,
+      "id": "0f19c8b2657ae95926e97ed58717649f",
+      "key": "TU5IQUVOQzEB0MhZ+9wqqbZ9kV2eHEOwVgAAACDQ4Io9W11Oz5Kkoqs2CfICoXphqyQmmqqEJJ9w87UqAR/IgSKNe3EgBq0eGuhq49LR/0XPn6BLLZRaFfc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2911727,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:41:40.720Z",
+      "updatedAt": "2026-12-16T08:41:40.720Z",
+      "public": true
+    },
+    "Slide B3.pptx": {
+      "name": "Slide B3.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 5299927,
+      "id": "f1008bea43d4e9a2d7d7d8ba01da4a47",
+      "key": "TU5IQUVOQzEBi5qSvHNm7isnA1D7H4IovQAAACBaYBcaSlan2C06Lkp6FyF/uXTCMOtjmNZzF85rgsAoCxmAset0851AyBy/J6FGBVD6jeEIlmghVl5+9/Q=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 1,
+          "size": 1629911,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:41:54.980Z",
+      "updatedAt": "2026-12-16T08:41:54.980Z",
+      "public": true
+    },
+    "Slide B4.pptx": {
+      "name": "Slide B4.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 2038136,
+      "id": "96d33fa566be5b49c54e6f7da1637aca",
+      "key": "TU5IQUVOQzEBRg0a2UVtIoO0eRb2iLPwbwAAACD+VhHW7LnuNJ7KJjbf3S1l/lIbEuckQVHn5TPgIxg+Na7k0eDer0uhqj6tV0NyhGhLXT+u5UwbLRZH1Ak=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2038136,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:42:06.585Z",
+      "updatedAt": "2026-12-16T08:42:06.585Z",
+      "public": true
+    },
+    "Slide B5.pptx": {
+      "name": "Slide B5.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 5423621,
+      "id": "f3f7feafe749c9b85c546e20e60dff08",
+      "key": "TU5IQUVOQzEB1V8rB3OEAjZNKYu/b6S7TAAAACDfFlzPnvjzOeuRq+mkkyEZCqXWANrTZDvP0UgBjckBximvjpazlLdOKa9yeIzEc/LTaocDrFek++d6hbI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 1,
+          "size": 1753605,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:42:21.008Z",
+      "updatedAt": "2026-12-16T08:42:21.008Z",
+      "public": true
+    },
+    "Slide B6_ SQL.pptx": {
+      "name": "Slide B6_ SQL.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1640438,
+      "id": "1ea43a74b78c5ef9fe07026c7385a753",
+      "key": "TU5IQUVOQzEBTJ7LCDNBchLLITYMk8vJ2QAAACCJzR9tIPG0NCQ4dX7BFlUl9IQt1znd1ixCl0x7hh+FDg5lFovGunopWgYS+q7j6V5Q0NOShpFUc7br58k=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1640438,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:42:31.798Z",
+      "updatedAt": "2026-12-16T08:42:31.798Z",
+      "public": true
+    },
+    "Slide B7.pptx": {
+      "name": "Slide B7.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 837178,
+      "id": "ff66e9da8ebe2215e4e472c6192a7446",
+      "key": "TU5IQUVOQzEBpoPDJ1g7PYPkrcQUMw/BxwAAACAimVTgpLj63WapbKWSivV2el2YbnJMh6V92EeqK2+sc8WCdFDyEV381qCxFiFgtrrBV+Bb+RoLLiOMvbc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 837178,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:42:41.280Z",
+      "updatedAt": "2026-12-16T08:42:41.280Z",
+      "public": true
+    },
+    "Slide B8.pptx": {
+      "name": "Slide B8.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1109978,
+      "id": "04fa2ecaf9a3cc08a634e0db01d1dd6f",
+      "key": "TU5IQUVOQzEBKY7uAK59LJC2eYRkxofVjQAAACBEDt3Cpl85PEtgZ0lEuC77ZiTTf/i7St4FsBKYiF5gb2psLP2li6RSME5n1Yd2CS3dPT8jdoPGB+idgyU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1109978,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:42:52.357Z",
+      "updatedAt": "2026-12-16T08:42:52.357Z",
+      "public": true
+    },
+    "Slide B9.pptx": {
+      "name": "Slide B9.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 975371,
+      "id": "998cdc7c75c6beba4b252b4a5ee5f01d",
+      "key": "TU5IQUVOQzEB15ePaL6gVGorusdEKmebYQAAACACVG3HoRFTxHvWWQPMyo2plwdxKW79JxHbAh6mB/AEGdzV6Exjv57FJFVAzJsAbEGmpYIcOMx15WRJaXY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 975371,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:43:03.094Z",
+      "updatedAt": "2026-12-16T08:43:03.094Z",
+      "public": true
+    },
+    "Slide B11 - JOIN.pptx": {
+      "name": "Slide B11 - JOIN.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 4089308,
+      "id": "4c5bad2d25c7cc12277c77151e96ab6e",
+      "key": "TU5IQUVOQzEBa4/7rfA5o8LRs4adY5UA4wAAACB46NAc34qOcyxqWE1a95xbvQdwC0flW7GX02rr1YdlNPMEt8BUc3rXXOfKwKiaPf7fLYkTjJxp3P9jLEc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 1,
+          "size": 419292,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:43:16.254Z",
+      "updatedAt": "2026-12-16T08:43:16.254Z",
+      "public": true
+    },
+    "Slide B12 - Sub query.pptx": {
+      "name": "Slide B12 - Sub query.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 776002,
+      "id": "045770607ba6a6d8d9f33d13599fae09",
+      "key": "TU5IQUVOQzEBhV1HSWhRE/cRZjPGwoPH3wAAACDXu+vrkpvLyc1vWVfj/kQYJWF6j6vB8I2OCLODkcsz233YSMW4mfPcJ+UGPLSx/Hn1DGkeLXxCUXusrEs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 776002,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:43:27.492Z",
+      "updatedAt": "2026-12-16T08:43:27.492Z",
+      "public": true
+    },
+    "Slide B14 - Temporary Table, View, CTE.pptx": {
+      "name": "Slide B14 - Temporary Table, View, CTE.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 774613,
+      "id": "c288d8aba737df46239bfd842e19d379",
+      "key": "TU5IQUVOQzEBIvk6klTxQpJJuLFiQHxwYwAAACCsyO/YWL21Y8ZSiHeHdIMjT4KXmobNg6iYUhobs6afATmYAPZwlJHuXx+/Knx07No3yT0L5Fd/4zNiDBg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 774613,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:43:38.939Z",
+      "updatedAt": "2026-12-16T08:43:38.939Z",
+      "public": true
+    },
+    "Slide B15_ Window Function.pptx": {
+      "name": "Slide B15_ Window Function.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1236121,
+      "id": "73e4c5c3b0c64ba1d40b5cbe0399ea0b",
+      "key": "TU5IQUVOQzEBFYHIN1eQTn+WDEWV3HHADgAAACBzMw087zg1cYukJIm1FsanrsClBTft98XR+/mqDHn2I0UiCdUGGqBvpokv0vYpTRpp33t5w25Y6DILYbs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1236121,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:43:50.005Z",
+      "updatedAt": "2026-12-16T08:43:50.005Z",
+      "public": true
+    },
+    "Slide B16_ Tham chiếu, phụ thuộc hàm.pptx": {
+      "name": "Slide B16_ Tham chiếu, phụ thuộc hàm.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 2047485,
+      "id": "bcd21d16f5a197a87e359bfdac66aae8",
+      "key": "TU5IQUVOQzEBW4uicGBt2M4dHrMOGmcyigAAACBk/fb9+p9UVtTXk3gIKHlWG/PxmAejB9uAFSJATFMgaYdMrWKFewpGB6bjjmQD2EvstxYrjiIA4SAqiOM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2047485,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:44:00.822Z",
+      "updatedAt": "2026-12-16T08:44:00.822Z",
+      "public": true
+    },
+    "Slide B17.pptx": {
+      "name": "Slide B17.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 3171762,
+      "id": "9efc4ee1667175411f6d5640d5990c60",
+      "key": "TU5IQUVOQzEBv6VwCSvzeP9IkopXQnr/5wAAACDFCwPkkpWu1rjo5WxF2B4mMinRpJNT5W6S+nxVRSqY0TzZRYcBkLZfozEbzqtaGk4rCyelvOtqGwign5s=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3171762,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:44:12.667Z",
+      "updatedAt": "2026-12-16T08:44:12.667Z",
+      "public": true
+    },
+    "Slide B18_ Chuẩn hóa.pptx": {
+      "name": "Slide B18_ Chuẩn hóa.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 4591849,
+      "id": "ec540ee51dbcca5e462e78d244597bca",
+      "key": "TU5IQUVOQzEBYd4TNKidpj7Oi6G3nZ/OLQAAACB+47YPGfpXulkNtU1qk5CT36h6/Ixwpk8Ujjn9Omuin7gBHNBeuajXao+TOUqjhFQUQG/CD/FOJio9ovM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 1,
+          "size": 921833,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:44:28.548Z",
+      "updatedAt": "2026-12-16T08:44:28.548Z",
+      "public": true
+    },
+    "Slide B19_ INDEX.pptx": {
+      "name": "Slide B19_ INDEX.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1414226,
+      "id": "6c56b2ad411d396c26535422744d3df1",
+      "key": "TU5IQUVOQzEBqDw2j16fDCpZ+UMYe5+sqAAAACAdsFcOQvAARpGuLvHiXznoy0MozHpRrW/W8E+o3d9ozYaqwmc/l336bvBfdcrlLSGJJ/nzP9w5xfoZBc4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1414226,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:44:41.411Z",
+      "updatedAt": "2026-12-16T08:44:41.411Z",
+      "public": true
+    },
+    "Slide B23. Application Development.pptx": {
+      "name": "Slide B23. Application Development.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1751822,
+      "id": "c65b80c67d4b835be1ce22a695facde5",
+      "key": "TU5IQUVOQzEBKp4dc3pfX11LNsgvIzioQgAAACB0Y4ThHBT0RHMPNhQYXEWGvm48v+2AmOV+HDQ5M5UE095IkhJw3ql3Aiu0MldUgarHSVf6afHjfgUY8Io=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1751822,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-16T08:44:52.790Z",
+      "updatedAt": "2026-12-16T08:44:52.790Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "pass": {
+    "s": "40eac20312754ba7952c6b418a18db91",
+    "h": "f4b138f3469316fd6cec125bf562d5a33c8401c8a67e5e5865a3e96481f90e70",
+    "v": "e518cdaa0d40"
+  },
+  "updatedAt": "2026-12-16T08:47:10.104Z"
+}

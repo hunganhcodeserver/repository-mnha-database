@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798014972395,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "tan_so2 <- c(2,4,5,3,1)",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> tan_so2 <- c(2,4,5,3,1)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:36:12.395Z",
+  "images": [],
+  "durationMs": 23.41,
+  "runMs": 23.41
+}

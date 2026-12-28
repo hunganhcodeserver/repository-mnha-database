@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798350218687,
+  "lang": "sql",
+  "file": "01_test.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "select C.custId\nfrom customers as C\nleft join salesperson as SO\non C.custId = SO.custId\nwhere SO.orderId is null",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1146 (42S02) at line 1: Table 'mnha.salesperson' doesn't exist\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1146 (42S02) at line 1: Table 'mnha.salesperson' doesn't exist",
+  "files": {},
+  "finishedAt": "2026-12-27T05:43:38.687Z",
+  "durationMs": 1.3
+}

@@ -1,0 +1,24 @@
+{
+  "files": {
+    "Hướng dẫn ôn tập.pdf": {
+      "name": "Hướng dẫn ôn tập.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 900993,
+      "id": "cf584a851e6f691f94ee9d70574937dd",
+      "key": "TU5IQUVOQzEBIfNk+z2FgjJqjP3LL5j54gAAACCiAbtrs9Zm8y/8ZYFLVK4XxCQ6+b9M1TXjaysvLA74R6LTohcBfhVHgdkNSNdcds1dm3dVzMdS1SX/mBU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 900993,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-13T14:22:43.057Z",
+      "updatedAt": "2026-12-13T14:22:43.057Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-13T14:23:13.531Z"
+}

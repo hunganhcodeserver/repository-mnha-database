@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797442205833,
+  "lang": "sql",
+  "file": "lythuyet01.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-08/ly-thuyet",
+  "source": "-- truoc nam 1950 -> lau nam\n-- 1951 -> 1970 -> trung binh\n-- 1970 -> moi\n\nselect employeeId, lastname, firstname, birthDate\ncase\n    when YEAR(birthDate) <= 1950 then 'Lau nam'\n    when YEAR(birthDate) <= 1970 then 'Trung binh'\n    else 'Moi'\nend as exp\nfrom Employee",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: Câu lệnh 1: near \"case\": syntax error\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Câu lệnh 1: near \"case\": syntax error",
+  "files": {},
+  "finishedAt": "2026-12-16T17:30:05.833Z",
+  "durationMs": 0.5
+}

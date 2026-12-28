@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798356070619,
+  "lang": "sql",
+  "file": "04_DB_THAY_THE_MA_NHAN_VIEN_BANG_MA_NHAN_DANG_DUY_NHAT.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "CREATE TABLE IF NOT EXISTS Employees (\n    id INT,\n    name VARCHAR(20)\n);\n\nCREATE TABLE IF NOT EXISTS EmployeeUNI (\n    id INT,\n    unique_id INT\n);\n\nTRUNCATE TABLE Employees;\nINSERT INTO Employees (id, name) VALUES ('1', 'Alice');\nINSERT INTO Employees (id, name) VALUES ('7', 'Bob');\nINSERT INTO Employees (id, name) VALUES ('11",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1064 (42000) at line 14: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1064 (42000) at line 14: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '' at line 1",
+  "files": {},
+  "finishedAt": "2026-12-27T07:21:10.619Z",
+  "durationMs": 17.8
+}

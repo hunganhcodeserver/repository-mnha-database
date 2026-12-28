@@ -1,0 +1,47 @@
+{
+  "files": {
+    "bai-giang-thuc-hanh-co-so-du-lieu-uet-416.pdf": {
+      "name": "bai-giang-thuc-hanh-co-so-du-lieu-uet-416.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 4454752,
+      "id": "006629b68abdc495d67c8b81463e99d8",
+      "key": "TU5IQUVOQzEB8A3aoDJ2Am/qK7zZcKTTHQAAACAOP0bgJ2CX23kiduduNzulmvwK5tSxNrpLi/UyJ33GjzergoCYCCRlGS8DfP/RqZwPZtnGpT8eIA0FE8c=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 1,
+          "size": 784736,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:28:48.620Z",
+      "updatedAt": "2026-12-27T19:28:48.620Z",
+      "public": true
+    },
+    "bai-giang-thuc-hanh-co-so-du-lieu-uet-dap-an-tham-khao-bai-giang-thuc-hanh-co-so-du-lieu-uet-417.pdf": {
+      "name": "bai-giang-thuc-hanh-co-so-du-lieu-uet-dap-an-tham-khao-bai-giang-thuc-hanh-co-so-du-lieu-uet-417.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 383894,
+      "id": "8ae3c3a310833118ba5bca55b69cb58b",
+      "key": "TU5IQUVOQzEBpQ9nOaGT3yF84OrSq2MV9QAAACD2dEtZ9KT7I2CAehPMdNKSgu24WcySvsQonJX6CTLr/vSwSleoQsY8c6roiJ0oV1VX60rFiY8ggPiedUE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 383894,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:28:58.572Z",
+      "updatedAt": "2026-12-27T19:28:58.572Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-27T19:29:24.148Z"
+}

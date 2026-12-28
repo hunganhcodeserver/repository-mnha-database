@@ -1,0 +1,100 @@
+{
+  "timestamp": 1798339962532,
+  "lang": "sql",
+  "file": "Cau1.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/NguyenKimSao/test/BaiTap",
+  "source": "select MaSV, HoSV, TenSV, HocBong\n from DSSinhVien\n order by MaSV asc\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "MaSV | HoSV | TenSV | HocBong\nA01 | Nguyễn Thị | Hải | 130000\nA02 | Trần Văn | Chính | 150000\nA03 | Lê Thu Bạch | Yến | 200000\nA04 | Trần Anh | Tuấn | 80000\nA05 | Hoàng Khánh | Ngọc | 300000\nB01 | Trần Thanh | Mai | 0\nB02 | Trần Thị Thu | Thủy | 0\nB03 | Trần Thị | Hiền | NULL\nB04 | Lê Văn | Hùng | NULL\nB05 | Lê Quang | Hưng | NULL\nB06 | Nguyễn Mai | Hương | NULL\nB07 | Hoàng Thanh | Hằng | NULL\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-27T02:52:42.532Z",
+  "tables": [
+    {
+      "columns": [
+        "MaSV",
+        "HoSV",
+        "TenSV",
+        "HocBong"
+      ],
+      "values": [
+        [
+          "A01",
+          "Nguyễn Thị",
+          "Hải",
+          130000
+        ],
+        [
+          "A02",
+          "Trần Văn",
+          "Chính",
+          150000
+        ],
+        [
+          "A03",
+          "Lê Thu Bạch",
+          "Yến",
+          200000
+        ],
+        [
+          "A04",
+          "Trần Anh",
+          "Tuấn",
+          80000
+        ],
+        [
+          "A05",
+          "Hoàng Khánh",
+          "Ngọc",
+          300000
+        ],
+        [
+          "B01",
+          "Trần Thanh",
+          "Mai",
+          0
+        ],
+        [
+          "B02",
+          "Trần Thị Thu",
+          "Thủy",
+          0
+        ],
+        [
+          "B03",
+          "Trần Thị",
+          "Hiền",
+          null
+        ],
+        [
+          "B04",
+          "Lê Văn",
+          "Hùng",
+          null
+        ],
+        [
+          "B05",
+          "Lê Quang",
+          "Hưng",
+          null
+        ],
+        [
+          "B06",
+          "Nguyễn Mai",
+          "Hương",
+          null
+        ],
+        [
+          "B07",
+          "Hoàng Thanh",
+          "Hằng",
+          null
+        ]
+      ]
+    }
+  ],
+  "durationMs": 8
+}

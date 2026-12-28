@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798037825294,
+  "lang": "java",
+  "file": "bai_4_gia_tri_tra_ve_cua_ham.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-04",
+  "source": "import java.util.Scanner;\n\npublic class bai_4_gia_tri_tra_ve_cua_ham {\n    public static int solve(int a, int b, int c){\n        //code here\n        System.out.println(\"28tech.com.vn\");\n        System.out.println(2 * a + \" \" + 3 * b + \" \" + 4 * c);\n        return a * b * c;\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int a = sc.nextInt(), b = sc.nextInt(), c = sc.nextInt();\n        System.out.println(solve(a, b, c));\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "103 790 942\n28tech.com.vn\n206 2370 3768\n76650540\n",
+  "inputs": [
+    "103 790 942"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T14:57:05.294Z",
+  "durationMs": 95
+}

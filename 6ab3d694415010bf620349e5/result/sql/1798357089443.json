@@ -1,0 +1,42 @@
+{
+  "timestamp": 1798357089443,
+  "lang": "sql",
+  "file": "05_3050._PIZZA_TOPPINGS_COST_ANALYSIS.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "select CONCAT(A.topping_name, ',', B.topping_name, ',', C.topping_name) as pizza,\n    A.cost + B.cost + C.cost as total_cost\nfrom Toppings A\njoin Toppings B \non A.topping_name < B.topping_name\njoin Toppings C \non B.topping_name < C.topping_name\norder by total_cost desc, pizza",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "pizza | total_cost\nChicken,Pepperoni,Sausage | 1.75\nChicken,Extra Cheese,Sausage | 1.65\nExtra Cheese,Pepperoni,Sausage | 1.6\nChicken,Extra Cheese,Pepperoni | 1.4500000000000002\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-27T07:38:09.443Z",
+  "tables": [
+    {
+      "columns": [
+        "pizza",
+        "total_cost"
+      ],
+      "values": [
+        [
+          "Chicken,Pepperoni,Sausage",
+          1.75
+        ],
+        [
+          "Chicken,Extra Cheese,Sausage",
+          1.65
+        ],
+        [
+          "Extra Cheese,Pepperoni,Sausage",
+          1.6
+        ],
+        [
+          "Chicken,Extra Cheese,Pepperoni",
+          1.4500000000000002
+        ]
+      ]
+    }
+  ],
+  "durationMs": 11.2
+}

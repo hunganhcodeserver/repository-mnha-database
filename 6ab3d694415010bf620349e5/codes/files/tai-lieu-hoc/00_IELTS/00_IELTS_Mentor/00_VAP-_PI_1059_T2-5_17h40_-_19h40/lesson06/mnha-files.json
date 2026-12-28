@@ -1,0 +1,204 @@
+{
+  "files": {
+    "00_so_do_gia_pha.pdf": {
+      "name": "00_so_do_gia_pha.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 157938,
+      "id": "34c8684ab941fbad12b137d502ba2139",
+      "key": "TU5IQUVOQzEBBv0g5ctsiYOTQWDtg4auuwAAACD+KyKhbZFXqZKBlcw1Kgdpr2gCiqFcIPDRxHUavgPRxFoUEyj5t89JUPjy/+042tj2LZH0rawXKkd9W2U=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 157938,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "public": true,
+      "createdAt": "2026-12-04T12:02:20.878Z",
+      "updatedAt": "2026-12-04T12:06:01.344Z"
+    },
+    "bai-1.pdf": {
+      "name": "bai-1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 54386,
+      "id": "28183413511ed7928b4e05ba50b977b3",
+      "key": "TU5IQUVOQzEB7vluNcCPdBOJUkyxH9200wAAACB7fCrdXpyUTeGRgDb+fZZvbTsy9it8tkBh5j6AtyF/6wFT95TqH8DwM06AYt6Sk3M7u2MAmykAJUXxrK4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 54386,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T12:28:26.687Z",
+      "updatedAt": "2026-12-04T12:28:26.687Z",
+      "public": true
+    },
+    "bai-2.pdf": {
+      "name": "bai-2.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 52035,
+      "id": "974a7bab9648034e0adc00972dfeb705",
+      "key": "TU5IQUVOQzEBoJ9e7C05eBQySQVHBkoPMAAAACDSaWsIuSbTwrUfh6FweYJZAyRF4W1rV5mAdJw6W/Z5W7TJIDjv/QppNyvWu3XbwTe2jc6C0wSHFUvvU54=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 52035,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T14:50:28.771Z",
+      "updatedAt": "2026-12-04T14:50:28.771Z",
+      "public": true
+    },
+    "bai-6.pdf": {
+      "name": "bai-6.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 73562,
+      "id": "1045f243c77f9aa3a240840070b06720",
+      "key": "TU5IQUVOQzEBTjqFXwt4d2yhHluiBsRYyAAAACD5EMAcrQ1YZ3OvBVhHOx4oSDBe3edrQ8Kur2LmSqUu4x5B3s8Tj+LS5B3xPlwHDRuemJNcM39cb07eizA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 73562,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T16:00:16.871Z",
+      "updatedAt": "2026-12-04T16:00:16.871Z",
+      "public": true
+    },
+    "00_00_de_bai_speakinng.pdf": {
+      "name": "00_00_de_bai_speakinng.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 3472,
+      "id": "ff13c31ffa04ac97c5599008a1b547c8",
+      "key": "TU5IQUVOQzEBGCdtDJGknB4zNYIorizCUQAAACCvNMs49wuBOhMyTjiTKBdJpZCq1buoUWUjeGlaW0vEPOyK4cbmyV49Ph1CC/iQF2uoZ/cZCMo81sjF+WM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3472,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T16:06:08.665Z",
+      "updatedAt": "2026-12-04T16:06:08.665Z",
+      "public": true
+    },
+    "00_00_de_bai_speakinng_Exercise_1.pptx": {
+      "name": "00_00_de_bai_speakinng_Exercise_1.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 308361,
+      "id": "7632a5faeacb81efb5d68efafbc58c6b",
+      "key": "TU5IQUVOQzEBzarxEZCPWlXSVdwE39buPwAAACA4LI+RArXFftnUsd/uw+Sp6VWQETtKxb4oZbqiz1Y0jYvdUUxyEirbQ36y7w1JhMKEs3MU/7tm9jyTnDo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 308361,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "public": true,
+      "createdAt": "2026-12-04T16:15:48.043Z",
+      "updatedAt": "2026-12-04T16:43:23.137Z"
+    },
+    "bai-6-ly-thuyet-be_going_to-will-shall.pdf": {
+      "name": "bai-6-ly-thuyet-be_going_to-will-shall.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 99805,
+      "id": "9bff03d68c85b4ec4d36d029f284baa1",
+      "key": "TU5IQUVOQzEBrfuXj0bbElOt8se7H0beIQAAACDnLSD3FbXzFv4MNslDzFby+Oa4CJZoMlJOZ6u0/DRK6vsxsnqtL4s/14of2bMbAKlc6LwM/8Vn0aSRz/w=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 99805,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-04T15:30:39.781Z",
+      "updatedAt": "2026-12-04T16:57:35.923Z",
+      "public": true
+    },
+    "bai-8.pdf": {
+      "name": "bai-8.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 50284,
+      "id": "c48e8a9f02897997ec715be9e5f6c5f8",
+      "key": "TU5IQUVOQzEB71uZRCfMk3ABFgQgkNGxNwAAACAeI9FXE4WMrpKc2BWXCdzp2SsWv39j4fbFPa1YTkXZhb+ybXHviSgbDQfDU5nBEHpPn1modKt86qfdtsE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 50284,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T01:52:34.017Z",
+      "updatedAt": "2026-12-05T01:52:34.017Z",
+      "public": true
+    },
+    "bai-8.pptx": {
+      "name": "bai-8.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 47959,
+      "id": "96839d72e81525b9bcce7aaa828a6b40",
+      "key": "TU5IQUVOQzEB2wB4s1qnjbyNV+G+mBipywAAACCUb8NsBe4/dXk/j94Xx6Yu+7nqYd4by5p5PF6Fr1aaU2QdGNo/ElEQQn07cyihjJ1UaAPHZc3c95AEp2g=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 47959,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T01:56:58.900Z",
+      "updatedAt": "2026-12-05T01:56:58.900Z",
+      "public": true
+    },
+    "bai-9.docx": {
+      "name": "bai-9.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 601265,
+      "id": "6f3b7bbf152250185a312e74392ab19f",
+      "key": "TU5IQUVOQzEBrKF22ZBResdas4zht2Yl2AAAACDTidrRWsXMDh585BSBKwSQ/Hj4OgeFGI6Wl1W7xZUmbpzkLdDCdkmziwHpir+IwTb7j1Tqg1kJA9k+LJ0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 601265,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-05T04:27:08.174Z",
+      "updatedAt": "2026-12-05T04:27:08.174Z",
+      "public": true
+    },
+    "bai-9-pptx.pptx": {
+      "name": "bai-9-pptx.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 37725,
+      "id": "1c68e7e52c6074efe0ad5f92b290744f",
+      "key": "TU5IQUVOQzEB4Q4b2IsEgZlXhZPjPMKR7QAAACDxdeD/2zhbsDPIBEyu+yGYUMp/JRIvpMJT1gs1QEcRBb6BzyblnHx7EZeKLXZNE/vMQNyh3KnLa7dyHXI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 37725,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "public": true,
+      "createdAt": "2026-12-05T04:29:08.525Z",
+      "updatedAt": "2026-12-05T04:34:21.243Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-05T04:34:21.346Z"
+}

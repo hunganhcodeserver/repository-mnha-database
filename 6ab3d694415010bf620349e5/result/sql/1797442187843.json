@@ -1,0 +1,82 @@
+{
+  "timestamp": 1797442187843,
+  "lang": "sql",
+  "file": "lythuyet01.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-08/ly-thuyet",
+  "source": "-- truoc nam 1950 -> lau nam\n-- 1951 -> 1970 -> trung binh\n-- 1970 -> moi\n\nselect employeeId, lastname, firstname,\ncase\n    when YEAR(birthDate) <= 1950 then 'Lau nam'\n    when YEAR(birthDate) <= 1970 then 'Trung binh'\n    else 'Moi'\nend as exp\nfrom Employee",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "employeeId | lastname | firstname | exp\n1 | Davis | Sara | Trung binh\n2 | Funk | Don | Trung binh\n3 | Lew | Judy | Moi\n4 | Peled | Yael | Lau nam\n5 | Buck | Sven | Trung binh\n6 | Suurs | Paul | Moi\n7 | King | Russell | Trung binh\n8 | Cameron | Maria | Trung binh\n9 | Dolgopyatova | Zoya | Moi\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T17:29:47.843Z",
+  "tables": [
+    {
+      "columns": [
+        "employeeId",
+        "lastname",
+        "firstname",
+        "exp"
+      ],
+      "values": [
+        [
+          1,
+          "Davis",
+          "Sara",
+          "Trung binh"
+        ],
+        [
+          2,
+          "Funk",
+          "Don",
+          "Trung binh"
+        ],
+        [
+          3,
+          "Lew",
+          "Judy",
+          "Moi"
+        ],
+        [
+          4,
+          "Peled",
+          "Yael",
+          "Lau nam"
+        ],
+        [
+          5,
+          "Buck",
+          "Sven",
+          "Trung binh"
+        ],
+        [
+          6,
+          "Suurs",
+          "Paul",
+          "Moi"
+        ],
+        [
+          7,
+          "King",
+          "Russell",
+          "Trung binh"
+        ],
+        [
+          8,
+          "Cameron",
+          "Maria",
+          "Trung binh"
+        ],
+        [
+          9,
+          "Dolgopyatova",
+          "Zoya",
+          "Moi"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 6.6
+}

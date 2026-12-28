@@ -1,0 +1,28 @@
+{
+  "timestamp": 1797585773584,
+  "lang": "sql",
+  "file": "lythuyet04.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09/ly-thuyet",
+  "source": "select contactName\nfrom Customer\nwhere length(contactName) >= 10\norder by length(contactName), custId DESC\nlimit 1\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "contactName\nLee, Frank\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-18T09:22:53.584Z",
+  "tables": [
+    {
+      "columns": [
+        "contactName"
+      ],
+      "values": [
+        [
+          "Lee, Frank"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 8
+}

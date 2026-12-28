@@ -1,0 +1,16 @@
+{
+  "timestamp": 1797411536586,
+  "lang": "sql",
+  "file": "truy-van-01.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-05",
+  "source": "-- 1. Tạo bảng Linh kiện (p)\nCREATE TABLE p (\n    p# VARCHAR(10) PRIMARY KEY,\n    pname VARCHAR(50),\n    color VARCHAR(20),\n    weight INT,\n    city VARCHAR(50)\n);\n\n-- 2. Tạo bảng Vận chuyển (spj)\nCREATE TABLE spj (\n    s# VARCHAR(10),\n    p# VARCHAR(10),\n    j# VARCHAR(10),\n    qty INT,\n    PRIMARY KEY (s#, p#, j#),\n    FOREIGN KEY (p#) REFERENCES p(p#)\n);\n\n-- 3. Thêm dữ liệu mẫu vào bảng p (có 3 linh kiện: P1, P2, P3)\nINSERT INTO p (p#, pname, color, weight, city) VALUES\n('P1', 'Nut', 'Red', 12, 'London'),\n('P2', 'Bolt', 'Green', 17, 'Paris'),\n('P3', 'Screw', 'Blue', 17, 'Oslo');\n\n-- 4. Thêm dữ liệu mẫu vào bảng spj\n-- S1 cung cấp đủ cả P1, P2, P3\n-- S2 chỉ cung cấp P1, P2\n-- S3 chỉ cung cấp P2, P3\nINSERT INTO spj (s#, p#, j#, qty) VALUES\n('S1', 'P1', 'J1', 200),\n('S1', 'P2', 'J1', 400),\n('S1', 'P3', 'J2', 300),\n('S2', 'P1', 'J1', 100),\n('S2', 'P2', 'J2', 200),\n('S3', 'P2', 'J1', 150),\n('S3', 'P3', 'J3', 250);",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "SQL Error: unrecognized token: \"#\"\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "unrecognized token: \"#\"",
+  "files": {},
+  "finishedAt": "2026-12-16T08:58:56.586Z",
+  "durationMs": 3.1
+}

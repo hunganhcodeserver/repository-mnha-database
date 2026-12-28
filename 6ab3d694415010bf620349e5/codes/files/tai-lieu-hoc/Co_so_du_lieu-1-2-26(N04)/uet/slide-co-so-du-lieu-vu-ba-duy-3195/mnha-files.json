@@ -1,0 +1,114 @@
+{
+  "files": {
+    "C4_1.pptx": {
+      "name": "C4_1.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 598285,
+      "id": "61017c52b9d42c45faeb5eba35e66c5d",
+      "key": "TU5IQUVOQzEBQhpOEaapZqHR1YBdLjLIAQAAACB7C5jwIMXK6RNnur96Xo3fNmCCLyakIoKOodTgPbvxPhEeSFpjIu32+CdpMlgFVCll0OoLWCo3GaJlf3Q=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 598285,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:31:21.703Z",
+      "updatedAt": "2026-12-27T19:31:21.703Z",
+      "public": true
+    },
+    "C1.pptx": {
+      "name": "C1.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 273501,
+      "id": "20639de80b088c8ab93b2acdc986b228",
+      "key": "TU5IQUVOQzEB8OnYnI9/OiO0TKI1ZsOkbAAAACDnJWV4rwn+KRyci3GY8Icr8mqIdn9QVOpIZbrGn16b82ss8HlaZEUQL1skXWni4OeXI5xKZ0ocUcRpxn4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 273501,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:31:31.142Z",
+      "updatedAt": "2026-12-27T19:31:31.142Z",
+      "public": true
+    },
+    "C2_1.pptx": {
+      "name": "C2_1.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 297418,
+      "id": "ba54a9bbd1c38ac746d51fee787b7ff3",
+      "key": "TU5IQUVOQzEBvIPJfx/MQrsWQhUG2zW4gwAAACBbBBv3AP9je19ltC3/na/VNKlFdso1gqOXKSwFqjXPAZ9dNnDRV2fdQ5zXims74j4nftRnF8itZ/j8nWk=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 297418,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:31:41.305Z",
+      "updatedAt": "2026-12-27T19:31:41.305Z",
+      "public": true
+    },
+    "C2_2.pptx": {
+      "name": "C2_2.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 392930,
+      "id": "acc3022130a4c4e73db4891509d26903",
+      "key": "TU5IQUVOQzEBfWm1k4uYSZ8I24eeHhqofgAAACABKyn7Je9GJsj/XiP1araSIKHMDTxBi5Og2v/bEXCWDa2F9LHqSBoYUSIY3//WT0nwlAUgRGvdTFmNTJ4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 392930,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:31:51.751Z",
+      "updatedAt": "2026-12-27T19:31:51.751Z",
+      "public": true
+    },
+    "C3_1.pptx": {
+      "name": "C3_1.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 289387,
+      "id": "6334bb24b40064f15fc4bd569b1759b6",
+      "key": "TU5IQUVOQzEBFmF7fVYFJFaRrNwSvIdbRgAAACB7x7fw5L/ve10KmduK46SliiocFqUO/+57jLJ2BTVvCHh7xWTFTnIeJl2ddH8V4I5DKAvjMOr96USZoZY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 289387,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:32:00.863Z",
+      "updatedAt": "2026-12-27T19:32:00.863Z",
+      "public": true
+    },
+    "C3_2.pptx": {
+      "name": "C3_2.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 615673,
+      "id": "71a736d880543c939f4dd853ae21b284",
+      "key": "TU5IQUVOQzEBOZjMXfXEC6qPsE7dxtbG2QAAACDoSAk9DBNVNC3G90EzFkhFZ2UFVCl9tio0uE/H2ZYoWypyzTVVwJZfQA/0FFT1G2BtyQhRufdI4CBvyLM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 615673,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:32:10.624Z",
+      "updatedAt": "2026-12-27T19:32:10.624Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-27T19:32:53.931Z"
+}

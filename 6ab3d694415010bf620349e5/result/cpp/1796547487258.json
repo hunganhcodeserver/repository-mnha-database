@@ -1,0 +1,26 @@
+{
+  "timestamp": 1796547487258,
+  "lang": "cpp",
+  "file": "Cau1.cpp",
+  "dir": "lap_trinh_huong_doi_tuong_1_1_26_n04/luyen-tap-on-thi-kthp/2026_Bai_tap_on_thi/De_3",
+  "source": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass DaThuc{\n    private:\n        int bac;\n        double heSo[100];\n    public:\n        //ham tao co tham so\n        DaThuc(int bac, double heSo[]){\n            this->bac = bac;\n            for(int i = 0; i < 100; i++) this->heSo[i] = 0.0;\n            for(int i = 0; i <= bac; i++) this->heSo[i] = heSo[i];\n        }\n        //ham tao khong tham so\n        DaThuc(){\n            bac = 0;\n            for(int i = 0; i < 100; i++) heSo[i] = 0.0;\n        }\n        void nhap(){\n            do{\n                cout << \"Vui long nhap bac (0 <= bac < 100): \";\n                cin >> bac;\n            } while(bac < 0 || bac >= 100);\n            for(int i = 0; i <= bac; i++){\n                cout << \"Nhap he so thu \" << i << \":\\n\";\n                cin >> heSo[i];\n            }\n        }\n        void xuat(){\n            for(int i = bac; i >= 0; i--){\n                cout << heSo[i] << \"x^\" << i;\n                if(i > 0 && heSo[i-1] >= 0){\n                    cout << \"+\";\n                }\n            }\n            cout << endl;\n        }\n        double giaTriHam(double d){\n            double s = 0.0;\n            for(int i = 0; i <= bac; i++){\n                s += pow(d, i)*heSo[i];\n            }\n            return s;\n        }\n};\n\nint main() {\n    double a[] = {5, -2, 3, 4};\n    DaThuc dt1(3, a);\n    DaThuc dt2;\n    \n    cout <<\"\\n================NHAP DU LIEU================\\n\";\n    cout << \"Ham thu 2:\\n\";\n    dt2.nhap();\n    cout << endl;\n    \n    cout <<\"\\n================XUAT DU LIEU================\\n\";\n    cout << \"Ham 1 = \";\n    dt1.xuat();\n    cout << \"Ham 2 = \";\n    dt2.xuat();\n    cout << endl;\n    \n    cout <<\"\\n================TINH GIA TRI================\\n\";\n    double d;\n    cout << \"Nhap d = \";\n    cin >> d;\n    cout << \"=> Cac gia tri cua cac ham tai d = \" << d << \":\\n\";\n    cout << \"Ham 1 = \" << dt1.giaTriHam(d) << endl;\n    cout << \"Ham 2 = \" << dt2.giaTriHam(d) << endl;\n    cout << endl;\n    \n    return 0;\n}\n",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "\n================NHAP DU LIEU================\nHam thu 2:\nVui long nhap bac (0 <= bac < 100): 3\nNhap he so thu 0:\n3\nNhap he so thu 1:\n-1\nNhap he so thu 2:\n-2\nNhap he so thu 3:\n0\n\n\n================XUAT DU LIEU================\nHam 1 = 4x^3+3x^2-2x^1+5x^0\nHam 2 = 0x^3-2x^2-1x^1+3x^0\n\n\n================TINH GIA TRI================\nNhap d = 5\n=> Cac gia tri cua cac ham tai d = 5:\nHam 1 = 570\nHam 2 = -52\n\n",
+  "inputs": [
+    "3",
+    "3",
+    "-1",
+    "-2",
+    "0",
+    "5"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-06T08:58:07.258Z",
+  "durationMs": 18764,
+  "runMs": 54,
+  "waitMs": 18710,
+  "steps": 2528
+}

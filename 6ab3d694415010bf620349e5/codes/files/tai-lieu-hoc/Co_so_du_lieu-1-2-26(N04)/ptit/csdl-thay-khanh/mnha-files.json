@@ -1,0 +1,209 @@
+{
+  "files": {
+    "CSDL giáo trình.pdf": {
+      "name": "CSDL giáo trình.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 5193930,
+      "id": "4f381f7fb74a738353cb3b790d9b7a22",
+      "key": "TU5IQUVOQzEBMIYAiqw5dNqSMRiaLnWB0AAAACCKer/J4/TOVx5zc7Hh1WZKTGqkU2OLFZOHUuyX9q3fhSqzcg1DSIIZXJP1tA5VPaAIS4MG2N6YEPgs8jc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-3"
+        },
+        {
+          "i": 1,
+          "size": 1523914,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:53:01.770Z",
+      "updatedAt": "2026-12-27T19:53:01.770Z",
+      "public": true
+    },
+    "CSDL.pdf": {
+      "name": "CSDL.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 562554,
+      "id": "d04f9030115bc20008bb8e00235aa65e",
+      "key": "TU5IQUVOQzEBCby5/01F0ToZzR86PYLhsgAAACDioj5xKg9gqL30LlOxxby8Pfn3HeNuFnarxjoafhbiRUYUEtlUOyutysIaX//iSRJnu4ktmrKKyWZ3jPs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 562554,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:53:12.142Z",
+      "updatedAt": "2026-12-27T19:53:12.142Z",
+      "public": true
+    },
+    "tailieunhanh_chap04_664.ppt": {
+      "name": "tailieunhanh_chap04_664.ppt",
+      "kind": "powerpoint",
+      "mime": "application/vnd.ms-powerpoint",
+      "size": 1281536,
+      "id": "26b48164d0407a35c4085fe1b700570e",
+      "key": "TU5IQUVOQzEBvoArRh5CQSDYIJzokWHOrAAAACDg7bHpX9TYopqTqzuJYiODIywqPYDSHSPqxxgLzoFbb6IaInRCYx7bEVeVTpfzxxG4CPEt/bXNY/GOLlI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1281536,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:53:23.236Z",
+      "updatedAt": "2026-12-27T19:53:23.236Z",
+      "public": true
+    },
+    "tailieuxanh_chap03_1608.ppt": {
+      "name": "tailieuxanh_chap03_1608.ppt",
+      "kind": "powerpoint",
+      "mime": "application/vnd.ms-powerpoint",
+      "size": 585216,
+      "id": "0b2e2a393a8c9531bfed3f875e39df9c",
+      "key": "TU5IQUVOQzEBWeqlTw+Vdvw92nwEsaLA/QAAACBGQoYfz92CKHEvMMywNpHVfN/azavXSW5SD0IMjIpjQcW1CShB3oACrjRViImCnXgGpU8jYHWzPDvpiHc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 585216,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:53:33.159Z",
+      "updatedAt": "2026-12-27T19:53:33.159Z",
+      "public": true
+    },
+    "tailieuxanh_co_so_du_lieuchap02_6626.pdf": {
+      "name": "tailieuxanh_co_so_du_lieuchap02_6626.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 345081,
+      "id": "064b25966c5798775c18248662c493af",
+      "key": "TU5IQUVOQzEBWcUnpKPpr193ybA1kQ36pAAAACDoTx5I3x1N/OTCtqZnnPc4to4ClvzH4iqW0KkI6Ki3BE2sjscY1am4SXIbJ2Gzov18RNWSWZdVSxkvZJg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 345081,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:53:43.901Z",
+      "updatedAt": "2026-12-27T19:53:43.901Z",
+      "public": true
+    },
+    "8 phu thuoc ham.pdf": {
+      "name": "8 phu thuoc ham.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 598440,
+      "id": "d86c7453cb395da1dfae4a214069b9e7",
+      "key": "TU5IQUVOQzEBm8f00Gm+D/oasghYa42+LwAAACAXbNcFaSYQyHkaVrtz2d0QuTPQ4NV5RacfzXswqK8Z1WtQ5ukjZQFpQojSBKraQJw64VOhcUw84WTwVZQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 598440,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:53:53.538Z",
+      "updatedAt": "2026-12-27T19:53:53.538Z",
+      "public": true
+    },
+    "9 chuan hoa.pdf": {
+      "name": "9 chuan hoa.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 490082,
+      "id": "e91d81e84774b2a1f0252d109e0c1b98",
+      "key": "TU5IQUVOQzEBW6lAgTbAzE3iVsnYAmzMcgAAACAO2EocaIO7MCd1Noid0faBwWnhp54NOwb5LjGxieFuFdur2ZafQuUUCTiAbVd7q9agNmwh2P741CNwa3M=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 490082,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:54:03.746Z",
+      "updatedAt": "2026-12-27T19:54:03.746Z",
+      "public": true
+    },
+    "Bài giảng Cơ sở dữ liệu_ Chương 5 - Nguyễn Minh Thư (download tai tailieutuoi.com).pdf": {
+      "name": "Bài giảng Cơ sở dữ liệu_ Chương 5 - Nguyễn Minh Thư (download tai tailieutuoi.com).pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 506403,
+      "id": "8e3cef9ac61a04bde787dc14659338f0",
+      "key": "TU5IQUVOQzEBjOtM+0kb3+ovklhhlS4orwAAACAtBEm6VfvNpS6uNBfGmccjjVG7xGDBtN9eBuglU/z0BwpAJ2afuxQK6BcSAl0awoDh2Ik47t/9UCmzlWk=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 506403,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:54:13.809Z",
+      "updatedAt": "2026-12-27T19:54:13.809Z",
+      "public": true
+    },
+    "Bài giảng Cơ sở dữ liệu_ Chương 6 - Nguyễn Minh Thư (download tai tailieutuoi.com) (1).pdf": {
+      "name": "Bài giảng Cơ sở dữ liệu_ Chương 6 - Nguyễn Minh Thư (download tai tailieutuoi.com) (1).pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 246139,
+      "id": "c65825a5a8c09dfe6b2fca92d7b4bc1a",
+      "key": "TU5IQUVOQzEBvLatifu1Xstc1n6DDeQ9PgAAACCieQMY6VoLhj4MJwMJFA+EI3Y747vyrleJ4XmzJm9LIWGkM/qMJ6sh2xIIUHip9FZyRI5AaKf9ptbBXYA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 246139,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:54:23.279Z",
+      "updatedAt": "2026-12-27T19:54:23.279Z",
+      "public": true
+    },
+    "Bài giảng Cơ sở dữ liệu_ Chương 7 - Nguyễn Minh Thư (download tai tailieutuoi.com).pdf": {
+      "name": "Bài giảng Cơ sở dữ liệu_ Chương 7 - Nguyễn Minh Thư (download tai tailieutuoi.com).pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 380789,
+      "id": "6cade3ea2d13872888940da387d16003",
+      "key": "TU5IQUVOQzEB4auW3jURP9uCSHGrYvnFWwAAACCKKmnah5iRZDsMfJ8ctRltZlUBQwWpqhyRdbdk+0vH45RRGUlBEi0ACD2oQeWbODxOrB7w811zdFyGaoY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 380789,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:54:33.633Z",
+      "updatedAt": "2026-12-27T19:54:33.633Z",
+      "public": true
+    },
+    "cau-hoi-trac-nghiem-mon-csdl_compress.pdf": {
+      "name": "cau-hoi-trac-nghiem-mon-csdl_compress.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 188039,
+      "id": "cbe05c032c69ddc35f15faa83252a3e0",
+      "key": "TU5IQUVOQzEBdpDEtTVW9Aspk7S/kHcwLwAAACAvNbkxd4Q/r2sJT23qHnOdttXmzCCCciEhJZ01jTrkrxUPuANIIbyvLBjVsy1hEcd+rHlZxitEc/TSBeE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 188039,
+          "repo": "repository-mnha-database-3"
+        }
+      ],
+      "createdAt": "2026-12-27T19:54:43.055Z",
+      "updatedAt": "2026-12-27T19:54:43.055Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-27T19:55:24.917Z"
+}

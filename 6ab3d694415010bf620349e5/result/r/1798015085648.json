@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015085648,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "mo_hinh1 <- lm(mpg~hp,data=mtcars)",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> mo_hinh1 <- lm(mpg~hp,data=mtcars)\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:38:05.648Z",
+  "images": [],
+  "durationMs": 65.7,
+  "runMs": 65.7
+}

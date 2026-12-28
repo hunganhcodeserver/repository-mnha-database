@@ -1,0 +1,82 @@
+{
+  "timestamp": 1797423070079,
+  "lang": "sql",
+  "file": "northwind_bai_4.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "select *\nfrom Customer\nwhere city = 'London'\nand custId % 2 != 0",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "custId | companyName | contactName | contactTitle | address | city | region | postalCode | country | phone | mobile | email | fax\n11 | Customer UBHAU | Jaffe, David | Sales Representative | Fauntleroy Circus 4567 | London | NULL | 10064 | UK | (171) 789-0123 | NULL | NULL | NULL\n19 | Customer RFNQC | Boseman, Randall | Sales Agent | 5678 King George | London | NULL | 10110 | UK | (171) 345-6789 | NULL | NULL | (171) 345-6780\n53 | Customer GCJSG | Mallit, Ken | Sales Associate | South House 1234 Queensbridge | London | NULL | 10061 | UK | (171) 890-1234 | NULL | NULL | (171) 890-1235\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T12:11:10.079Z",
+  "tables": [
+    {
+      "columns": [
+        "custId",
+        "companyName",
+        "contactName",
+        "contactTitle",
+        "address",
+        "city",
+        "region",
+        "postalCode",
+        "country",
+        "phone",
+        "mobile",
+        "email",
+        "fax"
+      ],
+      "values": [
+        [
+          11,
+          "Customer UBHAU",
+          "Jaffe, David",
+          "Sales Representative",
+          "Fauntleroy Circus 4567",
+          "London",
+          null,
+          "10064",
+          "UK",
+          "(171) 789-0123",
+          null,
+          null,
+          null
+        ],
+        [
+          19,
+          "Customer RFNQC",
+          "Boseman, Randall",
+          "Sales Agent",
+          "5678 King George",
+          "London",
+          null,
+          "10110",
+          "UK",
+          "(171) 345-6789",
+          null,
+          null,
+          "(171) 345-6780"
+        ],
+        [
+          53,
+          "Customer GCJSG",
+          "Mallit, Ken",
+          "Sales Associate",
+          "South House 1234 Queensbridge",
+          "London",
+          null,
+          "10061",
+          "UK",
+          "(171) 890-1234",
+          null,
+          null,
+          "(171) 890-1235"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 5.5
+}

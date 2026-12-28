@@ -1,0 +1,18 @@
+{
+  "timestamp": 1797750956784,
+  "lang": "java",
+  "file": "HocLapTrinh2.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-02/hoclaptrinhjava",
+  "source": "package hoclaptrinhjava;\n\n\nimport java.util.Scanner;\n\npublic class HocLapTrinh2{\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int k = sc.nextInt();\n        if(k == 1){\n            System.out.println(\"Java\");\n            System.out.println(\"Spring\");\n        }\n        else if(k == 2){\n            System.out.println(\"C#\");\n            System.out.println(\"ASP.Net\");\n        }\n        else if(k == 3){\n            System.out.println(\"Python\");\n            System.out.println(\"Flask\");\n        }\n        else if(k == 4){\n            System.out.println(\"HTML\");\n            System.out.println(\"CSS\");\n        }\n        else{\n            System.out.println(\"Golang\");\n        }\n        System.out.println(\"End\");\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "5\nGolang\nEnd\n",
+  "inputs": [
+    "5"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-20T07:15:56.784Z",
+  "durationMs": 143.9
+}

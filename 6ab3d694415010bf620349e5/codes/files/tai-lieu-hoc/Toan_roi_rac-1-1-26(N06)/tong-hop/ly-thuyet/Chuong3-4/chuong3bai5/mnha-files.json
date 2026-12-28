@@ -1,0 +1,78 @@
+{
+  "files": {
+    "Chuong3-4.docx": {
+      "name": "Chuong3-4.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 194188,
+      "id": "128ba6f119b683b8ff2579c6d38b875d",
+      "key": "TU5IQUVOQzEBOPeRQf/6hXhd5LoPmIKbfwAAACBnxhSXoRVM3AGg4r3buyD5YtqG2sqTONIdeeiUfdklbOFqrhjFt4hrxeTZO07ORCuy6eFL3U7DTsZvYEE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 194188,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-14T13:34:12.576Z",
+      "updatedAt": "2026-12-14T13:34:12.576Z",
+      "public": true
+    },
+    "Cau4_Euler_Kruskal_Warshall_005TT.pptx": {
+      "name": "Cau4_Euler_Kruskal_Warshall_005TT.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 167574,
+      "id": "ef1d07a62ea01e65dd955ca1c6ef8ff3",
+      "key": "TU5IQUVOQzEBfxLgE9AEmHupnJuA5lJY8AAAACCP4lcT/YENlvYNKqCN/FLzgWcPGimWpRUJ+KfYyS1ze29XcrKpuS8iArExJefzJJRmmdVmoTJ55YFItjw=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 167574,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "public": true,
+      "createdAt": "2026-12-14T15:31:31.748Z",
+      "updatedAt": "2026-12-14T16:09:29.708Z"
+    },
+    "Book1.xlsx": {
+      "name": "Book1.xlsx",
+      "kind": "excel",
+      "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size": 12181,
+      "id": "e21ee62745757d941d8d9de815ad9dda",
+      "key": "TU5IQUVOQzEByzqz+nnPqIYqMYxcbaZA2QAAACABXhCOZahXAHHibAKjooSp2wr8r9i+R2EGb3GGlndZQ2GJnDYGdjbPlZmroqjXlXvILEydXVdTUDJZQCU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 12181,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-14T18:49:33.594Z",
+      "updatedAt": "2026-12-14T18:49:33.594Z",
+      "public": true
+    },
+    "Bai_5_Do_thi_trong_so_Dijkstra.pptx": {
+      "name": "Bai_5_Do_thi_trong_so_Dijkstra.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 141711,
+      "id": "29728ec7e50648cb4baffeb6907fa0b1",
+      "key": "TU5IQUVOQzEBhhNX1V6YSjXmPC1zqcfinQAAACCnWwv0BU+ZaL5R9V6/1pioF+SGvUiCcxTJOpM6z0Erc5s/7pdMBwnpO04vv+iU9f7QZ1+1wmonoeuBdPU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 141711,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-14T07:45:57.874Z",
+      "updatedAt": "2026-12-14T22:24:34.743Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-14T22:24:34.743Z"
+}

@@ -1,0 +1,102 @@
+{
+  "files": {
+    "Đề-cương-CNXHKH-1.pdf": {
+      "name": "Đề-cương-CNXHKH-1.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 545081,
+      "id": "9754285931b3afe6d280e2be5db409a5",
+      "key": "TU5IQUVOQzEBeGcxwG4qbBnxsj/cyNiIjQAAACDlUIzTvLHjiy2OIVCDEtZFRGaEXGM3tVtFkf+UeEIFOo6prlnkqtUEJW8PtqlKTBHFOv5yVo1AOxKJfNM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 545081,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:20:14.012Z",
+      "updatedAt": "2026-12-07T04:20:14.012Z",
+      "public": true
+    },
+    "de-cuong-chu-nghia-xa-hoi-khoa-hoc-mon-hoc-xh001.pdf": {
+      "name": "de-cuong-chu-nghia-xa-hoi-khoa-hoc-mon-hoc-xh001.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 127907,
+      "id": "a62fab49fcf50ee3b040f7e7173749a1",
+      "key": "TU5IQUVOQzEBy8yCii0h9QvDZA/BGQgrggAAACDSIsFdOj6R+WwSBrzPgamfXJZPKZo28Ro2KrFaTHBLetu7rc6k28c7f5OQfVPdHUDqWFvT4RJRDggxDKU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 127907,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:20:24.896Z",
+      "updatedAt": "2026-12-07T04:20:24.896Z",
+      "public": true
+    },
+    "GT CNXHKH-FULL (2) (2).docx": {
+      "name": "GT CNXHKH-FULL (2) (2).docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 180889,
+      "id": "4b23c91d11c9605ab462dc29bec3405b",
+      "key": "TU5IQUVOQzEB5J5cai2BG03F8sEqNEB+/QAAACC4tJFSKH89faBRa/ZnHPEoCI1In/3Ks8qibyXQn+2/TVRmhlAvFq21lBE2QUuqMqSd8oVLBn2vTTiwcfE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 180889,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:20:35.519Z",
+      "updatedAt": "2026-12-07T04:20:35.519Z",
+      "public": true
+    },
+    "GT CNXHKH-FULL (2) (2).pdf": {
+      "name": "GT CNXHKH-FULL (2) (2).pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1509003,
+      "id": "b74aaf10a23d3f5177ba954612cdb6a8",
+      "key": "TU5IQUVOQzEBU0ez1V3ufJuDCbZ68xYWyAAAACAfzRhlwahprwT2WkiP6ipngXYYx0Rm0XUy24qu/Wd0pQS7+Yb73A+iM1arxhhElHaM5Z4abdBd2BIZ5MQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1509003,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:20:48.342Z",
+      "updatedAt": "2026-12-07T04:20:48.342Z",
+      "public": true
+    },
+    "ma-de-chu-nghia-xa-hoi-khoa-hoc-su-menh-lich-su-giai-cap-cong-nhan-viet-nam.pdf": {
+      "name": "ma-de-chu-nghia-xa-hoi-khoa-hoc-su-menh-lich-su-giai-cap-cong-nhan-viet-nam.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 374242,
+      "id": "256d7eb09dbdda6592dae526f40900b8",
+      "key": "TU5IQUVOQzEBw/bdBs/qcPRcp8LvWpE+FQAAACDfWEU7KblBpXFF6lt8YBZRxH/pCsNNdhDxsCsmfpvCNjiEvfRhola82IIzqueCK9eG5C+nf6dn75gYGD0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 374242,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-07T04:29:50.269Z",
+      "updatedAt": "2026-12-07T04:29:50.269Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-07T04:30:01.310Z",
+  "pass": {
+    "s": "700c42283a96048304b29435b58fc58f",
+    "h": "8453104ea2510a3a1496291b9806f7aefe3793b3815de477bdcca5e8ad7a9bac",
+    "v": "0a6e9525196c"
+  },
+  "shared": true
+}

@@ -1,0 +1,22 @@
+{
+  "timestamp": 1798094057269,
+  "lang": "java",
+  "file": "SinhVien.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-13/class_and_object_bai_2_student_class_2",
+  "source": "package class_and_object_bai_2_student_class_2;\n\nimport java.util.Scanner;\n\npublic class SinhVien{\n    private String ma, ten, ngaySinh, lop;\n    private double gpa;\n    \n    public SinhVien(String ma, String ten, String ngaySinh, String lop, double gpa){\n        this.ma = ma;\n        this.ten = ten;\n        this.ngaySinh = ngaySinh;\n        this.lop = lop;\n        this.gpa = gpa;\n    }\n    \n    public void chuanHoaTen(){\n        String[] a = ten.toLowerCase().trim().split(\"\\\\s+\");\n        String res = \"\";\n        for(String x : a){\n            res += Character.toUpperCase(x.charAt(0));\n            for(int i = 1; i < x.length(); i++){\n                res += x.charAt(i);\n            }\n            res += \" \";\n        }\n        ten = res.trim();\n    }\n    \n    public void chuanHoaNgaySinh(){\n        String[] a = ngaySinh.split(\"/\");\n        ngaySinh = String.format(\"%02d/%02d/%04d\", Integer.parseInt(a[0]), Integer.parseInt(a[1]), Integer.parseInt(a[2]));\n    }\n    \n    public void printInformation(){\n        System.out.println(ma + \" \" + ten + \" \" + ngaySinh + \" \" + lop + \" \" + String.format(\"%.2f\", gpa));\n    }\n    \n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        SinhVien s = new SinhVien(sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextDouble());\n        s.chuanHoaNgaySinh();\n        s.chuanHoaTen();\n        s.printInformation();\n    }\n}",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "2889122\nLe thi HONG nHUNG\n22/2/2002\nCNTT01\n2.8\n2889122 Le Thi Hong Nhung 22/02/2002 CNTT01 2.80\n",
+  "inputs": [
+    "2889122",
+    "Le thi HONG nHUNG",
+    "22/2/2002",
+    "CNTT01",
+    "2.8"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-24T06:34:17.269Z",
+  "durationMs": 300.6
+}

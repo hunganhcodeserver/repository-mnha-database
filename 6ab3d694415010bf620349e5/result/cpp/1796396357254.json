@@ -1,0 +1,33 @@
+{
+  "timestamp": 1796396357254,
+  "lang": "cpp",
+  "file": "cau2_Dan_Xuat.cpp",
+  "dir": "lap_trinh_huong_doi_tuong_1_1_26_n04/luyen-tap-on-thi-kthp/2025_23",
+  "source": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Diem{\n    private:\n        double x;\n        double y;\n    public:\n        Diem(){\n            x = 0.0;\n            y = 0.0;\n        }\n        \n        void nhap(){\n            cout << \"Nhap x = \";\n            cin >> x;\n            cout << \"Nhap y = \";\n            cin >> y;\n        }\n        \n        void xuat(){\n            cout << \"(\" << x << \", \" << y << \")\";\n        }\n        \n        double kcTrucTung(){\n            return abs(x);\n        }\n        \n        double getX(){\n            return x;\n        }\n};\n\nclass ToaDo : public Diem{\n    private:\n        char ten;\n        // string tenDiem; //nhieu ki tu\n    public:\n        void nhap(){\n            cout << \"Nhap ten diem (1 ky tu): \";\n            cin >> ten; //1 ky tu\n            // getline(cin >> ws, ten); //nhieu ky tu\n            Diem::nhap();\n        }\n        \n        void xuat(){\n            cout << endl;\n            cout << \"Diem \" << ten;\n            Diem::xuat();\n        }\n};\n\nint main() {\n    \n    int n;\n    cout << \"Nhap so diem n (n <= 100) = \";\n    cin >> n;\n    if(n < 0 || n > 100){\n        cout << \"n vuot qua cho phep!\\n\";\n        return 1;\n    }\n    cout << endl;\n    \n    ToaDo a[100];\n    \n    for(int i = 0; i < n; i++){\n        cout << \"Nhap diem thu \" << i + 1 << \":\\n\";\n        a[i].nhap();\n    }\n    \n    cout << \"\\n\\n==========BAN DAU==========\";\n    for(int i = 0; i < n; i++){\n        a[i].xuat();\n    }\n    \n    //xep tang dan\n    sort(a, a+n, [](ToaDo x, ToaDo y) {return x.kcTrucTung() < y.kcTrucTung();});\n    \n    cout << \"\\n==========SAU KHI XEP TANG DAN==========\\n\";\n    for(int i = 0; i < n; i++){\n        a[i].xuat();\n    }\n    \n    //xep giam dan\n    sort(a, a+n, [](ToaDo x, ToaDo y) {return x.kcTrucTung() > y.kcTrucTung();});\n    \n    cout << \"\\n==========SAU KHI XEP GIAM DAN==========\\n\";\n    for(int i = 0; i < n; i++){\n        a[i].xuat();\n    }\n    \n    cout << \"\\n==========CAC DIEM CAT TRUC TUNG==========\\n\";\n    for(int i = 0; i < n; i++){\n        if(a[i].getX() == 0){\n            a[i].xuat();\n        }\n    }\n    \n    return 0;\n}\n",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "Nhap so diem n (n <= 100) = 4\n\nNhap diem thu 1:\nNhap ten diem (1 ky tu): A\nNhap x = 3\nNhap y = 5\nNhap diem thu 2:\nNhap ten diem (1 ky tu): B\nNhap x = -2\nNhap y = 1\nNhap diem thu 3:\nNhap ten diem (1 ky tu): C\nNhap x = 0\nNhap y = 7\nNhap diem thu 4:\nNhap ten diem (1 ky tu): D\nNhap x = -8\nNhap y = 0\n\n\n==========BAN DAU==========\nDiem A(3, 5)\nDiem B(-2, 1)\nDiem C(0, 7)\nDiem D(-8, 0)\n==========SAU KHI XEP TANG DAN==========\n\nDiem C(0, 7)\nDiem B(-2, 1)\nDiem A(3, 5)\nDiem D(-8, 0)\n==========SAU KHI XEP GIAM DAN==========\n\nDiem D(-8, 0)\nDiem A(3, 5)\nDiem B(-2, 1)\nDiem C(0, 7)\n==========CAC DIEM CAT TRUC TUNG==========\n\nDiem C(0, 7)",
+  "inputs": [
+    "4",
+    "A",
+    "3",
+    "5",
+    "B",
+    "-2",
+    "1",
+    "C",
+    "0",
+    "7",
+    "D",
+    "-8",
+    "0"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-04T14:59:17.253Z",
+  "durationMs": 20063,
+  "runMs": 60,
+  "waitMs": 20003,
+  "steps": 1453
+}

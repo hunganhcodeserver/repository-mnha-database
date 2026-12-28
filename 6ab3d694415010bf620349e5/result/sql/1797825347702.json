@@ -1,0 +1,42 @@
+{
+  "timestamp": 1797825347702,
+  "lang": "sql",
+  "file": "2669.COUNT_ARTIST_OCCURRENCES_ON_SPOTIFY_RANKING_LIST(VER_2).sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10",
+  "source": "select artist, count(*) occurrences\nfrom Spotify\ngroup by artist\norder by occurrences DESC, artist",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "artist | occurrences\nEd Sheeran | 2\nDJ Khaled | 1\nDJ Khalid | 1\nSia | 1\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-21T03:55:47.701Z",
+  "tables": [
+    {
+      "columns": [
+        "artist",
+        "occurrences"
+      ],
+      "values": [
+        [
+          "Ed Sheeran",
+          2
+        ],
+        [
+          "DJ Khaled",
+          1
+        ],
+        [
+          "DJ Khalid",
+          1
+        ],
+        [
+          "Sia",
+          1
+        ]
+      ]
+    }
+  ],
+  "durationMs": 16.9
+}

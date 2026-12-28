@@ -1,0 +1,232 @@
+{
+  "timestamp": 1797421339567,
+  "lang": "sql",
+  "file": "northwind_bai_1.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-07",
+  "source": "select distinct city\nfrom Customer;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "city\nBerlin\nMéxico D.F.\nLondon\nLuleå\nMannheim\nStrasbourg\nMadrid\nMarseille\nTsawassen\nBuenos Aires\nBern\nSao Paulo\nAachen\nNantes\nGraz\nLille\nBräcke\nMünchen\nTorino\nLisboa\nBarcelona\nSevilla\nCampinas\nEugene\nCaracas\nRio de Janeiro\nSan Cristóbal\nElgin\nCork\nCowes\nBrandenburg\nVersailles\nToulouse\nVancouver\nWalla Walla\nFrankfurt a.M.\nSan Francisco\nBarquisimeto\nI. de Margarita\nPortland\nBergamo\nBruxelles\nMontréal\nLeipzig\nAnchorage\nKöln\nParis\nSalzburg\nCunewalde\nAlbuquerque\nReggio Emilia\nGenève\nStavern\nBoise\nKobenhavn\nLander\nCharleroi\nButte\nMünster\nKirkland\nÅrhus\nLyon\nReims\nStuttgart\nOulu\nResende\nSeattle\nHelsinki\nWarszawa\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-16T11:42:19.566Z",
+  "tables": [
+    {
+      "columns": [
+        "city"
+      ],
+      "values": [
+        [
+          "Berlin"
+        ],
+        [
+          "México D.F."
+        ],
+        [
+          "London"
+        ],
+        [
+          "Luleå"
+        ],
+        [
+          "Mannheim"
+        ],
+        [
+          "Strasbourg"
+        ],
+        [
+          "Madrid"
+        ],
+        [
+          "Marseille"
+        ],
+        [
+          "Tsawassen"
+        ],
+        [
+          "Buenos Aires"
+        ],
+        [
+          "Bern"
+        ],
+        [
+          "Sao Paulo"
+        ],
+        [
+          "Aachen"
+        ],
+        [
+          "Nantes"
+        ],
+        [
+          "Graz"
+        ],
+        [
+          "Lille"
+        ],
+        [
+          "Bräcke"
+        ],
+        [
+          "München"
+        ],
+        [
+          "Torino"
+        ],
+        [
+          "Lisboa"
+        ],
+        [
+          "Barcelona"
+        ],
+        [
+          "Sevilla"
+        ],
+        [
+          "Campinas"
+        ],
+        [
+          "Eugene"
+        ],
+        [
+          "Caracas"
+        ],
+        [
+          "Rio de Janeiro"
+        ],
+        [
+          "San Cristóbal"
+        ],
+        [
+          "Elgin"
+        ],
+        [
+          "Cork"
+        ],
+        [
+          "Cowes"
+        ],
+        [
+          "Brandenburg"
+        ],
+        [
+          "Versailles"
+        ],
+        [
+          "Toulouse"
+        ],
+        [
+          "Vancouver"
+        ],
+        [
+          "Walla Walla"
+        ],
+        [
+          "Frankfurt a.M."
+        ],
+        [
+          "San Francisco"
+        ],
+        [
+          "Barquisimeto"
+        ],
+        [
+          "I. de Margarita"
+        ],
+        [
+          "Portland"
+        ],
+        [
+          "Bergamo"
+        ],
+        [
+          "Bruxelles"
+        ],
+        [
+          "Montréal"
+        ],
+        [
+          "Leipzig"
+        ],
+        [
+          "Anchorage"
+        ],
+        [
+          "Köln"
+        ],
+        [
+          "Paris"
+        ],
+        [
+          "Salzburg"
+        ],
+        [
+          "Cunewalde"
+        ],
+        [
+          "Albuquerque"
+        ],
+        [
+          "Reggio Emilia"
+        ],
+        [
+          "Genève"
+        ],
+        [
+          "Stavern"
+        ],
+        [
+          "Boise"
+        ],
+        [
+          "Kobenhavn"
+        ],
+        [
+          "Lander"
+        ],
+        [
+          "Charleroi"
+        ],
+        [
+          "Butte"
+        ],
+        [
+          "Münster"
+        ],
+        [
+          "Kirkland"
+        ],
+        [
+          "Århus"
+        ],
+        [
+          "Lyon"
+        ],
+        [
+          "Reims"
+        ],
+        [
+          "Stuttgart"
+        ],
+        [
+          "Oulu"
+        ],
+        [
+          "Resende"
+        ],
+        [
+          "Seattle"
+        ],
+        [
+          "Helsinki"
+        ],
+        [
+          "Warszawa"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 6.3
+}

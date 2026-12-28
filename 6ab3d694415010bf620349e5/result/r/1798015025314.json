@@ -1,0 +1,18 @@
+{
+  "timestamp": 1798015025314,
+  "lang": "r",
+  "file": "Code_R_Bai_1_den_4_v2.r",
+  "dir": "test",
+  "source": "sv <- data.frame(GPA=gpa,GioTuHoc=gio_tu_hoc,LamThem=sample(c(0,1),n,TRUE,c(.6,.4)),DungThuVien=sample(c(0,1),n,TRUE,c(.45,.55)))",
+  "kind": "r-browser",
+  "status": "ok",
+  "console": "> sv <- data.frame(GPA=gpa,GioTuHoc=gio_tu_hoc,LamThem=sample(c(0,1),n,TRUE,c(.6,.4)),DungThuVien=sample(c(0,1),n,TRUE,c(.45,.55)))\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T08:37:05.314Z",
+  "images": [],
+  "durationMs": 66.21,
+  "runMs": 66.21
+}

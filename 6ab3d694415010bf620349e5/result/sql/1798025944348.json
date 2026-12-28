@@ -1,0 +1,62 @@
+{
+  "timestamp": 1798025944348,
+  "lang": "sql",
+  "file": "lythuyet01.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-10/lythuyet",
+  "source": "create database if not exists post_actions_db;\nuse post_actions_db;\n\ncreate table post_actions (\n    post_id varchar(10) not null,\n    customerId varchar(10) not null,\n    action enum('like', 'dislike') not null\n);\n\ninsert into post_actions (post_id, customerId, action) values\n('N001', 'KH001', 'like'),\n('N002', 'KH001', 'like'),\n('N003', 'KH001', 'dislike'),\n('N004', 'KH002', 'like'),\n('N005', 'KH002', 'dislike'),\n('N006', 'KH003', 'dislike'),\n('N007', 'KH003', 'dislike');\n\nselect * from post_actions;",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "post_id | customerId | action\nN001 | KH001 | like\nN002 | KH001 | like\nN003 | KH001 | dislike\nN004 | KH002 | like\nN005 | KH002 | dislike\nN006 | KH003 | dislike\nN007 | KH003 | dislike\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-23T11:39:04.348Z",
+  "tables": [
+    {
+      "columns": [
+        "post_id",
+        "customerId",
+        "action"
+      ],
+      "values": [
+        [
+          "N001",
+          "KH001",
+          "like"
+        ],
+        [
+          "N002",
+          "KH001",
+          "like"
+        ],
+        [
+          "N003",
+          "KH001",
+          "dislike"
+        ],
+        [
+          "N004",
+          "KH002",
+          "like"
+        ],
+        [
+          "N005",
+          "KH002",
+          "dislike"
+        ],
+        [
+          "N006",
+          "KH003",
+          "dislike"
+        ],
+        [
+          "N007",
+          "KH003",
+          "dislike"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 26.9
+}

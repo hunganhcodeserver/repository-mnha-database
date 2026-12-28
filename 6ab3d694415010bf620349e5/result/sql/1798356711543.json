@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798356711543,
+  "lang": "sql",
+  "file": "05_DB_3050._PIZZA_TOPPINGS_COST_ANALYSIS.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "-- 3050. Pizza Toppings Cost Analysis\n\ncreate database if not exists leetcode_3050;\n\nuse leetcode_3050;\n\n-- Tao bang\ncreate table if not exists Toppings (\n    topping_name varchar(100) primary key,\n    cost decimal(5,2)\n);\n\n-- Xoa du lieu cu\ntruncate table Toppings;\n\n-- Them du lieu\ninsert into Toppings (topping_name, cost) values\n('Pepperoni', 0.50),\n('Sausage', 0.70),\n('Chicken', 0.55),\n('Extra Cheese', 0.40);",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-27T07:31:51.543Z",
+  "durationMs": 9.3
+}

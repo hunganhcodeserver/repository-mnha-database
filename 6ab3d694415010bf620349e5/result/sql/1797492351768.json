@@ -1,0 +1,82 @@
+{
+  "timestamp": 1797492351768,
+  "lang": "sql",
+  "file": "northwind_v3_bai_1.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-09",
+  "source": "select employeeId, firstname, lastname, TIMESTAMPDIFF(YEAR, birthDate, NOW()) Age\nfrom employee",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "employeeId | firstname | lastname | Age\n1 | Sara | Davis | 68\n2 | Don | Funk | 64\n3 | Judy | Lew | 53\n4 | Yael | Peled | 79\n5 | Sven | Buck | 61\n6 | Paul | Suurs | 53\n7 | Russell | King | 56\n8 | Maria | Cameron | 58\n9 | Zoya | Dolgopyatova | 50\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-17T07:25:51.767Z",
+  "tables": [
+    {
+      "columns": [
+        "employeeId",
+        "firstname",
+        "lastname",
+        "Age"
+      ],
+      "values": [
+        [
+          1,
+          "Sara",
+          "Davis",
+          68
+        ],
+        [
+          2,
+          "Don",
+          "Funk",
+          64
+        ],
+        [
+          3,
+          "Judy",
+          "Lew",
+          53
+        ],
+        [
+          4,
+          "Yael",
+          "Peled",
+          79
+        ],
+        [
+          5,
+          "Sven",
+          "Buck",
+          61
+        ],
+        [
+          6,
+          "Paul",
+          "Suurs",
+          53
+        ],
+        [
+          7,
+          "Russell",
+          "King",
+          56
+        ],
+        [
+          8,
+          "Maria",
+          "Cameron",
+          58
+        ],
+        [
+          9,
+          "Zoya",
+          "Dolgopyatova",
+          50
+        ]
+      ]
+    }
+  ],
+  "durationMs": 6.4
+}

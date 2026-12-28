@@ -1,0 +1,42 @@
+{
+  "files": {
+    "Cau 1 Toan roi rac_19-13.docx": {
+      "name": "Cau 1 Toan roi rac_19-13.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 10493,
+      "id": "2d30e681b6d6ae688132b7aa802a6d17",
+      "key": "TU5IQUVOQzEBzgHaIWDKjc0FZio4DRnHDAAAACBRHxZ86SXAZWR0A6Qo/HOdjI9q7usPjkSBY+KJ2esbnMrmGOeyYzLrESvyXnjggtJhFdSAKd4yepHTLTY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 10493,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-13T12:11:49.055Z",
+      "updatedAt": "2026-12-13T12:13:19.852Z",
+      "public": true
+    },
+    "Cau_1_Toan_roi_rac_bai_lam_19-13.docx": {
+      "name": "Cau_1_Toan_roi_rac_bai_lam_19-13.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 10382,
+      "id": "ef91d5439a85054c395a0cb7de67727f",
+      "key": "TU5IQUVOQzEB9VU6keivF8DSgwRSZB0IKwAAACC9lQ7aUnL5Ot9w+ziVu5gdvO4A5SbSaY0fDo2eZHfEGXXTk7WXM2/pVh9P9z5WxfaRwQa6cjshDasxqso=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 10382,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-13T12:13:52.613Z",
+      "updatedAt": "2026-12-13T12:13:52.613Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-13T12:14:12.987Z"
+}

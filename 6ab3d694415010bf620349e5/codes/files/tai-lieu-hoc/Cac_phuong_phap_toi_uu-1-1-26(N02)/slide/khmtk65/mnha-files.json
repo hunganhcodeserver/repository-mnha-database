@@ -1,0 +1,34 @@
+{
+  "files": {
+    "UTC-DVD-Cac_phuong_phap_toi_uu-1-1-26(N02).pdf": {
+      "name": "UTC-DVD-Cac_phuong_phap_toi_uu-1-1-26(N02).pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 9436665,
+      "id": "3ac8ab49dfec87e80cb7307dd9ec0169",
+      "key": "TU5IQUVOQzEB8sIZLaBa9a2P29faebHHigAAACC8N0CwgnFrOkz48deE9UCyWQZSISfiB1XPVl+snafREYXIQnPjE/X2dKJ+ag7kqW2fvbpySE2CVSusd6A=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-2"
+        },
+        {
+          "i": 2,
+          "size": 2096633,
+          "repo": "repository-mnha-database-2"
+        }
+      ],
+      "createdAt": "2026-12-13T14:31:00.694Z",
+      "updatedAt": "2026-12-13T14:31:00.694Z",
+      "public": true
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-13T14:31:32.720Z"
+}
