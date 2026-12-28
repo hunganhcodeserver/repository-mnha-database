@@ -51,7 +51,8 @@
         }
       ],
       "createdAt": "2026-12-28T07:01:13.977Z",
-      "updatedAt": "2026-12-28T07:01:13.977Z"
+      "updatedAt": "2026-12-28T07:01:13.977Z",
+      "public": true
     },
     "Trac_nghiem_CSDL_2652_2658.pdf": {
       "name": "Trac_nghiem_CSDL_2652_2658.pdf",
@@ -68,7 +69,8 @@
         }
       ],
       "createdAt": "2026-12-28T07:01:24.329Z",
-      "updatedAt": "2026-12-28T07:01:24.329Z"
+      "updatedAt": "2026-12-28T07:01:24.329Z",
+      "public": true
     }
   },
   "v": 1,
@@ -77,5 +79,5 @@
     "h": "88504f88e71a3084ea6954b27b1a7a8d09d4a956c24dbd6bc54444a221cd2970",
     "v": "152c288238a0"
   },
-  "updatedAt": "2026-12-28T07:01:24.425Z"
+  "updatedAt": "2026-12-28T07:01:51.479Z"
 }
