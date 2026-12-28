@@ -1,0 +1,28 @@
+{
+  "timestamp": 1798475792563,
+  "lang": "sql",
+  "file": "2853._HIGHEST_SALARIES_DIFFERENCE.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "-- select abs(\n--     (select max(salary) from Salaries where department = 'Engineering')\n--     -\n--     (select max(salary) from Salaries where department = 'Marketing')\n-- )\n-- as salary_difference\n\n\nselect abs(max(A.salary) - max(B.salary)) as salary_difference\nfrom Salaries as A\njoin Salaries as B\non A.department = 'Engineering'\nand B.department = 'Marketing'",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "salary_difference\n49000\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-28T16:36:32.563Z",
+  "tables": [
+    {
+      "columns": [
+        "salary_difference"
+      ],
+      "values": [
+        [
+          49000
+        ]
+      ]
+    }
+  ],
+  "durationMs": 2
+}
