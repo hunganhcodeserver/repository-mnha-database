@@ -1,0 +1,479 @@
+{
+  "tables": [
+    {
+      "id": "t_my6s3pmz_0",
+      "name": "Công ty",
+      "x": 60,
+      "y": 60,
+      "columns": [
+        {
+          "id": "c_my6s3pn0_1",
+          "name": "Mã công ty",
+          "type": "INT",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn0_2",
+          "name": "Tên công ty",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my6s3pn0_3",
+      "name": "Tuyến bay",
+      "x": 420,
+      "y": 60,
+      "columns": [
+        {
+          "id": "c_my6s3pn0_4",
+          "name": "Mã tuyến bay",
+          "type": "INT",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_5",
+          "name": "Nước khởi hành",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_6",
+          "name": "Nước đến",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_7",
+          "name": "Đơn giá vé",
+          "type": "DECIMAL(12, 2)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_8",
+          "name": "Số giờ bay",
+          "type": "FLOAT",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_9",
+          "name": "Mã công ty",
+          "type": "INT",
+          "pk": false,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my6s3pn1_a",
+      "name": "Chuyến bay",
+      "x": 780,
+      "y": 60,
+      "columns": [
+        {
+          "id": "c_my6s3pn1_b",
+          "name": "Mã chuyến bay",
+          "type": "INT",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_c",
+          "name": "Loại máy bay",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_d",
+          "name": "Phụ công ty",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_e",
+          "name": "Hành khách",
+          "type": "INT",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_f",
+          "name": "Mã tuyến bay",
+          "type": "INT",
+          "pk": false,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my6s3pn1_g",
+      "name": "Khách hàng",
+      "x": 60,
+      "y": 198,
+      "columns": [
+        {
+          "id": "c_my6s3pn1_h",
+          "name": "Mã số",
+          "type": "INT",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_i",
+          "name": "Họ tên",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_j",
+          "name": "Ngày sinh",
+          "type": "DATE",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my6s3pn1_k",
+      "name": "Phi công",
+      "x": 60,
+      "y": 366,
+      "columns": [
+        {
+          "id": "c_my6s3pn1_l",
+          "name": "Mã số",
+          "type": "INT",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_m",
+          "name": "Họ tên",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my6s3pn1_n",
+      "name": "Đơn hàng",
+      "x": 420,
+      "y": 318,
+      "columns": [
+        {
+          "id": "c_my6s3pn1_o",
+          "name": "Mã số",
+          "type": "INT",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_p",
+          "name": "Yêu cầu và huỷ",
+          "type": "VARCHAR(100)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_q",
+          "name": "Mã công ty",
+          "type": "INT",
+          "pk": false,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_r",
+          "name": "Mã số phi công",
+          "type": "INT",
+          "pk": false,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my6s3pn1_s",
+      "name": "Khách hàng_Chuyến bay",
+      "x": 1140,
+      "y": 60,
+      "columns": [
+        {
+          "id": "c_my6s3pn1_t",
+          "name": "Mã số khách hàng",
+          "type": "INT",
+          "pk": true,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_u",
+          "name": "Mã chuyến bay",
+          "type": "INT",
+          "pk": true,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my6s3pn1_v",
+      "name": "Phi công_Chuyến bay",
+      "x": 1140,
+      "y": 198,
+      "columns": [
+        {
+          "id": "c_my6s3pn1_w",
+          "name": "Mã số phi công",
+          "type": "INT",
+          "pk": true,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my6s3pn1_x",
+          "name": "Mã chuyến bay",
+          "type": "INT",
+          "pk": true,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "r_my6s3pn2_z",
+      "fromTable": "t_my6s3pmz_0",
+      "fromCol": "Mã công ty",
+      "toTable": "t_my6s3pn0_3",
+      "toCol": "Mã công ty",
+      "type": "1:N",
+      "group": "g_my6s3pn2_y",
+      "actions": ""
+    },
+    {
+      "id": "r_my6s3pn2_11",
+      "fromTable": "t_my6s3pn0_3",
+      "fromCol": "Mã tuyến bay",
+      "toTable": "t_my6s3pn1_a",
+      "toCol": "Mã tuyến bay",
+      "type": "1:N",
+      "group": "g_my6s3pn2_10",
+      "actions": ""
+    },
+    {
+      "id": "r_my6s3pn2_13",
+      "fromTable": "t_my6s3pmz_0",
+      "fromCol": "Mã công ty",
+      "toTable": "t_my6s3pn1_n",
+      "toCol": "Mã công ty",
+      "type": "1:N",
+      "group": "g_my6s3pn2_12",
+      "actions": ""
+    },
+    {
+      "id": "r_my6s3pn2_15",
+      "fromTable": "t_my6s3pn1_k",
+      "fromCol": "Mã số",
+      "toTable": "t_my6s3pn1_n",
+      "toCol": "Mã số phi công",
+      "type": "1:N",
+      "group": "g_my6s3pn2_14",
+      "actions": ""
+    },
+    {
+      "id": "r_my6s3pn2_17",
+      "fromTable": "t_my6s3pn1_g",
+      "fromCol": "Mã số",
+      "toTable": "t_my6s3pn1_s",
+      "toCol": "Mã số khách hàng",
+      "type": "1:N",
+      "group": "g_my6s3pn2_16",
+      "actions": ""
+    },
+    {
+      "id": "r_my6s3pn2_19",
+      "fromTable": "t_my6s3pn1_a",
+      "fromCol": "Mã chuyến bay",
+      "toTable": "t_my6s3pn1_s",
+      "toCol": "Mã chuyến bay",
+      "type": "1:N",
+      "group": "g_my6s3pn2_18",
+      "actions": ""
+    },
+    {
+      "id": "r_my6s3pn2_1b",
+      "fromTable": "t_my6s3pn1_k",
+      "fromCol": "Mã số",
+      "toTable": "t_my6s3pn1_v",
+      "toCol": "Mã số phi công",
+      "type": "1:N",
+      "group": "g_my6s3pn2_1a",
+      "actions": ""
+    },
+    {
+      "id": "r_my6s3pn2_1d",
+      "fromTable": "t_my6s3pn1_a",
+      "fromCol": "Mã chuyến bay",
+      "toTable": "t_my6s3pn1_v",
+      "toCol": "Mã chuyến bay",
+      "type": "1:N",
+      "group": "g_my6s3pn2_1c",
+      "actions": ""
+    }
+  ],
+  "quote": "`",
+  "ignored": 0,
+  "missing": [],
+  "chen": {
+    "a:e:Đơn hàng:Mã số": [
+      86.27429711644913,
+      494.577584650796
+    ],
+    "a:e:Đơn hàng:Yêu cầu và huỷ": [
+      108.75949148262418,
+      648.1888211706745
+    ],
+    "e:Đơn hàng": [
+      242.0713722600581,
+      530.86111635453
+    ],
+    "e:Phi công": [
+      913.8339981132998,
+      637.4938305504497
+    ],
+    "r:Phi công:Đơn hàng:Mã số phi công": [
+      565.0606808716262,
+      581.3954076557754
+    ],
+    "a:e:Phi công:Họ tên": [
+      989.0479489776174,
+      721.4940057781126
+    ],
+    "j:Phi công_Chuyến bay": [
+      815.825225532453,
+      478.58748717513106
+    ],
+    "a:e:Phi công:Mã số": [
+      1059.9342791402698,
+      530.8095674359279
+    ],
+    "r:Công ty:Đơn hàng:Mã công ty": [
+      179.03879896097283,
+      307.9192840601072
+    ],
+    "e:Khách hàng": [
+      427.9722031608594,
+      418.6115855672423
+    ],
+    "a:e:Khách hàng:Ngày sinh": [
+      340.40155017231086,
+      469.5357870565865
+    ],
+    "a:e:Khách hàng:Mã số": [
+      288.38256761652093,
+      403.39014088880003
+    ],
+    "a:e:Khách hàng:Họ tên": [
+      401.22243860212245,
+      343.0537008600984
+    ],
+    "a:e:Công ty:Tên công ty": [
+      210.17724353324218,
+      95.68479266517127
+    ]
+  }
+}
