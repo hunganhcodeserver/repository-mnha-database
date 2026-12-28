@@ -101,8 +101,25 @@
       ],
       "createdAt": "2026-12-28T06:49:05.482Z",
       "updatedAt": "2026-12-28T06:49:05.482Z"
+    },
+    "Chuong 6_ NN SQL_2022.pptx": {
+      "name": "Chuong 6_ NN SQL_2022.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1688878,
+      "id": "9f7c20718191c830edca6289a7b912ed",
+      "key": "TU5IQUVOQzEB2Cs82csJOncpTeNA2JzDpAAAACAPmAJjlF5d5wDsfFXKNIEY41MgfwTslLEa/tIXJEv6B+bNQ0z+G5EnK98soMIQ7Q34y1R+I91VIibMPDQ=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1688878,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-28T06:49:16.285Z",
+      "updatedAt": "2026-12-28T06:49:16.285Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-28T06:49:05.578Z"
+  "updatedAt": "2026-12-28T06:49:16.383Z"
 }
