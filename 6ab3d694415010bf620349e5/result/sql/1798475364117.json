@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798475364117,
+  "lang": "sql",
+  "file": "leetcode_2853.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-11",
+  "source": "-- 2853. Highest Salaries Difference\n\ncreate database if not exists leetcode_2853;\n\nuse leetcode_2853;\n\n-- Tao bang\ncreate table if not exists Salaries (\n    emp_name varchar(100),\n    department varchar(100),\n    salary int,\n    primary key (emp_name, department)\n);\n\n-- Xoa du lieu cu\ntruncate table Salaries;\n\n-- Them du lieu theo de bai\ninsert into Salaries (emp_name, department, salary) values\n('Kathy', 'Engineering', 50000),\n('Roy', 'Marketing', 30000),\n('Charles', 'Engineering', 45000),\n('Jack', 'Engineering', 85000),\n('Benjamin', 'Marketing', 34000),\n('Anthony', 'Marketing', 42000),\n('Edward', 'Engineering', 102000),\n('Terry', 'Engineering', 44000),\n('Evelyn', 'Marketing', 53000),\n('Arthur', 'Engineering', 32000);",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-28T16:29:24.117Z",
+  "durationMs": 27.9
+}
