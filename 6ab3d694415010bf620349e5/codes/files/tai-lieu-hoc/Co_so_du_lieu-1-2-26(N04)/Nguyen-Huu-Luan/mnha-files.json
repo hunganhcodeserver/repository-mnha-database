@@ -1,0 +1,23 @@
+{
+  "files": {
+    "HuongDanKhaoSat_CSDL.docx.pdf": {
+      "name": "HuongDanKhaoSat_CSDL.docx.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 127624,
+      "id": "bbda0c4c42d880aa3d010b32af3fe9a1",
+      "key": "TU5IQUVOQzEB5guK7SH1z9LgbPjMRWwiXgAAACAAm9HWLB4XiAFDZ/TPEQsY2XZ0s+QHg48v7/FNewCFO6qOdG7VQIPECfxmpl3fGkJ2j5q6q6bcDBld0o4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 127624,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-28T06:47:59.601Z",
+      "updatedAt": "2026-12-28T06:47:59.601Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-28T06:47:59.696Z"
+}
