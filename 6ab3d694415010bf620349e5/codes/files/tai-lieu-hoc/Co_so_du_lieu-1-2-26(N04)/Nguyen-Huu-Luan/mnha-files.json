@@ -135,8 +135,25 @@
       ],
       "createdAt": "2026-12-28T06:49:27.222Z",
       "updatedAt": "2026-12-28T06:49:27.222Z"
+    },
+    "Chuong 7_Phu thuoc ham.pptx": {
+      "name": "Chuong 7_Phu thuoc ham.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 438529,
+      "id": "38c2a5ba03c47c5a432c8a80410cf9cc",
+      "key": "TU5IQUVOQzEBSyU9UEs/983c/l2PSH1xMAAAACD1BUeWKSIavTVG6RXEFWAx223v+vZqZmlptsREcR6cnfnE8BSYzJTol6/o5IakNgYeh9fP5Ox8VY6O3Wk=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 438529,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-28T06:49:38.298Z",
+      "updatedAt": "2026-12-28T06:49:38.298Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-28T06:49:27.308Z"
+  "updatedAt": "2026-12-28T06:49:38.398Z"
 }
