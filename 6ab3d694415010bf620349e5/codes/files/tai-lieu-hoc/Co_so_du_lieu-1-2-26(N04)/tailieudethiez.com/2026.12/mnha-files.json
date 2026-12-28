@@ -35,6 +35,23 @@
       "createdAt": "2026-12-25T09:36:27.831Z",
       "updatedAt": "2026-12-25T09:36:27.831Z",
       "public": true
+    },
+    "De_GiuaKi_CSDL_DB003.pdf": {
+      "name": "De_GiuaKi_CSDL_DB003.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 96628,
+      "id": "907ca2e8b3b9413e76d45f3a00b6f1e4",
+      "key": "TU5IQUVOQzEBIUIiGgriEsJR+9Yu9QA1QgAAACAOEfrZeRNt1pJmpTSRVIoJ4vv1nbsjyABBLcfcV5lnSbxAIb8U5GlZpb51B8rtFeI4dOL9wLd50lf9ABw=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 96628,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-28T07:01:13.977Z",
+      "updatedAt": "2026-12-28T07:01:13.977Z"
     }
   },
   "v": 1,
@@ -43,5 +60,5 @@
     "h": "88504f88e71a3084ea6954b27b1a7a8d09d4a956c24dbd6bc54444a221cd2970",
     "v": "152c288238a0"
   },
-  "updatedAt": "2026-12-25T09:36:39.753Z"
+  "updatedAt": "2026-12-28T07:01:14.115Z"
 }
