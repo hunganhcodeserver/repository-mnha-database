@@ -118,8 +118,25 @@
       ],
       "createdAt": "2026-12-28T06:49:16.285Z",
       "updatedAt": "2026-12-28T06:49:16.285Z"
+    },
+    "Chuong 8_Dang chuan va chuan hoa du lieu.pptx": {
+      "name": "Chuong 8_Dang chuan va chuan hoa du lieu.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 1110241,
+      "id": "a3b11c67af572180e615c39a1e2d2c59",
+      "key": "TU5IQUVOQzEBDAR1MrDYX2rthyxlaiwknQAAACBQeXNm5/roK+dOyTbpMH0AtgmNYmdTdYa/uwjf62r1aRddJGvrttrwvlGb6Glm0Dd1VhXzzogLEv6emc0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1110241,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-28T06:49:27.222Z",
+      "updatedAt": "2026-12-28T06:49:27.222Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-28T06:49:16.383Z"
+  "updatedAt": "2026-12-28T06:49:27.308Z"
 }
