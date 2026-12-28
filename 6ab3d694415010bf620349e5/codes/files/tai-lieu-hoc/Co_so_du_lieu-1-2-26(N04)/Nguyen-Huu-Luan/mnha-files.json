@@ -67,8 +67,25 @@
       ],
       "createdAt": "2026-12-28T06:48:43.823Z",
       "updatedAt": "2026-12-28T06:48:43.823Z"
+    },
+    "Chuong 0_Gioi thieu mon hoc_K61.pptx": {
+      "name": "Chuong 0_Gioi thieu mon hoc_K61.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 329604,
+      "id": "61657e3b1512cf0ddc0a293dd2999837",
+      "key": "TU5IQUVOQzEBxIaYCsbdPS6zYzs7+CiC2AAAACDLbZbhgzNYrJMywu/SPNAU3YuffEMhF/HHPR6cx8wmkaFqFLDdbJ22ufHybVzwnoImaTPf9vhkH8PPoFU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 329604,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-28T06:48:54.800Z",
+      "updatedAt": "2026-12-28T06:48:54.800Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-28T06:48:43.919Z"
+  "updatedAt": "2026-12-28T06:48:54.895Z"
 }
