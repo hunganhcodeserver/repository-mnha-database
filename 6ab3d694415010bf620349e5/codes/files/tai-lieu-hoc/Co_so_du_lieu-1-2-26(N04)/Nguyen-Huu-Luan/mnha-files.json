@@ -152,8 +152,25 @@
       ],
       "createdAt": "2026-12-28T06:49:38.298Z",
       "updatedAt": "2026-12-28T06:49:38.298Z"
+    },
+    "Chuong 2_ Mo hinh ER.pptx": {
+      "name": "Chuong 2_ Mo hinh ER.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 882382,
+      "id": "06dad672367f4e05b0294cd2a832d0de",
+      "key": "TU5IQUVOQzEBIu28pL/86c+cJ+1yi1NVfAAAACDZHKPU/V4ziytESJoCTkfn+glW8wkY3h3UnlnR8A0gL39LbJ/AqJqnMHUXexqEbbmcFXfaBPqG7zjeT3Y=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 882382,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-28T06:49:49.216Z",
+      "updatedAt": "2026-12-28T06:49:49.216Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-28T06:49:38.398Z"
+  "updatedAt": "2026-12-28T06:49:49.303Z"
 }
