@@ -84,8 +84,25 @@
       ],
       "createdAt": "2026-12-28T06:48:54.800Z",
       "updatedAt": "2026-12-28T06:48:54.800Z"
+    },
+    "Chuong 3_ Mo hinh quan he.pptx": {
+      "name": "Chuong 3_ Mo hinh quan he.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 595002,
+      "id": "f9327101d9a05850341c33752c25f7c6",
+      "key": "TU5IQUVOQzEBhwRF3G4a0Ch5DkzH3CfImAAAACB6Dqm6zy6mfDt6IpZ72nmvhHJJHx8cT8KBXkqXOleaFaTFR02SWAdABsYXk9Sq3vsF/rAVABRFtBKCzbk=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 595002,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-28T06:49:05.482Z",
+      "updatedAt": "2026-12-28T06:49:05.482Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-28T06:48:54.895Z"
+  "updatedAt": "2026-12-28T06:49:05.578Z"
 }
