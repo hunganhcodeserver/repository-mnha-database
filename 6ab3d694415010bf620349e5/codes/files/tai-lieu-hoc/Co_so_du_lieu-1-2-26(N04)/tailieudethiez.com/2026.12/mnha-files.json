@@ -52,6 +52,23 @@
       ],
       "createdAt": "2026-12-28T07:01:13.977Z",
       "updatedAt": "2026-12-28T07:01:13.977Z"
+    },
+    "Trac_nghiem_CSDL_2652_2658.pdf": {
+      "name": "Trac_nghiem_CSDL_2652_2658.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 479272,
+      "id": "06fea6d317367811f368480f64a8bea0",
+      "key": "TU5IQUVOQzEB8T8hJiKS5RYuQL3XEW3xDwAAACAZQGg4tg+q2kMN+HVuqnjo4BDp2jWb6dq8mQm26FnqWXxegPmAmoG1m+t9X4Kc7kBljpgFZCdtO+4z+VM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 479272,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-28T07:01:24.329Z",
+      "updatedAt": "2026-12-28T07:01:24.329Z"
     }
   },
   "v": 1,
@@ -60,5 +77,5 @@
     "h": "88504f88e71a3084ea6954b27b1a7a8d09d4a956c24dbd6bc54444a221cd2970",
     "v": "152c288238a0"
   },
-  "updatedAt": "2026-12-28T07:01:14.115Z"
+  "updatedAt": "2026-12-28T07:01:24.425Z"
 }
