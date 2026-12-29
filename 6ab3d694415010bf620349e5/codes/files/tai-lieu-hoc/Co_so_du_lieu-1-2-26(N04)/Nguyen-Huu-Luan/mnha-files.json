@@ -196,8 +196,25 @@
       ],
       "createdAt": "2026-12-29T01:40:41.993Z",
       "updatedAt": "2026-12-29T01:40:41.993Z"
+    },
+    "baitaperd.pdf": {
+      "name": "baitaperd.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 236307,
+      "id": "d55b3767e20b96526ee03468d94a46bd",
+      "key": "TU5IQUVOQzEBpybYfjtqsAhAhn/NePuCTQAAACAVP+aA2ghhKNko6i8EueNVvsL4u3jEHSxg5heAbiEy5J/dLZgsHjS1O/QLKc3d3hfJmr/+6Wqcw6Oxivg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 236307,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-29T01:40:54.422Z",
+      "updatedAt": "2026-12-29T01:40:54.422Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-29T01:40:42.089Z"
+  "updatedAt": "2026-12-29T01:40:54.518Z"
 }
