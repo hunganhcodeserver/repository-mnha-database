@@ -15,7 +15,8 @@
         }
       ],
       "createdAt": "2026-12-29T01:24:42.567Z",
-      "updatedAt": "2026-12-29T01:24:42.567Z"
+      "updatedAt": "2026-12-29T01:24:42.567Z",
+      "public": true
     },
     "tai-lieu-de-thi-lich-su-dang-utc-new-2026-tailieudethiez.pdf": {
       "name": "tai-lieu-de-thi-lich-su-dang-utc-new-2026-tailieudethiez.pdf",
@@ -47,7 +48,8 @@
         }
       ],
       "createdAt": "2026-12-29T01:25:09.319Z",
-      "updatedAt": "2026-12-29T01:25:09.319Z"
+      "updatedAt": "2026-12-29T01:25:09.319Z",
+      "public": true
     }
   },
   "v": 1,
@@ -56,5 +58,5 @@
     "h": "f0565ac938077faaea4f90a058167187120fcf49401a29a17e1924fbf3c5a364",
     "v": "aa8ed4b7a37c"
   },
-  "updatedAt": "2026-12-29T01:25:09.425Z"
+  "updatedAt": "2026-12-29T01:25:57.239Z"
 }
