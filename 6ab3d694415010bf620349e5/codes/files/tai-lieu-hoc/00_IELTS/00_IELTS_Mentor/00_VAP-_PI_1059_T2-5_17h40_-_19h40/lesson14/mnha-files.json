@@ -1,0 +1,73 @@
+{
+  "files": {
+    "[Ver 4-Pre] Lesson 14.pptx": {
+      "name": "[Ver 4-Pre] Lesson 14.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 40327370,
+      "id": "314b78f9fef14697624918b3e7bfe1f7",
+      "key": "TU5IQUVOQzEB3qxpJtY11CCeil/uiiYf1AAAACBmv2x4AdpIiFu6cLdF7OY7RQxXLvV2LxTo5JofK/I1sa+c9Aidl/8t7QKZbIGpXOAVBbO0p19C2kFPp4Y=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 2,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 3,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 4,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 5,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 6,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 7,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 8,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 9,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 10,
+          "size": 3627210,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-29T06:49:18.471Z",
+      "updatedAt": "2026-12-29T06:49:18.471Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-29T06:49:18.575Z"
+}
