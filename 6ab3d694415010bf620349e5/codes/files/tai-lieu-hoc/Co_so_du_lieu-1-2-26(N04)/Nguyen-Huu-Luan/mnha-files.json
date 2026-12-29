@@ -195,7 +195,8 @@
         }
       ],
       "createdAt": "2026-12-29T01:40:41.993Z",
-      "updatedAt": "2026-12-29T01:40:41.993Z"
+      "updatedAt": "2026-12-29T01:40:41.993Z",
+      "public": true
     },
     "baitaperd.pdf": {
       "name": "baitaperd.pdf",
@@ -212,9 +213,10 @@
         }
       ],
       "createdAt": "2026-12-29T01:40:54.422Z",
-      "updatedAt": "2026-12-29T01:40:54.422Z"
+      "updatedAt": "2026-12-29T01:40:54.422Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-29T01:40:54.518Z"
+  "updatedAt": "2026-12-29T01:41:03.106Z"
 }
