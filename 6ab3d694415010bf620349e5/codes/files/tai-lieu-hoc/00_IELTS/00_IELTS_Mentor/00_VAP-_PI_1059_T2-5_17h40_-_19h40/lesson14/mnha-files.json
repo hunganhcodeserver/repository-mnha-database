@@ -121,8 +121,25 @@
       "createdAt": "2026-12-29T07:33:16.031Z",
       "updatedAt": "2026-12-29T07:33:16.031Z",
       "public": true
+    },
+    "bai-6.pdf": {
+      "name": "bai-6.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 154251,
+      "id": "0dc334429faab3852a064bde935e5b04",
+      "key": "TU5IQUVOQzEB4JNQe7PM4bXXFMOFOv3OowAAACD/0C/DZdsHInIeMUg5Fu1+7b/wgNnktvxClQKJ9hy/sN0tDX5NCdMlvo0wSfsNEVJO5fZinQCFK/ArONw=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 154251,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-29T13:40:10.921Z",
+      "updatedAt": "2026-12-29T13:40:10.921Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-29T07:34:06.858Z"
+  "updatedAt": "2026-12-29T13:40:11.033Z"
 }
