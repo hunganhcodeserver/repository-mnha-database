@@ -16,6 +16,38 @@
       ],
       "createdAt": "2026-12-29T01:24:42.567Z",
       "updatedAt": "2026-12-29T01:24:42.567Z"
+    },
+    "tai-lieu-de-thi-lich-su-dang-utc-new-2026-tailieudethiez.pdf": {
+      "name": "tai-lieu-de-thi-lich-su-dang-utc-new-2026-tailieudethiez.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 14265260,
+      "id": "f31b9e05311a0e83485508b95dfffc23",
+      "key": "TU5IQUVOQzEBMVsgjL0We+X+rcEMfFuNWgAAACAS5y1ukbcK/O3nLvnZ8BlzqE+OJ8se8hwbIK0Is74IO0Ax7GLN0GhSPRlbTy255O8ZPD1QSOvm7/hwWD0=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 2,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 3,
+          "size": 3255212,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-29T01:25:09.319Z",
+      "updatedAt": "2026-12-29T01:25:09.319Z"
     }
   },
   "v": 1,
@@ -24,5 +56,5 @@
     "h": "f0565ac938077faaea4f90a058167187120fcf49401a29a17e1924fbf3c5a364",
     "v": "aa8ed4b7a37c"
   },
-  "updatedAt": "2026-12-29T01:24:42.644Z"
+  "updatedAt": "2026-12-29T01:25:09.425Z"
 }
