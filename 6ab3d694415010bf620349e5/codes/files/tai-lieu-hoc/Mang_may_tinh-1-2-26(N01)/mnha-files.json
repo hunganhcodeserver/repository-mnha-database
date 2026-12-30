@@ -1,0 +1,23 @@
+{
+  "files": {
+    "MMT - 22 - Ch06 - Phiếu chấm điểm thi kết thúc học phần.pdf": {
+      "name": "MMT - 22 - Ch06 - Phiếu chấm điểm thi kết thúc học phần.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 231518,
+      "id": "faa0353d649d40120f2507f97305ee75",
+      "key": "TU5IQUVOQzEB2pV9G0O+dUoR2ldQFiNbNgAAACBk8Ukda2DLT24Wta0M3lH4Vg5ebYrnBCdWcFK94WSSw3driuVcc3lru1ytOrV7UHgzcn7QVqXcN4v7V8U=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 231518,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:32:54.445Z",
+      "updatedAt": "2026-12-30T10:32:54.445Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2026-12-30T10:32:54.533Z"
+}
