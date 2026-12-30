@@ -50,8 +50,25 @@
       ],
       "createdAt": "2026-12-30T10:33:16.074Z",
       "updatedAt": "2026-12-30T10:33:16.074Z"
+    },
+    "MMT - 20 - BT10 - Thực hành Cấu hình dịch vụ DHCP.pdf": {
+      "name": "MMT - 20 - BT10 - Thực hành Cấu hình dịch vụ DHCP.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1551777,
+      "id": "675d6c97166ce008fedc14e8d06a2997",
+      "key": "TU5IQUVOQzEBVe8T579QNcFQWK+G99lA5QAAACCwxKARAQ9cJ5+336D2dUJOsP8cPaOznXal7GKVRu0BRR51H47hJXVJoQ8UVvZ8ZZsLID6BlEczWSYnyhA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1551777,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:33:28.374Z",
+      "updatedAt": "2026-12-30T10:33:28.374Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:33:16.188Z"
+  "updatedAt": "2026-12-30T10:33:28.460Z"
 }
