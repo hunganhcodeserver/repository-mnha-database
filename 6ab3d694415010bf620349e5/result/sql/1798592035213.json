@@ -1,0 +1,42 @@
+{
+  "timestamp": 1798592035213,
+  "lang": "sql",
+  "file": "Leetcode_1068._Product_Sales_Analysis_I.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-12",
+  "source": "select P.product_name, S.year, S.price\nfrom Sales as S\njoin Product as P\non S.product_id = P.product_id",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "product_name | year | price\nNokia | 2008 | 5000\nNokia | 2009 | 5000\nApple | 2011 | 9000\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-30T00:53:55.213Z",
+  "tables": [
+    {
+      "columns": [
+        "product_name",
+        "year",
+        "price"
+      ],
+      "values": [
+        [
+          "Nokia",
+          2008,
+          5000
+        ],
+        [
+          "Nokia",
+          2009,
+          5000
+        ],
+        [
+          "Apple",
+          2011,
+          9000
+        ]
+      ]
+    }
+  ],
+  "durationMs": 16
+}
