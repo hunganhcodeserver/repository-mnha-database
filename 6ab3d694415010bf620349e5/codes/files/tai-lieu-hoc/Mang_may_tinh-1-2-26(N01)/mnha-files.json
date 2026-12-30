@@ -570,5 +570,18 @@
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:39:11.415Z"
+  "updatedAt": "2026-12-30T10:41:52.438Z",
+  "videos": {
+    "407e15ba49a9": {
+      "id": "407e15ba49a9",
+      "title": "MMT - 03 - Ch01 - c. Hướng dẫn làm bài nộp chương 1 - Video.mp4",
+      "kind": "yt",
+      "host": "www.youtube.com",
+      "enc": "TU5IQUVOQzEB/VilxCJjVAw3FtXIZQsgpgAAAGvaeT2VXfAv3XBgi55HMU0nCrxZWAxTeW/QI4SP1Y7nFHomaSkUYsO4s5jr8pFtUKtYZJstg+ryIbqJorTyGlVjVX6zhPqkogx5DdzTLoXOGKdj5aTbdN+24nOzad2FdNrKpcM+rTjCTyM02xIrNnpZiwhb2pOXu+P5FcIdR2a/75vu47BXxR4=",
+      "ratio": 1.7778,
+      "order": 1,
+      "createdAt": "2026-12-30T10:41:52.336Z",
+      "updatedAt": "2026-12-30T10:41:52.336Z"
+    }
+  }
 }
