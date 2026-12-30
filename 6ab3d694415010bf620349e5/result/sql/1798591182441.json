@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798591182441,
+  "lang": "sql",
+  "file": "leetcode_1068.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-12",
+  "source": "-- 1068. Product Sales Analysis I\n\ncreate database if not exists leetcode_1068;\n\nuse leetcode_1068;\n\n-- Xoa bang cu neu ton tai\ndrop table if exists Sales;\ndrop table if exists Product;\n\n-- Tao bang Product\ncreate table Product (\n    product_id int primary key,\n    product_name varchar(100)\n);\n\n-- Tao bang Sales\ncreate table Sales (\n    sale_id int,\n    product_id int,\n    `year` int,\n    quantity int,\n    price int,\n    primary key (sale_id, `year`),\n    foreign key (product_id) references Product(product_id)\n);\n\n-- Them du lieu bang Product\ninsert into Product (product_id, product_name) values\n(100, 'Nokia'),\n(200, 'Apple'),\n(300, 'Samsung');\n\n-- Them du lieu bang Sales\ninsert into Sales (sale_id, product_id, `year`, quantity, price) values\n(1, 100, 2008, 10, 5000),\n(2, 100, 2009, 12, 5000),\n(7, 200, 2011, 15, 9000);",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-30T00:39:42.440Z",
+  "durationMs": 30.1
+}
