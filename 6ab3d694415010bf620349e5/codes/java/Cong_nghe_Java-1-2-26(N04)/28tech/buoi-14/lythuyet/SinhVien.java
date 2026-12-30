@@ -10,6 +10,12 @@ public class SinhVien extends Nguoi{
         gpa = 1.5;
     }
     
+    public SinhVien(String maSinhVien, double gpa, String ten, String ngaySinh){
+        super(ten, ngaySinh); //Gọi hàm tạo của lớp cha
+        this.maSinhVien = maSinhVien;
+        this.gpa = gpa;
+    }
+    
     @Override
     public void printInfor(){
         super.printInfor();
