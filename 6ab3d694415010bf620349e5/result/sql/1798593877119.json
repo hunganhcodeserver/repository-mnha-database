@@ -1,0 +1,28 @@
+{
+  "timestamp": 1798593877119,
+  "lang": "sql",
+  "file": "Leetcode_574._WINNING_CANDIDATE.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-12",
+  "source": "select name\nfrom Candidate\nwhere id = (\n    select candidateId\n    from Vote\n    group by candidateId\n    order by count(*) desc\n    limit 1\n)",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "name\nB\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-30T01:24:37.119Z",
+  "tables": [
+    {
+      "columns": [
+        "name"
+      ],
+      "values": [
+        [
+          "B"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 12.6
+}
