@@ -1,4 +1,84 @@
 {
+  "quote": "\"",
+  "chen": {
+    "e:NhanVien": [
+      1101.7409196752476,
+      401.64417873933905
+    ],
+    "e:KyNang": [
+      417.67174904388276,
+      393.50363819235577
+    ],
+    "a:e:KyNang:id": [
+      296.38059524712185,
+      356.38108781447977
+    ],
+    "a:e:KyNang:tenKyNang": [
+      303.3958749120363,
+      445.73866403263384
+    ],
+    "j:NhanVien_KyNang": [
+      704.0294409187409,
+      393.55928589362486
+    ],
+    "r:PhongBan:NhanVien:phongBanId": [
+      1095.2184680783005,
+      286.2124218914169
+    ],
+    "r:NhanVien:PhongBan:truongPhongId": [
+      1300.2750542242147,
+      258.2588242044368
+    ],
+    "a:e:NhanVien:id": [
+      1419.0220954319695,
+      402.5406310965813
+    ],
+    "r:NhanVien:ThamGia:nhanVienId": [
+      1104.8829192039539,
+      627.3515811521229
+    ],
+    "e:PhongBan": [
+      1097.0289878483886,
+      178.7916930820966
+    ],
+    "r:ChiNhanh:PhongBan:chiNhanhId": [
+      882.2837843233707,
+      177.97318714579205
+    ],
+    "r:DeAn:ThamGia:deAnId": [
+      727.5545877681232,
+      562.6206943059551
+    ],
+    "e:ThamGia": [
+      925.5538211929133,
+      630.4564883274425
+    ],
+    "e:ChiNhanh": [
+      688.4653740070006,
+      175.76551521341364
+    ],
+    "a:e:CongTy:id": [
+      74.21877964945094,
+      181.28910842676652
+    ],
+    "a:e:PhongBan:id": [
+      1093.233171551039,
+      73.37498921838147
+    ],
+    "a:e:ChiNhanh:id": [
+      687.2227984786041,
+      84.9372337863293
+    ]
+  },
+  "relNames": {
+    "r:CongTy:ChiNhanh:congTyId": "Có chi nhánh",
+    "r:ChiNhanh:PhongBan:chiNhanhId": "Bao gồm",
+    "r:NhanVien:PhongBan:truongPhongId": "Trưởng phòng",
+    "r:PhongBan:NhanVien:phongBanId": "Làm việc tại",
+    "j:NhanVien_KyNang": "Sở hữu",
+    "r:NhanVien:ThamGia:nhanVienId": "Tham gia",
+    "r:DeAn:ThamGia:deAnId": "Có người tham gia"
+  },
   "tables": [
     {
       "id": "t_my9gsnm2_0",
@@ -402,75 +482,5 @@
       "group": "g_my9gsnm3_1d",
       "actions": ""
     }
-  ],
-  "quote": "\"",
-  "ignored": 0,
-  "missing": [],
-  "chen": {
-    "e:NhanVien": [
-      1101.7409196752476,
-      401.64417873933905
-    ],
-    "e:KyNang": [
-      417.67174904388276,
-      384.0974070601882
-    ],
-    "a:e:KyNang:id": [
-      296.38059524712185,
-      356.38108781447977
-    ],
-    "a:e:KyNang:tenKyNang": [
-      330.27082100394364,
-      441.7074221188477
-    ],
-    "j:NhanVien_KyNang": [
-      708.0606828325269,
-      388.1842966752434
-    ],
-    "r:PhongBan:NhanVien:phongBanId": [
-      1095.2184680783005,
-      286.2124218914169
-    ],
-    "r:NhanVien:PhongBan:truongPhongId": [
-      1300.2750542242147,
-      258.2588242044368
-    ],
-    "a:e:NhanVien:id": [
-      1419.0220954319695,
-      402.5406310965813
-    ],
-    "r:NhanVien:ThamGia:nhanVienId": [
-      1114.2891503361213,
-      627.3515811521229
-    ],
-    "e:PhongBan": [
-      1097.0289878483886,
-      178.7916930820966
-    ],
-    "r:ChiNhanh:PhongBan:chiNhanhId": [
-      882.2837843233707,
-      177.97318714579205
-    ],
-    "r:DeAn:ThamGia:deAnId": [
-      727.5545877681232,
-      562.6206943059551
-    ],
-    "e:ThamGia": [
-      925.5538211929133,
-      630.4564883274425
-    ],
-    "e:ChiNhanh": [
-      688.4653740070006,
-      175.76551521341364
-    ]
-  },
-  "relNames": {
-    "r:CongTy:ChiNhanh:congTyId": "Có chi nhánh",
-    "r:ChiNhanh:PhongBan:chiNhanhId": "Bao gồm",
-    "r:NhanVien:PhongBan:truongPhongId": "Trưởng phòng",
-    "r:PhongBan:NhanVien:phongBanId": "Làm việc tại",
-    "j:NhanVien_KyNang": "Sở hữu",
-    "r:NhanVien:ThamGia:nhanVienId": "Tham gia",
-    "r:DeAn:ThamGia:deAnId": "Có người tham gia"
-  }
+  ]
 }
