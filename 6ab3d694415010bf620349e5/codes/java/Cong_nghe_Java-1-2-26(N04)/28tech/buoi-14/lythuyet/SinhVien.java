@@ -11,7 +11,8 @@ public class SinhVien extends Nguoi{
     }
     
     @Override
-    public void printInfor(){-
+    public void printInfor(){
+        System.out.println(ten + " " + ngaySinh);
         System.out.println(maSinhVien + " "  + gpa);
     }
     
