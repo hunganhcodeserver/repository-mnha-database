@@ -8,7 +8,3 @@ public class Nguoi {
         System.out.println(ten + " " + ngaySinh);
     }
 }
-
-public class SinhVien extends Nguoi{
-    public 
-}
