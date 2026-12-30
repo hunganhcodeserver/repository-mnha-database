@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798644605955,
+  "lang": "java",
+  "file": "Main.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-14/lythuyet",
+  "source": "// 05:19\n\npackage lythuyet;\n\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        SinhVien s = new SinhVien(); //Goi tao cha\n        s.printInfor();\n        s.dangKyHoc();\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "lythuyet/Nguoi.java:15: error: không tìm thấy biến \"maSinhVien\"\n        System.out.println(maSinhVien + \" \"  + gpa);\n        ^\n1 error",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "lythuyet/Nguoi.java:15: error: không tìm thấy biến \"maSinhVien\"\n        System.out.println(maSinhVien + \" \"  + gpa);\n        ^\n1 error",
+  "files": {},
+  "finishedAt": "2026-12-30T15:30:05.955Z",
+  "durationMs": 0
+}
