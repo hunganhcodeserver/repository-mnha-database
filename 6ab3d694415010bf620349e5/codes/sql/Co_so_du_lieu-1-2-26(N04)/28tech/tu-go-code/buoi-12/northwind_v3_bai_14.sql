@@ -9,7 +9,7 @@
 select E.employeeId, E.firstname, E.lastname, Stats.OrderYear, Stats.OrderCount
 from Employee E
 join (
-    select employeeId, YEAR(orderDate), OrderYear, count(*) OrderCount
+    select employeeId, year(orderDate) OrderYear, count(*) OrderCount
     from SalesOrder
     group by employeeId, YEAR(orderDate)
 ) as Stats
