@@ -10,6 +10,11 @@ public class SinhVien extends Nguoi{
         gpa = 1.5;
     }
     
+    @Override
+    public void printInfor(){-
+        System.out.println(maSinhVien + " "  + gpa);
+    }
+    
     public void dangKyHoc(){
         
     }
