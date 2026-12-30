@@ -203,8 +203,25 @@
       ],
       "createdAt": "2026-12-30T10:34:57.157Z",
       "updatedAt": "2026-12-30T10:34:57.157Z"
+    },
+    "MMT - 13 - Ch04 - Trắc nghiệm chương 4 và đáp án.pdf": {
+      "name": "MMT - 13 - Ch04 - Trắc nghiệm chương 4 và đáp án.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 640500,
+      "id": "42846b6928d47b72ae379bb979b78d17",
+      "key": "TU5IQUVOQzEB6ecvqaylH26bjiRKLnc+9wAAACAQKKhBQtx00tXDJHdS+MV6b5jJIQYO8WWgY2nrBafbHuNE+TSk5sP1Mtg5aGfbvWqa4c7CP6K7DGlqd0g=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 640500,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:35:08.518Z",
+      "updatedAt": "2026-12-30T10:35:08.518Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:34:57.261Z"
+  "updatedAt": "2026-12-30T10:35:08.618Z"
 }
