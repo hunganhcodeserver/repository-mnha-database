@@ -67,8 +67,25 @@
       ],
       "createdAt": "2026-12-30T10:33:28.374Z",
       "updatedAt": "2026-12-30T10:33:28.374Z"
+    },
+    "MMT - 19 - BT09 - Thực hành Cấu hình dịch vụ Web và Mail.pdf": {
+      "name": "MMT - 19 - BT09 - Thực hành Cấu hình dịch vụ Web và Mail.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 2989799,
+      "id": "b8998ab895b86789309b6ba7ecc3c333",
+      "key": "TU5IQUVOQzEBW0NJK7YaaBB1PSgI6PYXEwAAACCYyVslSWl6eswTFVhjfgvXJAU05XQhbegK5v5CHNQvbIUb+uERHmQ6hMU0TgTsoq0A9i5imynZtkoUOxg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2989799,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:33:39.979Z",
+      "updatedAt": "2026-12-30T10:33:39.979Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:33:28.460Z"
+  "updatedAt": "2026-12-30T10:33:40.061Z"
 }
