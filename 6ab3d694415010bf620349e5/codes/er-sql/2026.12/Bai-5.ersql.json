@@ -1,4 +1,476 @@
 {
-  "tables": [],
-  "relations": []
+  "tables": [
+    {
+      "id": "t_my9gsnm2_0",
+      "name": "CongTy",
+      "x": 60,
+      "y": 60,
+      "columns": [
+        {
+          "id": "c_my9gsnm2_1",
+          "name": "id",
+          "type": "int",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my9gsnm2_2",
+      "name": "ChiNhanh",
+      "x": 420,
+      "y": 60,
+      "columns": [
+        {
+          "id": "c_my9gsnm2_3",
+          "name": "id",
+          "type": "int",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my9gsnm2_4",
+          "name": "congTyId",
+          "type": "int",
+          "pk": false,
+          "fk": true,
+          "uq": false,
+          "nn": true,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my9gsnm3_5",
+      "name": "PhongBan",
+      "x": 780,
+      "y": 60,
+      "columns": [
+        {
+          "id": "c_my9gsnm3_6",
+          "name": "id",
+          "type": "int",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my9gsnm3_7",
+          "name": "chiNhanhId",
+          "type": "int",
+          "pk": false,
+          "fk": true,
+          "uq": false,
+          "nn": true,
+          "extra": ""
+        },
+        {
+          "id": "c_my9gsnm3_8",
+          "name": "truongPhongId",
+          "type": "int",
+          "pk": false,
+          "fk": true,
+          "uq": true,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my9gsnm3_9",
+      "name": "NhanVien",
+      "x": 1140,
+      "y": 60,
+      "columns": [
+        {
+          "id": "c_my9gsnm3_a",
+          "name": "id",
+          "type": "int",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my9gsnm3_b",
+          "name": "phongBanId",
+          "type": "int",
+          "pk": false,
+          "fk": true,
+          "uq": false,
+          "nn": true,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my9gsnm3_c",
+      "name": "KyNang",
+      "x": 60,
+      "y": 168,
+      "columns": [
+        {
+          "id": "c_my9gsnm3_d",
+          "name": "id",
+          "type": "int",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my9gsnm3_e",
+          "name": "tenKyNang",
+          "type": "varchar(100)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my9gsnm3_f",
+      "name": "NhanVien_KyNang",
+      "x": 780,
+      "y": 228,
+      "columns": [
+        {
+          "id": "c_my9gsnm3_g",
+          "name": "nhanVienId",
+          "type": "int",
+          "pk": true,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my9gsnm3_h",
+          "name": "kyNangId",
+          "type": "int",
+          "pk": true,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my9gsnm3_i",
+      "name": "DeAn",
+      "x": 60,
+      "y": 306,
+      "columns": [
+        {
+          "id": "c_my9gsnm3_j",
+          "name": "id",
+          "type": "int",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my9gsnm3_k",
+      "name": "ThamGia",
+      "x": 780,
+      "y": 366,
+      "columns": [
+        {
+          "id": "c_my9gsnm3_l",
+          "name": "nhanVienId",
+          "type": "int",
+          "pk": true,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my9gsnm3_m",
+          "name": "deAnId",
+          "type": "int",
+          "pk": true,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my9gsnm3_n",
+      "name": "ViTri",
+      "x": 60,
+      "y": 414,
+      "columns": [
+        {
+          "id": "c_my9gsnm3_o",
+          "name": "id",
+          "type": "int",
+          "pk": true,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my9gsnm3_p",
+          "name": "tenViTri",
+          "type": "varchar(100)",
+          "pk": false,
+          "fk": false,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    },
+    {
+      "id": "t_my9gsnm3_q",
+      "name": "DamNhan",
+      "x": 1140,
+      "y": 198,
+      "columns": [
+        {
+          "id": "c_my9gsnm3_r",
+          "name": "nhanVienId",
+          "type": "int",
+          "pk": true,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my9gsnm3_s",
+          "name": "deAnId",
+          "type": "int",
+          "pk": true,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        },
+        {
+          "id": "c_my9gsnm3_t",
+          "name": "viTriId",
+          "type": "int",
+          "pk": true,
+          "fk": true,
+          "uq": false,
+          "nn": false,
+          "extra": ""
+        }
+      ],
+      "extras": []
+    }
+  ],
+  "relations": [
+    {
+      "id": "r_my9gsnm3_v",
+      "fromTable": "t_my9gsnm2_0",
+      "fromCol": "id",
+      "toTable": "t_my9gsnm2_2",
+      "toCol": "congTyId",
+      "type": "1:N",
+      "group": "g_my9gsnm3_u",
+      "actions": ""
+    },
+    {
+      "id": "r_my9gsnm3_x",
+      "fromTable": "t_my9gsnm2_2",
+      "fromCol": "id",
+      "toTable": "t_my9gsnm3_5",
+      "toCol": "chiNhanhId",
+      "type": "1:N",
+      "group": "g_my9gsnm3_w",
+      "actions": ""
+    },
+    {
+      "id": "r_my9gsnm3_z",
+      "fromTable": "t_my9gsnm3_9",
+      "fromCol": "id",
+      "toTable": "t_my9gsnm3_5",
+      "toCol": "truongPhongId",
+      "type": "1:1",
+      "group": "g_my9gsnm3_y",
+      "actions": ""
+    },
+    {
+      "id": "r_my9gsnm3_11",
+      "fromTable": "t_my9gsnm3_5",
+      "fromCol": "id",
+      "toTable": "t_my9gsnm3_9",
+      "toCol": "phongBanId",
+      "type": "1:N",
+      "group": "g_my9gsnm3_10",
+      "actions": ""
+    },
+    {
+      "id": "r_my9gsnm3_13",
+      "fromTable": "t_my9gsnm3_9",
+      "fromCol": "id",
+      "toTable": "t_my9gsnm3_f",
+      "toCol": "nhanVienId",
+      "type": "1:N",
+      "group": "g_my9gsnm3_12",
+      "actions": ""
+    },
+    {
+      "id": "r_my9gsnm3_15",
+      "fromTable": "t_my9gsnm3_c",
+      "fromCol": "id",
+      "toTable": "t_my9gsnm3_f",
+      "toCol": "kyNangId",
+      "type": "1:N",
+      "group": "g_my9gsnm3_14",
+      "actions": ""
+    },
+    {
+      "id": "r_my9gsnm3_17",
+      "fromTable": "t_my9gsnm3_9",
+      "fromCol": "id",
+      "toTable": "t_my9gsnm3_k",
+      "toCol": "nhanVienId",
+      "type": "1:N",
+      "group": "g_my9gsnm3_16",
+      "actions": ""
+    },
+    {
+      "id": "r_my9gsnm3_19",
+      "fromTable": "t_my9gsnm3_i",
+      "fromCol": "id",
+      "toTable": "t_my9gsnm3_k",
+      "toCol": "deAnId",
+      "type": "1:N",
+      "group": "g_my9gsnm3_18",
+      "actions": ""
+    },
+    {
+      "id": "r_my9gsnm3_1b",
+      "fromTable": "t_my9gsnm3_k",
+      "fromCol": "nhanVienId",
+      "toTable": "t_my9gsnm3_q",
+      "toCol": "nhanVienId",
+      "type": "1:N",
+      "group": "g_my9gsnm3_1a",
+      "actions": ""
+    },
+    {
+      "id": "r_my9gsnm3_1c",
+      "fromTable": "t_my9gsnm3_k",
+      "fromCol": "deAnId",
+      "toTable": "t_my9gsnm3_q",
+      "toCol": "deAnId",
+      "type": "1:N",
+      "group": "g_my9gsnm3_1a",
+      "actions": ""
+    },
+    {
+      "id": "r_my9gsnm3_1e",
+      "fromTable": "t_my9gsnm3_n",
+      "fromCol": "id",
+      "toTable": "t_my9gsnm3_q",
+      "toCol": "viTriId",
+      "type": "1:N",
+      "group": "g_my9gsnm3_1d",
+      "actions": ""
+    }
+  ],
+  "quote": "\"",
+  "ignored": 0,
+  "missing": [],
+  "chen": {
+    "e:NhanVien": [
+      1101.7409196752476,
+      401.64417873933905
+    ],
+    "e:KyNang": [
+      417.67174904388276,
+      384.0974070601882
+    ],
+    "a:e:KyNang:id": [
+      296.38059524712185,
+      356.38108781447977
+    ],
+    "a:e:KyNang:tenKyNang": [
+      330.27082100394364,
+      441.7074221188477
+    ],
+    "j:NhanVien_KyNang": [
+      708.0606828325269,
+      388.1842966752434
+    ],
+    "r:PhongBan:NhanVien:phongBanId": [
+      1095.2184680783005,
+      286.2124218914169
+    ],
+    "r:NhanVien:PhongBan:truongPhongId": [
+      1300.2750542242147,
+      258.2588242044368
+    ],
+    "a:e:NhanVien:id": [
+      1419.0220954319695,
+      402.5406310965813
+    ],
+    "r:NhanVien:ThamGia:nhanVienId": [
+      1114.2891503361213,
+      627.3515811521229
+    ],
+    "e:PhongBan": [
+      1097.0289878483886,
+      178.7916930820966
+    ],
+    "r:ChiNhanh:PhongBan:chiNhanhId": [
+      882.2837843233707,
+      177.97318714579205
+    ],
+    "r:DeAn:ThamGia:deAnId": [
+      727.5545877681232,
+      562.6206943059551
+    ],
+    "e:ThamGia": [
+      925.5538211929133,
+      630.4564883274425
+    ],
+    "e:ChiNhanh": [
+      688.4653740070006,
+      175.76551521341364
+    ]
+  },
+  "relNames": {
+    "r:CongTy:ChiNhanh:congTyId": "Có chi nhánh",
+    "r:ChiNhanh:PhongBan:chiNhanhId": "Bao gồm",
+    "r:NhanVien:PhongBan:truongPhongId": "Trưởng phòng",
+    "r:PhongBan:NhanVien:phongBanId": "Làm việc tại",
+    "j:NhanVien_KyNang": "Sở hữu",
+    "r:NhanVien:ThamGia:nhanVienId": "Tham gia",
+    "r:DeAn:ThamGia:deAnId": "Có người tham gia"
+  }
 }
