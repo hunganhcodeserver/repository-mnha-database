@@ -8,4 +8,27 @@ public class Nguoi {
         this.ngaySinh = ngaySinh;
         this.diaChi = diaChi;
     }
+    
+    public void chuanHoaTen(){
+        String[] arr = ten.toLowerCase().trim().split("\\s+");
+        String res = "";
+        for(String x : arr){
+            res += Character.toUpperCase(x.charAt(0));
+            for(int i = 1; i < x.length(); i++){
+                res += x.charAt(i);
+            }
+            res += " ";
+        }
+        ten = res.trim();
+    }
+    
+    public void chuanHoaNgaySinh(){
+        String[] a = ngaySinh.split("/");
+        ngaySinh = String.format("%02d/%02d/%04d", Integer.parseInt(a[0]), Integer.parseInt(a[1]), Integer.parseInt(a[2]));
+        
+    }
+    
+    public String toString(){
+        return ten + " " + ngaySinh + " " + diaChi;
+    }
 }
