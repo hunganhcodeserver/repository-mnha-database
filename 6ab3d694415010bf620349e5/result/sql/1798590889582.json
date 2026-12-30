@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798590889582,
+  "lang": "sql",
+  "file": "northwind_v3_bai_14.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-12",
+  "source": "-- select E.employeeId, E.firstname, E.lastname, YEAR(SO.orderDate) OrderYear, count(*) OrderCount\n-- from Employee as E\n-- join SalesOrder as SO\n-- on E.employeeId = SO.employeeId\n-- group by E.employeeId, E.firstname, E.lastname, YEAR(SO.orderDate)\n-- order by YEAR(SO.orderDate), OrderCount desc\n\n\nselect E.employeeId, E.firstname, E.lastname, Stats.OrderYear, Stats.OrderCount\nfrom Employee E\njoin (\n    select employeeId, YEAR(orderDate), OrderYear, count(*) OrderCount\n    from SalesOrder\n    group by employeeId, YEAR(orderDate)\n) as Stats\non E.employeeId = Stats.employeeId\norder by Stats.OrderYear, Stats.OrderCount desc",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1054 (42S22) at line 9: Unknown column 'Stats.OrderYear' in 'field list'\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1054 (42S22) at line 9: Unknown column 'Stats.OrderYear' in 'field list'",
+  "files": {},
+  "finishedAt": "2026-12-30T00:34:49.582Z",
+  "durationMs": 10.1
+}
