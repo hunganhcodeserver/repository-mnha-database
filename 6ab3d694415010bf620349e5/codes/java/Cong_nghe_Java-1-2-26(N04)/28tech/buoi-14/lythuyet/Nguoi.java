@@ -6,6 +6,8 @@ public class Nguoi {
     
     public Nguoi(){
         System.out.println("Ham tao cua lop cha!");
+        ten = "Nguyen Van Nam";
+        ngaySinh = "22/12/2002";
     }
     
     public void printInfor(){
