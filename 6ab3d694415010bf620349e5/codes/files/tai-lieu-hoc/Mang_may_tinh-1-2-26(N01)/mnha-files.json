@@ -15,7 +15,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:32:54.445Z",
-      "updatedAt": "2026-12-30T10:32:54.445Z"
+      "updatedAt": "2026-12-30T10:32:54.445Z",
+      "public": true
     },
     "MMT - 21 - BT11 - Thực hành làm đề thi thử - B. Thuyết minh đề.pdf": {
       "name": "MMT - 21 - BT11 - Thực hành làm đề thi thử - B. Thuyết minh đề.pdf",
@@ -32,7 +33,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:33:05.433Z",
-      "updatedAt": "2026-12-30T10:33:05.433Z"
+      "updatedAt": "2026-12-30T10:33:05.433Z",
+      "public": true
     },
     "MMT - 21 - BT11 - Thực hành làm đề thi thử - A. Hướng dẫn làm.pdf": {
       "name": "MMT - 21 - BT11 - Thực hành làm đề thi thử - A. Hướng dẫn làm.pdf",
@@ -49,7 +51,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:33:16.074Z",
-      "updatedAt": "2026-12-30T10:33:16.074Z"
+      "updatedAt": "2026-12-30T10:33:16.074Z",
+      "public": true
     },
     "MMT - 20 - BT10 - Thực hành Cấu hình dịch vụ DHCP.pdf": {
       "name": "MMT - 20 - BT10 - Thực hành Cấu hình dịch vụ DHCP.pdf",
@@ -66,7 +69,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:33:28.374Z",
-      "updatedAt": "2026-12-30T10:33:28.374Z"
+      "updatedAt": "2026-12-30T10:33:28.374Z",
+      "public": true
     },
     "MMT - 19 - BT09 - Thực hành Cấu hình dịch vụ Web và Mail.pdf": {
       "name": "MMT - 19 - BT09 - Thực hành Cấu hình dịch vụ Web và Mail.pdf",
@@ -83,7 +87,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:33:39.979Z",
-      "updatedAt": "2026-12-30T10:33:39.979Z"
+      "updatedAt": "2026-12-30T10:33:39.979Z",
+      "public": true
     },
     "MMT - 18 - BT08 - Trắc nghiệm Eduso - Đề 2610 45p 100c 200đ.pdf": {
       "name": "MMT - 18 - BT08 - Trắc nghiệm Eduso - Đề 2610 45p 100c 200đ.pdf",
@@ -100,7 +105,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:33:50.537Z",
-      "updatedAt": "2026-12-30T10:33:50.537Z"
+      "updatedAt": "2026-12-30T10:33:50.537Z",
+      "public": true
     },
     "MMT - 18 - BT08 - Trắc nghiệm Eduso - Đề 2609 45p 100c 200đ.pdf": {
       "name": "MMT - 18 - BT08 - Trắc nghiệm Eduso - Đề 2609 45p 100c 200đ.pdf",
@@ -117,7 +123,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:34:00.852Z",
-      "updatedAt": "2026-12-30T10:34:00.852Z"
+      "updatedAt": "2026-12-30T10:34:00.852Z",
+      "public": true
     },
     "MMT - 18 - BT08 - Trắc nghiệm Eduso - Đề 2601 45p 100c 200đ.pdf": {
       "name": "MMT - 18 - BT08 - Trắc nghiệm Eduso - Đề 2601 45p 100c 200đ.pdf",
@@ -134,7 +141,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:34:11.041Z",
-      "updatedAt": "2026-12-30T10:34:11.041Z"
+      "updatedAt": "2026-12-30T10:34:11.041Z",
+      "public": true
     },
     "MMT - 17 - BT07 - Thực hành Cấu hình dịch vụ DNS.pdf": {
       "name": "MMT - 17 - BT07 - Thực hành Cấu hình dịch vụ DNS.pdf",
@@ -151,7 +159,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:34:22.172Z",
-      "updatedAt": "2026-12-30T10:34:22.172Z"
+      "updatedAt": "2026-12-30T10:34:22.172Z",
+      "public": true
     },
     "MMT - 16 - Ch05 - Các dịch vụ cơ bản trên Internet.pdf": {
       "name": "MMT - 16 - Ch05 - Các dịch vụ cơ bản trên Internet.pdf",
@@ -168,7 +177,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:34:33.574Z",
-      "updatedAt": "2026-12-30T10:34:33.574Z"
+      "updatedAt": "2026-12-30T10:34:33.574Z",
+      "public": true
     },
     "MMT - 15 - Ch05 - Tầng ứng dụng và Hệ thống tên miền.pdf": {
       "name": "MMT - 15 - Ch05 - Tầng ứng dụng và Hệ thống tên miền.pdf",
@@ -185,7 +195,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:34:44.331Z",
-      "updatedAt": "2026-12-30T10:34:44.331Z"
+      "updatedAt": "2026-12-30T10:34:44.331Z",
+      "public": true
     },
     "MMT - 14 - BT06 - Thực hành Định tuyến tĩnh và mặc định.pdf": {
       "name": "MMT - 14 - BT06 - Thực hành Định tuyến tĩnh và mặc định.pdf",
@@ -202,7 +213,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:34:57.157Z",
-      "updatedAt": "2026-12-30T10:34:57.157Z"
+      "updatedAt": "2026-12-30T10:34:57.157Z",
+      "public": true
     },
     "MMT - 13 - Ch04 - Trắc nghiệm chương 4 và đáp án.pdf": {
       "name": "MMT - 13 - Ch04 - Trắc nghiệm chương 4 và đáp án.pdf",
@@ -219,7 +231,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:35:08.518Z",
-      "updatedAt": "2026-12-30T10:35:08.518Z"
+      "updatedAt": "2026-12-30T10:35:08.518Z",
+      "public": true
     },
     "MMT - 13 - Ch04 - Tầng giao vận.pdf": {
       "name": "MMT - 13 - Ch04 - Tầng giao vận.pdf",
@@ -236,7 +249,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:35:19.653Z",
-      "updatedAt": "2026-12-30T10:35:19.653Z"
+      "updatedAt": "2026-12-30T10:35:19.653Z",
+      "public": true
     },
     "MMT - 12 - BT05 - Thực hành Cấu hình cơ bản trên Router.pdf": {
       "name": "MMT - 12 - BT05 - Thực hành Cấu hình cơ bản trên Router.pdf",
@@ -253,7 +267,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:35:30.960Z",
-      "updatedAt": "2026-12-30T10:35:30.960Z"
+      "updatedAt": "2026-12-30T10:35:30.960Z",
+      "public": true
     },
     "MMT - 11 - BT04 - Chia mạng con.pdf": {
       "name": "MMT - 11 - BT04 - Chia mạng con.pdf",
@@ -270,7 +285,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:35:42.478Z",
-      "updatedAt": "2026-12-30T10:35:42.478Z"
+      "updatedAt": "2026-12-30T10:35:42.478Z",
+      "public": true
     },
     "MMT - 10 - BT03 - Xác định địa chỉ mạng.pdf": {
       "name": "MMT - 10 - BT03 - Xác định địa chỉ mạng.pdf",
@@ -287,7 +303,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:35:54.289Z",
-      "updatedAt": "2026-12-30T10:35:54.289Z"
+      "updatedAt": "2026-12-30T10:35:54.289Z",
+      "public": true
     },
     "MMT - 09 - Ch03 - Trắc nghiệm chương 3 và đáp án.pdf": {
       "name": "MMT - 09 - Ch03 - Trắc nghiệm chương 3 và đáp án.pdf",
@@ -304,7 +321,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:36:07.866Z",
-      "updatedAt": "2026-12-30T10:36:07.866Z"
+      "updatedAt": "2026-12-30T10:36:07.866Z",
+      "public": true
     },
     "MMT - 09 - Ch03 - Định tuyến.pdf": {
       "name": "MMT - 09 - Ch03 - Định tuyến.pdf",
@@ -321,7 +339,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:36:20.399Z",
-      "updatedAt": "2026-12-30T10:36:20.399Z"
+      "updatedAt": "2026-12-30T10:36:20.399Z",
+      "public": true
     },
     "MMT - 08 - Ch03 - Giao thức Internet.pdf": {
       "name": "MMT - 08 - Ch03 - Giao thức Internet.pdf",
@@ -338,7 +357,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:36:31.999Z",
-      "updatedAt": "2026-12-30T10:36:31.999Z"
+      "updatedAt": "2026-12-30T10:36:31.999Z",
+      "public": true
     },
     "MMT - 07 - Ch02 - Trắc nghiệm chương 2 và đáp án.pdf": {
       "name": "MMT - 07 - Ch02 - Trắc nghiệm chương 2 và đáp án.pdf",
@@ -355,7 +375,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:36:42.154Z",
-      "updatedAt": "2026-12-30T10:36:42.154Z"
+      "updatedAt": "2026-12-30T10:36:42.154Z",
+      "public": true
     },
     "MMT - 07 - Ch02 - Chuyển mạch Ethernet.pdf": {
       "name": "MMT - 07 - Ch02 - Chuyển mạch Ethernet.pdf",
@@ -372,7 +393,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:36:54.106Z",
-      "updatedAt": "2026-12-30T10:36:54.106Z"
+      "updatedAt": "2026-12-30T10:36:54.106Z",
+      "public": true
     },
     "MMT - 06 - BT02 - Thực hành Cấu hình Switch theo kịch bản.pdf": {
       "name": "MMT - 06 - BT02 - Thực hành Cấu hình Switch theo kịch bản.pdf",
@@ -389,7 +411,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:37:05.495Z",
-      "updatedAt": "2026-12-30T10:37:05.495Z"
+      "updatedAt": "2026-12-30T10:37:05.495Z",
+      "public": true
     },
     "MMT - 05 - BT01 - a. Thực hành Cấu hình cơ bản trên Switch.pdf": {
       "name": "MMT - 05 - BT01 - a. Thực hành Cấu hình cơ bản trên Switch.pdf",
@@ -406,7 +429,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:37:19.146Z",
-      "updatedAt": "2026-12-30T10:37:19.146Z"
+      "updatedAt": "2026-12-30T10:37:19.146Z",
+      "public": true
     },
     "MMT - 04 - Ch02 - Công nghệ Ethernet.pdf": {
       "name": "MMT - 04 - Ch02 - Công nghệ Ethernet.pdf",
@@ -423,7 +447,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:37:32.483Z",
-      "updatedAt": "2026-12-30T10:37:32.483Z"
+      "updatedAt": "2026-12-30T10:37:32.483Z",
+      "public": true
     },
     "MMT - 03 - Ch01 - a. Hướng dẫn sử dụng phần mềm Cisco Packet Tracer.pdf": {
       "name": "MMT - 03 - Ch01 - a. Hướng dẫn sử dụng phần mềm Cisco Packet Tracer.pdf",
@@ -440,7 +465,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:37:46.722Z",
-      "updatedAt": "2026-12-30T10:37:46.722Z"
+      "updatedAt": "2026-12-30T10:37:46.722Z",
+      "public": true
     },
     "MMT - 02 - Ch01 - Trắc nghiệm chương 1 và đáp án.pdf": {
       "name": "MMT - 02 - Ch01 - Trắc nghiệm chương 1 và đáp án.pdf",
@@ -457,7 +483,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:37:58.215Z",
-      "updatedAt": "2026-12-30T10:37:58.215Z"
+      "updatedAt": "2026-12-30T10:37:58.215Z",
+      "public": true
     },
     "MMT - 02 - Ch01 - Tổng quan về Mạng máy tính và Internet.pdf": {
       "name": "MMT - 02 - Ch01 - Tổng quan về Mạng máy tính và Internet.pdf",
@@ -474,7 +501,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:38:10.995Z",
-      "updatedAt": "2026-12-30T10:38:10.995Z"
+      "updatedAt": "2026-12-30T10:38:10.995Z",
+      "public": true
     },
     "MMT - 01 - Ch00 - c. Tài liệu tham khảo - Computer Networking A Top-Down Approach - 6th - James and Keith.pdf": {
       "name": "MMT - 01 - Ch00 - c. Tài liệu tham khảo - Computer Networking A Top-Down Approach - 6th - James and Keith.pdf",
@@ -501,7 +529,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:38:32.094Z",
-      "updatedAt": "2026-12-30T10:38:32.094Z"
+      "updatedAt": "2026-12-30T10:38:32.094Z",
+      "public": true
     },
     "MMT - 01 - Ch00 - d. Hệ cơ số và chuyển đổi giữa các hệ cơ số.pdf": {
       "name": "MMT - 01 - Ch00 - d. Hệ cơ số và chuyển đổi giữa các hệ cơ số.pdf",
@@ -518,7 +547,8 @@
         }
       ],
       "createdAt": "2026-12-30T10:38:43.248Z",
-      "updatedAt": "2026-12-30T10:38:43.248Z"
+      "updatedAt": "2026-12-30T10:38:43.248Z",
+      "public": true
     },
     "MMT - 01 - Ch00 - a. Giới thiệu môn học.pdf": {
       "name": "MMT - 01 - Ch00 - a. Giới thiệu môn học.pdf",
@@ -535,9 +565,10 @@
         }
       ],
       "createdAt": "2026-12-30T10:38:55.605Z",
-      "updatedAt": "2026-12-30T10:38:55.605Z"
+      "updatedAt": "2026-12-30T10:38:55.605Z",
+      "public": true
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:38:55.699Z"
+  "updatedAt": "2026-12-30T10:39:11.415Z"
 }
