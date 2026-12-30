@@ -570,7 +570,7 @@
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:41:52.438Z",
+  "updatedAt": "2026-12-30T10:42:59.151Z",
   "videos": {
     "407e15ba49a9": {
       "id": "407e15ba49a9",
@@ -582,6 +582,17 @@
       "order": 1,
       "createdAt": "2026-12-30T10:41:52.336Z",
       "updatedAt": "2026-12-30T10:41:52.336Z"
+    },
+    "7fc70c7a2a16": {
+      "id": "7fc70c7a2a16",
+      "title": "MMT - 03 - Ch01 - b. Hướng dẫn sử dụng phần mềm Cisco Packet Tracer - Video.mp4",
+      "kind": "yt",
+      "host": "www.youtube.com",
+      "enc": "TU5IQUVOQzEB/09+9sn63eBibcKFEFklGgAAAGseq2p9+TzsftI7gdExJyQaOncS5WN1Sj3z8oyjvV1uEVskpIPOfd9Xcr7Y1I89c7QqQyMGwF1n9FjA50dQsLCsb05mMEhpP3jb5ao1iFzUPh6YsvwFcDaZBVdGvgHylIUkMSzjzRUGlgzzHYLQCuBC8WN5F1A5hTQYxHOhLw07Sj5WyCmm63A=",
+      "ratio": 1.7778,
+      "order": 2,
+      "createdAt": "2026-12-30T10:42:59.046Z",
+      "updatedAt": "2026-12-30T10:42:59.046Z"
     }
   }
 }
