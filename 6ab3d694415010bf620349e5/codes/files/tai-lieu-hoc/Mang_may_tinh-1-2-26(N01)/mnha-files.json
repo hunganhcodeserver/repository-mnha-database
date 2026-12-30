@@ -424,8 +424,25 @@
       ],
       "createdAt": "2026-12-30T10:37:32.483Z",
       "updatedAt": "2026-12-30T10:37:32.483Z"
+    },
+    "MMT - 03 - Ch01 - a. Hướng dẫn sử dụng phần mềm Cisco Packet Tracer.pdf": {
+      "name": "MMT - 03 - Ch01 - a. Hướng dẫn sử dụng phần mềm Cisco Packet Tracer.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 2552690,
+      "id": "fd0ec5c637d51dc222bd8b5417f62b87",
+      "key": "TU5IQUVOQzEBjejkCaHJj5gadtmzU+/nFgAAACB9wXosidNtf4TGd7rM2xxc2lNGnA7b0lKCjOjMCKvfzK8tHfV80bSINigkPKms7YeeybyO9slhi1Ukjbg=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2552690,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:37:46.722Z",
+      "updatedAt": "2026-12-30T10:37:46.722Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:37:32.594Z"
+  "updatedAt": "2026-12-30T10:37:46.830Z"
 }
