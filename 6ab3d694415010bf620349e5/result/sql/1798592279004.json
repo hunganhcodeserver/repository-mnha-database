@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798592279004,
+  "lang": "sql",
+  "file": "leetcode_1484.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-12",
+  "source": "-- 1484. Group Sold Products By The Date\n\ncreate database if not exists leetcode_1484;\n\nuse leetcode_1484;\n\n-- Xoa bang cu neu ton tai\ndrop table if exists Activities;\n\n-- Tao bang Activities\ncreate table Activities (\n    sell_date date,\n    product varchar(100)\n);\n\n-- Them du lieu\ninsert into Activities (sell_date, product) values\n('2020-05-30', 'Headphone'),\n('2020-06-01', 'Pencil'),\n('2020-06-02', 'Mask'),\n('2020-05-30', 'Basketball'),\n('2020-06-01', 'Bible'),\n('2020-06-02', 'Mask'),\n('2020-05-30', 'T-Shirt');",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-30T00:57:59.004Z",
+  "durationMs": 7.5
+}
