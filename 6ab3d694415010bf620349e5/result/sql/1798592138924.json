@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798592138924,
+  "lang": "sql",
+  "file": "leetcode_574.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-12",
+  "source": "-- 574. Winning Candidate\n\ncreate database if not exists leetcode_574;\n\nuse leetcode_574;\n\n-- Xoa bang cu neu ton tai\ndrop table if exists Vote;\ndrop table if exists Candidate;\n\n-- Tao bang Candidate\ncreate table Candidate (\n    id int primary key,\n    name varchar(255)\n);\n\n-- Tao bang Vote\ncreate table Vote (\n    id int primary key auto_increment,\n    candidateId int,\n    foreign key (candidateId) references Candidate(id)\n);\n\n-- Them du lieu bang Candidate\ninsert into Candidate (id, name) values\n(1, 'A'),\n(2, 'B'),\n(3, 'C'),\n(4, 'D'),\n(5, 'E');\n\n-- Them du lieu bang Vote\ninsert into Vote (id, candidateId) values\n(1, 2),\n(2, 4),\n(3, 3),\n(4, 2),\n(5, 5);",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-30T00:55:38.924Z",
+  "durationMs": 12.1
+}
