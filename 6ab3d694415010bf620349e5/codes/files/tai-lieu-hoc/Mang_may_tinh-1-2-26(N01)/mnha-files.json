@@ -288,8 +288,25 @@
       ],
       "createdAt": "2026-12-30T10:35:54.289Z",
       "updatedAt": "2026-12-30T10:35:54.289Z"
+    },
+    "MMT - 09 - Ch03 - Trắc nghiệm chương 3 và đáp án.pdf": {
+      "name": "MMT - 09 - Ch03 - Trắc nghiệm chương 3 và đáp án.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 701755,
+      "id": "ea235e7388e022ad1bce62108f436f28",
+      "key": "TU5IQUVOQzEBf+p5PagbpSHWKBK9A1c/bwAAACAA/xEXFq3evRIqMhvElkkIB3K21VVuqKupfXg8t3Rn/+QEx5O8JFDzouZsuUrWVCyRRiVfz7AXuXUS7uc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 701755,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:36:07.866Z",
+      "updatedAt": "2026-12-30T10:36:07.866Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:35:54.420Z"
+  "updatedAt": "2026-12-30T10:36:07.980Z"
 }
