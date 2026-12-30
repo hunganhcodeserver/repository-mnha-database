@@ -339,8 +339,25 @@
       ],
       "createdAt": "2026-12-30T10:36:31.999Z",
       "updatedAt": "2026-12-30T10:36:31.999Z"
+    },
+    "MMT - 07 - Ch02 - Trắc nghiệm chương 2 và đáp án.pdf": {
+      "name": "MMT - 07 - Ch02 - Trắc nghiệm chương 2 và đáp án.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 605659,
+      "id": "f0f04facef6ddaa6f7fe43a60a8b706d",
+      "key": "TU5IQUVOQzEBpLiffROPsT55U6kWNwraywAAACB7yitVPnd8XHrVENzjxpbFZoryfPo3VxfAW8CAMKPPDasXh2Hrfpm2zbgBQhyUiLf9sQ4E77k+4FDKTRU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 605659,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:36:42.154Z",
+      "updatedAt": "2026-12-30T10:36:42.154Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:36:32.124Z"
+  "updatedAt": "2026-12-30T10:36:42.252Z"
 }
