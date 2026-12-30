@@ -519,8 +519,25 @@
       ],
       "createdAt": "2026-12-30T10:38:43.248Z",
       "updatedAt": "2026-12-30T10:38:43.248Z"
+    },
+    "MMT - 01 - Ch00 - a. Giới thiệu môn học.pdf": {
+      "name": "MMT - 01 - Ch00 - a. Giới thiệu môn học.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1938985,
+      "id": "7579ff4e3610689f2151df9ce7e5a36c",
+      "key": "TU5IQUVOQzEBAoebRQDrip5XBtGHXj5jWQAAACCS5eJD/PYtI0ggGw0JMaBrkur+L8MtNdHaEOdOLWTOED9C+OvEdBNQGRsvugbi2JSglrU16pq0u26wHSE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1938985,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:38:55.605Z",
+      "updatedAt": "2026-12-30T10:38:55.605Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:38:43.344Z"
+  "updatedAt": "2026-12-30T10:38:55.699Z"
 }
