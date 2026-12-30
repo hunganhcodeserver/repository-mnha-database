@@ -373,8 +373,25 @@
       ],
       "createdAt": "2026-12-30T10:36:54.106Z",
       "updatedAt": "2026-12-30T10:36:54.106Z"
+    },
+    "MMT - 06 - BT02 - Thực hành Cấu hình Switch theo kịch bản.pdf": {
+      "name": "MMT - 06 - BT02 - Thực hành Cấu hình Switch theo kịch bản.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1484181,
+      "id": "c79f405aa8bb2d81c4fad11de051512e",
+      "key": "TU5IQUVOQzEBPofCCavzCmaQBqriqdM3+wAAACA4fXfSEh8F8uqZsMo8zDdMGR1n+u3cxlb2jl98vNmxRqrMSu+uSHQgmGnV3d31XRCnP0V5uCVKc9BCOxc=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1484181,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:37:05.495Z",
+      "updatedAt": "2026-12-30T10:37:05.495Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:36:54.207Z"
+  "updatedAt": "2026-12-30T10:37:05.590Z"
 }
