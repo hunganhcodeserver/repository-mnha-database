@@ -16,8 +16,25 @@
       ],
       "createdAt": "2026-12-30T10:32:54.445Z",
       "updatedAt": "2026-12-30T10:32:54.445Z"
+    },
+    "MMT - 21 - BT11 - Thực hành làm đề thi thử - B. Thuyết minh đề.pdf": {
+      "name": "MMT - 21 - BT11 - Thực hành làm đề thi thử - B. Thuyết minh đề.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 201997,
+      "id": "8599e7092b7fb0654948656224e9225a",
+      "key": "TU5IQUVOQzEBR90aUoQdByndg+lTqYgrKwAAACDyIBdBOgtSwnD55PTtFd5vOAI1lzCYnf4laSZMtn62yAel8li5jOTDbB/msO9UHCloydzF6oOIveLUD2Y=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 201997,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:33:05.433Z",
+      "updatedAt": "2026-12-30T10:33:05.433Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:32:54.533Z"
+  "updatedAt": "2026-12-30T10:33:05.532Z"
 }
