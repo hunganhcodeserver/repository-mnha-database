@@ -19,7 +19,7 @@ public class Main {
             }
             else {
                 SinhVien x = new SinhVien(ma, sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(),
-                Double.parseInt(sc.nextLine()));
+                Double.parseDouble(sc.nextLine()));
                 x.chuanHoaNgaySinh();
                 x.chuanHoaTen();
                 list1.add(x);
