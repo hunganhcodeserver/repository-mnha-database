@@ -1,0 +1,62 @@
+{
+  "timestamp": 1798589768019,
+  "lang": "sql",
+  "file": "northwind_v2_bai_2.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-12",
+  "source": "select SO.employeeId, SUM(OD.quantity*OD.unitPrice*(1-discount)) as TotalRevenue\nfrom SalesOrder SO\njoin OrderDetail OD\non SO.orderId = OD.orderId\ngroup by SO.employeeId",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "employeeId | TotalRevenue\n5 | 68792.2825\n6 | 73913.12950000001\n4 | 232890.84600000005\n3 | 202812.84299999996\n9 | 77308.06650000002\n1 | 192107.60450000007\n8 | 126862.27749999995\n2 | 166537.755\n7 | 124568.23500000002\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-30T00:16:08.018Z",
+  "tables": [
+    {
+      "columns": [
+        "employeeId",
+        "TotalRevenue"
+      ],
+      "values": [
+        [
+          5,
+          68792.2825
+        ],
+        [
+          6,
+          73913.12950000001
+        ],
+        [
+          4,
+          232890.84600000005
+        ],
+        [
+          3,
+          202812.84299999996
+        ],
+        [
+          9,
+          77308.06650000002
+        ],
+        [
+          1,
+          192107.60450000007
+        ],
+        [
+          8,
+          126862.27749999995
+        ],
+        [
+          2,
+          166537.755
+        ],
+        [
+          7,
+          124568.23500000002
+        ]
+      ]
+    }
+  ],
+  "durationMs": 10.7
+}
