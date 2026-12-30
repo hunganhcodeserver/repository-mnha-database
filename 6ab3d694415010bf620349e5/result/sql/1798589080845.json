@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798589080845,
+  "lang": "sql",
+  "file": "northwind_bai_26.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-12",
+  "source": "select orderId, orderDate\nfrom SalesOrder SO\nwhere exists (\n    select 1 from Employee E\n    where SO.employeeId = E.employee\n    and firstName = 'Sara'\n)",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1054 (42S22) at line 1: Unknown column 'Employee' in 'field list'\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1054 (42S22) at line 1: Unknown column 'Employee' in 'field list'",
+  "files": {},
+  "finishedAt": "2026-12-30T00:04:40.845Z",
+  "durationMs": 3.7
+}
