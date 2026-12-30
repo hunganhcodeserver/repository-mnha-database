@@ -169,8 +169,25 @@
       ],
       "createdAt": "2026-12-30T10:34:33.574Z",
       "updatedAt": "2026-12-30T10:34:33.574Z"
+    },
+    "MMT - 15 - Ch05 - Tầng ứng dụng và Hệ thống tên miền.pdf": {
+      "name": "MMT - 15 - Ch05 - Tầng ứng dụng và Hệ thống tên miền.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1669972,
+      "id": "dedbdc28e8b14a7deca6d659c4e26643",
+      "key": "TU5IQUVOQzEB9gMFCDtDptFyERJsp4wCfgAAACBvWq04IIhMD+IsfypMaKeQUDbHciVaGz9jATlcW3xOjJW0aeClf+no0HqO+1ooxIvKzqLa02OjvDTX7XM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1669972,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:34:44.331Z",
+      "updatedAt": "2026-12-30T10:34:44.331Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:34:33.663Z"
+  "updatedAt": "2026-12-30T10:34:44.443Z"
 }
