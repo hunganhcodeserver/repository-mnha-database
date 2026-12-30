@@ -1,2 +1,61 @@
-
-hap-du-lieu-input-vao-day
+10
+SV1
+nGUyEN vAN hUNG
+3/2/2005
+Ha Noi
+CNTT1
+3.25
+GV2
+tRAN dUC mINH
+12/5/1980
+Nam Dinh
+CNTT
+18000000
+SV3
+lE tHI hOA
+9/8/2004
+Thai Binh
+CNTT2
+3.5
+GV4
+pHAM qUOC tUAN
+21/11/1978
+Ha Nam
+Toan
+22000000
+SV5
+hOaNG vAN lAM
+15/4/2005
+Hai Phong
+CNTT1
+2.75
+SV6
+bUI tHI nGA
+7/6/2004
+Ha Noi
+CNTT3
+3.75
+GV7
+dANG mINH hAI
+1/9/1985
+Bac Ninh
+Vat ly
+16500000
+SV8
+vU qUOC bAO
+25/12/2006
+Hung Yen
+CNTT2
+2.5
+GV9
+pHAN tHI lAN
+8/3/1982
+Da Nang
+Ngoai ngu
+19500000
+SV10
+dO mINH kHOA
+2/10/2005
+Thanh Hoa
+CNTT1
+3.1
