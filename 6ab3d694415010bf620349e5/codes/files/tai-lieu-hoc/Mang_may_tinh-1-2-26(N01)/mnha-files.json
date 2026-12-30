@@ -322,8 +322,25 @@
       ],
       "createdAt": "2026-12-30T10:36:20.399Z",
       "updatedAt": "2026-12-30T10:36:20.399Z"
+    },
+    "MMT - 08 - Ch03 - Giao thức Internet.pdf": {
+      "name": "MMT - 08 - Ch03 - Giao thức Internet.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 2040810,
+      "id": "cd73db2268c6caac1e03f5fd72314d2f",
+      "key": "TU5IQUVOQzEBR4FP6W2z157drrx6IdVEXwAAACA8alxwDQ6TGKdyBIloy4LNP+0QQTuId7ZDfERvSz0BeiDR8lgPkAVaftbPcVrg4gZxqeIA7mvisU2XIto=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2040810,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:36:31.999Z",
+      "updatedAt": "2026-12-30T10:36:31.999Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:36:20.502Z"
+  "updatedAt": "2026-12-30T10:36:32.124Z"
 }
