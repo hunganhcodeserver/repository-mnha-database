@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798649871730,
+  "lang": "java",
+  "file": "Main.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-14/ke_thua_da_hinh_bai_3_sinh_vien_va_giao_vien",
+  "source": "package ke_thua_da_hinh_bai_3_sinh_vien_va_giao_vien;\n\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = Integer.parseInt(sc.nextLine());\n        ArrayList<SinhVien> list1 = new ArrayList<>();\n        ArrayList<GiaoVien> list2 = new ArrayList<>();\n        for(int i = 0; i < n; i++){\n            String ma = sc.nextLine();\n            if(ma.charAt(0) == 'G'){\n                GiaoVien x = new GiaoVien(ma, sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(),\n                Integer.parseInt(sc.nextLine()));\n                x.chuanHoaNgaySinh();\n                x.chuanHoaTen();\n                list2.add(x);\n            }\n            else {\n                SinhVien x = new GiaoVien(ma, sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(),\n                Integer.parseInt(sc.nextLine()));\n                x.chuanHoaNgaySinh();\n                x.chuanHoaTen();\n                list1.add(x);\n            }\n        }\n        \n        System.out.println(\"DANH SACH GIAO VIEN: \");\n        for(GiaoVien x : list2){\n            System.out.println(x);\n        }\n        \n        System.out.println(\"DANH SACH SINH VIEN: \");\n        for(SinhVien x : list1){\n            System.out.println(x);\n        }\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "Main.java:21: error: incompatible types: GiaoVien cannot be converted to SinhVien\n                SinhVien x = new GiaoVien(ma, sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(),\n                ^\n1 error",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Main.java:21: error: incompatible types: GiaoVien cannot be converted to SinhVien\n                SinhVien x = new GiaoVien(ma, sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(),\n                ^\n1 error",
+  "files": {},
+  "finishedAt": "2026-12-30T16:57:51.730Z",
+  "durationMs": 0
+}
