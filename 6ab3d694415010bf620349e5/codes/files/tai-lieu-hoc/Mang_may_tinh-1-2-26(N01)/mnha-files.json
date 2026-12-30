@@ -570,7 +570,7 @@
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:42:59.151Z",
+  "updatedAt": "2026-12-30T10:44:22.908Z",
   "videos": {
     "407e15ba49a9": {
       "id": "407e15ba49a9",
@@ -593,6 +593,17 @@
       "order": 2,
       "createdAt": "2026-12-30T10:42:59.046Z",
       "updatedAt": "2026-12-30T10:42:59.046Z"
+    },
+    "2c8b3c9b17d2": {
+      "id": "2c8b3c9b17d2",
+      "title": "MMT - 05 - BT01 - b. Thực hành Cấu hình cơ bản trên Switch - Video.mp4",
+      "kind": "yt",
+      "host": "www.youtube.com",
+      "enc": "TU5IQUVOQzEBsCgA8NVCfhnl2ZMuXeDaMwAAAGv9nwr+6odji6MPzPRqoBATVmQs5QG1/7w71bDS/QCRB21m66Mkq6/TUwCS1PCbkuBHHECho37Wvapli91leu16cD/kaeNdys/x+r5uGMYcp/56ZQrM+S/5O5CNGjqCMmwSmVOjOI8QR028rhJt410z3SxiYhT89QWAuLDeYPRoS830mc+wXVg=",
+      "ratio": 1.7778,
+      "order": 3,
+      "createdAt": "2026-12-30T10:44:22.802Z",
+      "updatedAt": "2026-12-30T10:44:22.802Z"
     }
   }
 }
