@@ -6,6 +6,8 @@ public class SinhVien extends Nguoi{
     
     public SinhVien(){
         System.out.println("Ham tao cua lop con!");
+        maSinhVien = "SV0000";
+        gpa = 1.5;
     }
     
     public void dangKyHoc(){
