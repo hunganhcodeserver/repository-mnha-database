@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798589973056,
+  "lang": "sql",
+  "file": "leetcode_1378.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-12",
+  "source": "-- 1378. Replace Employee ID With The Unique Identifier\n\ncreate database if not exists leetcode_1378;\n\nuse leetcode_1378;\n\n-- Tao bang Employees\ncreate table if not exists Employees (\n    id int primary key,\n    name varchar(20)\n);\n\n-- Tao bang EmployeeUNI\ncreate table if not exists EmployeeUNI (\n    id int,\n    unique_id int,\n    primary key (id, unique_id)\n);\n\n-- Xoa du lieu cu\ntruncate table EmployeeUNI;\ntruncate table Employees;\n\n-- Them du lieu bang Employees\ninsert into Employees (id, name) values\n(1, 'Alice'),\n(7, 'Bob'),\n(11, 'Meir'),\n(90, 'Winston'),\n(3, 'Jonathan');\n\n-- Them du lieu bang EmployeeUNI\ninsert into EmployeeUNI (id, unique_id) values\n(3, 1),\n(11, 2),\n(90, 3);",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-30T00:19:33.056Z",
+  "durationMs": 15.4
+}
