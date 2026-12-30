@@ -475,8 +475,35 @@
       ],
       "createdAt": "2026-12-30T10:38:10.995Z",
       "updatedAt": "2026-12-30T10:38:10.995Z"
+    },
+    "MMT - 01 - Ch00 - c. Tài liệu tham khảo - Computer Networking A Top-Down Approach - 6th - James and Keith.pdf": {
+      "name": "MMT - 01 - Ch00 - c. Tài liệu tham khảo - Computer Networking A Top-Down Approach - 6th - James and Keith.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 9031660,
+      "id": "67b2348a2b4a0af243ffffa7d4f21037",
+      "key": "TU5IQUVOQzEBhvoyTnITOTEhirLB/Ens1QAAACC/xFiBRCMOJ5z5UszTYQJSndCLRqnJC2E7HLO/mibmiQRpfduOInHnGseUf+fqNp27uiycZIA974xAlGE=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 1,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 2,
+          "size": 1691628,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:38:32.094Z",
+      "updatedAt": "2026-12-30T10:38:32.094Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:38:11.093Z"
+  "updatedAt": "2026-12-30T10:38:32.190Z"
 }
