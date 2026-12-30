@@ -407,8 +407,25 @@
       ],
       "createdAt": "2026-12-30T10:37:19.146Z",
       "updatedAt": "2026-12-30T10:37:19.146Z"
+    },
+    "MMT - 04 - Ch02 - Công nghệ Ethernet.pdf": {
+      "name": "MMT - 04 - Ch02 - Công nghệ Ethernet.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 2444539,
+      "id": "e5659c139ee5d0c52d53a285f6e91499",
+      "key": "TU5IQUVOQzEB6LkRG+zJwRTWt9n8uj+f2gAAACAM3lSx9xo1csiNQdQ50qMv668ZBuYXR84pAUcQp4QVUCmP1gTDo428QE3mC7TvsUWMHnnKcisxPKJ6IXM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2444539,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:37:32.483Z",
+      "updatedAt": "2026-12-30T10:37:32.483Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:37:19.252Z"
+  "updatedAt": "2026-12-30T10:37:32.594Z"
 }
