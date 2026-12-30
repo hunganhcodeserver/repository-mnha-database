@@ -570,7 +570,7 @@
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:46:26.173Z",
+  "updatedAt": "2026-12-30T10:48:11.247Z",
   "videos": {
     "407e15ba49a9": {
       "id": "407e15ba49a9",
@@ -581,7 +581,8 @@
       "ratio": 1.7778,
       "order": 1,
       "createdAt": "2026-12-30T10:41:52.336Z",
-      "updatedAt": "2026-12-30T10:41:52.336Z"
+      "updatedAt": "2026-12-30T10:41:52.336Z",
+      "public": true
     },
     "7fc70c7a2a16": {
       "id": "7fc70c7a2a16",
@@ -592,7 +593,8 @@
       "ratio": 1.7778,
       "order": 2,
       "createdAt": "2026-12-30T10:42:59.046Z",
-      "updatedAt": "2026-12-30T10:42:59.046Z"
+      "updatedAt": "2026-12-30T10:42:59.046Z",
+      "public": true
     },
     "2c8b3c9b17d2": {
       "id": "2c8b3c9b17d2",
@@ -603,7 +605,8 @@
       "ratio": 1.7778,
       "order": 3,
       "createdAt": "2026-12-30T10:44:22.802Z",
-      "updatedAt": "2026-12-30T10:44:22.802Z"
+      "updatedAt": "2026-12-30T10:44:22.802Z",
+      "public": true
     },
     "dd22d72deaac": {
       "id": "dd22d72deaac",
@@ -614,7 +617,8 @@
       "ratio": 1.7778,
       "order": 4,
       "createdAt": "2026-12-30T10:46:26.036Z",
-      "updatedAt": "2026-12-30T10:46:26.036Z"
+      "updatedAt": "2026-12-30T10:46:26.036Z",
+      "public": true
     }
   }
 }
