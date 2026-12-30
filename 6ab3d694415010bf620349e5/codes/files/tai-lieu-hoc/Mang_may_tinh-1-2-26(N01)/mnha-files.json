@@ -135,8 +135,25 @@
       ],
       "createdAt": "2026-12-30T10:34:11.041Z",
       "updatedAt": "2026-12-30T10:34:11.041Z"
+    },
+    "MMT - 17 - BT07 - Thực hành Cấu hình dịch vụ DNS.pdf": {
+      "name": "MMT - 17 - BT07 - Thực hành Cấu hình dịch vụ DNS.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 2159780,
+      "id": "e4bd6c1694f20fb165c4066326448be9",
+      "key": "TU5IQUVOQzEB2p0EDx8YR7A6BUsv9rimAQAAACDwKq3jfo+3KLixM7ccmelvEB6o+3LUGL8AIMb/HRtKzaHNjxdMQhKbKXTrxTmHmjFWIQvJsVeCOU5u4fw=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2159780,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:34:22.172Z",
+      "updatedAt": "2026-12-30T10:34:22.172Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:34:11.140Z"
+  "updatedAt": "2026-12-30T10:34:22.285Z"
 }
