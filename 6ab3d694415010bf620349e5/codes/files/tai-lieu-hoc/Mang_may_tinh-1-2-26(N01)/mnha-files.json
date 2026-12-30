@@ -502,8 +502,25 @@
       ],
       "createdAt": "2026-12-30T10:38:32.094Z",
       "updatedAt": "2026-12-30T10:38:32.094Z"
+    },
+    "MMT - 01 - Ch00 - d. Hệ cơ số và chuyển đổi giữa các hệ cơ số.pdf": {
+      "name": "MMT - 01 - Ch00 - d. Hệ cơ số và chuyển đổi giữa các hệ cơ số.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1360624,
+      "id": "5923f2608c474a242573b7d7bcd0e816",
+      "key": "TU5IQUVOQzEB/PuOX+0gIk3A53wDWDsqNAAAACCPzpnaC2WIZj4pTiDcr0EnMoVHW1kV6CXIxWgLaMDNuMjpYHwksVPrkgFmQKP3cBQA0a4/40EVf6GRwZs=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1360624,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:38:43.248Z",
+      "updatedAt": "2026-12-30T10:38:43.248Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:38:32.190Z"
+  "updatedAt": "2026-12-30T10:38:43.344Z"
 }
