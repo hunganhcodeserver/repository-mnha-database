@@ -18,7 +18,7 @@ public class Main {
                 list2.add(x);
             }
             else {
-                SinhVien x = new GiaoVien(ma, sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(),
+                SinhVien x = new SinhVien(ma, sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(),
                 Integer.parseInt(sc.nextLine()));
                 x.chuanHoaNgaySinh();
                 x.chuanHoaTen();
