@@ -458,8 +458,25 @@
       ],
       "createdAt": "2026-12-30T10:37:58.215Z",
       "updatedAt": "2026-12-30T10:37:58.215Z"
+    },
+    "MMT - 02 - Ch01 - Tổng quan về Mạng máy tính và Internet.pdf": {
+      "name": "MMT - 02 - Ch01 - Tổng quan về Mạng máy tính và Internet.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 2336930,
+      "id": "d568a6fb2537bab10cec2cc7e4f6693a",
+      "key": "TU5IQUVOQzEBDJ0K3osAXX4VWpKLTKX+KQAAACC52mMTkSOFLBxLf9Yhwi6zRF6ZiL3+Y6bptima1Nh4vOVVbevI/+mC04CxPDkbPd8oepSXaDgVS2IEJ8c=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2336930,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:38:10.995Z",
+      "updatedAt": "2026-12-30T10:38:10.995Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:37:58.323Z"
+  "updatedAt": "2026-12-30T10:38:11.093Z"
 }
