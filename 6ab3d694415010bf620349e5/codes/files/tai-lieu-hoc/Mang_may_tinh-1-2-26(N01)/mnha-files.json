@@ -305,8 +305,25 @@
       ],
       "createdAt": "2026-12-30T10:36:07.866Z",
       "updatedAt": "2026-12-30T10:36:07.866Z"
+    },
+    "MMT - 09 - Ch03 - Định tuyến.pdf": {
+      "name": "MMT - 09 - Ch03 - Định tuyến.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 2171172,
+      "id": "d91259cb5a9cee8c96bd4318954e7146",
+      "key": "TU5IQUVOQzEBLl8mI5BcLxNUD/z1aOKXBQAAACDZxJxACgBoIxUTVqprGAR5tAP2U9vTaAKroKXS2UWwk7G2V8dZV90zCz/vgOYXklSgqwaiki0Y61Dy5T4=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 2171172,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:36:20.399Z",
+      "updatedAt": "2026-12-30T10:36:20.399Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:36:07.980Z"
+  "updatedAt": "2026-12-30T10:36:20.502Z"
 }
