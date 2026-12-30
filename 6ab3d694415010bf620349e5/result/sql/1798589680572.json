@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798589680572,
+  "lang": "sql",
+  "file": "northwind_v2_bai_2.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-12",
+  "source": "select SO.employeeId, SUM() as TotalRevenue\nfrom SalesOrder SO\njoin OrderDetail OD\non SO.orderId = OD.orderId\norder by SO.employeeId",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1146 (42S02) at line 1: Table 'mnha.SalesOrder' doesn't exist\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1146 (42S02) at line 1: Table 'mnha.SalesOrder' doesn't exist",
+  "files": {},
+  "finishedAt": "2026-12-30T00:14:40.572Z",
+  "durationMs": 4.8
+}
