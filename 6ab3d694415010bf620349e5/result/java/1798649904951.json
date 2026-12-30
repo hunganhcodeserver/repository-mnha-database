@@ -1,0 +1,24 @@
+{
+  "timestamp": 1798649904951,
+  "lang": "java",
+  "file": "Main.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-14/ke_thua_da_hinh_bai_3_sinh_vien_va_giao_vien",
+  "source": "package ke_thua_da_hinh_bai_3_sinh_vien_va_giao_vien;\n\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = Integer.parseInt(sc.nextLine());\n        ArrayList<SinhVien> list1 = new ArrayList<>();\n        ArrayList<GiaoVien> list2 = new ArrayList<>();\n        for(int i = 0; i < n; i++){\n            String ma = sc.nextLine();\n            if(ma.charAt(0) == 'G'){\n                GiaoVien x = new GiaoVien(ma, sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(),\n                Integer.parseInt(sc.nextLine()));\n                x.chuanHoaNgaySinh();\n                x.chuanHoaTen();\n                list2.add(x);\n            }\n            else {\n                SinhVien x = new SinhVien(ma, sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(),\n                Integer.parseInt(sc.nextLine()));\n                x.chuanHoaNgaySinh();\n                x.chuanHoaTen();\n                list1.add(x);\n            }\n        }\n        \n        System.out.println(\"DANH SACH GIAO VIEN: \");\n        for(GiaoVien x : list2){\n            System.out.println(x);\n        }\n        \n        System.out.println(\"DANH SACH SINH VIEN: \");\n        for(SinhVien x : list1){\n            System.out.println(x);\n        }\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "10\nSV1\nnGUyEN vAN hUNG\n3/2/2005\nHa Noi\nCNTT1\n3.25\nException in thread \"main\" java.lang.NumberFormatException: For input string: \"3.25\"\n\tat Main.main(Main.java:21)\n",
+  "inputs": [
+    "10",
+    "SV1",
+    "nGUyEN vAN hUNG",
+    "3/2/2005",
+    "Ha Noi",
+    "CNTT1",
+    "3.25"
+  ],
+  "exitCode": 1,
+  "error": "Exit code 1",
+  "files": {},
+  "finishedAt": "2026-12-30T16:58:24.951Z",
+  "durationMs": 371.5
+}
