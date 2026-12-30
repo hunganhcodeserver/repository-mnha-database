@@ -220,8 +220,25 @@
       ],
       "createdAt": "2026-12-30T10:35:08.518Z",
       "updatedAt": "2026-12-30T10:35:08.518Z"
+    },
+    "MMT - 13 - Ch04 - Tầng giao vận.pdf": {
+      "name": "MMT - 13 - Ch04 - Tầng giao vận.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1748897,
+      "id": "7ecab309182c2fd87a4ee015a4ade700",
+      "key": "TU5IQUVOQzEBCbE0jMEHF8w8JxMk6jy6MQAAACCjIMa12z2DnBV8oAGcg0KvxmVkYMuO0rXTBtK6Omrg4Fupcmz4DZfpEB5dJR2uPkUusdQQU+YjxzCv7wI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1748897,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:35:19.653Z",
+      "updatedAt": "2026-12-30T10:35:19.653Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:35:08.618Z"
+  "updatedAt": "2026-12-30T10:35:19.770Z"
 }
