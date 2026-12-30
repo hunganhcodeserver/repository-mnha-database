@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798644172789,
+  "lang": "java",
+  "file": "Main.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-14/lythuyet",
+  "source": "// 05:19\n\npackage lythuyet;\n\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        SinhVien s = new SinhVien();\n        s.printInfor();\n        s.dangKyHoc();\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "Ham tao cua lop cha!\nHam tao cua lop con!\nnull null\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-30T15:22:52.789Z",
+  "durationMs": 73.3
+}
