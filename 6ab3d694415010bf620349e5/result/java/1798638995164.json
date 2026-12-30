@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798638995164,
+  "lang": "java",
+  "file": "Main.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-14/lythuyet",
+  "source": "package lythuyet;\n\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        SinhVien s = new SinhVien();\n        s.printInfor();\n        s.dangKyHoc();\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "Main.java:8: error: chưa hỗ trợ lớp \"SinhVien\" trong new\n        SinhVien s = new SinhVien();\n        ^\n1 error",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Main.java:8: error: chưa hỗ trợ lớp \"SinhVien\" trong new\n        SinhVien s = new SinhVien();\n        ^\n1 error",
+  "files": {},
+  "finishedAt": "2026-12-30T13:56:35.164Z",
+  "durationMs": 0
+}
