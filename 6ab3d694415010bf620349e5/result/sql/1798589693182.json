@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798589693182,
+  "lang": "sql",
+  "file": "northwind_v2_bai_2.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-12",
+  "source": "select SO.employeeId, SUM() as TotalRevenue\nfrom SalesOrder SO\njoin OrderDetail OD\non SO.orderId = OD.orderId\norder by SO.employeeId",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1140 (42000) at line 1: In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'mnha.SO.employeeId'; this is incompatible with sql_mode=only_full_group_by\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1140 (42000) at line 1: In aggregated query without GROUP BY, expression #1 of SELECT list contains nonaggregated column 'mnha.SO.employeeId'; this is incompatible with sql_mode=only_full_group_by",
+  "files": {},
+  "finishedAt": "2026-12-30T00:14:53.182Z",
+  "durationMs": 6.3
+}
