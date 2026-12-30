@@ -570,7 +570,7 @@
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:44:22.908Z",
+  "updatedAt": "2026-12-30T10:46:26.173Z",
   "videos": {
     "407e15ba49a9": {
       "id": "407e15ba49a9",
@@ -604,6 +604,17 @@
       "order": 3,
       "createdAt": "2026-12-30T10:44:22.802Z",
       "updatedAt": "2026-12-30T10:44:22.802Z"
+    },
+    "dd22d72deaac": {
+      "id": "dd22d72deaac",
+      "title": "MMT - 11 - Ch03 - Video hướng dẫn BT03 và BT04.mp4",
+      "kind": "yt",
+      "host": "www.youtube.com",
+      "enc": "TU5IQUVOQzEB/R0wY2WnAZumoTKrtUypQgAAAGvq14r9u2EfRX6LyvlbCuhUYKX8v+13wwn6lKzV+4mZ7jFAWIOnsoi2WKsUYaEi9cpprgIWdbkyjtuMDva/2wWs6eSpFvCk9NMmcvVeVxbtS/UPzGRMOikSTFxqI3/jGF/la4wu6tIdpfk1wuoLc6W/mV29KDL9KIG39qZgBPLQ4ysAlrWcajM=",
+      "ratio": 1.7778,
+      "order": 4,
+      "createdAt": "2026-12-30T10:46:26.036Z",
+      "updatedAt": "2026-12-30T10:46:26.036Z"
     }
   }
 }
