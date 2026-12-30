@@ -390,8 +390,25 @@
       ],
       "createdAt": "2026-12-30T10:37:05.495Z",
       "updatedAt": "2026-12-30T10:37:05.495Z"
+    },
+    "MMT - 05 - BT01 - a. Thực hành Cấu hình cơ bản trên Switch.pdf": {
+      "name": "MMT - 05 - BT01 - a. Thực hành Cấu hình cơ bản trên Switch.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1901662,
+      "id": "4bb9cb73b286a914508abd963609d33d",
+      "key": "TU5IQUVOQzEById1d++WhCFdL3ABVg+dewAAACCab1f/gyBXLiF6v8QajnY+62KNn80LSuvkgACDngQeCC1S/5xcQt2zyri7A+5ysE8snzRScV/DB/s5DnI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1901662,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:37:19.146Z",
+      "updatedAt": "2026-12-30T10:37:19.146Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:37:05.590Z"
+  "updatedAt": "2026-12-30T10:37:19.252Z"
 }
