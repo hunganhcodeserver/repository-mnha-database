@@ -254,8 +254,25 @@
       ],
       "createdAt": "2026-12-30T10:35:30.960Z",
       "updatedAt": "2026-12-30T10:35:30.960Z"
+    },
+    "MMT - 11 - BT04 - Chia mạng con.pdf": {
+      "name": "MMT - 11 - BT04 - Chia mạng con.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1266805,
+      "id": "e88895b6bd9689fc73ea431240104eb8",
+      "key": "TU5IQUVOQzEBqt+1GDQvD2oYpGHOR3r/KQAAACDpCKEHHuv9aXuuxT0AT8lZoN0KkHrEgvAdW/gIL6991Aab13XzcbbQxqkSvCIFM0pmpV7AKcJ10dmcioU=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1266805,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:35:42.478Z",
+      "updatedAt": "2026-12-30T10:35:42.478Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:35:31.055Z"
+  "updatedAt": "2026-12-30T10:35:42.564Z"
 }
