@@ -1,4 +1,4 @@
-package ke_thua_da_hinh_bai_1_ke_thua_lop_person;
+package ke_thua_da_hinh_bai_3_sinh_vien_va_giao_vien;
 
 import java.util.*;
 
