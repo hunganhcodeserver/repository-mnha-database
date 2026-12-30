@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798643494128,
+  "lang": "java",
+  "file": "Main.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-14/lythuyet",
+  "source": "// 05:19\n\npackage lythuyet;\n\nimport java.util.*;\n\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        SinhVien s = new SinhVien();\n        s.printInfor();\n        s.dangKyHoc();\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "Main.java:3: error: The declared package \"lythuyet\" does not match the expected package \"Cong_nghe_Java-1-2-26(N04).28tech.buoi-14.lythuyet\"\npackage lythuyet;\n        ^\n1 error",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Main.java:3: error: The declared package \"lythuyet\" does not match the expected package \"Cong_nghe_Java-1-2-26(N04).28tech.buoi-14.lythuyet\"\npackage lythuyet;\n        ^\n1 error",
+  "files": {},
+  "finishedAt": "2026-12-30T15:11:34.128Z",
+  "durationMs": 0
+}
