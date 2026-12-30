@@ -356,8 +356,25 @@
       ],
       "createdAt": "2026-12-30T10:36:42.154Z",
       "updatedAt": "2026-12-30T10:36:42.154Z"
+    },
+    "MMT - 07 - Ch02 - Chuyển mạch Ethernet.pdf": {
+      "name": "MMT - 07 - Ch02 - Chuyển mạch Ethernet.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1942828,
+      "id": "f12df89b071580a3da446f6ffd6bfa21",
+      "key": "TU5IQUVOQzEBlxoWMSCLSoHkx26vj+0V3gAAACBhSXcQ6Jy4GlGlDGsU5kzb5kkI5B1haFcrbsTYnG8S5QcR7Gxxqx7+doFdWTuVAsZkOWqGfi38XhdFE2c=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1942828,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:36:54.106Z",
+      "updatedAt": "2026-12-30T10:36:54.106Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:36:42.252Z"
+  "updatedAt": "2026-12-30T10:36:54.207Z"
 }
