@@ -237,8 +237,25 @@
       ],
       "createdAt": "2026-12-30T10:35:19.653Z",
       "updatedAt": "2026-12-30T10:35:19.653Z"
+    },
+    "MMT - 12 - BT05 - Thực hành Cấu hình cơ bản trên Router.pdf": {
+      "name": "MMT - 12 - BT05 - Thực hành Cấu hình cơ bản trên Router.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1551479,
+      "id": "1b400420381ad1664d27a2345b91dcd5",
+      "key": "TU5IQUVOQzEBkU7jgSDVSZ+yaWxdgIHlagAAACCOJUiN5LVYGBK/Niw3HuSHQ3q83q+UZxO2mVIhh93YXH8T7r6xr2L0fnMB2Lqxd6S6VteakuM+AdvMqrI=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1551479,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:35:30.960Z",
+      "updatedAt": "2026-12-30T10:35:30.960Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:35:19.770Z"
+  "updatedAt": "2026-12-30T10:35:31.055Z"
 }
