@@ -271,8 +271,25 @@
       ],
       "createdAt": "2026-12-30T10:35:42.478Z",
       "updatedAt": "2026-12-30T10:35:42.478Z"
+    },
+    "MMT - 10 - BT03 - Xác định địa chỉ mạng.pdf": {
+      "name": "MMT - 10 - BT03 - Xác định địa chỉ mạng.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1246835,
+      "id": "144ffd05d7cf012ad65c120b27fff0cf",
+      "key": "TU5IQUVOQzEBs0bnCvT00hE/GCxt1YTTPQAAACALZcWIt6rxWwud/6LOlkVc39jHNu9yUUakok1mWdP8lTy3LhbqRaoqTgF6bAB4D64y1N85VtzdOz6z2OM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1246835,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:35:54.289Z",
+      "updatedAt": "2026-12-30T10:35:54.289Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:35:42.564Z"
+  "updatedAt": "2026-12-30T10:35:54.420Z"
 }
