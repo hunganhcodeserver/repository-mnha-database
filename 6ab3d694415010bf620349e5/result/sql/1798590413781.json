@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798590413781,
+  "lang": "sql",
+  "file": "northwind_v3_bai_14.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-12",
+  "source": "select E.employeeId, E.firstname, E.lastname, YEAR(SO.orderDate), count(*) OrderCount\nfrom Employee as E\njoin SalesOrder as SO\non E.employeeId, E.firstname, E.lastname, YEAR(SO.orderDate)\norder by YEAR(SO.orderDate), OrderCount desc",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '(SO.orderDate), count(*) OrderCount\nfrom Employee as E\njoin SalesOrder as SO\non ' at line 1\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1064 (42000) at line 1: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '(SO.orderDate), count(*) OrderCount\nfrom Employee as E\njoin SalesOrder as SO\non ' at line 1",
+  "files": {},
+  "finishedAt": "2026-12-30T00:26:53.781Z",
+  "durationMs": 7.7
+}
