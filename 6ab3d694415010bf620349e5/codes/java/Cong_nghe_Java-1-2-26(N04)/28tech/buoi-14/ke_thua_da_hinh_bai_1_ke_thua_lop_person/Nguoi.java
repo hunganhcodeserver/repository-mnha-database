@@ -1,12 +1,11 @@
-// Java → JavaScript: class, constructor, field, method, main
-class Student {
-    private String name;
-    public Student(String name) { this.name = name; }
-    public String getName() { return this.name; }
-}
-public class Main {
-    public static void main(String[] args) {
-        Student s = new Student("Mai");
-        System.out.println("Hello " + s.getName());
+package ke_thua_da_hinh_bai_1_ke_thua_lop_person;
+
+public class Nguoi {
+    private String ten, ngaySinh, diaChi;
+    
+    public Nguoi(String ten, String ngaySinh, String diaChi){
+        this.ten = ten;
+        this.ngaySinh = ngaySinh;
+        this.diaChi = diaChi;
     }
 }
