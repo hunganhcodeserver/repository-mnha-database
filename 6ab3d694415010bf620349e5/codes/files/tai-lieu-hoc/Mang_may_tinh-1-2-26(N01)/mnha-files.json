@@ -152,8 +152,25 @@
       ],
       "createdAt": "2026-12-30T10:34:22.172Z",
       "updatedAt": "2026-12-30T10:34:22.172Z"
+    },
+    "MMT - 16 - Ch05 - Các dịch vụ cơ bản trên Internet.pdf": {
+      "name": "MMT - 16 - Ch05 - Các dịch vụ cơ bản trên Internet.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1471632,
+      "id": "533ab34c36f8fb1926b2ce23d31feb13",
+      "key": "TU5IQUVOQzEBwQZEwG0bWw1kz7zjbIF+swAAACDZ8QjYZqz59JIhPx1XfgqTdZAR3xrgunXAyYqYnjPtgqKgQ/w2iTgXxOTA394vZd7unbgXZlJ9Bjo8Rxo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1471632,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:34:33.574Z",
+      "updatedAt": "2026-12-30T10:34:33.574Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:34:22.285Z"
+  "updatedAt": "2026-12-30T10:34:33.663Z"
 }
