@@ -12,6 +12,5 @@ public class Nguoi {
     
     public void printInfor(){
         System.out.println(ten + " " + ngaySinh);
-        System.out.println(maSinhVien + " "  + gpa);
     }
 }
