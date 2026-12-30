@@ -186,8 +186,25 @@
       ],
       "createdAt": "2026-12-30T10:34:44.331Z",
       "updatedAt": "2026-12-30T10:34:44.331Z"
+    },
+    "MMT - 14 - BT06 - Thực hành Định tuyến tĩnh và mặc định.pdf": {
+      "name": "MMT - 14 - BT06 - Thực hành Định tuyến tĩnh và mặc định.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 1676195,
+      "id": "545bfbce15da31b3bef68a861113243a",
+      "key": "TU5IQUVOQzEBYHBlU4EzxqVk4erPO140jwAAACCy/52glT2f0d5evHPdRr7oaIGPr5wUyKXXiUX22N0j5keEq/Pdc09OJyAVBJwZr9me+peXsVkXXunnJXM=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 1676195,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2026-12-30T10:34:57.157Z",
+      "updatedAt": "2026-12-30T10:34:57.157Z"
     }
   },
   "v": 1,
-  "updatedAt": "2026-12-30T10:34:44.443Z"
+  "updatedAt": "2026-12-30T10:34:57.261Z"
 }
