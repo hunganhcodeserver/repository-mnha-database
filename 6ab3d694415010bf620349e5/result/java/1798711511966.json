@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798711511966,
+  "lang": "java",
+  "file": "test.java",
+  "dir": "test",
+  "source": "// Java → JavaScript: class, constructor, field, method, main\nclass Student {\n    private String name;\n    public Student(String name) { this.name = name; }\n    public String getName() { return this.name; }\n}\npublic class test {\n    public static void main(String[] args) {\n        Student s = new Student(\"Mai\");\n        System.out.println(\"Hello \" + s.getName());\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "test.java:2: duplicate class: Student\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Lỗi biên dịch.",
+  "files": {},
+  "finishedAt": "2026-12-31T10:05:11.966Z",
+  "durationMs": 0
+}
