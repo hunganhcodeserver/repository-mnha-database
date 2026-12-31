@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798712973630,
+  "lang": "java",
+  "file": "Main_1.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-14/ke_thua_da_hinh_bai_3_sinh_vien_va_giao_vien",
+  "source": "package ke_thua_da_hinh_bai_3_sinh_vien_va_giao_vien;\n\nimport java.util.*;\n\npublic class Main_1 {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = Integer.parseInt(sc.nextLine());\n        ArrayList<Nguoi> list = new ArrayList<>();\n        for(int i = 0; i < n; i++){\n            String ma = sc.nextLine();\n            if(ma.charAt(0) == 'G'){\n                Nguoi x = new GiaoVien(ma, sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(),\n                Integer.parseInt(sc.nextLine()));\n                x.chuanHoaNgaySinh();\n                x.chuanHoaTen();\n                list.add(x);\n            }\n            else {\n                Nguoi x = new SinhVien(ma, sc.nextLine(), sc.nextLine(), sc.nextLine(), sc.nextLine(),\n                Double.parseDouble(sc.nextLine()));\n                x.chuanHoaNgaySinh();\n                x.chuanHoaTen();\n                list.add(x);\n            }\n        }\n        \n        System.out.println(\"DANH SACH GIAO VIEN: \");\n        for(Nguoi x : list){\n            if(x instanceof GiaoVien)\n                System.out.println(x);\n        }\n        \n        System.out.println(\"DANH SACH SINH VIEN: \");\n        for(Nguoi x : list){\n            if(x instanceof SinhVien)\n                System.out.println(x);\n        }\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "JVM dừng: TypeError: Failed to fetch\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Không chạy được JDK 25.",
+  "files": {},
+  "finishedAt": "2026-12-31T10:29:33.630Z",
+  "durationMs": 0
+}
