@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798711440486,
+  "lang": "java",
+  "file": "test.java",
+  "dir": "test",
+  "source": "// Java → JavaScript: class, constructor, field, method, main\nclass Student {\n    private String name;\n    public Student(String name) { this.name = name; }\n    public String getName() { return this.name; }\n}\npublic class test {\n    public static void main(String[] args) {\n        Student s = new Student(\"Mai\");\n        System.out.println(\"Hello \" + s.getName());\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "OpenJDK 27 cần cô lập trang: hãy lưu code rồi tải lại trang (F5).\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "OpenJDK 27 cần cô lập trang: hãy lưu code rồi tải lại trang (F5).",
+  "files": {},
+  "finishedAt": "2026-12-31T10:04:00.486Z",
+  "durationMs": 0
+}
