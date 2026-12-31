@@ -1,0 +1,22 @@
+{
+  "timestamp": 1798713322809,
+  "lang": "cpp",
+  "file": "test_queue.cpp",
+  "dir": "Phan_tich_thiet_ke_thuat_toan-1-2-26(N03)",
+  "source": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    // Tối ưu tốc độ nhập xuất\n    ios_base::sync_with_stdio(false);\n    cin.tie(NULL);\n\n    queue<int> q;\n    int n;\n    \n    // Nhập số lượng phần tử\n    if (!(cin >> n)) return 0;\n\n    // Đẩy n phần tử vào queue\n    for (int i = 0; i < n; i++) {\n        int x;\n        cin >> x;\n        q.push(x);\n    }\n\n    // Kiểm tra thông tin cơ bản\n    cout << \"Kich thuoc ban dau: \" << q.size() << \"\\n\";\n    if (!q.empty()) {\n        cout << \"Phan tu dau (front): \" << q.front() << \"\\n\";\n        cout << \"Phan tu cuoi (back): \" << q.back() << \"\\n\";\n    }\n\n    // Xóa 1 phần tử ở đầu hàng đợi (nếu có)\n    if (!q.empty()) {\n        cout << \"Lay ra (pop): \" << q.front() << \"\\n\";\n        q.pop();\n    }\n\n    // In ra các phần tử còn lại theo thứ tự FIFO (vào trước ra trước)\n    cout << \"Cac phan tu con lai: \";\n    while (!q.empty()) {\n        cout << q.front() << \" \";\n        q.pop();\n    }\n    cout << \"\\n\";\n\n    return 0;\n}",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "5\n10 20 30 40 50\nKich thuoc ban dau: 5\nPhan tu dau (front): 10\nPhan tu cuoi (back): 50\nLay ra (pop): 10\nCac phan tu con lai: 20 30 40 50 \n",
+  "inputs": [
+    "5",
+    "10 20 30 40 50"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-31T10:35:22.809Z",
+  "durationMs": 4793,
+  "runMs": 27,
+  "waitMs": 4766,
+  "steps": 201
+}
