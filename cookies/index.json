@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updatedAt": "2026-12-31T10:50:15.004Z",
+  "updatedAt": "2026-12-31T10:50:16.241Z",
   "sessions": {
     "15f01f6f7b09309c30aca5c2ad8d5142edcb2ffa193e2591823549aaa9ba0a39": {
       "exp": 1798724619677,
@@ -341,6 +341,10 @@
     "3b00ab193b71efbca45f81f36ff600e2be4437a533a89fdf3b4831dada132a69": {
       "exp": 1798800610574,
       "data": "v1.dsEvFtTp8ASy56oZ.QMnhi75vsC6wa-Co6NJCIg.tjlxd5pMmHwRmYwFvRI2gUDr2HpvvyGtXLvbMP1ncj5MIO1dBMRzPdLMSxyWwuIbeKX-4JN1tEf_BG9zra-zSMw9ReJzaYQs4vSt2OWOccZWCBBuCYewbwZBboV0qSDQ-0YrD4u3cvXC15Mh9A0eDQ8KHusuVuTiymnOXXXGnay9nnbZvI9FYw-4TP4vzm2de18i5g"
+    },
+    "a5fd63aa9324716238f1246ffd5bf7fd727b1f54fdabfd3439a9ba24421fb604": {
+      "exp": 1798800612171,
+      "data": "v1.eIKbJ6FGMCFy3sPq.JvZmalsBul2pJQiq2-nwXQ.UydeoSK5z49jdQxgdHPF5xppl1sfUvLWqXY8uQMeG2EoQcVMEKdzDXEa_91b5tiU8TTljYu6np-unRjo9-ynzRczbF3U4TTGtATfgLO7YYp8kT2RLKnJfOs67O6Fraas_k4StjH4QJbYy7ak2IKmKhtzm0WCJzLuFIx2NMOwlwqgx0junk9mmP_vwf5f3Yt0O8sOfQ"
     }
   }
 }
