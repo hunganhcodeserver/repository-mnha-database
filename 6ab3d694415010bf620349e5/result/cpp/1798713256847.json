@@ -1,0 +1,21 @@
+{
+  "timestamp": 1798713256847,
+  "lang": "cpp",
+  "file": "test.cpp",
+  "dir": "Phan_tich_thiet_ke_thuat_toan-1-2-26(N03)",
+  "source": "#include <bits/stdc++.h>\nusing namespace std;\n\ntypedef pair<double,double> Diem;\n#define x first\n#define y second\n\ndouble bpkc(Diem A,Diem B) {\n  return (A.x - B.x) * (A.x - B.x) + (A.y - B.y) * (A.y - B.y);\n}\nmain() {\n  Diem A,B,C,M;\n  double e = 1e-4;\n  cin>>A.x>>A.y>>B.x>>B.y>>M.x>>M.y;\n  while(abs(A.x-B.x) > e || abs(A.y-B.y) > e) {\n    C = {(A.x + B.x)/2,(A.y+B.y)/2};\n    (bpkc(A,M) > bpkc(B,M))?A=C:B=C;\n  }\n  cout << setprecision(4) << fixed << A.x << \" \" << A.y;\n}\n",
+  "kind": "cpp-browser",
+  "status": "ok",
+  "console": "0 0 10 0 4 5\n3.9999 0.0000",
+  "inputs": [
+    "0 0 10 0 4 5"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2026-12-31T10:34:16.847Z",
+  "durationMs": 1408,
+  "runMs": 39,
+  "waitMs": 1369,
+  "steps": 1512
+}
