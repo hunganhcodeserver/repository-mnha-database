@@ -1,0 +1,23 @@
+{
+  "files": {
+    "ly_thuyet_so_such_too_enough.pdf": {
+      "name": "ly_thuyet_so_such_too_enough.pdf",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "size": 70822,
+      "id": "65321207d87006cffc1e2a49f961e73c",
+      "key": "TU5IQUVOQzEBC9n65smExXa4dQujjyRuYQAAACCDACVWMy0KoxqaaP/+0MS8mMew16p32ZLCVD1uXqHunpFpjx8NUlDhw5JNl5Sv+Bx+Eeyw1bA3HebgNzY=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 70822,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2027-01-01T16:41:39.136Z",
+      "updatedAt": "2027-01-01T16:41:39.136Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2027-01-01T16:41:39.234Z"
+}
