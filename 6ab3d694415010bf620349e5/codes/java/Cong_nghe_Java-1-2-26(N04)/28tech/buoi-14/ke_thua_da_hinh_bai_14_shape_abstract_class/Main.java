@@ -35,5 +35,17 @@ public class Main {
                 list3.add(square);
             }
         }
+        System.out.println("Circle : ");
+        for(Circle x : list1){
+            System.out.println(x);
+        }
+        System.out.println("Rectangle : ");
+        for(Rectangle x : list2){
+            System.out.println(x);
+        }
+        System.out.println("Square : ");
+        for(Square x : list3){
+            System.out.println(x);
+        }
     }
 }
