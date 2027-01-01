@@ -1,0 +1,23 @@
+{
+  "files": {
+    "phat-am-sai.txt": {
+      "name": "phat-am-sai.txt",
+      "kind": "text",
+      "mime": "text/plain",
+      "size": 163,
+      "id": "feb14f913fa0ce366782d8fe01a9fc63",
+      "key": "TU5IQUVOQzEBcarUNomKE929zrTt0oarzgAAACCQPAdg4PZjZmnw58H0EQsFd1L/Tqa24wc8d6AO47g/pdrKqckswWx9DZmZAHAorn353q4lpaSCWsONl8Q=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 163,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2027-01-01T16:07:36.689Z",
+      "updatedAt": "2027-01-01T16:07:36.689Z"
+    }
+  },
+  "v": 1,
+  "updatedAt": "2027-01-01T16:07:36.760Z"
+}
