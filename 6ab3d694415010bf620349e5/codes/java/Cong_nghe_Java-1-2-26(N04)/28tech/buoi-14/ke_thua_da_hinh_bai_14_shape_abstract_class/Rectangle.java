@@ -18,4 +18,11 @@ public class Rectangle extends Shape{
     public double getPrimeter(){
         return 2 * (width + length);
     }
+    
+    public String toString(){
+        return "-----------------------" + "\nWidth : " + String.format("%.2f\n", width) + super.toString()
+            + "\nLength : " + String.format("%.2f\n", length) + "\n"
+            + "\nArea : " + String.format("%.2f", getArea())
+            + "\n-----------------------";
+    }
 }
