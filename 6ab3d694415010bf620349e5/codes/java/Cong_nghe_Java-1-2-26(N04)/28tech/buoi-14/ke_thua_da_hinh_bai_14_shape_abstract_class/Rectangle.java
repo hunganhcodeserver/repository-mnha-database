@@ -11,10 +11,11 @@ public class Rectangle extends Shape{
     
     @Override
     public double getArea(){
-        
+        return width * length;
     }
     
+    @Override
     public double getPrimeter(){
-        
+        return 2 * (width + length);
     }
 }
