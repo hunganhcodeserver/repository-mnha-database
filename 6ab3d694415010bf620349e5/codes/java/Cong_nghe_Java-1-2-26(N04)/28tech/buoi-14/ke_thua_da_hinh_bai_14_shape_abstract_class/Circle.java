@@ -19,4 +19,10 @@ public class Circle extends Shape{
         return 3.14 * 2 * radius;
     }
     
+    public String toString(){
+        return "-----------------------" + "\nRadius : " + String.format("%.2f\n", radius) + super.toString()
+            + "Perimeter : " + String.format("%.2f\n", getPerimeter()) + "\n"
+            + "\nArea : " + String.format("%.2f", getArea())
+            + "\n-----------------------";
+    }
 }
