@@ -15,7 +15,7 @@ public class Rectangle extends Shape{
     }
     
     @Override
-    public double getPrimeter(){
+    public double getPerimeter(){
         return 2 * (width + length);
     }
     

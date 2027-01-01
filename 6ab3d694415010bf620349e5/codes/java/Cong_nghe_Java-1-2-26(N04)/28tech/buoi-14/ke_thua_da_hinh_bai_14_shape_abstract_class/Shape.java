@@ -10,12 +10,10 @@ public abstract class Shape {
     }
     
     public abstract double getArea();
-    public abstract double getPrimeter();
+    public abstract double getPerimeter();
     
+    @Override
     public String toString(){
-        return "-----------------------" + "\nSide : " + String.format("%.2f\n", side) + super.toString()
-            + "\nLength : " + String.format("%.2f\n", length) + "\n"
-            + "\nArea : " + String.format("%.2f", getArea())
-            + "\n-----------------------";
+        return "Color : " + color + "\nFilled : " + filled + "\n";
     }
 }

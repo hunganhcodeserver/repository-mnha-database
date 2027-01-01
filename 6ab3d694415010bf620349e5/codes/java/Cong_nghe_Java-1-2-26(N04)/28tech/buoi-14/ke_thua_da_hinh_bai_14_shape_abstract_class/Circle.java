@@ -15,7 +15,7 @@ public class Circle extends Shape{
     }
     
     @Override
-    public double getPrimeter(){
+    public double getPerimeter(){
         return 3.14 * 2 * radius;
     }
     
