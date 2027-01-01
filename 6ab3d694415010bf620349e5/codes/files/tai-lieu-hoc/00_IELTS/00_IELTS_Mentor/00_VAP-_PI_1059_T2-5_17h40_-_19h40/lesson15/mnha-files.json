@@ -17,8 +17,25 @@
       "createdAt": "2027-01-01T16:41:39.136Z",
       "updatedAt": "2027-01-01T17:37:03.428Z",
       "public": true
+    },
+    "lesson07_pronunciation_tts.pptx": {
+      "name": "lesson07_pronunciation_tts.pptx",
+      "kind": "powerpoint",
+      "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+      "size": 52820,
+      "id": "2488042cd9b93aca5b33af78b0f30a71",
+      "key": "TU5IQUVOQzEB3G95zoK515LKPUshz3KplQAAACBYmZZrblKJ23g+iPBlyG7xXh0hnCf1KbMpBo1sU5xPhH+t81tudmNpA3M71qCdI4ZJmh2YBmVYpH/EFJo=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 52820,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2027-01-01T17:38:17.558Z",
+      "updatedAt": "2027-01-01T17:38:17.558Z"
     }
   },
   "v": 1,
-  "updatedAt": "2027-01-01T17:37:03.428Z"
+  "updatedAt": "2027-01-01T17:38:17.641Z"
 }
