@@ -1,0 +1,24 @@
+{
+  "timestamp": 1798790965695,
+  "lang": "java",
+  "file": "Main.java",
+  "dir": "Cong_nghe_Java-1-2-26(N04)/28tech/buoi-14/ke_thua_da_hinh_bai_14_shape_abstract_class",
+  "source": "package ke_thua_da_hinh_bai_14_shape_abstract_class;\n\nimport java.util.*;\n\npublic class Main {\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = Integer.parseInt(sc.nextLine());\n        ArrayList<Circle> list1 = new ArrayList<>();\n        ArrayList<Rectangle> list2 = new ArrayList<>();\n        ArrayList<Square> list3 = new ArrayList<>();\n        for(int i = 0; i < n; i++){\n            char c = sc.next().charAt(0);\n            if(c == 'C'){\n                double r = sc.nextDouble();\n                String color = sc.next();\n                boolean filled = sc.nextBoolean();\n                Circle circle = new Circle(r, color, filled);\n                list1.add(circle);\n            }\n            else if(c == 'R'){\n                double width = sc.nextDouble();\n                double lenght = sc.nextDouble();\n                String color = sc.next();\n                boolean filled = sc.nextBoolean();\n                Rectangle rec = new Rectangle(width, lenght, color, filled);\n                list2.add(rec);\n            }\n            else{\n                double side = sc.nextDouble();\n                String color = sc.next();\n                boolean filled = sc.nextBoolean();\n                Square square = new Square(side, side, color, filled);\n                list3.add(square);\n            }\n        }\n        System.out.println(\"Circle : \");\n        for(Circle x : list1){\n            System.out.println(x);\n        }\n        System.out.println(\"Rectangle : \");\n        for(Rectangle x : list2){\n            System.out.println(x);\n        }\n        System.out.println(\"Square : \");\n        for(Square x : list3){\n            System.out.println(x);\n        }\n    }\n}",
+  "kind": "java-browser",
+  "status": "ok",
+  "console": "6\nS 9.00 Blue false\nS 7.00 Green false\nS 1.00 Yellow false\nC 6.00 Blue false\nC 5.00 Yellow false\nR 6.00 5.00 Yellow false\nCircle : \n-----------------------\nRadius : 6.00\nColor : Blue\nFilled : false\nPerimeter : 37.68\n\n\nArea : 113.04\n-----------------------\n-----------------------\nRadius : 5.00\nColor : Yellow\nFilled : false\nPerimeter : 31.40\n\n\nArea : 78.50\n-----------------------\nRectangle : \n-----------------------\nWidth : 6.00\nColor : Yellow\nFilled : false\n\nLength : 5.00\n\n\nArea : 30.00\n-----------------------\nSquare : \n-----------------------\nSide : 9.00\nColor : Blue\nFilled : false\nPerimeter : 36.00\nArea : 81.00\n-----------------------\n-----------------------\nSide : 7.00\nColor : Green\nFilled : false\nPerimeter : 28.00\nArea : 49.00\n-----------------------\n-----------------------\nSide : 1.00\nColor : Yellow\nFilled : false\nPerimeter : 4.00\nArea : 1.00\n-----------------------\n",
+  "inputs": [
+    "6",
+    "S 9.00 Blue false",
+    "S 7.00 Green false",
+    "S 1.00 Yellow false",
+    "C 6.00 Blue false",
+    "C 5.00 Yellow false",
+    "R 6.00 5.00 Yellow false"
+  ],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-01T08:09:25.695Z",
+  "durationMs": 333
+}
