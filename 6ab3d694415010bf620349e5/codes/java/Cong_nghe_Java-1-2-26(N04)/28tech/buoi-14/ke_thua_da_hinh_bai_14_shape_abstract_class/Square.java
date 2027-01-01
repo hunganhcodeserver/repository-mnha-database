@@ -1,12 +1,10 @@
-// Java → JavaScript: class, constructor, field, method, main
-class Student {
-    private String name;
-    public Student(String name) { this.name = name; }
-    public String getName() { return this.name; }
-}
-public class Main {
-    public static void main(String[] args) {
-        Student s = new Student("Mai");
-        System.out.println("Hello " + s.getName());
+package ke_thua_da_hinh_bai_14_shape_abstract_class;
+
+
+public class Square extends Rectangle{
+    
+    public Square(double width, double length, String color, boolean filled){
+        super(width, length, color, filled);
     }
+    
 }
