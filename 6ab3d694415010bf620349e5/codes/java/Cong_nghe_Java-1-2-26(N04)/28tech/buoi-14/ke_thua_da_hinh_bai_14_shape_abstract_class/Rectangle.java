@@ -19,6 +19,10 @@ public class Rectangle extends Shape{
         return 2 * (width + length);
     }
     
+    public double getWidth(){
+        return width;
+    }
+    
     public String toString(){
         return "-----------------------" + "\nWidth : " + String.format("%.2f\n", width) + super.toString()
             + "\nLength : " + String.format("%.2f\n", length) + "\n"
