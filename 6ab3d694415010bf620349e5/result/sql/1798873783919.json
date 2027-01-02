@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798873783919,
+  "lang": "sql",
+  "file": "sql.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-13/LeetCode_1890_The_Latest_Login_in_2020",
+  "source": "select user_id, max(time_stamp) as last_stamp\nfrom Logins\nwhere year(time_stamp) = 2020\ngroup by user_id",
+  "kind": "sql-browser",
+  "status": "error",
+  "console": "ERROR 1146 (42S02) at line 1: Table 'mnha.Logins' doesn't exist\n",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "ERROR 1146 (42S02) at line 1: Table 'mnha.Logins' doesn't exist",
+  "files": {},
+  "finishedAt": "2027-01-02T07:09:43.919Z",
+  "durationMs": 23.2
+}
