@@ -1,0 +1,17 @@
+{
+  "timestamp": 1798903913552,
+  "lang": "sql",
+  "file": "leetcode_1789.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-13/LeetCode_1789_Primary_Department_for_Each_Employee",
+  "source": "create database if not exists leetcode_1789;\nuse leetcode_1789;\n\ndrop table if exists Employee;\n\ncreate table Employee (\n    employee_id int,\n    department_id int,\n    primary_flag varchar(1),\n    primary key (employee_id, department_id)\n);\n\ninsert into Employee (employee_id, department_id, primary_flag)\nvalues\n    (1, 1, 'N'),\n    (2, 1, 'Y'),\n    (2, 2, 'N'),\n    (3, 3, 'N'),\n    (4, 2, 'N'),\n    (4, 3, 'Y'),\n    (4, 4, 'N');",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-02T15:31:53.552Z",
+  "compiler": "MySQL Workbench (engine MNHA)",
+  "durationMs": 22.9
+}
