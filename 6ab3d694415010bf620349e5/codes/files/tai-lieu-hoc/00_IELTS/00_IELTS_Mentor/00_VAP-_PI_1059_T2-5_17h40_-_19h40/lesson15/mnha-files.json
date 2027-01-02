@@ -35,8 +35,30 @@
       "createdAt": "2027-01-01T17:38:17.558Z",
       "updatedAt": "2027-01-01T17:38:17.558Z",
       "public": true
+    },
+    "lesson_8_and_lesson_9.docx": {
+      "name": "lesson_8_and_lesson_9.docx",
+      "kind": "word",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "size": 5522881,
+      "id": "a4ca5737eaf03a81e3e33f2003acd157",
+      "key": "TU5IQUVOQzEBqfGHSCv9AvehvMkzK32gTAAAACClwFzd5AyHEe8N7SimVWsfzTxbh5eQR7/fmCjPNL+2D7vkvE2TsaMx0ZsjGmvYX7NLfz6iDFtSEc/ivtA=",
+      "parts": [
+        {
+          "i": 0,
+          "size": 3670016,
+          "repo": "repository-mnha-database-4"
+        },
+        {
+          "i": 1,
+          "size": 1852865,
+          "repo": "repository-mnha-database-4"
+        }
+      ],
+      "createdAt": "2027-01-02T04:18:16.285Z",
+      "updatedAt": "2027-01-02T04:18:16.285Z"
     }
   },
   "v": 1,
-  "updatedAt": "2027-01-01T17:38:31.876Z"
+  "updatedAt": "2027-01-02T04:18:16.368Z"
 }
