@@ -1,11 +1,24 @@
--- MNHA Offline SQL: JOIN, GROUP BY, subquery, index
-DROP TABLE IF EXISTS sinh_vien;
-DROP TABLE IF EXISTS lop;
-CREATE TABLE lop (id INTEGER, ten TEXT);
-CREATE TABLE sinh_vien (id INTEGER, ten TEXT, lop_id INTEGER, diem REAL);
-INSERT INTO lop VALUES (1, 'CNTT'), (2, 'ATTT');
-INSERT INTO sinh_vien VALUES (1, 'An', 1, 9.5), (2, 'Binh', 1, 8.0), (3, 'Lan', 2, 9.0);
-CREATE INDEX idx_sv_lop ON sinh_vien(lop_id);
-SELECT sv.ten, l.ten AS lop, sv.diem FROM sinh_vien sv LEFT JOIN lop l ON sv.lop_id = l.id ORDER BY sv.diem DESC;
-SELECT lop_id, COUNT(*) AS si_so, AVG(diem) AS diem_tb FROM sinh_vien GROUP BY lop_id HAVING COUNT(*) >= 1;
-SELECT ten FROM sinh_vien WHERE lop_id IN (SELECT id FROM lop WHERE ten = 'CNTT');
+-- 2377. Sort the Olympic Table
+
+create database if not exists leetcode_2377;
+
+use leetcode_2377;
+
+-- Xoa bang cu neu ton tai
+drop table if exists Olympic;
+
+-- Tao bang Olympic
+create table Olympic (
+    country varchar(50) primary key,
+    gold_medals int,
+    silver_medals int,
+    bronze_medals int
+);
+
+-- Them du lieu
+insert into Olympic (country, gold_medals, silver_medals, bronze_medals) values
+('China', 10, 10, 20),
+('South Sudan', 0, 0, 1),
+('USA', 10, 10, 20),
+('Israel', 2, 2, 3),
+('Egypt', 2, 2, 2);
