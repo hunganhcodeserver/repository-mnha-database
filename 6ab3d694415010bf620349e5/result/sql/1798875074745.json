@@ -1,0 +1,17 @@
+{
+  "timestamp": 1798875074745,
+  "lang": "sql",
+  "file": "leetcode_3051.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-13/LeetCode_3051_Find_Candidates_for_Data_Scientist_Position",
+  "source": "create database if not exists leetcode_3051;\nuse leetcode_3051;\n\ndrop table if exists Candidates;\n\ncreate table Candidates (\n    candidate_id int,\n    skill varchar(255),\n    primary key (candidate_id, skill)\n);\n\ninsert into Candidates (candidate_id, skill)\nvalues\n    (123, 'Python'),\n    (234, 'R'),\n    (123, 'Tableau'),\n    (123, 'PostgreSQL'),\n    (234, 'PowerBI'),\n    (234, 'SQL Server'),\n    (147, 'Python'),\n    (147, 'Tableau'),\n    (147, 'Java'),\n    (147, 'PostgreSQL'),\n    (256, 'Tableau'),\n    (102, 'DataAnalysis');",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-02T07:31:14.745Z",
+  "compiler": "MySQL Workbench (engine MNHA)",
+  "durationMs": 4
+}
