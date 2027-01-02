@@ -1,0 +1,43 @@
+{
+  "timestamp": 1798874870698,
+  "lang": "sql",
+  "file": "sql.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-13/LeetCode_1068_Product_Sales_Analysis_I",
+  "source": "select P.*, ifnull(sum(S.quantity), 0) as total_quantity\nfrom Product as P\nleft join Sales as S\non P.product_id = S.product_id\ngroup by P.product_id, P.product_name",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "product_id | product_name | total_quantity\n100 | Nokia | 22\n200 | Apple | 15\n300 | Samsung | 0\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-02T07:27:50.698Z",
+  "tables": [
+    {
+      "columns": [
+        "product_id",
+        "product_name",
+        "total_quantity"
+      ],
+      "values": [
+        [
+          100,
+          "Nokia",
+          22
+        ],
+        [
+          200,
+          "Apple",
+          15
+        ],
+        [
+          300,
+          "Samsung",
+          0
+        ]
+      ]
+    }
+  ],
+  "compiler": "MySQL Workbench (engine MNHA)",
+  "durationMs": 12.4
+}
