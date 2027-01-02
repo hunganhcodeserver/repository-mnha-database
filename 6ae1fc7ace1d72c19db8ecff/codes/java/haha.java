@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public static class Main {
+public class haha {
     public static boolean isPrime(int n) {
         if (n < 2) {
             return false;
