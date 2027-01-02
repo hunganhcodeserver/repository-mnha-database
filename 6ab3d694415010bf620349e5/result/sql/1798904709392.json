@@ -1,0 +1,17 @@
+{
+  "timestamp": 1798904709392,
+  "lang": "sql",
+  "file": "leetcode_1988.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-13/LeetCode_1988_Find_Cutoff_Score_for_Each_School",
+  "source": "create database if not exists leetcode_1988;\nuse leetcode_1988;\n\ndrop table if exists Schools;\ndrop table if exists Exam;\n\ncreate table Schools (\n    school_id int,\n    capacity int,\n    primary key (school_id)\n);\n\ncreate table Exam (\n    score int,\n    student_count int,\n    primary key (score)\n);\n\ninsert into Schools (school_id, capacity)\nvalues\n    (11, 151),\n    (5, 48),\n    (9, 9),\n    (10, 99);\n\ninsert into Exam (score, student_count)\nvalues\n    (975, 10),\n    (966, 60),\n    (844, 76),\n    (749, 76),\n    (744, 100);",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-02T15:45:09.392Z",
+  "compiler": "MySQL Workbench (engine MNHA)",
+  "durationMs": 8.7
+}
