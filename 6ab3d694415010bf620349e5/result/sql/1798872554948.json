@@ -1,0 +1,58 @@
+{
+  "timestamp": 1798872554948,
+  "lang": "sql",
+  "file": "sql.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-13/Leetcode_2377._Sort_the_Olympic_Table",
+  "source": "select *\nfrom Olympic\norder by gold_medals desc,\n         silver_medals desc,\n         bronze_medals desc,\n         country",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "country | gold_medals | silver_medals | bronze_medals\nChina | 10 | 10 | 20\nUSA | 10 | 10 | 20\nIsrael | 2 | 2 | 3\nEgypt | 2 | 2 | 2\nSouth Sudan | 0 | 0 | 1\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-02T06:49:14.947Z",
+  "tables": [
+    {
+      "columns": [
+        "country",
+        "gold_medals",
+        "silver_medals",
+        "bronze_medals"
+      ],
+      "values": [
+        [
+          "China",
+          10,
+          10,
+          20
+        ],
+        [
+          "USA",
+          10,
+          10,
+          20
+        ],
+        [
+          "Israel",
+          2,
+          2,
+          3
+        ],
+        [
+          "Egypt",
+          2,
+          2,
+          2
+        ],
+        [
+          "South Sudan",
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "durationMs": 4.7
+}
