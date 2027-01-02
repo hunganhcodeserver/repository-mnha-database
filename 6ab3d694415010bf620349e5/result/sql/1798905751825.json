@@ -1,0 +1,17 @@
+{
+  "timestamp": 1798905751825,
+  "lang": "sql",
+  "file": "leetcode_176.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-13/LeetCode_176_Second_Highest_Salary",
+  "source": "create database if not exists leetcode_176;\nuse leetcode_176;\n\ndrop table if exists Employee;\n\ncreate table Employee (\n    id int,\n    salary int,\n    primary key (id)\n);\n\ninsert into Employee (id, salary)\nvalues\n    (1, 100),\n    (2, 200),\n    (3, 300);",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-02T16:02:31.825Z",
+  "compiler": "MySQL Workbench (engine MNHA)",
+  "durationMs": 12.3
+}
