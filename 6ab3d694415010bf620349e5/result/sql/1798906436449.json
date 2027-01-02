@@ -1,0 +1,29 @@
+{
+  "timestamp": 1798906436449,
+  "lang": "sql",
+  "file": "sql2.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-13/LeetCode_176_Second_Highest_Salary",
+  "source": "select distinct salary as SecondHighestSalary\nfrom Employee\norder by salary desc\nlimit 1\noffset 1\n",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SecondHighestSalary\n200\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-02T16:13:56.449Z",
+  "tables": [
+    {
+      "columns": [
+        "SecondHighestSalary"
+      ],
+      "values": [
+        [
+          200
+        ]
+      ]
+    }
+  ],
+  "compiler": "MySQL Workbench (engine MNHA)",
+  "durationMs": 1.1
+}
