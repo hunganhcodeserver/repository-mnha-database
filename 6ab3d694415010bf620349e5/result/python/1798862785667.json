@@ -1,0 +1,17 @@
+{
+  "timestamp": 1798862785667,
+  "lang": "python",
+  "file": "Test1.py",
+  "dir": "test",
+  "source": "import random;\nprint(random.random())",
+  "kind": "python-browser",
+  "status": "ok",
+  "console": "0.2333024373151319\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-02T04:06:25.667Z",
+  "compiler": "CPython (Pyodide)",
+  "durationMs": 4
+}
