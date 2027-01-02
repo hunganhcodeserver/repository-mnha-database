@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798861029033,
+  "lang": "java",
+  "file": "haha.java",
+  "dir": "",
+  "source": "public class Hello {\n    public static void main(String[] args) {\n        System.out.println(\"Xin chao Java!\");\n    }\n}",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "haha.java:1: error: class Hello is public, should be declared in a file named Hello.java\npublic class Hello {\n             ^\n1 error",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "haha.java:1: error: class Hello is public, should be declared in a file named Hello.java\npublic class Hello {\n             ^\n1 error",
+  "files": {},
+  "finishedAt": "2027-01-02T03:37:09.033Z",
+  "durationMs": 0
+}
