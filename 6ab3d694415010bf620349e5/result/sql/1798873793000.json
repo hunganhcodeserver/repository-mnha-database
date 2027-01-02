@@ -1,0 +1,38 @@
+{
+  "timestamp": 1798873793000,
+  "lang": "sql",
+  "file": "sql.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-13/LeetCode_1890_The_Latest_Login_in_2020",
+  "source": "select user_id, max(time_stamp) as last_stamp\nfrom Logins\nwhere year(time_stamp) = 2020\ngroup by user_id",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "user_id | last_stamp\n6 | 2020-06-30 15:06:07\n8 | 2020-12-30 00:46:50\n2 | 2020-01-16 02:49:50\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-02T07:09:53.000Z",
+  "tables": [
+    {
+      "columns": [
+        "user_id",
+        "last_stamp"
+      ],
+      "values": [
+        [
+          6,
+          "2020-06-30 15:06:07"
+        ],
+        [
+          8,
+          "2020-12-30 00:46:50"
+        ],
+        [
+          2,
+          "2020-01-16 02:49:50"
+        ]
+      ]
+    }
+  ],
+  "durationMs": 5.6
+}
