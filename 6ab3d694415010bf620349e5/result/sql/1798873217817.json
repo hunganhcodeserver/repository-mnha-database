@@ -1,0 +1,46 @@
+{
+  "timestamp": 1798873217817,
+  "lang": "sql",
+  "file": "sql.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-13/LeetCode_3358_Books_with_NULL_Ratings",
+  "source": "select book_id, title, author, published_year\nfrom books\nwhere rating is null\norder by book_id",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "book_id | title | author | published_year\n2 | To Kill a Mockingbird | Harper Lee | 1960\n4 | The Catcher in the Rye | J.D. Salinger | 1951\n6 | Lord of the Flies | William Golding | 1954\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-02T07:00:17.816Z",
+  "tables": [
+    {
+      "columns": [
+        "book_id",
+        "title",
+        "author",
+        "published_year"
+      ],
+      "values": [
+        [
+          2,
+          "To Kill a Mockingbird",
+          "Harper Lee",
+          1960
+        ],
+        [
+          4,
+          "The Catcher in the Rye",
+          "J.D. Salinger",
+          1951
+        ],
+        [
+          6,
+          "Lord of the Flies",
+          "William Golding",
+          1954
+        ]
+      ]
+    }
+  ],
+  "durationMs": 13.3
+}
