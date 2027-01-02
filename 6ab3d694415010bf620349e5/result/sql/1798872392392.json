@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798872392392,
+  "lang": "sql",
+  "file": "leetcode_2377.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-13/Leetcode_2377._Sort_the_Olympic_Table",
+  "source": "-- 2377. Sort the Olympic Table\n\ncreate database if not exists leetcode_2377;\n\nuse leetcode_2377;\n\n-- Xoa bang cu neu ton tai\ndrop table if exists Olympic;\n\n-- Tao bang Olympic\ncreate table Olympic (\n    country varchar(50) primary key,\n    gold_medals int,\n    silver_medals int,\n    bronze_medals int\n);\n\n-- Them du lieu\ninsert into Olympic (country, gold_medals, silver_medals, bronze_medals) values\n('China', 10, 10, 20),\n('South Sudan', 0, 0, 1),\n('USA', 10, 10, 20),\n('Israel', 2, 2, 3),\n('Egypt', 2, 2, 2);",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-02T06:46:32.392Z",
+  "durationMs": 11.7
+}
