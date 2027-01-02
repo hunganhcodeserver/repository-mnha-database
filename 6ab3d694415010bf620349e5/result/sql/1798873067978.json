@@ -1,0 +1,16 @@
+{
+  "timestamp": 1798873067978,
+  "lang": "sql",
+  "file": "leetcode_3358.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-13/LeetCode_3358_Books_with_NULL_Ratings",
+  "source": "create database if not exists leetcode_3358;\nuse leetcode_3358;\n\ndrop table if exists books;\n\ncreate table books (\n    book_id int,\n    title varchar(255),\n    author varchar(100),\n    published_year int,\n    rating decimal(3,1),\n    primary key (book_id)\n);\n\ninsert into books (book_id, title, author, published_year, rating)\nvalues\n    (1, 'The Great Gatsby', 'F. Scott', 1925, 4.5),\n    (2, 'To Kill a Mockingbird', 'Harper Lee', 1960, null),\n    (3, 'Pride and Prejudice', 'Jane Austen', 1813, 4.8),\n    (4, 'The Catcher in the Rye', 'J.D. Salinger', 1951, null),\n    (5, 'Animal Farm', 'George Orwell', 1945, 4.2),\n    (6, 'Lord of the Flies', 'William Golding', 1954, null);",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "SQL thực thi xong.\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-02T06:57:47.978Z",
+  "durationMs": 17.2
+}
