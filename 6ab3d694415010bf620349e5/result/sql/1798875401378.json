@@ -1,0 +1,32 @@
+{
+  "timestamp": 1798875401378,
+  "lang": "sql",
+  "file": "sql.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-13/LeetCode_3051_Find_Candidates_for_Data_Scientist_Position",
+  "source": "select candidate_id\nfrom Candidates\nwhere skill in('Python', 'Tableau', 'PostgreSQL')\ngroup by candidate_id\nhaving count(*) = 3\norder by candidate_id",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "candidate_id\n123\n147\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-02T07:36:41.378Z",
+  "tables": [
+    {
+      "columns": [
+        "candidate_id"
+      ],
+      "values": [
+        [
+          123
+        ],
+        [
+          147
+        ]
+      ]
+    }
+  ],
+  "compiler": "MySQL Workbench (engine MNHA)",
+  "durationMs": 25.1
+}
