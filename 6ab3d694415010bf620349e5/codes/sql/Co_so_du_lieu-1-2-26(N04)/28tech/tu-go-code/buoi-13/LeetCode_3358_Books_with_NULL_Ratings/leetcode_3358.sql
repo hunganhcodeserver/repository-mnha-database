@@ -1,11 +1,22 @@
--- MNHA Offline SQL: JOIN, GROUP BY, subquery, index
-DROP TABLE IF EXISTS sinh_vien;
-DROP TABLE IF EXISTS lop;
-CREATE TABLE lop (id INTEGER, ten TEXT);
-CREATE TABLE sinh_vien (id INTEGER, ten TEXT, lop_id INTEGER, diem REAL);
-INSERT INTO lop VALUES (1, 'CNTT'), (2, 'ATTT');
-INSERT INTO sinh_vien VALUES (1, 'An', 1, 9.5), (2, 'Binh', 1, 8.0), (3, 'Lan', 2, 9.0);
-CREATE INDEX idx_sv_lop ON sinh_vien(lop_id);
-SELECT sv.ten, l.ten AS lop, sv.diem FROM sinh_vien sv LEFT JOIN lop l ON sv.lop_id = l.id ORDER BY sv.diem DESC;
-SELECT lop_id, COUNT(*) AS si_so, AVG(diem) AS diem_tb FROM sinh_vien GROUP BY lop_id HAVING COUNT(*) >= 1;
-SELECT ten FROM sinh_vien WHERE lop_id IN (SELECT id FROM lop WHERE ten = 'CNTT');
+create database if not exists leetcode_3358;
+use leetcode_3358;
+
+drop table if exists books;
+
+create table books (
+    book_id int,
+    title varchar(255),
+    author varchar(100),
+    published_year int,
+    rating decimal(3,1),
+    primary key (book_id)
+);
+
+insert into books (book_id, title, author, published_year, rating)
+values
+    (1, 'The Great Gatsby', 'F. Scott', 1925, 4.5),
+    (2, 'To Kill a Mockingbird', 'Harper Lee', 1960, null),
+    (3, 'Pride and Prejudice', 'Jane Austen', 1813, 4.8),
+    (4, 'The Catcher in the Rye', 'J.D. Salinger', 1951, null),
+    (5, 'Animal Farm', 'George Orwell', 1945, 4.2),
+    (6, 'Lord of the Flies', 'William Golding', 1954, null);
