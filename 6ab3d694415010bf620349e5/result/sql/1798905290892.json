@@ -1,0 +1,43 @@
+{
+  "timestamp": 1798905290892,
+  "lang": "sql",
+  "file": "sql.sql",
+  "dir": "Co_so_du_lieu-1-2-26(N04)/28tech/tu-go-code/buoi-13/LeetCode_1988_Find_Cutoff_Score_for_Each_School",
+  "source": "select S.school_id, ifnull(min(score), -1) as score\nfrom Schools as S\nleft join Exam as E \non S.capacity >= E.student_count\ngroup by S.school_id\norder by S.school_id",
+  "kind": "sql-browser",
+  "status": "ok",
+  "console": "school_id | score\n5 | 975\n9 | -1\n10 | 749\n11 | 744\n",
+  "inputs": [],
+  "exitCode": 0,
+  "error": null,
+  "files": {},
+  "finishedAt": "2027-01-02T15:54:50.891Z",
+  "tables": [
+    {
+      "columns": [
+        "school_id",
+        "score"
+      ],
+      "values": [
+        [
+          5,
+          975
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          10,
+          749
+        ],
+        [
+          11,
+          744
+        ]
+      ]
+    }
+  ],
+  "compiler": "MySQL Workbench (engine MNHA)",
+  "durationMs": 10.7
+}
