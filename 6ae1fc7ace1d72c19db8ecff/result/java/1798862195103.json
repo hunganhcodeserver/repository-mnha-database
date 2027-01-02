@@ -1,0 +1,17 @@
+{
+  "timestamp": 1798862195103,
+  "lang": "java",
+  "file": "haha.java",
+  "dir": "",
+  "source": "\nimport java.util.Scanner;\n\npublic class haha {\n    public static boolean isPrime(int n) {\n        if (n < 2) {\n            return false;\n        }\n\n        for (int i = 2; i <= Math.sqrt(n); i++) {\n            if (n % i == 0) {\n                return false;\n            }\n        }\n\n        return true;\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.print(\"Nhap n: \");\n        int n = sc.nextInt();\n\n        if (isPrime(n)) {\n            System.out.println(n + \" la so nguyen to\");\n        } else {\n            System.out.println(n + \" khong phai la so nguyen to\");\n        }\n\n        sc.close();\n    }\n}\n",
+  "kind": "java-browser",
+  "status": "error",
+  "console": "Nhap n: ",
+  "inputs": [],
+  "exitCode": 1,
+  "error": "Đã dừng bởi người dùng.",
+  "files": {},
+  "finishedAt": "2027-01-02T03:56:35.103Z",
+  "compiler": "OpenJDK 27",
+  "durationMs": 153
+}
