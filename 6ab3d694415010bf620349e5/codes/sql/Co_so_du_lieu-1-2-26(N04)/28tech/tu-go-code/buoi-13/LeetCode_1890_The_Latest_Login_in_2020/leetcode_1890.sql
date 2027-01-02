@@ -1,11 +1,22 @@
--- MNHA Offline SQL: JOIN, GROUP BY, subquery, index
-DROP TABLE IF EXISTS sinh_vien;
-DROP TABLE IF EXISTS lop;
-CREATE TABLE lop (id INTEGER, ten TEXT);
-CREATE TABLE sinh_vien (id INTEGER, ten TEXT, lop_id INTEGER, diem REAL);
-INSERT INTO lop VALUES (1, 'CNTT'), (2, 'ATTT');
-INSERT INTO sinh_vien VALUES (1, 'An', 1, 9.5), (2, 'Binh', 1, 8.0), (3, 'Lan', 2, 9.0);
-CREATE INDEX idx_sv_lop ON sinh_vien(lop_id);
-SELECT sv.ten, l.ten AS lop, sv.diem FROM sinh_vien sv LEFT JOIN lop l ON sv.lop_id = l.id ORDER BY sv.diem DESC;
-SELECT lop_id, COUNT(*) AS si_so, AVG(diem) AS diem_tb FROM sinh_vien GROUP BY lop_id HAVING COUNT(*) >= 1;
-SELECT ten FROM sinh_vien WHERE lop_id IN (SELECT id FROM lop WHERE ten = 'CNTT');
+create database if not exists leetcode_1890;
+use leetcode_1890;
+
+drop table if exists Logins;
+
+create table Logins (
+    user_id int,
+    time_stamp datetime,
+    primary key (user_id, time_stamp)
+);
+
+insert into Logins (user_id, time_stamp)
+values
+    (6, '2020-06-30 15:06:07'),
+    (6, '2021-04-21 14:06:06'),
+    (6, '2019-03-07 00:18:15'),
+    (8, '2020-02-01 05:10:53'),
+    (8, '2020-12-30 00:46:50'),
+    (2, '2020-01-16 02:49:50'),
+    (2, '2019-08-25 07:59:08'),
+    (14, '2019-07-14 09:00:00'),
+    (14, '2021-01-06 11:59:59');
